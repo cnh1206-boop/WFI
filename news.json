@@ -1,4 +1,520 @@
 {
-  "updated_at": "2026-11-29 21:56 KST",
-  "articles": []
+  "updated_at": "2026-11-30 06:11 KST",
+  "articles": [
+    {
+      "id": 1,
+      "title": "[오늘의 글로벌마켓] 뉴욕증시, 젠슨 황 복귀에 3대지수 강세...엔비디아 30% 폭등 - 오피니언뉴스",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "오피니언뉴스",
+      "date": "Mon, 23 Nov 2026 22:34:35 GMT",
+      "summary1": "[오늘의 글로벌마켓] 뉴욕증시, 젠슨 황 복귀에 3대지수 강세...엔비디아 30% 폭등 - 오피니언뉴스",
+      "summary2": "[오늘의 글로벌마켓] 뉴욕증시, 젠슨 황 복귀에 3대지수 강세...엔비디아 30% 폭등 오피니언뉴스",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qUWJVWmNlUzV5LTQ5bkx6a2NIazZuNUhENFBaZ3FwVHk4cktXekZHQ0tDUkpzNWtCcGtxT21icDI5amVHN1gwYjl2YVhldzZCcUwxdFdkS0lRaDdBaTVZS3E2cTdxNkVtSEpicFdOZjFuQQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "유가 하락에 실적 호조까지…S&P500·나스닥 또 최고치(종합) - 연합뉴스",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "연합뉴스",
+      "date": "Wed, 06 May 2026 07:00:00 GMT",
+      "summary1": "유가 하락에 실적 호조까지…S&P500·나스닥 또 최고치(종합) - 연합뉴스",
+      "summary2": "유가 하락에 실적 호조까지…S&P500·나스닥 또 최고치(종합) 연합뉴스",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82VkthbWp5RmlWaHVEdnVaNjdseXpEcWdLYWp2NGxDLU1nWHBpaWdWX05IWHpGMWVJMkVZZk1MUGFCczNVWmdSdDNMeERQc3FSMExaSjlpdG9yUEXSAWBBVV95cUxPUnZFN01DWTlwOG1uXzNJTjRRN3p0aF96aHRJVUV2U1RuVmF5WXBRR1FtME9Rc294bElMZEJydXFPdk90RkZXZnFmdUd3QUlPcHpZd19QWjVUXzBiUTJ3TTM?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "[글로벌증시] 뉴욕증시 상승세 계속…S&P·나스닥 ’사상 최고’ - 연합뉴스TV",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "연합뉴스TV",
+      "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "summary1": "[글로벌증시] 뉴욕증시 상승세 계속…S&P·나스닥 ’사상 최고’ - 연합뉴스TV",
+      "summary2": "[글로벌증시] 뉴욕증시 상승세 계속…S&P·나스닥 ’사상 최고’ 연합뉴스TV",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSjBXbWFkMm5pelRCek5Ra2VvRHptM3R6MUk1bXYwSVVxSzZvbV9ZdXoxMHJ4Q2NFZmpfUG1LbFNQUi1SLXhXcEk2REtaU0t6V3djTzJrejlfUXBwYlZtUkFRN0plRTQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "글로벌파운드리 주가 오늘 급락, 그 배경은? - Investing.com 한국어",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "Investing.com 한국어",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "summary1": "글로벌파운드리 주가 오늘 급락, 그 배경은? - Investing.com 한국어",
+      "summary2": "글로벌파운드리 주가 오늘 급락, 그 배경은? Investing.com 한국어",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YSUpZc2FsaVlJUEp5ZXp5S19GVWtfeFMxRHlwTEVsclNRbktNVzBDblhtU0FxNEJEdDFlQ1lFZFgwMnl0OXlwc1Vod2czY2RGSmpjVWxpcENreWlzWXhVMklzNjgzUjVvQlFfUFN6UXVWdzRDZHIw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Korea Investment Holdings Trades at 0.5 Times Book, Yields 9% - Seoul Economic Daily",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "Seoul Economic Daily",
+      "date": "Sun, 29 Nov 2026 08:47:55 GMT",
+      "summary1": "Korea Investment Holdings Trades at 0.5 Times Book, Yields 9% - Seoul Economic Daily",
+      "summary2": "Korea Investment Holdings Trades at 0.5 Times Book, Yields 9% Seoul Economic Daily",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUxYeFhhZ01rSk0xS05leF9JbnJsTXRGSUt6VGJNYk5yM2czNzdxb0Y3SllNNmZlakFMem83V3dhdlhtNk42SHNKLWZuM3hMdXlMaWNIZVgzZWFBU3ptSW02WDhvWlV1ZmVUeTN4T0xNTHFYN1U1YUoxSXlfd2N5dU9tQVZJVG9Rcm9sbl9hWHROeEQzWm92bHhMUmRBcmZX?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "[금시세] 국제 금값, 순금 18k 등 얼마? - 게임톡",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "게임톡",
+      "date": "Sat, 28 Nov 2026 09:07:18 GMT",
+      "summary1": "[금시세] 국제 금값, 순금 18k 등 얼마? - 게임톡",
+      "summary2": "[금시세] 국제 금값, 순금 18k 등 얼마? 게임톡",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FRW93anlObXNmb3p3YzJMUkh0VFNTQUlqYXRwWEZNSjBVcHdqdlhNRTlkTzJLaU9ySlNEZ3ZnWERTanAzczAyREFUSjFUOE9XNTh4YktERXMzT1FWd3NVRnh5ZEpIYUs5VE9LMA?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Bond Yields Are on Fire—and the ‘Bond Vigilantes’ Are Behind It - 조선일보",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "조선일보",
+      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "summary1": "Bond Yields Are on Fire—and the ‘Bond Vigilantes’ Are Behind It - 조선일보",
+      "summary2": "Bond Yields Are on Fire—and the ‘Bond Vigilantes’ Are Behind It 조선일보",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXR3M2JtMS05NXU4ZDZfTHBKT1k3dEtERnBkQWN6bDFxalgtaHMyVmtMYjZBR1BjMDhQUDlZREdiTUhMaWMxaGttZU1WcGRiS0ROMk1rV2ZuTFZqVndRalFrMXNtY1BWcE5PU29Pd1ljcHpseDJTRzVaLURBbll3WDVCZ0p5clNuX19F?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Fed raises rates after three-year pause - 동아일보",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "동아일보",
+      "date": "Fri, 18 Sep 2026 07:00:00 GMT",
+      "summary1": "Fed raises rates after three-year pause - 동아일보",
+      "summary2": "Fed raises rates after three-year pause 동아일보",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lVDQ3SGNqZVFrZ3VGWWxBdVZwTDRKVU5KemtBZlM4MDdrODBGSXRsSnhfUVBKMk5BdkRObE5QNmtMX2h0eGE3ZWdlaWw1NUotVXhMWkZLLVR6SUpKc2NrT3FDYnNTdw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "[장중수급포착] POSCO홀딩스, 외국인/기관 동시 순매수… 주가 +2.21% - 뉴스핌",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "뉴스핌",
+      "date": "Fri, 27 Nov 2026 01:23:00 GMT",
+      "summary1": "[장중수급포착] POSCO홀딩스, 외국인/기관 동시 순매수… 주가 +2.21% - 뉴스핌",
+      "summary2": "[장중수급포착] POSCO홀딩스, 외국인/기관 동시 순매수… 주가 +2.21% 뉴스핌",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnN3FHd3paVW42RGwzNm9pVkpKcEx6UEp1eFVvMm84eC1Mek00Z0U3S2NRZ21WSHEwanJLN1BuWk5abEFDa0l1LTRDN1lRYmJleXZmMTNieXltR2tf?oc=5",
+      "related_tickers": [
+        "005490"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "“주가는 바닥인데, 실적 반등이 안 보인다…POSCO홀딩스, ‘철강·리튬’ 이중고에 2027년도 가시밭길” - 뉴스퀘스트",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "뉴스퀘스트",
+      "date": "Mon, 23 Nov 2026 06:17:48 GMT",
+      "summary1": "“주가는 바닥인데, 실적 반등이 안 보인다…POSCO홀딩스, ‘철강·리튬’ 이중고에 2027년도 가시밭길” - 뉴스퀘스트",
+      "summary2": "“주가는 바닥인데, 실적 반등이 안 보인다…POSCO홀딩스, ‘철강·리튬’ 이중고에 2027년도 가시밭길” 뉴스퀘스트",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85cTdjRmo0dHctb0FiMElCWllzWjhzanlQT3NGUGl0OFdUajBpVE8ydnB0LV9GQm1OVkNuclNkU0dzUmhBRm8yOERsR3NibEtraU9uMXJVN2x2UTliYTNHY2dVUWR1Q0ItM2YtQUFnVQ?oc=5",
+      "related_tickers": [
+        "005490"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "포스코홀딩스, 리튬·지분매각 선언에 증권가 “주가 재평가” - 매일경제",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제",
+      "date": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "summary1": "포스코홀딩스, 리튬·지분매각 선언에 증권가 “주가 재평가” - 매일경제",
+      "summary2": "포스코홀딩스, 리튬·지분매각 선언에 증권가 “주가 재평가” 매일경제",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tdXdUNTJZMDlUcURPUndVU0JES0VKcTJfdExneFVVZkxpdjRfMGE5Q1Z1LWlSVDkycjQxYlFLWGtDX0lKWV91VXludnpXNWVwZmc?oc=5",
+      "related_tickers": [
+        "005490"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "[모닝 리포트] \"POSCO홀딩스, 철강 부진에도 리튬 자회사 개선\" - 뉴스핌",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "뉴스핌",
+      "date": "Sun, 22 Nov 2026 23:32:00 GMT",
+      "summary1": "[모닝 리포트] \"POSCO홀딩스, 철강 부진에도 리튬 자회사 개선\" - 뉴스핌",
+      "summary2": "[모닝 리포트] \"POSCO홀딩스, 철강 부진에도 리튬 자회사 개선\" 뉴스핌",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SOXN1YU5hOWIzLWpGWkpQbDBIenJBWWxNVkdBbGpTWGZDVnEwbTQzNVY5NU5fNnpKRnpiVWRMYzZiQ2JkdDJuZzFSdXM2ZkMwcjItRlNGTUZJOWJO?oc=5",
+      "related_tickers": [
+        "005490"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "‘40조원 흥행’ SK하이닉스, 주가 전망은 185만 vs 420만원 - 중앙일보",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "중앙일보",
+      "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "summary1": "‘40조원 흥행’ SK하이닉스, 주가 전망은 185만 vs 420만원 - 중앙일보",
+      "summary2": "‘40조원 흥행’ SK하이닉스, 주가 전망은 185만 vs 420만원 중앙일보",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3MHJtVU5IVGxYQ2dkZ1U1NEUweks3Y21zbjhMSVB0MXJsR2FKSk9FLXU5UUpPX2ZldmoxWGlFLWlPSzZzWTU2TFdMaW85aU1reDk5bXVR?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "SK hynix 주식, 오늘 급등하는 이유는? - Investing.com 한국어",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Investing.com 한국어",
+      "date": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "summary1": "SK hynix 주식, 오늘 급등하는 이유는? - Investing.com 한국어",
+      "summary2": "SK hynix 주식, 오늘 급등하는 이유는? Investing.com 한국어",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82M200M0xsb09XREhpQUZhS0Q2d3VGRF9aeE5PaXo3azBhVE1aaGd1R1NKM2dWbWNnd2VCdTJsY1RZWVBvQzRmWkp6Mzd6NUVYWGJDZFFNellnblZRS0hZaEYycTVybEc5ckJvSzE0X2pEV08zdURZ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "SK하이닉스, 미국 증시 초대형 상장…약 39조원 조달 - BBC",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "BBC",
+      "date": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "summary1": "SK하이닉스, 미국 증시 초대형 상장…약 39조원 조달 - BBC",
+      "summary2": "SK하이닉스, 미국 증시 초대형 상장…약 39조원 조달 BBC",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WRHNIVTQtNmw3TDZNZGxJQjFQSjVuZGtjYzRibHZwaXpZd21XVmVyX1pjX2xRaXlVWVBkVXFkdWRLR2RVMThYeVp4R0JGZ1JfMDBlMVJQbHRON2FN0gFiQVVfeXFMUE1kSXlWZWtDcm5fNTZGOFk5cURBWDlpMWRoWWV0SVRmaE9UbUpOTnAyQ05kV3FOc040enZXQmhiVnQwUDlSc2xnWTQ5WkVDQVY0VzZHYzVDeFFGaDg4cmhGbXc?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "AI 관련 주식 강세, SK하이닉스 11% 상승, 마이크론과 샌디스크 4% 상승 - CoinDesk",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "CoinDesk",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "summary1": "AI 관련 주식 강세, SK하이닉스 11% 상승, 마이크론과 샌디스크 4% 상승 - CoinDesk",
+      "summary2": "AI 관련 주식 강세, SK하이닉스 11% 상승, 마이크론과 샌디스크 4% 상승 CoinDesk",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmc4d2RSU21kMXV6U2hiV0R5ei1Cd0JxSl9pVm5iSkY4S1dLMDVPeGRTVUdkcFVuZkJqOEV0UDBZMVZhRmw2ei1RMnBoTkpUd0M3ZUpZOEpFX1hOMFZiV3RFOG8tdzd4ajA5RFpGa0VSeTUydnNvOHZlYWQzbllYbG9ZUFZvMTg5UVVWbWxabmttM3hmM3dGNEFwTEJybVFpLTRYNlRSUQ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "IonQ 주가는 왜 오늘 급등했을까? - Investing.com 한국어",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "Investing.com 한국어",
+      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary1": "IonQ 주가는 왜 오늘 급등했을까? - Investing.com 한국어",
+      "summary2": "IonQ 주가는 왜 오늘 급등했을까? Investing.com 한국어",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bW1YNmtJbDRkeXNSOVRMRGRxN2NJcmFhOXZQSk90eHJQb1MyNzlTU3d6RUg5UmtpNmhmcWtJOVM3M204OG50LTRQRkpjQ1hjRFhqNXN3ckJGbmoxdGJCb1pmWl9hUUVBdWFiVWtfWS1GM3VmSVlV?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "IonQ, DARPA 양자 벤치마킹 이니셔티브 3단계 참여: IONQ, $23.19 지지선을 지킬까? - Traders Union",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "Traders Union",
+      "date": "Thu, 19 Nov 2026 15:11:38 GMT",
+      "summary1": "IonQ, DARPA 양자 벤치마킹 이니셔티브 3단계 참여: IONQ, $23.19 지지선을 지킬까? - Traders Union",
+      "summary2": "IonQ, DARPA 양자 벤치마킹 이니셔티브 3단계 참여: IONQ, $23.19 지지선을 지킬까? Traders Union",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWpOOGdsS0d4WDlvbmZrMkVOb250eXFqeWdTZjVTdjdvTl9lZXlkQ3VkN29TeHZqWllfTmphaUFNLVo0dFJITmNpWDRPLUVSSVMzWENMSEdfOFVCZVFQanFqXzNaTlM3eUh3Q0s5OUxLVWVUWlMzcXdxM2x2MHo1YlluSGtxbDAwNjNIZVJFQkdVV3hZ?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "IonQ, Elisity 최대 13억 달러 주식 거래로 인수 - Investing.com 한국어",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "Investing.com 한국어",
+      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "summary1": "IonQ, Elisity 최대 13억 달러 주식 거래로 인수 - Investing.com 한국어",
+      "summary2": "IonQ, Elisity 최대 13억 달러 주식 거래로 인수 Investing.com 한국어",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFOTNGQUpwZFUwbmVRZDM3NTlKSDl2SVUydTdXemY5V08yR1I1YUJXTkdHZmtCcWJ5WnhYUjdrYjZUUGdfZ2JVdGNzdHhDc2dpNTV3ZU56cTBmdFZ3VkJ5WWlTdzdYTm9fMVBMbEFBRmE1VFVHczlF?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "IONQ 주가, 양자 오류 수정 돌파구 마련에 7% 급등 - Investing.com 한국어",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "Investing.com 한국어",
+      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary1": "IONQ 주가, 양자 오류 수정 돌파구 마련에 7% 급등 - Investing.com 한국어",
+      "summary2": "IONQ 주가, 양자 오류 수정 돌파구 마련에 7% 급등 Investing.com 한국어",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mcmM4NjNUcm54WVNpLWU1RkhoNUY4R1Y2QTBtbk1CcG91bFJfbjh5NDJfaWVfWFZRdEhaZUUwRlZTaVY4Y191dS1mUFpnSS1qalZKOFJHcUNrQ2pvaVZrNDFHMmcybDU5Z2phcmhxeU1qbk1xbmZN?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "[월간 ETF] 8月, 반도체 쏠림 완화되나 ‘TIGER 2차전지TOP10레버리지’ 월간 수익률 톱...화장품 ETF도 강세 보여 - 더밸류뉴스",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "더밸류뉴스",
+      "date": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "summary1": "[월간 ETF] 8月, 반도체 쏠림 완화되나 ‘TIGER 2차전지TOP10레버리지’ 월간 수익률 톱...화장품 ETF도 강세 보여 - 더밸류뉴스",
+      "summary2": "[월간 ETF] 8月, 반도체 쏠림 완화되나 ‘TIGER 2차전지TOP10레버리지’ 월간 수익률 톱...화장품 ETF도 강세 보여 더밸류뉴스",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QOXpIQ2R4TGp5S29UM24wc3VBWW9WQlhVb2RIa2pnR3g4bE5ZTE1fRWxYUTBuVTc4OWNjLXFvLTVqUzROMkxDSmFDQ3kzSUJ2RnhicA?oc=5",
+      "related_tickers": [
+        "364980"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 22,
+      "title": "그나마 믿을건 배터리?…3개월 ETF 수익률 상위권 싹쓸이 - 매일경제 마켓",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 마켓",
+      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "summary1": "그나마 믿을건 배터리?…3개월 ETF 수익률 상위권 싹쓸이 - 매일경제 마켓",
+      "summary2": "그나마 믿을건 배터리?…3개월 ETF 수익률 상위권 싹쓸이 매일경제 마켓",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kS0tQYnJiNVlIbU5ENV9MN2FNdkRNSUlqM3dTUVNmTG14VllPLW1GRHJXRDYxdXpQWnN6YlZIU3pTdk9ET1VGOG5nbXNUV2ZaNGc?oc=5",
+      "related_tickers": [
+        "364980"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 23,
+      "title": "반도체 주춤한 사이 2차전지 '급속충전'…관련 ETF 수익률 상위권 - 연합뉴스",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합뉴스",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "summary1": "반도체 주춤한 사이 2차전지 '급속충전'…관련 ETF 수익률 상위권 - 연합뉴스",
+      "summary2": "반도체 주춤한 사이 2차전지 '급속충전'…관련 ETF 수익률 상위권 연합뉴스",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUlE0TEVNNk9oMTNiam5BbjRQTm42ejdTeDBiVlJLTmVja0RSYmVpMC1DaEMyOW1zb3ZnajFZRDZPbXBrTk42QngyejREMUEyT2w3cFFfMVQxcVnSAWBBVV95cUxPdXNQWXQxYzYxRWw2dTdhbW5vaHltRnlCX3hZZjY0eHBRN3RTMDJCd2VLTGtDdUxCcnNfM3BVMkFRcFFHNHBxOU9nOFJOaXpmNWhzOS12VUQ5dzl1REg5Uy0?oc=5",
+      "related_tickers": [
+        "364980"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 24,
+      "title": "배터리 ETF 고공행진…미국 우주·AI도 강세 - 한국경제",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제",
+      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "summary1": "배터리 ETF 고공행진…미국 우주·AI도 강세 - 한국경제",
+      "summary2": "배터리 ETF 고공행진…미국 우주·AI도 강세 한국경제",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udXgyeGxJVkRzRWJMMTZzZWRSLV9VTTZ1UXpTTVBZMHdpU1hPeS1TMzZDRVV2cnVyUHNGRV9CaWlubmJlWHYwMTQ1QlFVRVJCVWVla1VPTnFuZw?oc=5",
+      "related_tickers": [
+        "364980"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 25,
+      "title": "두산퓨얼셀은 왜 새를 세는 일에 돈을 대나? - 에너지경제신문",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "에너지경제신문",
+      "date": "Sun, 29 Nov 2026 21:00:00 GMT",
+      "summary1": "두산퓨얼셀은 왜 새를 세는 일에 돈을 대나? - 에너지경제신문",
+      "summary2": "두산퓨얼셀은 왜 새를 세는 일에 돈을 대나? 에너지경제신문",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5peThTRGRsTW9oVjVlNTZ6YnpBbUMxeldzWWFJaXQyV01HaGY5VU9LZGhwRDNmdjZ1QmVWdXNXa1kwZnNZb3dQN3hsbFhTUTFUa2xGRm1OMUdadUxDQ1JhUkFPSQ?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 26,
+      "title": "두산퓨얼셀 수주 480억원, 매출 대비 10.55% - 데일리인베스트",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "데일리인베스트",
+      "date": "Fri, 27 Nov 2026 01:13:45 GMT",
+      "summary1": "두산퓨얼셀 수주 480억원, 매출 대비 10.55% - 데일리인베스트",
+      "summary2": "두산퓨얼셀 수주 480억원, 매출 대비 10.55% 데일리인베스트",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsOVI4a085T3dGOGJCczBHNmYtWFd1TDZVcEVScUNqZEpEY25pd19QWlVrZDNSRFVENVVHT1VvM3VhNVkzWnRYaTlEYkJ1dEF0M2Q5dUN5RjZCM3lNcUt2ak96SXJld1JtcDdj0gFvQVVfeXFMTUtYUjgxYUNEanhCejhnd3Nzb3VhcnhtbDZKOGk4OHRIZGpvdm9tU3pTNHRaeC1BRDRjTi1FZG5YdjJoVDFYZW5SYzl4MlBWby12VERkX2NqdEQ3a0oyOENzWmlTVW5YYjJFc2pmSnk0?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 27,
+      "title": "AI 데이터센터가 불붙인 에너지株…비에이치아이·두산퓨얼셀 '폭풍쇼' - 핀포인트뉴스",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "핀포인트뉴스",
+      "date": "Sun, 29 Nov 2026 01:38:46 GMT",
+      "summary1": "AI 데이터센터가 불붙인 에너지株…비에이치아이·두산퓨얼셀 '폭풍쇼' - 핀포인트뉴스",
+      "summary2": "AI 데이터센터가 불붙인 에너지株…비에이치아이·두산퓨얼셀 '폭풍쇼' 핀포인트뉴스",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13U3dfUjVCOU1xaWEyMlhEZXRRZUJxSUotYm5mN2ljRWVTSXBDbmUzWGlvb0JHQVczM1BHbHl0VWlUcjBpbUF1bFFmemhMTHFUcHFNalJKWXFSMFBCX0o5N1ZyY2t5UDRFc3ZCdWxsazhNM2_SAXdBVV95cUxOMlJhR3AtUU5jOXFNdWFXWngwNDRoeDl3VXBqU3I5bkE5WGFlSVJNaFBCQWxlRmNoNlBtMjV2c0QxX04wU0h3eFEtaVFPTElUa0JWMVNUaGxRaUNwVXBHN3NxZk5zVDFVY3RVRGZTZ0xhMVBMSllvaw?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 28,
+      "title": "국립생태원-두산퓨얼셀, 드론·AI 활용 ‘멸종위기 해양조류 집단번식지’ 조사 - 주간한국",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "주간한국",
+      "date": "Fri, 27 Nov 2026 02:50:04 GMT",
+      "summary1": "국립생태원-두산퓨얼셀, 드론·AI 활용 ‘멸종위기 해양조류 집단번식지’ 조사 - 주간한국",
+      "summary2": "국립생태원-두산퓨얼셀, 드론·AI 활용 ‘멸종위기 해양조류 집단번식지’ 조사 주간한국",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRN2x1LUFLSEpQR1oyVEpzTjl6RkJvRzlUWFZQb1J5RVpLSXRHLUI5Y21fMG5xQkNKV3dtcTlBR0Nfb3kwSWJ5M0RFOEVsRHFyTGtWWGFadlM1RjFOSVcyYmh5RDBZWWVZUDdxNTBaTi3SAXRBVV95cUxNaWhGWV9hdUd5RXVDMVdpdkNiWWxLOUR2WERxWmdseTcxczN3RHZvRHhLNXNTRlIyRHhFVFhNd05Gc0ZZZ083V2FLcUxIRFpjQWVrWXVuVmhyd1czQUhldDltUlpJb1BONHRray1rTXZlSXRnbw?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 29,
+      "title": "신규 상장 ETF는 꼭 짚고 가자! \"2025년 11월 - 브런치",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "브런치",
+      "date": "Mon, 22 Dec 2025 08:00:00 GMT",
+      "summary1": "신규 상장 ETF는 꼭 짚고 가자! \"2025년 11월 - 브런치",
+      "summary2": "신규 상장 ETF는 꼭 짚고 가자! \"2025년 11월 브런치",
+      "summary3": "제목과 출처를 기준으로 수집했습니다. 기사 원문에서 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZ2ljSTIzZkNJNXNkMVZKM2dGRDI1SlZtZm1LNWctYUNXbGJ2WVhUUGFweEJMUnFtVEVTNUdEblZ1c18tS1RRSFdMOVB2emw5QWNF?oc=5",
+      "related_tickers": [
+        "0131V0",
+        "493810"
+      ],
+      "scraped": false
+    }
+  ]
 }
