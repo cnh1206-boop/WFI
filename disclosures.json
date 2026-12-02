@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:26 KST",
+  "updated_at": "2026-12-02 12:58 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,14 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223",
       "receipt_no": "20261201000223"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
+      "date": "20261201",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
+      "receipt_no": "20261201800674"
     },
     {
       "company": "SK하이닉스",
