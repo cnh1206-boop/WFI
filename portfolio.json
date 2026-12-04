@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:58 KST",
+  "updated_at": "2026-12-05 00:40 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -7,11 +7,11 @@
       "region": "미국",
       "ticker": "^GSPC",
       "market": "INDEX",
-      "price": 7405.98,
-      "change": 4.7202,
-      "change_percent": 0.0638,
+      "price": 7315.21,
+      "change": -90.77,
+      "change_percent": -1.2256,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -20,11 +20,11 @@
       "region": "미국",
       "ticker": "^IXIC",
       "market": "INDEX",
-      "price": 24773.0195,
-      "change": 84.0098,
-      "change_percent": 0.3403,
+      "price": 24172.6621,
+      "change": -600.3574,
+      "change_percent": -2.4234,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -34,10 +34,10 @@
       "currency": "PERCENT",
       "ticker": "^TNX",
       "market": "INDEX",
-      "price": 5.076,
-      "change": -0.0,
-      "change_percent": -0.0,
-      "as_of": "2026-12-03",
+      "price": 5.0,
+      "change": -0.076,
+      "change_percent": -1.4972,
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -46,11 +46,11 @@
       "region": "미국",
       "ticker": "^SOX",
       "market": "INDEX",
-      "price": 10002.2939,
-      "change": 375.4941,
-      "change_percent": 3.9005,
+      "price": 9326.752,
+      "change": -675.5381,
+      "change_percent": -6.7538,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -59,11 +59,11 @@
       "region": "미국",
       "ticker": "^DJI",
       "market": "INDEX",
-      "price": 51156.8984,
-      "change": -100.4219,
-      "change_percent": -0.1959,
+      "price": 51148.9688,
+      "change": -7.9023,
+      "change_percent": -0.0154,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -72,11 +72,11 @@
       "region": "한국",
       "ticker": "^KS11",
       "market": "INDEX",
-      "price": 5380.6699,
-      "change": -137.6001,
-      "change_percent": -2.4935,
+      "price": 5518.27,
+      "change": 169.4102,
+      "change_percent": 3.1672,
       "currency": "POINTS",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -85,11 +85,11 @@
       "region": "한국",
       "ticker": "^KQ11",
       "market": "INDEX",
-      "price": 726.39,
-      "change": -29.74,
-      "change_percent": -3.9332,
+      "price": 756.13,
+      "change": 23.93,
+      "change_percent": 3.2682,
       "currency": "POINTS",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -98,11 +98,11 @@
       "region": "일본",
       "ticker": "^N225",
       "market": "INDEX",
-      "price": 60500.9102,
-      "change": -1108.9883,
-      "change_percent": -1.8,
+      "price": 61609.8984,
+      "change": 977.168,
+      "change_percent": 1.6116,
       "currency": "POINTS",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -111,9 +111,9 @@
       "region": "홍콩",
       "ticker": "^HSI",
       "market": "INDEX",
-      "price": 22400.0801,
-      "change": -136.5391,
-      "change_percent": -0.6059,
+      "price": 22272.5195,
+      "change": -264.0996,
+      "change_percent": -1.1719,
       "currency": "POINTS",
       "as_of": "2026-12-04",
       "error": null
@@ -124,11 +124,11 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6221.0098,
-      "change": 10.4199,
-      "change_percent": 0.1678,
+      "price": 6207.0801,
+      "change": -13.9297,
+      "change_percent": -0.2239,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     }
   ],
@@ -138,11 +138,11 @@
       "ticker": "005490",
       "symbol": "005490.KS",
       "market": "KR",
-      "price": 266000.0,
-      "change": -3000.0,
-      "change_percent": -1.1152,
+      "price": 269000.0,
+      "change": 10000.0,
+      "change_percent": 3.861,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -150,11 +150,11 @@
       "ticker": "000660",
       "symbol": "000660.KS",
       "market": "KR",
-      "price": 1297000.0,
-      "change": -40000.0,
-      "change_percent": -2.9918,
+      "price": 1337000.0,
+      "change": 46000.0,
+      "change_percent": 3.5631,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -162,11 +162,11 @@
       "ticker": "453850",
       "symbol": "453850.KS",
       "market": "KR",
-      "price": 7005.0,
-      "change": 20.0,
-      "change_percent": 0.2863,
+      "price": 6985.0,
+      "change": 0.0,
+      "change_percent": 0.0,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -174,11 +174,11 @@
       "ticker": "IONQ",
       "symbol": "IONQ",
       "market": "US",
-      "price": 34.64,
-      "change": 5.85,
-      "change_percent": 20.3195,
+      "price": 34.87,
+      "change": 0.23,
+      "change_percent": 0.664,
       "currency": "USD",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -186,11 +186,11 @@
       "ticker": "364980",
       "symbol": "364980.KS",
       "market": "KR",
-      "price": 8665.0,
-      "change": -195.0,
-      "change_percent": -2.2009,
+      "price": 8860.0,
+      "change": 255.0,
+      "change_percent": 2.9634,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -198,11 +198,11 @@
       "ticker": "0131V0",
       "symbol": "0131V0.KS",
       "market": "KR",
-      "price": 8990.0,
-      "change": -85.0,
-      "change_percent": -0.9366,
+      "price": 9075.0,
+      "change": 115.0,
+      "change_percent": 1.2835,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -210,11 +210,11 @@
       "ticker": "493810",
       "symbol": "493810.KS",
       "market": "KR",
-      "price": 9205.0,
-      "change": -265.0,
-      "change_percent": -2.7983,
+      "price": 9470.0,
+      "change": -10.0,
+      "change_percent": -0.1055,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -222,11 +222,11 @@
       "ticker": "009900",
       "symbol": "009900.KS",
       "market": "KR",
-      "price": 6520.0,
-      "change": -40.0,
-      "change_percent": -0.6098,
+      "price": 6560.0,
+      "change": 160.0,
+      "change_percent": 2.5,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -234,11 +234,11 @@
       "ticker": "067370",
       "symbol": "067370.KQ",
       "market": "KR",
-      "price": 5550.0,
-      "change": -30.0,
-      "change_percent": -0.5376,
+      "price": 5580.0,
+      "change": 160.0,
+      "change_percent": 2.952,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -246,11 +246,11 @@
       "ticker": "336260",
       "symbol": "336260.KS",
       "market": "KR",
-      "price": 30050.0,
-      "change": -2900.0,
-      "change_percent": -8.8012,
+      "price": 32950.0,
+      "change": 3550.0,
+      "change_percent": 12.0748,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -258,11 +258,11 @@
       "ticker": "0177N0",
       "symbol": "0177N0.KS",
       "market": "KR",
-      "price": 12560.0,
-      "change": -145.0,
-      "change_percent": -1.1413,
+      "price": 12705.0,
+      "change": 195.0,
+      "change_percent": 1.5588,
       "currency": "KRW",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-03",
       "error": null
     }
   ]
