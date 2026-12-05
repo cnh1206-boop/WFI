@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 07:59 KST",
+  "updated_at": "2026-12-05 17:47 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -46,8 +46,8 @@
       "region": "미국",
       "ticker": "^SOX",
       "market": "INDEX",
-      "price": 9362.4824,
-      "change": -639.8076,
+      "price": 9362.4805,
+      "change": -639.8096,
       "change_percent": -6.3966,
       "currency": "POINTS",
       "as_of": "2026-12-04",
@@ -72,11 +72,11 @@
       "region": "한국",
       "ticker": "^KS11",
       "market": "INDEX",
-      "price": 5518.27,
-      "change": 169.4102,
-      "change_percent": 3.1672,
+      "price": 5241.5498,
+      "change": -276.7202,
+      "change_percent": -5.0146,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -85,11 +85,11 @@
       "region": "한국",
       "ticker": "^KQ11",
       "market": "INDEX",
-      "price": 756.13,
-      "change": 23.93,
-      "change_percent": 3.2682,
+      "price": 711.39,
+      "change": -44.74,
+      "change_percent": -5.917,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -98,11 +98,11 @@
       "region": "일본",
       "ticker": "^N225",
       "market": "INDEX",
-      "price": 61609.8984,
-      "change": 977.168,
-      "change_percent": 1.6116,
+      "price": 59944.7305,
+      "change": -1665.168,
+      "change_percent": -2.7028,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -111,11 +111,11 @@
       "region": "홍콩",
       "ticker": "^HSI",
       "market": "INDEX",
-      "price": 22536.6191,
-      "change": -126.7305,
-      "change_percent": -0.5592,
+      "price": 22272.5195,
+      "change": -264.0996,
+      "change_percent": -1.1719,
       "currency": "POINTS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "error": null
     },
     {
