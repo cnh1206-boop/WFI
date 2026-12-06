@@ -58,7 +58,7 @@
                         <button onclick="openAddModal()" class="inline-flex items-center px-3.5 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-brand-blue hover:bg-blue-700 shadow-sm transition">
                             <i class="fa-solid fa-plus mr-1.5"></i> 수동 추가
                         </button>
-                        <button onclick="toggleDarkMode()" class="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                        <button onclick="toggleDarkMode()" title="다크모드 전환" class="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
                             <i id="darkModeIcon" class="fa-solid fa-moon text-lg"></i>
                         </button>
                     </div>
@@ -102,9 +102,9 @@
                     </div>
                     <div class="flex items-center gap-3">
                         <button onclick="openStockSelectorModal()" class="text-xs px-3 py-1.5 rounded-lg bg-brand-blue/10 text-brand-blue hover:bg-brand-blue/20 font-semibold transition">
-                            <i class="fa-solid fa-check-double mr-1"></i> 내 종목 고르기 (<span id="selectedStockCount">0</span>)
+                            <i class="fa-solid fa-check-double mr-1"></i> 내 종목·순서 관리 (<span id="selectedStockCount">0</span>)
                         </button>
-                        <span class="hidden sm:inline text-[11px] text-slate-500">브라우저별 개별 선택 저장</span>
+                        <span class="hidden sm:inline text-[11px] text-slate-500">브라우저별 개별 선택·순서 저장</span>
                     </div>
                 </div>
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">주요 지수</h3>
@@ -145,13 +145,13 @@
         </main>
     </div>
 
-    <!-- 종목 선택 및 직접 추가 모달 -->
+    <!-- 종목 선택·순서·백업 모달 -->
     <div id="stockSelectorModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-        <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 max-w-2xl w-full max-h-[85vh] flex flex-col shadow-xl">
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 max-w-2xl w-full max-h-[88vh] flex flex-col shadow-xl">
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-700">
                 <div>
-                    <h3 class="text-base font-bold text-slate-900 dark:text-white">내 종목 선택 및 추가</h3>
-                    <p class="text-xs text-slate-500 mt-0.5">선택한 종목만 이 브라우저 화면에 표시됩니다.</p>
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white">내 종목 선택 · 표시 순서 · 설정 백업</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">선택한 종목과 배치 순서가 이 브라우저에 자동 저장됩니다.</p>
                 </div>
                 <button onclick="closeStockSelectorModal()" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
                     <i class="fa-solid fa-xmark text-lg"></i>
@@ -175,7 +175,7 @@
 
                 <!-- 빠른 제어 버튼 -->
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="text-xs font-semibold text-slate-500">전체 종목 풀에서 표시할 종목 선택</span>
+                    <span class="text-xs font-semibold text-slate-500">체크로 표시 여부 선택 · 화살표로 카드 순서 조정</span>
                     <div class="flex items-center gap-2">
                         <button onclick="selectAllStocks(true)" class="text-xs px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 transition">전체 선택</button>
                         <button onclick="selectAllStocks(false)" class="text-xs px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 transition">전체 해제</button>
@@ -183,8 +183,24 @@
                     </div>
                 </div>
 
-                <!-- 종목 체크박스 리스트 -->
-                <div id="stockChecklist" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+                <!-- 종목 체크박스 및 순서 리스트 -->
+                <div id="stockChecklist" class="space-y-2"></div>
+
+                <!-- 다른 기기/지인과 설정 공유 (내보내기/불러오기) -->
+                <div class="bg-slate-50 dark:bg-slate-900/70 p-4 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-700 dark:text-slate-300">내 종목 설정 내보내기 / 불러오기</span>
+                        <div class="flex items-center gap-2">
+                            <button onclick="exportStockSettings()" class="text-xs px-2.5 py-1 rounded bg-brand-navy text-white hover:bg-blue-900 transition">
+                                <i class="fa-solid fa-copy mr-1"></i> 설정 코드 복사
+                            </button>
+                            <button onclick="importStockSettings()" class="text-xs px-2.5 py-1 rounded bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 dark:hover:bg-slate-600 transition">
+                                <i class="fa-solid fa-file-import mr-1"></i> 코드 붙여넣기 적용
+                            </button>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-400">복사한 설정 코드를 카톡이나 메모장에 저장해 두면 다른 기기나 지인 브라우저에 그대로 적용할 수 있습니다.</p>
+                </div>
             </div>
 
             <div class="px-6 py-4 border-t border-slate-200 dark:border-slate-700 flex justify-end gap-2">
@@ -197,7 +213,9 @@
 
     <script>
         const STORAGE_SELECTED_KEY = 'wfi_selected_tickers_v1';
+        const STORAGE_ORDER_KEY = 'wfi_ticker_order_v1';
         const STORAGE_CUSTOM_KEY = 'wfi_custom_stocks_v1';
+        const STORAGE_THEME_KEY = 'wfi_dark_mode_v1';
 
         let newsData = [];
         let portfolioData = null;
@@ -205,6 +223,7 @@
         let poolHoldings = [];
         let customStocks = [];
         let selectedTickers = new Set();
+        let tickerOrder = [];
 
         let currentCategory = '전체';
         let currentKeyword = '전체';
@@ -216,6 +235,17 @@
 
         function safeUrl(value) {
             return /^https:\/\//i.test(String(value || '')) ? escapeHtml(value) : '#';
+        }
+
+        function initTheme() {
+            try {
+                const savedTheme = localStorage.getItem(STORAGE_THEME_KEY);
+                if (savedTheme === 'dark') {
+                    document.documentElement.classList.add('dark');
+                    const icon = document.getElementById('darkModeIcon');
+                    if (icon) icon.className = "fa-solid fa-sun text-lg text-yellow-400";
+                }
+            } catch (_) {}
         }
 
         function formatQuote(value, currency) {
@@ -238,6 +268,33 @@
             return num > 0 ? 'text-red-600 dark:text-red-400 font-semibold' : 'text-blue-600 dark:text-blue-400 font-semibold';
         }
 
+        function getAllAvailableTickers() {
+            const seen = new Set();
+            const list = [];
+            for (const h of poolHoldings) {
+                if (!seen.has(h.ticker)) {
+                    seen.add(h.ticker);
+                    list.push(h.ticker);
+                }
+            }
+            for (const c of customStocks) {
+                if (!seen.has(c.ticker)) {
+                    seen.add(c.ticker);
+                    list.push(c.ticker);
+                }
+            }
+            return list;
+        }
+
+        function normalizeTickerOrder(allTickers) {
+            const validSet = new Set(allTickers);
+            const cleaned = tickerOrder.filter(t => validSet.has(t));
+            for (const t of allTickers) {
+                if (!cleaned.includes(t)) cleaned.push(t);
+            }
+            tickerOrder = cleaned;
+        }
+
         function loadSavedStockPreferences() {
             try {
                 const savedCustom = JSON.parse(localStorage.getItem(STORAGE_CUSTOM_KEY) || '[]');
@@ -246,10 +303,15 @@
                 customStocks = [];
             }
 
-            const allAvailableTickers = [
-                ...poolHoldings.map(h => h.ticker),
-                ...customStocks.map(c => c.ticker)
-            ];
+            try {
+                const savedOrder = JSON.parse(localStorage.getItem(STORAGE_ORDER_KEY) || '[]');
+                tickerOrder = Array.isArray(savedOrder) ? savedOrder : [];
+            } catch (_) {
+                tickerOrder = [];
+            }
+
+            const allAvailableTickers = getAllAvailableTickers();
+            normalizeTickerOrder(allAvailableTickers);
 
             try {
                 const rawSelected = localStorage.getItem(STORAGE_SELECTED_KEY);
@@ -270,6 +332,7 @@
         function saveStockPreferences() {
             try {
                 localStorage.setItem(STORAGE_SELECTED_KEY, JSON.stringify([...selectedTickers]));
+                localStorage.setItem(STORAGE_ORDER_KEY, JSON.stringify(tickerOrder));
                 localStorage.setItem(STORAGE_CUSTOM_KEY, JSON.stringify(customStocks));
             } catch (_) {}
             updateSelectedCountBadge();
@@ -280,34 +343,36 @@
             if (el) el.innerText = String(selectedTickers.size);
         }
 
-        function getCombinedHoldings() {
-            const poolMap = new Map(poolHoldings.map(item => [item.ticker, item]));
-            const merged = [];
+        function getOrderedAllItems() {
+            const poolMap = new Map(poolHoldings.map(item => [item.ticker, { ...item, isCustom: false }]));
+            const customMap = new Map(customStocks.map(c => [c.ticker, {
+                name: c.name || c.ticker,
+                ticker: c.ticker,
+                market: c.market || 'KR',
+                currency: c.currency || 'KRW',
+                price: null,
+                change: null,
+                change_percent: null,
+                as_of: null,
+                flow: null,
+                isCustom: true,
+                isCustomOnly: true
+            }]));
 
-            for (const item of poolHoldings) {
-                if (selectedTickers.has(item.ticker)) {
-                    merged.push(item);
+            const allTickers = getAllAvailableTickers();
+            normalizeTickerOrder(allTickers);
+
+            return tickerOrder.map(ticker => {
+                if (poolMap.has(ticker)) {
+                    const base = poolMap.get(ticker);
+                    return { ...base, isCustom: customMap.has(ticker), isCustomOnly: false };
                 }
-            }
+                return customMap.get(ticker);
+            }).filter(Boolean);
+        }
 
-            for (const custom of customStocks) {
-                if (!selectedTickers.has(custom.ticker)) continue;
-                if (poolMap.has(custom.ticker)) continue;
-                merged.push({
-                    name: custom.name || custom.ticker,
-                    ticker: custom.ticker,
-                    market: custom.market || 'KR',
-                    currency: custom.currency || 'KRW',
-                    price: null,
-                    change: null,
-                    change_percent: null,
-                    as_of: null,
-                    flow: null,
-                    isCustomOnly: true
-                });
-            }
-
-            return merged;
+        function getCombinedHoldings() {
+            return getOrderedAllItems().filter(item => selectedTickers.has(item.ticker));
         }
 
         function renderFlowHtml(flow) {
@@ -406,43 +471,57 @@
 
         function renderStockChecklist() {
             const container = document.getElementById('stockChecklist');
-            const customTickers = new Set(customStocks.map(c => c.ticker));
-            const allItems = [
-                ...poolHoldings.map(h => ({ ...h, isCustom: false })),
-                ...customStocks.filter(c => !poolHoldings.some(p => p.ticker === c.ticker)).map(c => ({
-                    name: c.name || c.ticker,
-                    ticker: c.ticker,
-                    market: c.market || 'KR',
-                    isCustom: true
-                }))
-            ];
+            const allItems = getOrderedAllItems();
 
             if (!allItems.length) {
-                container.innerHTML = '<p class="text-sm text-slate-500 col-span-full">선택 가능한 종목 풀이 아직 없습니다.</p>';
+                container.innerHTML = '<p class="text-sm text-slate-500">선택 가능한 종목 풀이 아직 없습니다.</p>';
                 return;
             }
 
-            container.innerHTML = allItems.map(item => {
+            container.innerHTML = allItems.map((item, idx) => {
                 const checked = selectedTickers.has(item.ticker) ? 'checked' : '';
-                const removeBtn = item.isCustom || customTickers.has(item.ticker)
-                    ? `<button onclick="removeCustomStock('${escapeHtml(item.ticker)}')" title="직접 추가한 종목 삭제" class="text-xs text-rose-500 hover:text-rose-700 px-1.5"><i class="fa-solid fa-trash"></i></button>`
+                const isFirst = idx === 0;
+                const isLast = idx === allItems.length - 1;
+                const removeBtn = item.isCustom
+                    ? `<button onclick="removeCustomStock('${escapeHtml(item.ticker)}')" title="직접 추가한 종목 삭제" class="text-xs text-rose-500 hover:text-rose-700 px-1.5 py-1"><i class="fa-solid fa-trash"></i></button>`
                     : '';
                 return `
-                    <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/60 cursor-pointer hover:border-brand-blue transition">
-                        <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="flex items-center justify-between p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/60 hover:border-brand-blue transition">
+                        <label class="flex items-center gap-3 min-w-0 flex-1 cursor-pointer">
                             <input type="checkbox" ${checked} onchange="toggleStockSelection('${escapeHtml(item.ticker)}', this.checked)"
                                 class="w-4 h-4 rounded text-brand-blue focus:ring-brand-blue">
                             <div class="truncate">
                                 <div class="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(item.name)}</div>
-                                <div class="text-[11px] text-slate-400">${escapeHtml(item.ticker)} · ${escapeHtml(item.market || 'KR')}</div>
+                                <div class="text-[11px] text-slate-400">${escapeHtml(item.ticker)} · ${escapeHtml(item.market || 'KR')}${item.isCustomOnly ? ' · 직접추가' : ''}</div>
                             </div>
-                        </div>
-                        <div class="flex items-center gap-1 shrink-0" onclick="event.stopPropagation()">
+                        </label>
+                        <div class="flex items-center gap-1 shrink-0 ml-2">
+                            <button onclick="moveStockOrder('${escapeHtml(item.ticker)}', -1)" ${isFirst ? 'disabled' : ''} title="위로 이동"
+                                class="p-1.5 rounded text-xs ${isFirst ? 'text-slate-300 dark:text-slate-600 cursor-not-allowed' : 'text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-700'}">
+                                <i class="fa-solid fa-chevron-up"></i>
+                            </button>
+                            <button onclick="moveStockOrder('${escapeHtml(item.ticker)}', 1)" ${isLast ? 'disabled' : ''} title="아래로 이동"
+                                class="p-1.5 rounded text-xs ${isLast ? 'text-slate-300 dark:text-slate-600 cursor-not-allowed' : 'text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-700'}">
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </button>
                             ${removeBtn}
                         </div>
-                    </label>
+                    </div>
                 `;
             }).join('');
+        }
+
+        function moveStockOrder(ticker, delta) {
+            const idx = tickerOrder.indexOf(ticker);
+            const targetIdx = idx + delta;
+            if (idx < 0 || targetIdx < 0 || targetIdx >= tickerOrder.length) return;
+            const copy = [...tickerOrder];
+            const [moved] = copy.splice(idx, 1);
+            copy.splice(targetIdx, 0, moved);
+            tickerOrder = copy;
+            saveStockPreferences();
+            renderStockChecklist();
+            renderPortfolioSections();
         }
 
         function toggleStockSelection(ticker, isChecked) {
@@ -453,27 +532,29 @@
             }
             saveStockPreferences();
             renderPortfolioSections();
+            renderNews();
         }
 
         function selectAllStocks(selectAll) {
-            const allTickers = [
-                ...poolHoldings.map(h => h.ticker),
-                ...customStocks.map(c => c.ticker)
-            ];
+            const allTickers = getAllAvailableTickers();
             selectedTickers = selectAll ? new Set(allTickers) : new Set();
             saveStockPreferences();
             renderStockChecklist();
             renderPortfolioSections();
+            renderNews();
         }
 
         function resetStocksToDefault() {
-            selectedTickers = new Set([
+            const defaultTickers = [
                 ...poolHoldings.map(h => h.ticker),
                 ...customStocks.map(c => c.ticker)
-            ]);
+            ];
+            tickerOrder = [...new Set(defaultTickers)];
+            selectedTickers = new Set(tickerOrder);
             saveStockPreferences();
             renderStockChecklist();
             renderPortfolioSections();
+            renderNews();
         }
 
         function addCustomStock() {
@@ -502,20 +583,64 @@
                 customStocks.push(newEntry);
             }
 
+            if (!tickerOrder.includes(rawTicker)) {
+                tickerOrder.unshift(rawTicker);
+            }
             selectedTickers.add(rawTicker);
             saveStockPreferences();
             tickerInput.value = '';
             nameInput.value = '';
             renderStockChecklist();
             renderPortfolioSections();
+            renderNews();
         }
 
         function removeCustomStock(ticker) {
             customStocks = customStocks.filter(c => c.ticker !== ticker);
             selectedTickers.delete(ticker);
+            tickerOrder = tickerOrder.filter(t => t !== ticker);
             saveStockPreferences();
             renderStockChecklist();
             renderPortfolioSections();
+            renderNews();
+        }
+
+        async function exportStockSettings() {
+            const payload = JSON.stringify({
+                selected: [...selectedTickers],
+                order: tickerOrder,
+                custom: customStocks
+            });
+            try {
+                await navigator.clipboard.writeText(payload);
+                alert('현재 종목 선택·순서 설정 코드가 클립보드에 복사되었습니다.');
+            } catch (_) {
+                prompt('아래 설정 코드를 복사해 보관하세요:', payload);
+            }
+        }
+
+        function importStockSettings() {
+            const raw = prompt('복사해 둔 종목 설정 코드를 붙여넣으세요:');
+            if (!raw) return;
+            try {
+                const parsed = JSON.parse(raw.trim());
+                if (Array.isArray(parsed.custom)) customStocks = parsed.custom;
+                const allTickers = getAllAvailableTickers();
+                if (Array.isArray(parsed.order)) {
+                    tickerOrder = parsed.order;
+                    normalizeTickerOrder(allTickers);
+                }
+                if (Array.isArray(parsed.selected)) {
+                    selectedTickers = new Set(parsed.selected.filter(t => allTickers.includes(t)));
+                }
+                saveStockPreferences();
+                renderStockChecklist();
+                renderPortfolioSections();
+                renderNews();
+                alert('설정이 적용되었습니다.');
+            } catch (_) {
+                alert('올바른 설정 코드 형식이 아닙니다.');
+            }
         }
 
         async function loadPortfolio() {
@@ -533,6 +658,7 @@
                 }
                 loadSavedStockPreferences();
                 renderPortfolioSections();
+                renderNews();
             } catch (error) {
                 loadSavedStockPreferences();
                 renderPortfolioSections();
@@ -563,7 +689,13 @@
                 const matchKey = (currentKeyword === '전체' || item.keyword === currentKeyword);
                 const matchMedia = (currentMedia === 'all' || (item.media && item.media.toLowerCase().includes(currentMedia.toLowerCase())));
                 const matchSearch = item.title.toLowerCase().includes(searchVal) || item.summary1.toLowerCase().includes(searchVal);
-                return matchCat && matchKey && matchMedia && matchSearch;
+
+                let matchSelectedHolding = true;
+                if ((currentCategory === '보유종목 뉴스' || currentKeyword === '보유종목') && Array.isArray(item.related_tickers) && item.related_tickers.length > 0) {
+                    matchSelectedHolding = item.related_tickers.some(t => selectedTickers.has(t));
+                }
+
+                return matchCat && matchKey && matchMedia && matchSearch && matchSelectedHolding;
             });
 
             document.getElementById('newsCount').innerText = `총 ${filtered.length}건`;
@@ -668,11 +800,15 @@
             const html = document.documentElement;
             const icon = document.getElementById('darkModeIcon');
             html.classList.toggle('dark');
-            if (html.classList.contains('dark')) {
+            const isDark = html.classList.contains('dark');
+            if (isDark) {
                 icon.className = "fa-solid fa-sun text-lg text-yellow-400";
             } else {
                 icon.className = "fa-solid fa-moon text-lg";
             }
+            try {
+                localStorage.setItem(STORAGE_THEME_KEY, isDark ? 'dark' : 'light');
+            } catch (_) {}
         }
 
         document.getElementById('searchInput').addEventListener('input', renderNews);
@@ -699,6 +835,7 @@
             renderNews();
         }
 
+        initTheme();
         loadPortfolio();
         loadAutoNews();
     </script>
