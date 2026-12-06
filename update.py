@@ -137,6 +137,12 @@ def parse_signed_int(text):
     return None
 
 
+def extract_date_str(cell_html):
+  text = clean_html(cell_html)
+  match = re.search(r"\b(\d{4}\.\d{2}\.\d{2})\b", text)
+  return match.group(1) if match else None
+
+
 def fetch_naver_investor_flow(ticker):
   """네이버 금융 외국인/기관 순매매 동향(최근 5거래일 기준) 수집"""
   url = f"https://finance.naver.com/item/frgn.naver?code={ticker}"
@@ -160,31 +166,33 @@ def fetch_naver_investor_flow(ticker):
     except UnicodeDecodeError:
       html_text = raw_bytes.decode("cp949", errors="replace")
 
-    # 투자자별 매매동향 테이블(class="type2" 중 날짜가 있는 테이블) 탐색
-    tables = re.findall(
-        r'<table[^>]*class="[^"]*type2[^"]*"[^>]*>(.*?)</table>',
-        html_text,
-        flags=re.S | re.I,
-    )
-    target_rows = []
-    for tbl in tables:
-      rows = re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, flags=re.S | re.I)
-      date_rows = []
-      for row in rows:
-        cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
-        if len(cols) >= 7:
-          date_str = clean_html(cols[0])
-          if re.match(r"^\d{4}\.\d{2}\.\d{2}$", date_str):
-            date_rows.append((date_str, cols))
-      if date_rows:
-        target_rows = date_rows
-        break
-
+    # 날짜(YYYY.MM.DD)가 포함된 모든 행에서 기관/외국인 순매매량 추출
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, flags=re.S | re.I)
     parsed_days = []
-    for date_str, cols in target_rows:
-      # cols[5]: 기관 순매매량, cols[6]: 외국인 순매매량
-      inst_net = parse_signed_int(clean_html(cols[5]))
-      foreign_net = parse_signed_int(clean_html(cols[6]))
+    for row in rows:
+      cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
+      if len(cols) < 3:
+        continue
+      date_str = extract_date_str(cols[0])
+      if not date_str:
+        continue
+
+      # 날짜 셀을 제외한 나머지 셀에서 부호/숫자 파싱
+      numeric_vals = []
+      for col in cols[1:]:
+        val = parse_signed_int(clean_html(col))
+        if val is not None:
+          numeric_vals.append(val)
+
+      inst_net = None
+      foreign_net = None
+      if len(numeric_vals) >= 2:
+        inst_net = numeric_vals[-2]
+        foreign_net = numeric_vals[-1]
+      elif len(cols) >= 7:
+        inst_net = parse_signed_int(clean_html(cols[5]))
+        foreign_net = parse_signed_int(clean_html(cols[6]))
+
       if inst_net is not None or foreign_net is not None:
         parsed_days.append({
             "date": date_str,
@@ -195,9 +203,10 @@ def fetch_naver_investor_flow(ticker):
         break
 
     if not parsed_days:
+      snippet = re.sub(r"\s+", " ", clean_html(html_text))[:240]
       print(
-          f"수급 파싱 결과 없음 ({ticker}): 테이블 수={len(tables)}, "
-          f"날짜행 수={len(target_rows)}"
+          f"수급 파싱 결과 없음 ({ticker}): html_len={len(html_text)}, "
+          f"rows={len(rows)}, preview={snippet}"
       )
       return None
 
