@@ -178,20 +178,21 @@
                 ? `<span class="text-[11px] px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-slate-700 text-slate-700 dark:text-slate-300">20일평균 거래량 ${Number(flow.volume_ratio_20d).toFixed(0)}%</span>`
                 : '';
 
-            if (flow.type === 'KR' && flow.foreign_net_latest !== undefined) {
+            if (flow.type === 'KR') {
+                const hasNet = flow.foreign_net_latest !== undefined || flow.institution_net_latest !== undefined;
                 return `
                     <div class="mt-3 pt-2.5 border-t border-slate-200/70 dark:border-slate-700/70 text-[11px] space-y-1">
                         <div class="flex items-center justify-between gap-1 flex-wrap">
-                            <span class="text-slate-500 dark:text-slate-400">당일 순매수 (${escapeHtml(flow.as_of || '')})</span>
+                            <span class="text-slate-500 dark:text-slate-400">당일 순매수 (${escapeHtml(flow.as_of || '-')})</span>
                             ${volBadge}
                         </div>
                         <div class="flex items-center justify-between gap-2">
-                            <span>외인 <span class="${signedColorClass(flow.foreign_net_latest)}">${formatSignedQty(flow.foreign_net_latest)}</span></span>
-                            <span>기관 <span class="${signedColorClass(flow.institution_net_latest)}">${formatSignedQty(flow.institution_net_latest)}</span></span>
+                            <span>외인 <span class="${signedColorClass(flow.foreign_net_latest)}">${hasNet ? formatSignedQty(flow.foreign_net_latest) : '—'}</span></span>
+                            <span>기관 <span class="${signedColorClass(flow.institution_net_latest)}">${hasNet ? formatSignedQty(flow.institution_net_latest) : '—'}</span></span>
                         </div>
                         <div class="flex items-center justify-between gap-2 text-slate-500 dark:text-slate-400">
-                            <span>5일 누적 외인 <span class="${signedColorClass(flow.foreign_net_5d)}">${formatSignedQty(flow.foreign_net_5d)}</span></span>
-                            <span>5일 누적 기관 <span class="${signedColorClass(flow.institution_net_5d)}">${formatSignedQty(flow.institution_net_5d)}</span></span>
+                            <span>5일 누적 외인 <span class="${signedColorClass(flow.foreign_net_5d)}">${flow.foreign_net_5d !== undefined ? formatSignedQty(flow.foreign_net_5d) : '—'}</span></span>
+                            <span>5일 누적 기관 <span class="${signedColorClass(flow.institution_net_5d)}">${flow.institution_net_5d !== undefined ? formatSignedQty(flow.institution_net_5d) : '—'}</span></span>
                         </div>
                     </div>
                 `;
