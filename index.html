@@ -66,7 +66,7 @@
             </div>
         </header>
 
-        <!-- 2. 상단 보기 모드 탭 (고정 섹터 없음) -->
+        <!-- 2. 상단 보기 모드 탭 -->
         <nav class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 shadow-xs">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex space-x-3 sm:space-x-6 overflow-x-auto py-3 no-scrollbar" id="categoryTabs">
@@ -123,7 +123,7 @@
             <div class="lg:col-span-3 space-y-6">
                 <div class="flex justify-between items-center">
                     <h2 id="newsSectionTitle" class="text-lg font-bold text-slate-900 dark:text-white flex items-center">
-                        <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관심 정보 뉴스
+                        <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관심 키워드 뉴스
                     </h2>
                     <span id="newsCount" class="text-xs text-slate-500 font-medium">로딩중...</span>
                 </div>
@@ -155,7 +155,7 @@
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-700">
                 <div>
                     <h3 class="text-base font-bold text-slate-900 dark:text-white">내 종목 추가 · 삭제 · 순서 관리</h3>
-                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목과 관심 키워드에 맞는 정보만 골라 볼 수 있습니다.</p>
+                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목과 관심 키워드에 맞는 정보만 골라 볼 수 있습니다. 코스닥은 필요 시 .KQ까지 입력해 주세요.</p>
                 </div>
                 <button onclick="closeStockSelectorModal()" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
                     <i class="fa-solid fa-xmark text-lg"></i>
@@ -164,14 +164,21 @@
 
             <div class="p-6 overflow-y-auto space-y-5 flex-1">
                 <div class="bg-slate-50 dark:bg-slate-900/70 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
-                    <div class="text-xs font-bold text-slate-700 dark:text-slate-300 mb-2.5">신규 종목 추가 (코스닥 6자리 코드, 미국 티커 등 무엇이든 가능)</div>
-                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-2">
-                        <input type="text" id="customTickerInput" placeholder="코드/티커 (예: 298040, TSLA)"
+                    <div class="text-xs font-bold text-slate-700 dark:text-slate-300 mb-2.5">신규 종목 추가 (코드/티커, 회사명, 선택 시장 구분)</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-5 gap-2">
+                        <input type="text" id="customTickerInput" placeholder="코드/티커 (예: 067370.KQ, TSLA)"
                             class="sm:col-span-2 px-3 py-2 text-sm rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-brand-blue">
-                        <input type="text" id="customNameInput" placeholder="회사/종목명 (예: 효성중공업, 테슬라)"
+                        <input type="text" id="customNameInput" placeholder="회사/종목명"
                             class="px-3 py-2 text-sm rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                        <select id="customMarketSelect"
+                            class="px-2.5 py-2 text-sm rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                            <option value="AUTO">자동판별</option>
+                            <option value="KR_KS">코스피(.KS)</option>
+                            <option value="KR_KQ">코스닥(.KQ)</option>
+                            <option value="US">미국(US)</option>
+                        </select>
                         <button onclick="addCustomStock()" class="px-3 py-2 text-sm font-semibold rounded-lg bg-brand-blue text-white hover:bg-blue-700 transition">
-                            내 목록에 추가
+                            추가
                         </button>
                     </div>
                 </div>
@@ -251,22 +258,30 @@
             return num > 0 ? 'text-red-600 dark:text-red-400 font-semibold' : 'text-blue-600 dark:text-blue-400 font-semibold';
         }
 
-        function guessMarketFromTicker(ticker) {
-            const cleaned = String(ticker || '').trim().toUpperCase();
-            if (/^[A-Z.\-]+$/.test(cleaned) && !/^\d{6}$/.test(cleaned)) {
-                return { market: 'US', currency: 'USD', symbol: cleaned };
+        function normalizeTickerAndSymbol(rawInput, mode = 'AUTO') {
+            const cleaned = String(rawInput || '').trim().toUpperCase();
+            if (mode === 'US' || (/^[A-Z.\-]+$/.test(cleaned) && !/^\d{6}(\.(KS|KQ))?$/.test(cleaned))) {
+                const ticker = cleaned.replace(/\.(KS|KQ)$/, '');
+                return { ticker, symbol: ticker, market: 'US', currency: 'USD' };
             }
-            return { market: 'KR', currency: 'KRW', symbol: `${cleaned}.KS` };
+            const baseCode = cleaned.replace(/\.(KS|KQ)$/, '');
+            if (mode === 'KR_KQ' || cleaned.endsWith('.KQ')) {
+                return { ticker: baseCode, symbol: `${baseCode}.KQ`, market: 'KR', currency: 'KRW' };
+            }
+            return { ticker: baseCode, symbol: `${baseCode}.KS`, market: 'KR', currency: 'KRW' };
         }
 
         function buildDefaultStockList() {
-            return poolHoldings.map(h => ({
-                ticker: String(h.ticker).trim().toUpperCase(),
-                name: h.name || String(h.ticker).trim().toUpperCase(),
-                market: h.market || guessMarketFromTicker(h.ticker).market,
-                currency: h.currency || guessMarketFromTicker(h.ticker).currency,
-                symbol: h.symbol || guessMarketFromTicker(h.ticker).symbol
-            }));
+            return poolHoldings.map(h => {
+                const norm = normalizeTickerAndSymbol(h.symbol || h.ticker, h.market === 'US' ? 'US' : (String(h.symbol || '').endsWith('.KQ') ? 'KR_KQ' : 'AUTO'));
+                return {
+                    ticker: String(h.ticker || norm.ticker).trim().toUpperCase(),
+                    name: h.name || String(h.ticker || norm.ticker).trim().toUpperCase(),
+                    market: h.market || norm.market,
+                    currency: h.currency || norm.currency,
+                    symbol: h.symbol || norm.symbol
+                };
+            });
         }
 
         function parseQueryStocks() {
@@ -278,20 +293,25 @@
                 if (!tokens.length) return null;
                 const poolMap = new Map(poolHoldings.map(h => [String(h.ticker).toUpperCase(), h]));
                 const unique = [...new Set(tokens)];
-                return unique.map(ticker => {
-                    if (poolMap.has(ticker)) {
-                        const h = poolMap.get(ticker);
-                        const inferred = guessMarketFromTicker(ticker);
+                return unique.map(token => {
+                    const norm = normalizeTickerAndSymbol(token, 'AUTO');
+                    if (poolMap.has(norm.ticker)) {
+                        const h = poolMap.get(norm.ticker);
                         return {
-                            ticker,
-                            name: h.name || ticker,
-                            market: h.market || inferred.market,
-                            currency: h.currency || inferred.currency,
-                            symbol: h.symbol || inferred.symbol
+                            ticker: norm.ticker,
+                            name: h.name || norm.ticker,
+                            market: h.market || norm.market,
+                            currency: h.currency || norm.currency,
+                            symbol: h.symbol || norm.symbol
                         };
                     }
-                    const inferred = guessMarketFromTicker(ticker);
-                    return { ticker, name: ticker, market: inferred.market, currency: inferred.currency, symbol: inferred.symbol };
+                    return {
+                        ticker: norm.ticker,
+                        name: norm.ticker,
+                        market: norm.market,
+                        currency: norm.currency,
+                        symbol: norm.symbol
+                    };
                 });
             } catch (_) {
                 return null;
@@ -430,22 +450,23 @@
             const poolMap = new Map(poolHoldings.map(h => [String(h.ticker).toUpperCase(), h]));
             return myStockList.map(entry => {
                 const ticker = String(entry.ticker).toUpperCase();
+                const norm = normalizeTickerAndSymbol(entry.symbol || ticker, entry.market === 'US' ? 'US' : (String(entry.symbol || '').endsWith('.KQ') ? 'KR_KQ' : 'AUTO'));
                 if (poolMap.has(ticker)) {
                     const live = poolMap.get(ticker);
                     return {
                         ...live,
                         name: entry.name && entry.name !== ticker ? entry.name : live.name,
                         ticker,
+                        symbol: entry.symbol || live.symbol || norm.symbol,
                         isCustomOnly: false
                     };
                 }
-                const inferred = guessMarketFromTicker(ticker);
                 return {
                     name: entry.name || ticker,
                     ticker,
-                    market: entry.market || inferred.market,
-                    currency: entry.currency || inferred.currency,
-                    symbol: entry.symbol || inferred.symbol,
+                    market: entry.market || norm.market,
+                    currency: entry.currency || norm.currency,
+                    symbol: entry.symbol || norm.symbol,
                     price: null,
                     change: null,
                     change_percent: null,
@@ -523,7 +544,7 @@
                     const positive = Number(item.change) >= 0;
                     const color = positive ? 'text-red-600 dark:text-red-400' : 'text-blue-600 dark:text-blue-400';
                     const change = item.change_percent == null
-                        ? (item.isCustomOnly ? '직접 추가 종목(자동수집 풀 미포함)' : '시세 확인 필요')
+                        ? (item.isCustomOnly ? `직접 추가 (${escapeHtml(item.symbol || item.ticker)})` : '시세 확인 필요')
                         : `${positive ? '+' : ''}${formatQuote(item.change, item.currency)} (${positive ? '+' : ''}${Number(item.change_percent).toFixed(2)}%)`;
                     return `
                         <article class="rounded-xl bg-slate-50 dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-700 relative group">
@@ -541,7 +562,7 @@
                                 <div class="font-bold text-lg">${formatQuote(item.price, item.currency)}</div>
                                 <div class="text-xs ${color} text-right">${change}</div>
                             </div>
-                            <div class="text-[11px] text-slate-400 mt-2">기준일 ${escapeHtml(item.as_of || (item.isCustomOnly ? '직접 등록됨' : '데이터 없음'))}</div>
+                            <div class="text-[11px] text-slate-400 mt-2">기준일 ${escapeHtml(item.as_of || (item.isCustomOnly ? 'holdings.json 반영 시 자동수집' : '데이터 없음'))}</div>
                             ${renderFlowHtml(item.flow)}
                         </article>
                     `;
@@ -589,7 +610,7 @@
                     <div class="flex items-center justify-between p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/60">
                         <div class="min-w-0 pr-2">
                             <div class="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(displayName)}</div>
-                            <div class="text-[11px] text-slate-400">${escapeHtml(ticker)} · ${escapeHtml(entry.market || guessMarketFromTicker(ticker).market)}${inPool ? ' · 자동수집 연동' : ' · 직접추가'}</div>
+                            <div class="text-[11px] text-slate-400">${escapeHtml(ticker)} · ${escapeHtml(entry.symbol || ticker)} · ${escapeHtml(entry.market || 'KR')}${inPool ? ' · 자동수집 연동' : ' · 직접추가'}</div>
                         </div>
                         <div class="flex items-center gap-1 shrink-0">
                             <button onclick="moveStock(${idx}, -1)" ${isFirst ? 'disabled' : ''} title="위로 이동"
@@ -613,27 +634,29 @@
         function addCustomStock() {
             const tickerInput = document.getElementById('customTickerInput');
             const nameInput = document.getElementById('customNameInput');
+            const modeSelect = document.getElementById('customMarketSelect');
             const rawTicker = (tickerInput.value || '').trim().toUpperCase();
             const rawName = (nameInput.value || '').trim();
+            const mode = modeSelect ? modeSelect.value : 'AUTO';
 
             if (!rawTicker) {
                 alert('종목코드 또는 티커를 입력해 주세요.');
                 return;
             }
 
+            const norm = normalizeTickerAndSymbol(rawTicker, mode);
             const poolMap = new Map(poolHoldings.map(h => [String(h.ticker).toUpperCase(), h]));
-            const inferred = guessMarketFromTicker(rawTicker);
-            const poolMatch = poolMap.get(rawTicker);
+            const poolMatch = poolMap.get(norm.ticker);
 
             const item = {
-                ticker: rawTicker,
-                name: rawName || (poolMatch ? poolMatch.name : rawTicker),
-                market: poolMatch ? poolMatch.market : inferred.market,
-                currency: poolMatch ? poolMatch.currency : inferred.currency,
-                symbol: poolMatch ? poolMatch.symbol : inferred.symbol
+                ticker: norm.ticker,
+                name: rawName || (poolMatch ? poolMatch.name : norm.ticker),
+                market: mode !== 'AUTO' ? norm.market : (poolMatch ? poolMatch.market : norm.market),
+                currency: mode !== 'AUTO' ? norm.currency : (poolMatch ? poolMatch.currency : norm.currency),
+                symbol: mode !== 'AUTO' ? norm.symbol : (poolMatch ? poolMatch.symbol : norm.symbol)
             };
 
-            const existingIdx = myStockList.findIndex(s => String(s.ticker).toUpperCase() === rawTicker);
+            const existingIdx = myStockList.findIndex(s => String(s.ticker).toUpperCase() === norm.ticker);
             if (existingIdx >= 0) {
                 myStockList[existingIdx] = item;
             } else {
@@ -643,6 +666,7 @@
             saveMyStockList();
             tickerInput.value = '';
             nameInput.value = '';
+            if (modeSelect) modeSelect.value = 'AUTO';
             renderMyStockListInModal();
             renderPortfolioSections();
             renderNews();
@@ -688,13 +712,12 @@
         async function copyHoldingsJson() {
             const payload = JSON.stringify({
                 holdings: myStockList.map(item => {
-                    const ticker = String(item.ticker).trim().toUpperCase();
-                    const inferred = guessMarketFromTicker(ticker);
+                    const norm = normalizeTickerAndSymbol(item.symbol || item.ticker, item.market === 'US' ? 'US' : (String(item.symbol || '').endsWith('.KQ') ? 'KR_KQ' : 'AUTO'));
                     return {
-                        name: item.name || ticker,
-                        ticker,
-                        symbol: item.symbol || inferred.symbol,
-                        market: item.market || inferred.market
+                        name: item.name || norm.ticker,
+                        ticker: norm.ticker,
+                        symbol: item.symbol || norm.symbol,
+                        market: item.market || norm.market
                     };
                 })
             }, null, 2);
@@ -707,7 +730,7 @@
         }
 
         async function copyShareUrl() {
-            const tickers = myStockList.map(s => String(s.ticker).toUpperCase()).filter(Boolean);
+            const tickers = myStockList.map(s => String(s.symbol || s.ticker).toUpperCase()).filter(Boolean);
             const url = new URL(window.location.href);
             if (tickers.length) {
                 url.searchParams.set('stocks', tickers.join(','));
@@ -818,7 +841,6 @@
                     return matchMedia && matchSearch;
                 }
 
-                // 기본('내종목'): 선택된 포커스(개별 종목 / 관심 키워드 / 내종목+키워드 전체) 기준
                 if (currentFocusFilter.type === 'STOCK') {
                     const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
                     return Boolean(targetStock && isArticleRelatedToStock(item, targetStock)) && matchMedia && matchSearch;
