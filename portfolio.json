@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 18:53 KST",
+  "updated_at": "2026-12-06 19:04 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -571,12 +571,12 @@
         "latest_volume": 32920252,
         "volume_ratio_20d": 119.8,
         "source": "Naver Finance",
-        "as_of": "2026.12.04",
+        "as_of": "2042.86.84",
         "days_count": 5,
         "foreign_net_latest": -906372,
         "institution_net_latest": 777190,
-        "foreign_net_5d": -4496214,
-        "institution_net_5d": 3988444
+        "foreign_net_5d": -4298411,
+        "institution_net_5d": 3747213
       },
       "error": null
     },
