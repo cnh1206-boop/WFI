@@ -97,11 +97,11 @@
                         <h2 class="text-lg font-bold text-slate-900 dark:text-white"><i class="fa-solid fa-chart-line text-brand-blue mr-2"></i>내 보유종목 · 세계 증시</h2>
                         <p id="portfolioUpdated" class="text-xs text-slate-500 mt-1">자동 시세 업데이트를 기다리는 중</p>
                     </div>
-                    <span class="text-[11px] text-slate-500">수량·매입가 없이 종목명과 시세만 표시</span>
+                    <span class="text-[11px] text-slate-500">수량·매입가 없이 종목명·시세·수급만 표시</span>
                 </div>
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">주요 지수</h3>
                 <div id="marketGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 mb-5"></div>
-                <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목</h3>
+                <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목 (수급 현황 포함)</h3>
                 <div id="holdingsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
                 <div class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
                     <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2"><i class="fa-solid fa-file-lines mr-1"></i>최근 보유기업 공시</h3>
@@ -159,6 +159,66 @@
             return new Intl.NumberFormat('ko-KR', { maximumFractionDigits: digits }).format(value) + (currency === 'USD' ? ' USD' : currency === 'POINTS' ? ' pt' : '원');
         }
 
+        function formatSignedQty(val) {
+            if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
+            const num = Number(val);
+            const sign = num > 0 ? '+' : '';
+            return sign + new Intl.NumberFormat('ko-KR').format(num);
+        }
+
+        function signedColorClass(val) {
+            const num = Number(val);
+            if (!num) return 'text-slate-500 dark:text-slate-400';
+            return num > 0 ? 'text-red-600 dark:text-red-400 font-semibold' : 'text-blue-600 dark:text-blue-400 font-semibold';
+        }
+
+        function renderFlowHtml(flow) {
+            if (!flow) return '';
+            const volBadge = flow.volume_ratio_20d != null
+                ? `<span class="text-[11px] px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-slate-700 text-slate-700 dark:text-slate-300">20일평균 거래량 ${Number(flow.volume_ratio_20d).toFixed(0)}%</span>`
+                : '';
+
+            if (flow.type === 'KR' && flow.foreign_net_latest !== undefined) {
+                return `
+                    <div class="mt-3 pt-2.5 border-t border-slate-200/70 dark:border-slate-700/70 text-[11px] space-y-1">
+                        <div class="flex items-center justify-between gap-1 flex-wrap">
+                            <span class="text-slate-500 dark:text-slate-400">당일 순매수 (${escapeHtml(flow.as_of || '')})</span>
+                            ${volBadge}
+                        </div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span>외인 <span class="${signedColorClass(flow.foreign_net_latest)}">${formatSignedQty(flow.foreign_net_latest)}</span></span>
+                            <span>기관 <span class="${signedColorClass(flow.institution_net_latest)}">${formatSignedQty(flow.institution_net_latest)}</span></span>
+                        </div>
+                        <div class="flex items-center justify-between gap-2 text-slate-500 dark:text-slate-400">
+                            <span>5일 누적 외인 <span class="${signedColorClass(flow.foreign_net_5d)}">${formatSignedQty(flow.foreign_net_5d)}</span></span>
+                            <span>5일 누적 기관 <span class="${signedColorClass(flow.institution_net_5d)}">${formatSignedQty(flow.institution_net_5d)}</span></span>
+                        </div>
+                    </div>
+                `;
+            }
+
+            if (flow.type === 'US') {
+                const instPct = flow.institutional_held_pct != null ? `기관보유 ${Number(flow.institutional_held_pct).toFixed(1)}%` : '기관보유 정보없음';
+                return `
+                    <div class="mt-3 pt-2.5 border-t border-slate-200/70 dark:border-slate-700/70 text-[11px] flex items-center justify-between gap-1 flex-wrap">
+                        <span class="text-slate-500 dark:text-slate-400">${escapeHtml(instPct)}</span>
+                        ${volBadge}
+                    </div>
+                `;
+            }
+
+            if (volBadge) {
+                return `
+                    <div class="mt-3 pt-2.5 border-t border-slate-200/70 dark:border-slate-700/70 text-[11px] flex items-center justify-between">
+                        <span class="text-slate-500 dark:text-slate-400">수급·거래강도</span>
+                        ${volBadge}
+                    </div>
+                `;
+            }
+
+            return '';
+        }
+
         async function loadPortfolio() {
             try {
                 const [portfolioRes, disclosuresRes] = await Promise.all([
@@ -167,7 +227,7 @@
                 ]);
                 if (portfolioRes.ok) {
                     const data = await portfolioRes.json();
-                    document.getElementById('portfolioUpdated').innerText = `시세 기준: ${data.updated_at || '정보 없음'} · 데이터 제공: Yahoo Finance`;
+                    document.getElementById('portfolioUpdated').innerText = `시세 기준: ${data.updated_at || '정보 없음'} · 데이터 제공: Yahoo Finance / Naver Finance`;
                     document.getElementById('marketGrid').innerHTML = (data.indices || []).map(item => {
                         const positive = Number(item.change) >= 0;
                         const color = positive ? 'text-red-600 dark:text-red-400' : 'text-blue-600 dark:text-blue-400';
@@ -180,7 +240,7 @@
                         const positive = Number(item.change) >= 0;
                         const color = positive ? 'text-red-600 dark:text-red-400' : 'text-blue-600 dark:text-blue-400';
                         const change = item.change_percent == null ? '시세 확인 필요' : `${positive ? '+' : ''}${formatQuote(item.change, item.currency)} (${positive ? '+' : ''}${Number(item.change_percent).toFixed(2)}%)`;
-                        return `<article class="rounded-xl bg-slate-50 dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-700"><div class="flex justify-between gap-3"><div class="font-semibold text-sm">${escapeHtml(item.name)}</div><span class="text-xs text-slate-400 shrink-0">${escapeHtml(item.ticker)}</span></div><div class="flex justify-between items-end mt-3 gap-2"><div class="font-bold text-lg">${formatQuote(item.price, item.currency)}</div><div class="text-xs ${color} text-right">${change}</div></div><div class="text-[11px] text-slate-400 mt-2">기준일 ${escapeHtml(item.as_of || '데이터 없음')}</div></article>`;
+                        return `<article class="rounded-xl bg-slate-50 dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-700"><div class="flex justify-between gap-3"><div class="font-semibold text-sm">${escapeHtml(item.name)}</div><span class="text-xs text-slate-400 shrink-0">${escapeHtml(item.ticker)}</span></div><div class="flex justify-between items-end mt-3 gap-2"><div class="font-bold text-lg">${formatQuote(item.price, item.currency)}</div><div class="text-xs ${color} text-right">${change}</div></div><div class="text-[11px] text-slate-400 mt-2">기준일 ${escapeHtml(item.as_of || '데이터 없음')}</div>${renderFlowHtml(item.flow)}</article>`;
                     }).join('') || '<p class="text-sm text-slate-500">보유 종목 데이터가 아직 없습니다.</p>';
                 }
                 if (disclosuresRes.ok) {
