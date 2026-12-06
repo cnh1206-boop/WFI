@@ -53,7 +53,7 @@
 
                     <div class="flex items-center space-x-2 sm:space-x-3">
                         <button onclick="openStockSelectorModal()" class="inline-flex items-center px-3 py-2 border border-slate-200 dark:border-slate-600 text-sm font-medium rounded-lg text-slate-700 dark:text-slate-200 bg-slate-50 dark:bg-slate-700 hover:bg-slate-100 dark:hover:bg-slate-600 transition">
-                            <i class="fa-solid fa-sliders mr-1.5 text-brand-blue"></i> 내 종목 편집
+                            <i class="fa-solid fa-sliders mr-1.5 text-brand-blue"></i> 내 종목 편집 (<span id="activeStockCount">0</span>)
                         </button>
                         <button onclick="openAddModal()" class="inline-flex items-center px-3.5 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-brand-blue hover:bg-blue-700 shadow-sm transition">
                             <i class="fa-solid fa-plus mr-1.5"></i> 뉴스 추가
@@ -88,9 +88,6 @@
                         <p id="portfolioUpdated" class="text-xs text-slate-500 mt-1">자동 시세 업데이트를 기다리는 중</p>
                     </div>
                     <div class="flex items-center gap-2 flex-wrap">
-                        <button onclick="openStockSelectorModal()" class="text-xs px-3 py-1.5 rounded-lg bg-brand-blue/10 text-brand-blue hover:bg-brand-blue/20 font-semibold transition">
-                            <i class="fa-solid fa-pen-to-square mr-1"></i> 종목 추가·삭제 (<span id="activeStockCount">0</span>)
-                        </button>
                         <button onclick="copyShareUrl()" class="text-xs px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 font-medium transition">
                             <i class="fa-solid fa-link mr-1"></i> 공유 링크 복사
                         </button>
@@ -488,7 +485,7 @@
                         </article>
                     `;
                 }).join('')
-                : `<div class="col-span-full rounded-xl bg-slate-50 dark:bg-slate-900 p-6 border border-slate-200 dark:border-slate-700 text-center text-sm text-slate-500">표시할 종목이 없습니다. <button onclick="openStockSelectorModal()" class="text-brand-blue font-semibold underline ml-1">종목 추가·삭제</button>에서 원하는 종목을 추가해 보세요.</div>`;
+                : `<div class="col-span-full rounded-xl bg-slate-50 dark:bg-slate-900 p-6 border border-slate-200 dark:border-slate-700 text-center text-sm text-slate-500">표시할 종목이 없습니다. 상단 <button onclick="openStockSelectorModal()" class="text-brand-blue font-semibold underline ml-1">내 종목 편집</button>에서 원하는 종목을 추가해 보세요.</div>`;
 
             const activeSet = new Set(myStockList.map(s => String(s.ticker).toUpperCase()));
             if (disclosuresData) {
