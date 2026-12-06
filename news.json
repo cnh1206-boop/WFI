@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-06 19:23 KST",
+  "updated_at": "2026-12-06 19:36 KST",
   "articles": [
     {
       "id": 1,
+      "title": "포스코그룹, 잭니클라우스GC 매각 불발",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-07 04:27",
+      "summary1": "포스코그룹, 잭니클라우스GC 매각 불발",
+      "summary2": "포스코그룹이 추진한 잭니클라우스골프클럽(GC) 매각 작업이 무산됐다. 포스코 측이 최근 본입찰을 진행했으나 원하는 조건을 충족하는 후보가 없었기 때문이다. 매각 측은 4000억원 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12227325",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "매경 올해의 금융인상 박상진 산업은행 회장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "[포토] AX속도내는 신한금융",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "10억이상 금융자산가 50만명 첫 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "국민성장펀드 수혈에도 투자처 고심 깊은 PEF",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -106,7 +122,7 @@
       "media": "매일경제 증권",
       "date": "2026-12-07 02:29",
       "summary1": "국민성장펀드 수혈에도 투자처 고심 깊은 PEF",
-      "summary2": "국민성장펀드 자금을 받은 사모펀드(PEF) 운용사들이 4조원 가까운 '실탄'을 쥐고도 마땅한 투자처를 찾지 못하는 분위기다. 펀드 결성은 모두 끝났지만 정작 핵심적인 투자 대상인 ..",
+      "summary2": "국민성장펀드 자금을 받은 사모펀드(PEF) 운용사들이 4조원에 가까운 '실탄'을 쥐고도 마땅한 투자처를 찾지 못하는 분위기다. 펀드 결성은 모두 끝났지만 정작 핵심적인 투자 대상인..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12227256",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "센트로이드, 잭니클라우스GC 인수 추진",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,14 +146,14 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "공제회 돈줄 반토막…사모펀드 자금난 '한파'",
+      "id": 10,
+      "title": "공제회 돈줄 반토막…사모펀드 '자금 한파'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 증권",
       "date": "2026-12-07 02:28",
-      "summary1": "공제회 돈줄 반토막…사모펀드 자금난 '한파'",
+      "summary1": "공제회 돈줄 반토막…사모펀드 '자금 한파'",
       "summary2": "국내 사모투자펀드(PEF)로 유입되던 공제회 자금이 7월부터 증시가 급락한 뒤에도 돌아오지 않고 있다. 회원 자금이 주식시장에 묶이면서 공제회의 신규 출자 여력이 회복되지 못하는 ..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -146,23 +162,23 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "3달러 맥모닝 즐긴 200조 자산가…버핏의 투자철학과 인생 [버핏100]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-07 02:14",
-      "summary1": "3달러 맥모닝 즐긴 200조 자산가…버핏의 투자철학과 인생 [버핏100]",
-      "summary2": "워런 버핏에 대한 100가지 사실 2편> 버핏의 투자 철학과 유산세계 금융시장의 살아 있는 전설이자 ‘오마하의 현인’으로 불린 워런 버핏이 96세를 일기로 세상을 떠났다. 11세..",
+      "id": 11,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-06 19:24",
+      "summary1": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "summary2": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12227210",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "[부고] 남동준(텍톤투자자문 대표)씨 모친상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -175,24 +191,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448222",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
-      "title": "최태원 회장 기조 구체화…SK하이닉스, 미·일·대만 AI 메모리 체계 완성 - 파이낸셜포스트",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "파이낸셜포스트",
-      "date": "2026-12-06 18:23",
-      "summary1": "최태원 회장 기조 구체화…SK하이닉스, 미·일·대만 AI 메모리 체계 완성 - 파이낸셜포스트",
-      "summary2": "최태원 회장 기조 구체화…SK하이닉스, 미·일·대만 AI 메모리 체계 완성 파이낸셜포스트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMME85dHFaOVlRNi12Ry1nTHc2MUhPMXdqVVBrRUYtNVZFSWZ0c0s5OUhOdU9MejhKNmhOM0ppYnhCYl8xQzF1enMzUkFLWE01dWFfM0ZoRnY4bF83a0o1Mm1WdXJnUmhCMXRDcllUQXl3bng0?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
       "scraped": false
     },
     {
@@ -391,22 +389,6 @@
     },
     {
       "id": 25,
-      "title": "정점식 \"與, 사법부 탄압 본색…대통령 재판 즉각 재개해야\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-06 15:48",
-      "summary1": "정점식 \"與, 사법부 탄압 본색…대통령 재판 즉각 재개해야\"",
-      "summary2": "국민의힘 정점식 원내대표는 6일 더불어민주당이 '대법원장 탄핵 시도 반대' 입장을 낸 전국 법원장을 국회로 불러 긴급현안 질의에 나서는 방안을 검토 중인 것과 관련해 \"사법부 탄압의 본색을 드러낸 것\"이라고 비판했다.정 원내대표는 이날 국회에서 기자간담회를 열고 \"사법부가 편을 들어주지 않고 저항을 하니까 슬슬 가면을 벗고 사법부 탄압의 본색을 드러냈다\"며 이같이 말했다.그러면서 \"그동안 조희대 대법원장을 국회로 불러서 가해왔던 온갖 모욕과 집단 린치를 이번에는 전국 법원장들에게 해 보겠다는 것\"이라고 덧붙였다.민주당 탄핵소추 추",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448220",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
       "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -422,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 26,
       "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -438,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 27,
       "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -450,6 +432,22 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448218",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 28,
+      "title": "이란 외무 \"미국과 상황 언제든 통제불능…요구 수용하면 외교 재개\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-06 14:53",
+      "summary1": "이란 외무 \"미국과 상황 언제든 통제불능…요구 수용하면 외교 재개\"",
+      "summary2": "아바스 아라그치 이란 외무장관이 미국과의 전쟁 상황이 언제든 통제 불능으로 빠질 수 있다고 경고하면서도 미국이 이란의 요구 조건을 수용하면 외교에 복귀할 준비가 돼 있다고 밝혔다.전쟁 확대 가능성을 경고하는 동시에 협상 재개를 위한 조건을 제시하며 미국에 선택을 압박한 것으로 풀이된다.5일(현지시간) AP통신 등 복수의 외신에 따르면 아라그치 장관은 카타르 수도 도하에서 열린 연례 국제회의 '도하 포럼'에서 미국과의 관계가 신뢰를 구축하기 전까지 위험한 상황이 지속될 것이라며 \"상황이 언제든 통제 불능으로 빠져들 수 있다는 것은",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448217",
       "related_tickers": [],
       "scraped": false
     },
@@ -555,24 +553,6 @@
     },
     {
       "id": 35,
-      "title": "[글로벌 주간 브리핑] AI에 쏟아부은 돈, 수익은 어디에…엔비디아 급락에 세계 증시 출렁 - 월요신문",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "월요신문",
-      "date": "2026-12-06 08:08",
-      "summary1": "[글로벌 주간 브리핑] AI에 쏟아부은 돈, 수익은 어디에…엔비디아 급락에 세계 증시 출렁 - 월요신문",
-      "summary2": "[글로벌 주간 브리핑] AI에 쏟아부은 돈, 수익은 어디에…엔비디아 급락에 세계 증시 출렁 월요신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYUnIzVlFnblZ3OE1nZEtUZUU2aks5NmRucEpRNk1tbVVqQkNRQXRJc2QtZ0xPc0xxTkJUUWhpaEZCQU8xeExEOTNQNnRSdjdUWk0tQ2QzX0NJbGN2SVE1NWRxYnhHSnZ3QlE?oc=5",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -584,6 +564,22 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-06 06:33",
+      "summary1": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary2": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
       "related_tickers": [],
       "scraped": false
     }
