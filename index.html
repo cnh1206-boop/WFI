@@ -66,8 +66,8 @@
             </div>
         </header>
 
-        <!-- 2. 상단 카테고리 탭 (보유종목 / 보유종목 섹터뉴스 / 세계 증시동향) -->
-        <nav class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 shadow-xs">
+        <!-- 2. 상단 고정 카테고리 탭 (보유종목 / 보유종목 섹터뉴스 / 세계 증시동향 / 전체뉴스 / 스크랩북) -->
+        <nav id="categoryNav" class="bg-white/95 dark:bg-slate-800/95 backdrop-blur-xs border-b border-slate-200 dark:border-slate-700 sticky top-16 z-20 shadow-xs">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex space-x-3 sm:space-x-6 overflow-x-auto py-3 no-scrollbar" id="categoryTabs">
                     <button onclick="filterCategory('보유종목')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-semibold bg-brand-navy text-white shadow-xs transition">보유종목</button>
@@ -81,7 +81,7 @@
 
         <!-- 3. 메인 콘텐츠 영역 -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full grid grid-cols-1 lg:grid-cols-4 gap-8">
-            <section class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
+            <section id="portfolioOverviewSection" class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                 <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
                     <div>
                         <h2 class="text-lg font-bold text-slate-900 dark:text-white"><i class="fa-solid fa-chart-line text-brand-blue mr-2"></i>내 보유종목 · 세계 증시</h2>
@@ -434,7 +434,19 @@
             return '';
         }
 
+        function syncOverviewVisibility() {
+            const overviewSection = document.getElementById('portfolioOverviewSection');
+            if (!overviewSection) return;
+            if (currentCategory === '보유종목') {
+                overviewSection.classList.remove('hidden');
+            } else {
+                overviewSection.classList.add('hidden');
+            }
+        }
+
         function renderPortfolioSections() {
+            syncOverviewVisibility();
+
             if (portfolioData) {
                 document.getElementById('portfolioUpdated').innerText = `시세 기준: ${portfolioData.updated_at || '정보 없음'} · 데이터 제공: Yahoo Finance / Naver Finance`;
                 document.getElementById('marketGrid').innerHTML = (portfolioData.indices || []).map(item => {
@@ -734,6 +746,8 @@
         }
 
         function renderNews() {
+            syncOverviewVisibility();
+
             const feed = document.getElementById('newsFeed');
             const searchVal = document.getElementById('searchInput').value.trim().toLowerCase();
             const titleEl = document.getElementById('newsSectionTitle');
@@ -846,6 +860,8 @@
 
         function filterCategory(cat) {
             currentCategory = cat;
+            syncOverviewVisibility();
+
             const tabLabels = {
                 '보유종목': '보유종목',
                 '보유종목 섹터뉴스': '보유종목 섹터뉴스',
