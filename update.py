@@ -510,3 +510,64 @@ def fetch_dart_disclosures():
     corp_code = code_map.get(holding["ticker"])
     if not corp_code:
       continue
+    try:
+      result = fetch_json(
+          "https://opendart.fss.or.kr/api/list.json",
+          {
+              "crtfc_key": api_key,
+              "corp_code": corp_code,
+              "bgn_de": start_date,
+              "end_de": end_date,
+              "page_count": 100,
+              "sort": "date",
+              "sort_mth": "desc",
+          },
+      )
+      if result.get("status") not in ("000", "013"):
+        print(f'DART 응답: {holding["name"]}: {result.get("message")}')
+        continue
+      for row in result.get("list", []):
+        receipt_no = row.get("rcept_no", "")
+        disclosures.append({
+            "company": holding["name"],
+            "ticker": holding["ticker"],
+            "title": row.get("report_nm", ""),
+            "date": row.get("rcept_dt", ""),
+            "source_url": (
+                f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={receipt_no}"
+            ),
+            "receipt_no": receipt_no,
+        })
+      time.sleep(0.15)
+    except Exception as exc:
+      print(f'DART 공시 조회 실패: {holding["name"]}: {exc}')
+  disclosures.sort(key=lambda item: item["date"], reverse=True)
+  return disclosures[:50]
+
+
+def main():
+  updated_at = now_kst().strftime("%Y-%m-%d %H:%M KST")
+  portfolio = {
+      "updated_at": updated_at,
+      "indices": fetch_market_indices(),
+      "holdings": [fetch_quote(holding) for holding in HOLDINGS],
+  }
+  news = {"updated_at": updated_at, "articles": fetch_news()}
+  dart_key_configured = bool(os.getenv("OPEN_DART_API_KEY"))
+  disclosures = {
+      "updated_at": updated_at,
+      "configured": dart_key_configured,
+      "items": fetch_dart_disclosures(),
+  }
+  for filename, data in (
+      ("portfolio.json", portfolio),
+      ("news.json", news),
+      ("disclosures.json", disclosures),
+  ):
+    with open(filename, "w", encoding="utf-8") as file:
+      json.dump(data, file, ensure_ascii=False, indent=2)
+    print(f"{filename} 저장 완료")
+
+
+if __name__ == "__main__":
+  main()
