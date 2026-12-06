@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 18:06 KST",
+  "updated_at": "2026-12-06 18:18 KST",
   "articles": [
     {
       "id": 1,
@@ -165,6 +165,56 @@
     },
     {
       "id": 11,
+      "title": "[포토] 황금삽 든 트럼프·TSMC 회장",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-06 18:03",
+      "summary1": "[포토] 황금삽 든 트럼프·TSMC 회장",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120623861",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "美 데이터센터 장비 타깃…'화물 가로채기' 범죄 기승",
+      "category": "세계증시·경제",
+      "keyword": "세계시장",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-06 18:02",
+      "summary1": "美 데이터센터 장비 타깃…'화물 가로채기' 범죄 기승",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120623891",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "EU, 유럽산 車 보호조치 강화…韓 배터리 예외",
+      "category": "보유종목 뉴스",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-06 18:01",
+      "summary1": "EU, 유럽산 車 보호조치 강화…韓 배터리 예외",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120623881",
+      "related_tickers": [
+        "364980"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "美·中 갈등 유탄 맞은 솔리다임",
       "category": "세계증시·경제",
       "keyword": "세계시장",
@@ -180,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
       "category": "보유종목 뉴스",
       "keyword": "보유종목",
@@ -198,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "BOJ, 금리 1.5% 인상 방침 정부에 전달…올해 세 차례 인상 전망",
       "category": "보유종목 뉴스",
       "keyword": "보유종목",
@@ -216,7 +266,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "삼양식품·KT&G·메리츠 주목받는 '한국판 버핏株'",
       "category": "세계증시·경제",
       "keyword": "세계시장",
@@ -232,23 +282,7 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "KF-21 국산 공대공 미사일 본격화…수출 걸림돌 제거되나 [방산인사이트]",
-      "category": "세계증시·경제",
-      "keyword": "세계시장",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-06 17:31",
-      "summary1": "KF-21 국산 공대공 미사일 본격화…수출 걸림돌 제거되나 [방산인사이트]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202611046148i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 18,
       "title": "환율·채권, 연말까지 원화강세 지속 가능성",
       "category": "세계증시·경제",
       "keyword": "세계시장",
@@ -264,7 +298,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "뉴욕·상하이 증시…올 마지막 FOMC, 점도표에 쏠린 눈",
       "category": "세계증시·경제",
       "keyword": "세계시장",
@@ -280,7 +314,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "AI가 앞당긴 양자컴 상용화… ETF수익률 일주일새 최고 20%↑ - 아시아투데이",
       "category": "보유종목 뉴스",
       "keyword": "보유종목",
@@ -295,38 +329,6 @@
       "related_tickers": [
         "IONQ"
       ],
-      "scraped": false
-    },
-    {
-      "id": 19,
-      "title": "정치자금으로 '메이크업' 비용 7000만원…다카이치 \"화장 못한단 지적\"",
-      "category": "세계증시·경제",
-      "keyword": "세계시장",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-06 17:17",
-      "summary1": "정치자금으로 '메이크업' 비용 7000만원…다카이치 \"화장 못한단 지적\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120622847",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "美 백악관 새 대변인에 마이크 왈츠 주 유엔대사",
-      "category": "세계증시·경제",
-      "keyword": "세계시장",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-06 17:13",
-      "summary1": "美 백악관 새 대변인에 마이크 왈츠 주 유엔대사",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120622941",
-      "related_tickers": [],
       "scraped": false
     },
     {
