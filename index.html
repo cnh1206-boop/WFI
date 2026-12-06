@@ -81,7 +81,6 @@
 
         <!-- 3. 메인 콘텐츠 영역 -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full grid grid-cols-1 lg:grid-cols-4 gap-8">
-            <!-- 보유종목 탭 전용 상단 시세·수급·공시 영역 -->
             <section id="portfolioOverviewSection" class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                 <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
                     <div>
@@ -104,9 +103,7 @@
                 </div>
             </section>
 
-            <!-- 세계 증시동향 탭 전용 브리핑 패널 (FOMC·미연준 최신 / 주요 외신 / 세계 증권사 / 증권가 유튜브) -->
             <section id="worldMarketBriefingPanel" class="hidden lg:col-span-4 space-y-5">
-                <!-- A. FOMC & 미 연준(Fed) 최신 뉴스·발표·일정 -->
                 <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center">
@@ -117,7 +114,6 @@
                     <div id="fedBriefingGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
                 </div>
 
-                <!-- B. 주요 외신 헤드라인 & 오피니언 요약 -->
                 <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                     <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
                         <i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 주요 외신 헤드라인 및 오피니언 요약
@@ -125,7 +121,6 @@
                     <div id="foreignPressGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
                 </div>
 
-                <!-- C. 세계 주요 증권사 오피니언 & 2027 전망 -->
                 <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                     <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
                         <i class="fa-solid fa-building-columns text-brand-plum mr-2"></i> 세계 주요 증권사 오피니언 요약
@@ -133,7 +128,6 @@
                     <div id="brokerageGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
                 </div>
 
-                <!-- D. 외국 증권가 인텔리전스 YouTube 최신 방송 요약 -->
                 <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                     <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
                         <i class="fa-brands fa-youtube text-rose-600 mr-2"></i> 증권가 인텔리전스 YouTube 최신 방송 요약
@@ -233,6 +227,21 @@
         const STORAGE_MY_LIST_KEY = 'wfi_my_stock_list_v2';
         const STORAGE_THEME_KEY = 'wfi_dark_mode_v1';
 
+        const POLITICAL_CLASH_PHRASES = [
+            '사법부 탄압', '재판 재개', '탄핵소추', '탄핵 추진', '탄핵 강행', '탄핵 반대',
+            '원내대표', '비대위원장', '법제사법위', '법사위', '인사청문회',
+            '대법원장', '파기환송심', '항소심'
+        ];
+
+        const ECONOMIC_MARKET_SIGNALS = [
+            '증시', '코스피', '코스닥', '나스닥', 's&p', '다우', '주가', '주식',
+            '채권', '국채', '금리', '연준', 'fed', 'fomc', '환율', '달러', '원화',
+            '실적', '영업이익', '순이익', '매출', '수주', '투자', '공장', '수출', '수입',
+            '관세', '무역', '세제', '예산', '기금', '반도체', '철강', '배터리', '2차전지',
+            '리튬', '바이오', '수소', '연료전지', '우주항공', '방산', 'ai', '인공지능',
+            '원자재', '유가', '원유', 'etf', '펀드', '배당', '공시', 'm&a'
+        ];
+
         const FED_AND_FOMC_BRIEFINGS = [
             {
                 tag: 'FOMC 금리 결정 전망',
@@ -246,7 +255,7 @@
             },
             {
                 tag: '연준 공식 일정·발표',
-                title: 'Federal Reserve Board 최신 발표 및 12월 주요 연설·의회 일정',
+                title: 'Federal Reserve Board 최신 발표 및 12월 주요 연설·일정',
                 body: '12월 4일 First Bancorp 합병 승인 발표에 이어, 12월 8~9일 FOMC 회의·경제전망요약(SEP)·기자회견, 12월 10일 Z.1 자금순환 통계, 12월 11일 리사 쿡(Lisa D. Cook) 연설 및 크리스토퍼 월러(Christopher J. Waller) 토론, 12월 30일 FOMC 의사록 공개가 예정되어 있습니다.'
             },
             {
@@ -346,6 +355,25 @@
 
         function safeUrl(value) {
             return /^https:\/\//i.test(String(value || '')) ? escapeHtml(value) : '#';
+        }
+
+        function hasEconomicSignalInText(textLower) {
+            if (ECONOMIC_MARKET_SIGNALS.some(sig => textLower.includes(sig.toLowerCase()))) {
+                return true;
+            }
+            return myStockList.some(stock => {
+                const name = String(stock.name || '').trim().toLowerCase();
+                const ticker = String(stock.ticker || '').trim().toLowerCase();
+                return (name && name.length >= 2 && textLower.includes(name))
+                    || (ticker && ticker.length >= 2 && textLower.includes(ticker));
+            });
+        }
+
+        function isNoisePoliticalClashItem(item) {
+            const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
+            const hasClash = POLITICAL_CLASH_PHRASES.some(phrase => blob.includes(phrase.toLowerCase()));
+            if (!hasClash) return false;
+            return !hasEconomicSignalInText(blob);
         }
 
         function renderWorldMarketBriefings() {
@@ -881,7 +909,7 @@
                 const res = await fetch('./news.json?t=' + Date.now());
                 if (res.ok) {
                     const data = await res.json();
-                    newsData = data.articles || [];
+                    newsData = (data.articles || []).filter(item => !isNoisePoliticalClashItem(item));
                     document.getElementById('lastUpdated').innerText = `업데이트: ${data.updated_at || '정보 없음'}`;
                 }
             } catch (e) {
@@ -957,6 +985,7 @@
             }
 
             let filtered = newsData.filter(item => {
+                if (isNoisePoliticalClashItem(item)) return false;
                 const matchMedia = (currentMedia === 'all' || (item.media && item.media.toLowerCase().includes(currentMedia.toLowerCase())));
                 const matchSearch = !searchVal || getNewsTextBlob(item).includes(searchVal);
                 const cat = String(item.category || '');
