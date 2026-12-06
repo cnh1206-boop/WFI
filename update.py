@@ -40,31 +40,31 @@ DIRECT_RSS_FEEDS = [
     {
         "name": "한국경제 증권",
         "url": "https://www.hankyung.com/feed/finance",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "한국",
     },
     {
         "name": "한국경제 국제",
         "url": "https://www.hankyung.com/feed/international",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "글로벌",
     },
     {
         "name": "매일경제 증권",
         "url": "https://www.mk.co.kr/rss/50200011/",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "한국",
     },
     {
         "name": "매일경제 경제",
         "url": "https://www.mk.co.kr/rss/30100041/",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "한국",
     },
     {
         "name": "연합인포맥스",
         "url": "https://news.einfomax.co.kr/rss/allArticle.xml",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "한국",
     },
     {
@@ -72,7 +72,7 @@ DIRECT_RSS_FEEDS = [
         "url": (
             "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
         ),
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "미국",
     },
     {
@@ -80,28 +80,55 @@ DIRECT_RSS_FEEDS = [
         "url": (
             "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
         ),
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "미국",
     },
     {
         "name": "MarketWatch",
         "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
-        "category": "세계증시·경제",
+        "category": "세계 증시동향",
         "region": "미국",
     },
 ]
 
-TICKER_KEYWORDS = {
-    "005490": ["posco", "포스코"],
+# 보유종목 자체와 직접 연관된 키워드
+TICKER_DIRECT_KEYWORDS = {
+    "005490": ["posco holdings", "posco홀딩스", "포스코홀딩스"],
     "000660": ["sk hynix", "sk하이닉스", "하이닉스"],
-    "IONQ": ["ionq", "아이온큐", "양자컴퓨터"],
-    "364980": ["2차전지", "리튬", "배터리", "lithium", "battery"],
+    "IONQ": ["ionq", "아이온큐"],
+    "364980": ["tiger 2차전지top10", "2차전지top10"],
     "009900": ["명신산업"],
     "067370": ["선바이오"],
-    "336260": ["두산퓨얼셀", "수소연료전지"],
-    "0131V0": ["우주항공", "aerospace", "space"],
-    "493810": ["ai", "빅테크", "엔비디아", "nvidia"],
+    "336260": ["두산퓨얼셀"],
+    "0131V0": ["1q 미국우주항공테크", "미국우주항공테크"],
+    "493810": ["tiger 미국ai빅테크10", "미국ai빅테크10"],
+    "453850": ["ace 미국30년국채액티브", "미국30년국채액티브"],
 }
+
+# 보유종목이 속한 전체 섹터·밸류체인·업종 키워드
+HOLDING_SECTOR_KEYWORDS = [
+    "posco", "포스코", "철강", "열연", "후판", "수산화리튬", "양극재", "음극재",
+    "2차전지", "리튬", "배터리", "lithium", "battery", "ess",
+    "반도체", "hbm", "파운드리", "메모리", "ddr5", "semiconductor",
+    "양자컴퓨터", "양자암호", "quantum",
+    "자동차부품", "차체", "전기차", "ev",
+    "바이오", "peg", "신약", "임상", "의약품",
+    "수소연료전지", "연료전지", "수소", "fuel cell",
+    "우주항공", "방산", "위성", "발사체", "aerospace", "space",
+    "ai", "인공지능", "빅테크", "엔비디아", "nvidia", "클라우드",
+    "미국채", "30년물", "국채금리", "채권", "treasury",
+]
+
+# 글로벌 주요 증권사·증권가 대표·경제 인텔리전스·미 연준·정치인 경제 발언/정책 키워드
+WORLD_MARKET_KEYWORDS = [
+    "증권사", "투자은행", "ib", "골드만삭스", "goldman sachs", "jp모건", "jpmorgan",
+    "모건스탠리", "morgan stanley", "뱅크오브아메리카", "bofa", "씨티", "citi", "citigroup",
+    "월가", "wall street", "ceo", "수석전략가", "이코노미스트", "인텔리전스", "intelligence",
+    "연준", "fed", "federal reserve", "fomc", "파월", "powell", "연준 위원", "fed governor",
+    "기준금리", "금리 인하", "금리 인상", "양적긴축", "qt", "유동성", "통화정책",
+    "대통령", "백악관", "의회", "상원", "하원", "재무장관", "관세", "tariff",
+    "재정정책", "규제", "통상", "무역전쟁", "경제정책", "s&p 500", "나스닥", "다우", "코스피",
+]
 
 
 def now_kst():
@@ -294,7 +321,6 @@ def extract_flow_from_scripts(html_text, ticker):
       r"<script[^>]*>(.*?)</script>", html_text, flags=re.S | re.I
   )
 
-  # 1) self.__next_f.push([1, "..."]) 내부 페이로드 디코딩 후 JSON 객체 탐색
   decoded_payloads = []
   for chunk in script_chunks:
     for m in re.finditer(
@@ -304,9 +330,12 @@ def extract_flow_from_scripts(html_text, ticker):
     ):
       decoded_payloads.append(_decode_js_string(m.group(1)))
 
-  combined_stream = "\n".join(decoded_payloads) if decoded_payloads else "\n".join(script_chunks)
+  combined_stream = (
+      "\n".join(decoded_payloads)
+      if decoded_payloads
+      else "\n".join(script_chunks)
+  )
 
-  # JSON 오브젝트 리터럴 후보를 추출해 파싱
   for obj_match in re.finditer(r"\{[^{}]{10,1200}\}", combined_stream):
     candidate = obj_match.group(0)
     if not re.search(r"20\d{2}[.\-/]?\d{2}[.\-/]?\d{2}", candidate):
@@ -324,7 +353,6 @@ def extract_flow_from_scripts(html_text, ticker):
   if day_map:
     return day_map, combined_stream
 
-  # 2) 구조화된 JSON 파싱이 안 된 경우 날짜 주변 키-값 패턴 추출
   foreign_patterns = [
       r'(?:frgn\w*|foreign\w*|외국인\w*)[^}\n]{0,80}?(?:net\w*|pure\w*|buy\w*|순매수)[^}\n]{0,25}?[:=]\s*["\']?([+\-−]?[\d,]+)',
   ]
@@ -338,7 +366,9 @@ def extract_flow_from_scripts(html_text, ticker):
     d_str = normalize_date_str(dm.group(1))
     if not d_str or d_str in day_map:
       continue
-    window = combined_stream[max(0, dm.start() - 300) : min(len(combined_stream), dm.end() + 400)]
+    window = combined_stream[
+        max(0, dm.start() - 300) : min(len(combined_stream), dm.end() + 400)
+    ]
 
     f_val = None
     for pat in foreign_patterns:
@@ -610,45 +640,95 @@ def parse_rss_xml(url, default_source="뉴스", limit=10):
 
 
 def detect_related_tickers(title, description, base_related):
-  if base_related:
-    return base_related
   text = f"{title} {description}".lower()
-  matched = []
-  for ticker, keywords in TICKER_KEYWORDS.items():
-    if any(kw in text for kw in keywords):
+  matched = list(base_related or [])
+
+  for holding in HOLDINGS:
+    ticker = str(holding.get("ticker", "")).strip().upper()
+    name = str(holding.get("name", "")).strip().lower()
+    if ticker and len(ticker) >= 2 and ticker.lower() in text and ticker not in matched:
       matched.append(ticker)
+    if name and len(name) >= 2 and name in text and ticker not in matched:
+      matched.append(ticker)
+
+  for ticker, keywords in TICKER_DIRECT_KEYWORDS.items():
+    if any(kw.lower() in text for kw in keywords) and ticker not in matched:
+      matched.append(ticker)
+
   return matched
+
+
+def classify_news_category(title, description, query_category, related_tickers):
+  text = f"{title} {description}".lower()
+
+  if query_category == "보유종목" and related_tickers:
+    return "보유종목"
+
+  if related_tickers:
+    return "보유종목"
+
+  if query_category == "보유종목 섹터뉴스" or any(
+      kw.lower() in text for kw in HOLDING_SECTOR_KEYWORDS
+  ):
+    return "보유종목 섹터뉴스"
+
+  if query_category == "세계 증시동향" or any(
+      kw.lower() in text for kw in WORLD_MARKET_KEYWORDS
+  ):
+    return "세계 증시동향"
+
+  return "세계 증시동향"
 
 
 def fetch_news():
   google_searches = [
-      ("global stock market S&P 500 Nasdaq", "세계증시·경제", "글로벌", []),
+      # 1) 보유종목 직접 뉴스
+      ("POSCO홀딩스 OR POSCO Holdings 주가", "보유종목", "한국", ["005490"]),
+      ("SK하이닉스 OR SK hynix 실적 주가", "보유종목", "한국", ["000660"]),
+      ("아이온큐 OR IonQ 실적 주가", "보유종목", "미국", ["IONQ"]),
       (
-          "Fed interest rates inflation currency",
-          "세계증시·경제",
+          "명신산업 OR 선바이오 OR 두산퓨얼셀 주가",
+          "보유종목",
+          "한국",
+          ["009900", "067370", "336260"],
+      ),
+      # 2) 보유종목 섹터뉴스
+      (
+          "철강 OR 2차전지 OR 리튬 수주 실적 전망",
+          "보유종목 섹터뉴스",
+          "한국",
+          [],
+      ),
+      (
+          "반도체 HBM OR 양자컴퓨터 OR AI 빅테크 산업",
+          "보유종목 섹터뉴스",
           "글로벌",
           [],
       ),
       (
-          "POSCO Holdings OR POSCO홀딩스 주가",
-          "보유종목 뉴스",
-          "한국",
-          ["005490"],
-      ),
-      ("SK hynix OR SK하이닉스 반도체", "보유종목 뉴스", "한국", ["000660"]),
-      ("IonQ OR 아이온큐 주가", "보유종목 뉴스", "미국", ["IONQ"]),
-      ("2차전지 OR 리튬 배터리 주가", "보유종목 뉴스", "한국", ["364980"]),
-      (
-          "명신산업 OR 선바이오 OR 두산퓨얼셀",
-          "보유종목 뉴스",
-          "한국",
-          ["009900", "067370", "336260"],
-      ),
-      (
-          "우주항공 ETF OR AI 빅테크 증시",
-          "보유종목 뉴스",
+          "우주항공 OR 수소연료전지 OR 미국 30년 국채금리",
+          "보유종목 섹터뉴스",
           "글로벌",
-          ["0131V0", "493810"],
+          [],
+      ),
+      # 3) 세계 증시동향 (증권사·증권가 대표·경제 인텔리전스·연준·정치인 정책/발언)
+      (
+          "골드만삭스 OR JP모건 OR 모건스탠리 증시 전망",
+          "세계 증시동향",
+          "글로벌",
+          [],
+      ),
+      (
+          "연준 Fed 금리 파월 연준위원 통화정책",
+          "세계 증시동향",
+          "미국",
+          [],
+      ),
+      (
+          "관세 백악관 의회 재무장관 경제정책 발언",
+          "세계 증시동향",
+          "글로벌",
+          [],
       ),
   ]
 
@@ -666,12 +746,14 @@ def fetch_news():
     related = detect_related_tickers(
         entry["title"], entry["description"], base_related
     )
-    final_category = "보유종목 뉴스" if related else category
+    final_category = classify_news_category(
+        entry["title"], entry["description"], category, related
+    )
 
     raw_articles.append({
         "title": entry["title"],
         "category": final_category,
-        "keyword": "보유종목" if related else "세계시장",
+        "keyword": final_category,
         "region": region,
         "media": entry["source"],
         "date": entry["published_at"],
@@ -685,7 +767,7 @@ def fetch_news():
             " 맥락을 확인하세요."
         ),
         "insight": (
-            "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과"
+            f"[{final_category}] 관련 동향입니다. 투자 판단 전 원문과"
             " 공시를 확인하세요."
         ),
         "source_url": url,
@@ -709,7 +791,7 @@ def fetch_news():
 
   raw_articles.sort(key=lambda x: x["_sort_ts"], reverse=True)
   articles = []
-  for idx, item in enumerate(raw_articles[:30], start=1):
+  for idx, item in enumerate(raw_articles[:36], start=1):
     item.pop("_sort_ts", None)
     articles.append({"id": idx, **item})
   return articles
