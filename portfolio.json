@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 17:19 KST",
+  "updated_at": "2026-12-06 17:30 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -198,12 +198,12 @@
         "latest_volume": 231921,
         "volume_ratio_20d": 113.6,
         "source": "Naver Finance",
-        "as_of": null,
-        "days_count": 0,
-        "foreign_net_latest": null,
-        "institution_net_latest": null,
-        "foreign_net_5d": null,
-        "institution_net_5d": null
+        "as_of": "2026.12.04",
+        "days_count": 5,
+        "foreign_net_latest": -7219,
+        "institution_net_latest": -44795,
+        "foreign_net_5d": -100936,
+        "institution_net_5d": -39910
       },
       "error": null
     },
@@ -222,12 +222,12 @@
         "latest_volume": 5719607,
         "volume_ratio_20d": 143.8,
         "source": "Naver Finance",
-        "as_of": null,
-        "days_count": 0,
-        "foreign_net_latest": null,
-        "institution_net_latest": null,
-        "foreign_net_5d": null,
-        "institution_net_5d": null
+        "as_of": "2026.12.04",
+        "days_count": 5,
+        "foreign_net_latest": 57172,
+        "institution_net_latest": -130633,
+        "foreign_net_5d": -933925,
+        "institution_net_5d": -1589386
       },
       "error": null
     },
@@ -337,12 +337,12 @@
         "latest_volume": 256017,
         "volume_ratio_20d": 118.1,
         "source": "Naver Finance",
-        "as_of": null,
-        "days_count": 0,
-        "foreign_net_latest": null,
-        "institution_net_latest": null,
-        "foreign_net_5d": null,
-        "institution_net_5d": null
+        "as_of": "2026.12.04",
+        "days_count": 5,
+        "foreign_net_latest": -1092,
+        "institution_net_latest": 53311,
+        "foreign_net_5d": -117187,
+        "institution_net_5d": 187592
       },
       "error": null
     },
@@ -361,12 +361,12 @@
         "latest_volume": 3337,
         "volume_ratio_20d": 86.4,
         "source": "Naver Finance",
-        "as_of": null,
-        "days_count": 0,
-        "foreign_net_latest": null,
-        "institution_net_latest": null,
-        "foreign_net_5d": null,
-        "institution_net_5d": null
+        "as_of": "2026.12.04",
+        "days_count": 5,
+        "foreign_net_latest": 0,
+        "institution_net_latest": -2268,
+        "foreign_net_5d": -4,
+        "institution_net_5d": -10562
       },
       "error": null
     },
@@ -385,12 +385,12 @@
         "latest_volume": 860614,
         "volume_ratio_20d": 148.9,
         "source": "Naver Finance",
-        "as_of": null,
-        "days_count": 0,
-        "foreign_net_latest": null,
-        "institution_net_latest": null,
-        "foreign_net_5d": null,
-        "institution_net_5d": null
+        "as_of": "2026.12.04",
+        "days_count": 5,
+        "foreign_net_latest": -81095,
+        "institution_net_latest": 118140,
+        "foreign_net_5d": -183035,
+        "institution_net_5d": 233513
       },
       "error": null
     },
