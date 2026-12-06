@@ -759,24 +759,31 @@
             let filtered = newsData.filter(item => {
                 const matchMedia = (currentMedia === 'all' || (item.media && item.media.toLowerCase().includes(currentMedia.toLowerCase())));
                 const matchSearch = !searchVal || getNewsTextBlob(item).includes(searchVal);
+                const cat = String(item.category || '');
 
                 if (currentCategory === '스크랩북') {
                     return Boolean(item.scraped) && matchMedia && matchSearch;
                 }
-                if (currentCategory === '세계 증시동향') {
-                    return isWorldMarketTrendArticle(item) && matchMedia && matchSearch;
-                }
                 if (currentCategory === '전체') {
                     return matchMedia && matchSearch;
                 }
+                if (currentCategory === '보유종목') {
+                    const directMatch = cat === '보유종목' || myStockList.some(stock => isArticleDirectlyForStock(item, stock));
+                    return directMatch && matchMedia && matchSearch;
+                }
                 if (currentCategory === '보유종목 섹터뉴스') {
-                    const matchSector = isArticleForHoldingSector(item);
-                    const matchStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
-                    return (matchSector || matchStock) && matchMedia && matchSearch;
+                    const isDirectStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
+                    const sectorMatch = cat === '보유종목 섹터뉴스' || cat === '보유종목·전체섹터' || isArticleForHoldingSector(item);
+                    return !isDirectStock && sectorMatch && matchMedia && matchSearch;
+                }
+                if (currentCategory === '세계 증시동향') {
+                    const isDirectStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
+                    const isSector = !isDirectStock && (cat === '보유종목 섹터뉴스' || cat === '보유종목·전체섹터' || isArticleForHoldingSector(item));
+                    const worldMatch = cat === '세계 증시동향' || cat === '세계증시·경제' || isWorldMarketTrendArticle(item);
+                    return !isDirectStock && !isSector && worldMatch && matchMedia && matchSearch;
                 }
 
-                // 기본('보유종목')
-                return myStockList.some(stock => isArticleDirectlyForStock(item, stock)) && matchMedia && matchSearch;
+                return matchMedia && matchSearch;
             });
 
             document.getElementById('newsCount').innerText = `총 ${filtered.length}건`;
