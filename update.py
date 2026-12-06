@@ -127,8 +127,24 @@ def clean_html(value):
   return " ".join(unescape(value).split())
 
 
-def parse_signed_int(text):
-  cleaned = re.sub(r"[^0-9+\-]", "", text or "")
+def decode_bytes(raw_bytes):
+  for enc in ("utf-8", "euc-kr", "cp949"):
+    try:
+      return raw_bytes.decode(enc)
+    except UnicodeDecodeError:
+      continue
+  return raw_bytes.decode("utf-8", errors="replace")
+
+
+def parse_signed_int(val):
+  if isinstance(val, bool) or val is None:
+    return None
+  if isinstance(val, (int, float)):
+    return int(round(val))
+  text = str(val).strip()
+  if not text:
+    return None
+  cleaned = re.sub(r"[^0-9+\-]", "", text)
   if not cleaned or cleaned in ("+", "-"):
     return None
   try:
@@ -137,94 +153,154 @@ def parse_signed_int(text):
     return None
 
 
-def extract_date_str(cell_html):
-  text = clean_html(cell_html)
-  match = re.search(r"\b(\d{4}\.\d{2}\.\d{2})\b", text)
-  return match.group(1) if match else None
+def normalize_date_str(val):
+  if not val:
+    return None
+  s = str(val).strip()
+  m = re.search(r"\b(\d{4})[.\-/](\d{2})[.\-/](\d{2})\b", s)
+  if m:
+    return f"{m.group(1)}.{m.group(2)}.{m.group(3)}"
+  m8 = re.search(r"\b(20\d{2})(\d{2})(\d{2})\b", s)
+  if m8:
+    return f"{m8.group(1)}.{m8.group(2)}.{m8.group(3)}"
+  return None
+
+
+def extract_flow_from_html_table(html_text):
+  rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, flags=re.S | re.I)
+  parsed_days = []
+  for row in rows:
+    cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
+    if len(cols) < 3:
+      continue
+    date_str = normalize_date_str(clean_html(cols[0]))
+    if not date_str:
+      continue
+    numeric_vals = [
+        v
+        for v in (parse_signed_int(clean_html(col)) for col in cols[1:])
+        if v is not None
+    ]
+    inst_net = numeric_vals[-2] if len(numeric_vals) >= 2 else None
+    foreign_net = numeric_vals[-1] if len(numeric_vals) >= 1 else None
+    if inst_net is not None or foreign_net is not None:
+      parsed_days.append({
+          "date": date_str,
+          "institution_net": inst_net if inst_net is not None else 0,
+          "foreign_net": foreign_net if foreign_net is not None else 0,
+      })
+    if len(parsed_days) >= 5:
+      break
+  return parsed_days
+
+
+def extract_flow_from_nextjs(html_text):
+  """Next.js (__next_s / __next_f / __NEXT_DATA__) 내부 데이터에서 수급 행 탐색"""
+  # 1) HTML 내 이스케이프된 JSON/문자열에서 순매수 관련 키 주변 값 추출 시도
+  unescaped = html_text.replace('\\"', '"').replace("\\/", "/")
+  unescaped = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), unescaped)
+
+  # 날짜가 포함된 JSON 객체 후보를 찾아 외국인/기관 순매수 필드를 매핑
+  date_matches = list(
+      re.finditer(r'"(20\d{2}[.\-/]\d{2}[.\-/]\d{2})"', unescaped)
+  )
+  if not date_matches:
+    return []
+
+  # 날짜별 순매수 항목을 수집
+  day_map = {}
+  foreign_patterns = [
+      r'(?:foreign\w*Net\w*|frgn\w*Net\w*|외국인\w*순매수\w*)["\']?\s*[:=]\s*["\']?([+\-−]?[\d,]+)',
+      r'(?:frgn\w*|foreign\w*)[^}\n]{0,80}?(?:net\w*|순매수)[^}\n]{0,30}?[:=]\s*["\']?([+\-−]?[\d,]+)',
+  ]
+  inst_patterns = [
+      r'(?:inst\w*Net\w*|orgn\w*Net\w*|기관\w*순매수\w*)["\']?\s*[:=]\s*["\']?([+\-−]?[\d,]+)',
+      r'(?:inst\w*|orgn\w*)[^}\n]{0,80}?(?:net\w*|순매수)[^}\n]{0,30}?[:=]\s*["\']?([+\-−]?[\d,]+)',
+  ]
+
+  for dm in date_matches[:40]:
+    d_str = normalize_date_str(dm.group(1))
+    if not d_str:
+      continue
+    start = max(0, dm.start() - 350)
+    end = min(len(unescaped), dm.end() + 450)
+    window = unescaped[start:end]
+
+    f_val = None
+    for pat in foreign_patterns:
+      fm = re.search(pat, window, flags=re.I)
+      if fm:
+        f_val = parse_signed_int(fm.group(1).replace("−", "-"))
+        if f_val is not None:
+          break
+
+    i_val = None
+    for pat in inst_patterns:
+      im = re.search(pat, window, flags=re.I)
+      if im:
+        i_val = parse_signed_int(im.group(1).replace("−", "-"))
+        if i_val is not None:
+          break
+
+    if f_val is not None or i_val is not None:
+      if d_str not in day_map:
+        day_map[d_str] = {
+            "date": d_str,
+            "institution_net": i_val if i_val is not None else 0,
+            "foreign_net": f_val if f_val is not None else 0,
+        }
+
+  sorted_days = sorted(day_map.values(), key=lambda x: x["date"], reverse=True)
+  return sorted_days[:5]
 
 
 def fetch_naver_investor_flow(ticker):
-  """네이버 금융 외국인/기관 순매매 동향(최근 5거래일 기준) 수집"""
-  url = f"https://finance.naver.com/item/frgn.naver?code={ticker}"
-  try:
-    request = Request(
-        url,
-        headers={
-            "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/124.0.0.0 Safari/537.36"
-            ),
-            "Referer": f"https://finance.naver.com/item/main.naver?code={ticker}",
-            "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
-        },
-    )
-    with urlopen(request, timeout=20) as response:
-      raw_bytes = response.read()
+  """네이버 금융 / Npay 증권 외국인/기관 순매매 동향(최근 5거래일 기준) 수집"""
+  candidate_urls = [
+      f"https://finance.naver.com/item/frgn.naver?code={ticker}",
+      f"https://m.stock.naver.com/domestic/stock/{ticker}/investor",
+  ]
+  for url in candidate_urls:
     try:
-      html_text = raw_bytes.decode("euc-kr")
-    except UnicodeDecodeError:
-      html_text = raw_bytes.decode("cp949", errors="replace")
-
-    # 날짜(YYYY.MM.DD)가 포함된 모든 행에서 기관/외국인 순매매량 추출
-    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, flags=re.S | re.I)
-    parsed_days = []
-    for row in rows:
-      cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
-      if len(cols) < 3:
-        continue
-      date_str = extract_date_str(cols[0])
-      if not date_str:
-        continue
-
-      # 날짜 셀을 제외한 나머지 셀에서 부호/숫자 파싱
-      numeric_vals = []
-      for col in cols[1:]:
-        val = parse_signed_int(clean_html(col))
-        if val is not None:
-          numeric_vals.append(val)
-
-      inst_net = None
-      foreign_net = None
-      if len(numeric_vals) >= 2:
-        inst_net = numeric_vals[-2]
-        foreign_net = numeric_vals[-1]
-      elif len(cols) >= 7:
-        inst_net = parse_signed_int(clean_html(cols[5]))
-        foreign_net = parse_signed_int(clean_html(cols[6]))
-
-      if inst_net is not None or foreign_net is not None:
-        parsed_days.append({
-            "date": date_str,
-            "institution_net": inst_net if inst_net is not None else 0,
-            "foreign_net": foreign_net if foreign_net is not None else 0,
-        })
-      if len(parsed_days) >= 5:
-        break
-
-    if not parsed_days:
-      snippet = re.sub(r"\s+", " ", clean_html(html_text))[:240]
-      print(
-          f"수급 파싱 결과 없음 ({ticker}): html_len={len(html_text)}, "
-          f"rows={len(rows)}, preview={snippet}"
+      request = Request(
+          url,
+          headers={
+              "User-Agent": (
+                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                  "AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/124.0.0.0 Safari/537.36"
+              ),
+              "Referer": f"https://finance.naver.com/item/main.naver?code={ticker}",
+              "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+              "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
+          },
       )
-      return None
+      with urlopen(request, timeout=20) as response:
+        raw_bytes = response.read()
+      text = decode_bytes(raw_bytes)
 
-    latest = parsed_days[0]
-    foreign_5d = sum(d["foreign_net"] for d in parsed_days)
-    inst_5d = sum(d["institution_net"] for d in parsed_days)
-    return {
-        "source": "Naver Finance",
-        "as_of": latest["date"],
-        "days_count": len(parsed_days),
-        "foreign_net_latest": latest["foreign_net"],
-        "institution_net_latest": latest["institution_net"],
-        "foreign_net_5d": foreign_5d,
-        "institution_net_5d": inst_5d,
-    }
-  except Exception as exc:
-    print(f"수급 조회 실패 ({ticker}): {exc}")
-    return None
+      parsed_days = extract_flow_from_html_table(text)
+      if not parsed_days:
+        parsed_days = extract_flow_from_nextjs(text)
+
+      if parsed_days:
+        latest = parsed_days[0]
+        foreign_5d = sum(d["foreign_net"] for d in parsed_days)
+        inst_5d = sum(d["institution_net"] for d in parsed_days)
+        return {
+            "source": "Naver Finance",
+            "as_of": latest["date"],
+            "days_count": len(parsed_days),
+            "foreign_net_latest": latest["foreign_net"],
+            "institution_net_latest": latest["institution_net"],
+            "foreign_net_5d": foreign_5d,
+            "institution_net_5d": inst_5d,
+        }
+    except Exception as exc:
+      print(f"수급 조회 실패 ({ticker} / {url}): {exc}")
+
+  print(f"수급 파싱 결과 없음 ({ticker})")
+  return None
 
 
 def fetch_quote(item):
