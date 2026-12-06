@@ -46,7 +46,7 @@
                             <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
                                 <i class="fa-solid fa-magnifying-glass text-sm"></i>
                             </span>
-                            <input type="text" id="searchInput" placeholder="종목, 섹터, 연준·정책, 키워드 검색..."
+                            <input type="text" id="searchInput" placeholder="종목, 섹터, 연준·정책 검색..."
                                 class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue dark:text-slate-200">
                         </div>
                     </div>
@@ -79,22 +79,7 @@
             </div>
         </nav>
 
-        <!-- 3. 내 종목 및 사용자 맞춤 섹터/키워드 바 -->
-        <div class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-700 py-2.5">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
-                <div id="stockKeywordBar" class="flex items-center space-x-2 overflow-x-auto no-scrollbar py-0.5 flex-1"></div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <input type="text" id="newInterestKeywordInput" placeholder="섹터·키워드 추가 (예: 해운, 금리)"
-                        onkeydown="if(event.key==='Enter') addInterestKeyword()"
-                        class="w-40 sm:w-48 px-2.5 py-1 text-xs rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-blue">
-                    <button onclick="addInterestKeyword()" class="text-xs px-2.5 py-1 rounded-md bg-brand-navy text-white hover:bg-blue-900 font-medium transition">
-                        + 섹터/단어
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- 4. 메인 콘텐츠 영역 -->
+        <!-- 3. 메인 콘텐츠 영역 -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full grid grid-cols-1 lg:grid-cols-4 gap-8">
             <section class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                 <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
@@ -127,7 +112,7 @@
                         <h2 id="newsSectionTitle" class="text-lg font-bold text-slate-900 dark:text-white flex items-center">
                             <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 보유종목
                         </h2>
-                        <p id="newsSectionDesc" class="text-xs text-slate-500 mt-0.5">등록한 보유종목 기업 자체와 직접 연관된 뉴스를 보여줍니다.</p>
+                        <p id="newsSectionDesc" class="text-xs text-slate-500 mt-0.5">등록한 보유종목 기업과 직접 연결된 뉴스를 보여줍니다.</p>
                     </div>
                     <span id="newsCount" class="text-xs text-slate-500 font-medium">로딩중...</span>
                 </div>
@@ -159,7 +144,7 @@
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-700">
                 <div>
                     <h3 class="text-base font-bold text-slate-900 dark:text-white">내 종목 추가 · 삭제 · 순서 관리</h3>
-                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목과 섹터·관심 키워드에 맞는 뉴스만 골라 볼 수 있습니다. 코스닥은 필요 시 .KQ까지 입력해 주세요.</p>
+                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목과 섹터에 맞는 뉴스만 골라 볼 수 있습니다. 코스닥은 필요 시 .KQ까지 입력해 주세요.</p>
                 </div>
                 <button onclick="closeStockSelectorModal()" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
                     <i class="fa-solid fa-xmark text-lg"></i>
@@ -210,7 +195,6 @@
 
     <script>
         const STORAGE_MY_LIST_KEY = 'wfi_my_stock_list_v2';
-        const STORAGE_INTEREST_KEYWORDS_KEY = 'wfi_interest_keywords_v1';
         const STORAGE_THEME_KEY = 'wfi_dark_mode_v1';
 
         const WORLD_MARKET_KEYWORDS = [
@@ -231,10 +215,8 @@
         let disclosuresData = null;
         let poolHoldings = [];
         let myStockList = [];
-        let interestKeywords = [];
 
         let currentCategory = '보유종목';
-        let currentFocusFilter = { type: 'ALL', value: 'ALL' };
         let currentMedia = 'all';
 
         function escapeHtml(value) {
@@ -335,62 +317,12 @@
             }
         }
 
-        function loadInterestKeywords() {
-            try {
-                const raw = localStorage.getItem(STORAGE_INTEREST_KEYWORDS_KEY);
-                if (raw !== null) {
-                    const parsed = JSON.parse(raw);
-                    if (Array.isArray(parsed)) {
-                        interestKeywords = parsed.map(k => String(k).trim()).filter(Boolean);
-                        return;
-                    }
-                }
-            } catch (_) {}
-            interestKeywords = [];
-        }
-
-        function saveInterestKeywords() {
-            try {
-                localStorage.setItem(STORAGE_INTEREST_KEYWORDS_KEY, JSON.stringify(interestKeywords));
-            } catch (_) {}
-            renderStockKeywordBar();
-        }
-
-        function addInterestKeyword() {
-            const input = document.getElementById('newInterestKeywordInput');
-            if (!input) return;
-            const word = (input.value || '').trim();
-            if (!word) return;
-            if (!interestKeywords.includes(word)) {
-                interestKeywords.push(word);
-                saveInterestKeywords();
-            }
-            input.value = '';
-            currentFocusFilter = { type: 'KEYWORD', value: word };
-            if (currentCategory !== '보유종목 섹터뉴스') {
-                filterCategory('보유종목 섹터뉴스');
-            } else {
-                renderStockKeywordBar();
-                renderNews();
-            }
-        }
-
-        function removeInterestKeyword(word) {
-            interestKeywords = interestKeywords.filter(k => k !== word);
-            if (currentFocusFilter.type === 'KEYWORD' && currentFocusFilter.value === word) {
-                currentFocusFilter = { type: 'ALL', value: 'ALL' };
-            }
-            saveInterestKeywords();
-            renderNews();
-        }
-
         function loadMyStockList() {
             const queryList = parseQueryStocks();
             if (queryList) {
                 myStockList = queryList;
                 saveMyStockList();
                 updateActiveCountBadge();
-                renderStockKeywordBar();
                 return;
             }
 
@@ -401,7 +333,6 @@
                     if (Array.isArray(parsed)) {
                         myStockList = parsed;
                         updateActiveCountBadge();
-                        renderStockKeywordBar();
                         return;
                     }
                 }
@@ -410,7 +341,6 @@
             myStockList = buildDefaultStockList();
             saveMyStockList();
             updateActiveCountBadge();
-            renderStockKeywordBar();
         }
 
         function saveMyStockList() {
@@ -418,49 +348,11 @@
                 localStorage.setItem(STORAGE_MY_LIST_KEY, JSON.stringify(myStockList));
             } catch (_) {}
             updateActiveCountBadge();
-            renderStockKeywordBar();
         }
 
         function updateActiveCountBadge() {
             const el = document.getElementById('activeStockCount');
             if (el) el.innerText = String(myStockList.length);
-        }
-
-        function renderStockKeywordBar() {
-            const bar = document.getElementById('stockKeywordBar');
-            if (!bar) return;
-
-            if (
-                currentFocusFilter.type === 'STOCK' &&
-                !myStockList.some(s => String(s.ticker).toUpperCase() === currentFocusFilter.value)
-            ) {
-                currentFocusFilter = { type: 'ALL', value: 'ALL' };
-            }
-
-            const allActive = currentFocusFilter.type === 'ALL';
-            const baseLabel = `<span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-sliders text-brand-plum mr-1"></i> 필터:</span>`;
-            const allChip = `<button onclick="filterFocus('ALL', 'ALL')" class="shrink-0 text-xs px-3 py-1 rounded-md ${allActive ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#내종목전체</button>`;
-
-            const stockChips = myStockList.map(item => {
-                const ticker = String(item.ticker).toUpperCase();
-                const label = item.name && item.name !== ticker ? item.name : ticker;
-                const active = currentFocusFilter.type === 'STOCK' && currentFocusFilter.value === ticker;
-                return `<button onclick="filterFocus('STOCK', '${escapeHtml(ticker)}')" class="shrink-0 text-xs px-3 py-1 rounded-md ${active ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#${escapeHtml(label)}</button>`;
-            }).join('');
-
-            const kwChips = interestKeywords.map(word => {
-                const active = currentFocusFilter.type === 'KEYWORD' && currentFocusFilter.value === word;
-                return `
-                    <span class="inline-flex items-center shrink-0 text-xs rounded-md border ${active ? 'bg-brand-plum text-white border-brand-plum font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'} overflow-hidden transition">
-                        <button onclick="filterFocus('KEYWORD', '${escapeHtml(word)}')" class="px-2.5 py-1">#${escapeHtml(word)}</button>
-                        <button onclick="removeInterestKeyword('${escapeHtml(word)}')" title="키워드 삭제" class="px-1.5 py-1 hover:bg-black/10 transition">
-                            <i class="fa-solid fa-xmark text-[10px]"></i>
-                        </button>
-                    </span>
-                `;
-            }).join('');
-
-            bar.innerHTML = baseLabel + allChip + stockChips + kwChips;
         }
 
         function getRenderedHoldings() {
@@ -820,10 +712,6 @@
 
             if (ticker && related.includes(ticker)) return true;
 
-            const titleAndLead = `${item.title || ''} ${item.summary1 || ''}`.toLowerCase();
-            if (name && name.length >= 2 && name !== ticker.toLowerCase() && titleAndLead.includes(name)) {
-                return true;
-            }
             const haystack = getNewsTextBlob(item);
             if (name && name.length >= 2 && name !== ticker.toLowerCase() && haystack.includes(name)) {
                 return true;
@@ -840,16 +728,9 @@
 
             const blob = getNewsTextBlob(item);
             const matchAnyStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
-            const matchAnyCustomKeyword = interestKeywords.some(word => blob.includes(String(word).trim().toLowerCase()));
             const matchSectorContext = SECTOR_CONTEXT_KEYWORDS.some(kw => blob.includes(kw.toLowerCase()));
 
-            return matchAnyCustomKeyword || (matchAnyStock && matchSectorContext);
-        }
-
-        function isArticleMatchingKeyword(item, word) {
-            const target = String(word || '').trim().toLowerCase();
-            if (!target) return false;
-            return getNewsTextBlob(item).includes(target);
+            return matchAnyStock && matchSectorContext;
         }
 
         function renderNews() {
@@ -866,7 +747,7 @@
                 descEl.innerText = '주요 증권사·증권가 대표·경제 인텔리전스·미 연준 정책 및 연준/정치인 경제 발언 뉴스입니다.';
             } else if (currentCategory === '보유종목 섹터뉴스') {
                 titleEl.innerHTML = `<i class="fa-solid fa-layer-group text-brand-blue mr-2"></i> 보유종목 섹터뉴스`;
-                descEl.innerText = '보유종목이 속한 업종·공급망·경쟁사 및 직접 추가한 섹터/관심 키워드 뉴스입니다.';
+                descEl.innerText = '보유종목이 속한 전체 섹터·업종·공급망·경쟁사 뉴스입니다.';
             } else if (currentCategory === '전체') {
                 titleEl.innerHTML = `<i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 전체뉴스`;
                 descEl.innerText = '수집된 전체 뉴스 원문을 확인합니다.';
@@ -889,27 +770,12 @@
                     return matchMedia && matchSearch;
                 }
                 if (currentCategory === '보유종목 섹터뉴스') {
-                    if (currentFocusFilter.type === 'STOCK') {
-                        const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
-                        return Boolean(targetStock && isArticleDirectlyForStock(item, targetStock)) && matchMedia && matchSearch;
-                    }
-                    if (currentFocusFilter.type === 'KEYWORD') {
-                        return isArticleMatchingKeyword(item, currentFocusFilter.value) && matchMedia && matchSearch;
-                    }
                     const matchSector = isArticleForHoldingSector(item);
                     const matchStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
                     return (matchSector || matchStock) && matchMedia && matchSearch;
                 }
 
                 // 기본('보유종목')
-                if (currentFocusFilter.type === 'STOCK') {
-                    const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
-                    return Boolean(targetStock && isArticleDirectlyForStock(item, targetStock)) && matchMedia && matchSearch;
-                }
-                if (currentFocusFilter.type === 'KEYWORD') {
-                    return isArticleMatchingKeyword(item, currentFocusFilter.value) && matchMedia && matchSearch;
-                }
-
                 return myStockList.some(stock => isArticleDirectlyForStock(item, stock)) && matchMedia && matchSearch;
             });
 
@@ -990,16 +856,6 @@
             renderNews();
         }
 
-        function filterFocus(type, value) {
-            currentFocusFilter = { type, value };
-            if (currentCategory !== '보유종목' && currentCategory !== '보유종목 섹터뉴스') {
-                filterCategory('보유종목');
-                return;
-            }
-            renderStockKeywordBar();
-            renderNews();
-        }
-
         function filterMedia(media) {
             currentMedia = media;
             document.querySelectorAll('.media-badge').forEach(badge => {
@@ -1059,7 +915,6 @@
         }
 
         initTheme();
-        loadInterestKeywords();
         loadPortfolio();
         loadAutoNews();
     </script>
