@@ -91,6 +91,79 @@ DIRECT_RSS_FEEDS = [
     },
 ]
 
+# 순수 정치·사법·탄핵 공방 문구 (단독 등장 + 경제/시장 신호 부재 시에만 제외)
+POLITICAL_CLASH_PHRASES = [
+    "사법부 탄압",
+    "재판 재개",
+    "탄핵소추",
+    "탄핵 추진",
+    "탄핵 강행",
+    "탄핵 반대",
+    "원내대표",
+    "비대위원장",
+    "법제사법위",
+    "법사위",
+    "인사청문회",
+    "대법원장",
+    "파기환송심",
+    "항소심",
+]
+
+# 경제·증시·산업·종목 신호가 있으면 정치 언급이 섞여도 살리기 위한 키워드
+ECONOMIC_MARKET_SIGNALS = [
+    "증시",
+    "코스피",
+    "코스닥",
+    "나스닥",
+    "s&p",
+    "다우",
+    "주가",
+    "주식",
+    "채권",
+    "국채",
+    "금리",
+    "연준",
+    "fed",
+    "fomc",
+    "환율",
+    "달러",
+    "원화",
+    "실적",
+    "영업이익",
+    "순이익",
+    "매출",
+    "수주",
+    "투자",
+    "공장",
+    "수출",
+    "수입",
+    "관세",
+    "무역",
+    "세제",
+    "예산",
+    "기금",
+    "반도체",
+    "철강",
+    "배터리",
+    "2차전지",
+    "리튬",
+    "바이오",
+    "수소",
+    "연료전지",
+    "우주항공",
+    "방산",
+    "ai",
+    "인공지능",
+    "원자재",
+    "유가",
+    "원유",
+    "etf",
+    "펀드",
+    "배당",
+    "공시",
+    "m&a",
+]
+
 # 보유종목 자체와 직접 연관된 키워드
 TICKER_DIRECT_KEYWORDS = {
     "005490": ["posco holdings", "posco홀딩스", "포스코홀딩스"],
@@ -107,28 +180,83 @@ TICKER_DIRECT_KEYWORDS = {
 
 # 보유종목이 속한 전체 섹터·밸류체인·업종 키워드
 HOLDING_SECTOR_KEYWORDS = [
-    "posco", "포스코", "철강", "열연", "후판", "수산화리튬", "양극재", "음극재",
-    "2차전지", "리튬", "배터리", "lithium", "battery", "ess",
-    "반도체", "hbm", "파운드리", "메모리", "ddr5", "semiconductor",
-    "양자컴퓨터", "양자암호", "quantum",
-    "자동차부품", "차체", "전기차", "ev",
-    "바이오", "peg", "신약", "임상", "의약품",
-    "수소연료전지", "연료전지", "수소", "fuel cell",
-    "우주항공", "방산", "위성", "발사체", "aerospace", "space",
-    "ai", "인공지능", "빅테크", "엔비디아", "nvidia", "클라우드",
-    "미국채", "30년물", "국채금리", "채권", "treasury",
+    "posco",
+    "포스코",
+    "철강",
+    "열연",
+    "후판",
+    "수산화리튬",
+    "양극재",
+    "음극재",
+    "2차전지",
+    "리튬",
+    "배터리",
+    "lithium",
+    "battery",
+    "ess",
+    "반도체",
+    "hbm",
+    "파운드리",
+    "메모리",
+    "ddr5",
+    "semiconductor",
+    "양자컴퓨터",
+    "양자암호",
+    "quantum",
+    "자동차부품",
+    "차체",
+    "전기차",
+    "ev",
+    "바이오",
+    "peg",
+    "신약",
+    "임상",
+    "의약품",
+    "수소연료전지",
+    "연료전지",
+    "수소",
+    "fuel cell",
+    "우주항공",
+    "방산",
+    "위성",
+    "발사체",
+    "aerospace",
+    "space",
+    "ai",
+    "인공지능",
+    "빅테크",
+    "엔비디아",
+    "nvidia",
+    "클라우드",
+    "미국채",
+    "30년물",
+    "국채금리",
+    "채권",
+    "treasury",
 ]
 
-# 글로벌 주요 증권사·증권가 대표·경제 인텔리전스·미 연준·정치인 경제 발언/정책 키워드
-WORLD_MARKET_KEYWORDS = [
-    "증권사", "투자은행", "ib", "골드만삭스", "goldman sachs", "jp모건", "jpmorgan",
-    "모건스탠리", "morgan stanley", "뱅크오브아메리카", "bofa", "씨티", "citi", "citigroup",
-    "월가", "wall street", "ceo", "수석전략가", "이코노미스트", "인텔리전스", "intelligence",
-    "연준", "fed", "federal reserve", "fomc", "파월", "powell", "연준 위원", "fed governor",
-    "기준금리", "금리 인하", "금리 인상", "양적긴축", "qt", "유동성", "통화정책",
-    "대통령", "백악관", "의회", "상원", "하원", "재무장관", "관세", "tariff",
-    "재정정책", "규제", "통상", "무역전쟁", "경제정책", "s&p 500", "나스닥", "다우", "코스피",
-]
+
+def has_economic_signal(text_lower):
+  if any(sig.lower() in text_lower for sig in ECONOMIC_MARKET_SIGNALS):
+    return True
+  for holding in HOLDINGS:
+    name = str(holding.get("name", "")).strip().lower()
+    if name and len(name) >= 2 and name in text_lower:
+      return True
+  for keywords in TICKER_DIRECT_KEYWORDS.values():
+    if any(kw.lower() in text_lower for kw in keywords):
+      return True
+  return False
+
+
+def is_noise_political_clash(title, description=""):
+  text_lower = f"{title} {description}".lower()
+  has_clash = any(
+      phrase.lower() in text_lower for phrase in POLITICAL_CLASH_PHRASES
+  )
+  if not has_clash:
+    return False
+  return not has_economic_signal(text_lower)
 
 
 def now_kst():
@@ -216,7 +344,6 @@ def extract_flow_from_html_table(html_text):
 
 
 def _decode_js_string(raw_str):
-  """JS 문자열 리터럴 내부의 이스케이프 시퀀스를 안전하게 복원"""
   try:
     return json.loads(f'"{raw_str}"')
   except Exception:
@@ -315,7 +442,6 @@ def _walk_json_for_days(node, day_map):
 
 
 def extract_flow_from_scripts(html_text, ticker):
-  """Next.js App Router(__next_f.push) 및 스크립트 페이로드에서 일자별 수급 추출"""
   day_map = {}
   script_chunks = re.findall(
       r"<script[^>]*>(.*?)</script>", html_text, flags=re.S | re.I
@@ -397,7 +523,6 @@ def extract_flow_from_scripts(html_text, ticker):
 
 
 def fetch_naver_investor_flow(ticker):
-  """네이버 증권 모바일 investor 페이지 스크립트 기반 외국인·기관 순매매(최근 5거래일) 수집"""
   url = f"https://m.stock.naver.com/domestic/stock/{ticker}/investor"
   headers = {
       "User-Agent": (
@@ -422,19 +547,6 @@ def fetch_naver_investor_flow(ticker):
         day_map[d["date"]] = d
 
     if not day_map:
-      sample_keys = sorted(
-          set(
-              re.findall(
-                  r'"([a-zA-Z0-9_]*(?:frgn|foreign|org|inst|trd|date|net|buy)[a-zA-Z0-9_]*)"',
-                  stream_text,
-                  flags=re.I,
-              )
-          )
-      )[:12]
-      print(
-          f"수급 파싱 결과 없음 ({ticker}): stream_len={len(stream_text)}, "
-          f"sample_keys={sample_keys}"
-      )
       return None
 
     sorted_days = sorted(
@@ -622,7 +734,7 @@ def parse_rss_xml(url, default_source="뉴스", limit=10):
           else now_kst().strftime("%Y-%m-%d %H:%M")
       )
 
-      if title and link:
+      if title and link and not is_noise_political_clash(title, description):
         entries.append({
             "title": title,
             "source_url": link,
@@ -646,7 +758,12 @@ def detect_related_tickers(title, description, base_related):
   for holding in HOLDINGS:
     ticker = str(holding.get("ticker", "")).strip().upper()
     name = str(holding.get("name", "")).strip().lower()
-    if ticker and len(ticker) >= 2 and ticker.lower() in text and ticker not in matched:
+    if (
+        ticker
+        and len(ticker) >= 2
+        and ticker.lower() in text
+        and ticker not in matched
+    ):
       matched.append(ticker)
     if name and len(name) >= 2 and name in text and ticker not in matched:
       matched.append(ticker)
@@ -675,24 +792,20 @@ def is_direct_holding_article(title, description, related_tickers):
 def classify_news_category(title, description, query_category, related_tickers):
   text = f"{title} {description}".lower()
 
-  # 1순위: 보유종목 직접 뉴스
   if is_direct_holding_article(title, description, related_tickers):
     return "보유종목"
 
-  # 2순위: 보유종목 섹터뉴스 (직접 종목 기사가 아닌 업종/밸류체인/산업 기사)
   sector_hits = sum(
       1 for kw in HOLDING_SECTOR_KEYWORDS if kw.lower() in text
   )
   if query_category == "보유종목 섹터뉴스" or sector_hits >= 1:
     return "보유종목 섹터뉴스"
 
-  # 3순위: 세계 증시동향
   return "세계 증시동향"
 
 
 def fetch_news():
   google_searches = [
-      # 1) 보유종목 직접 뉴스
       ("POSCO홀딩스 OR POSCO Holdings 주가", "보유종목", "한국", ["005490"]),
       ("SK하이닉스 OR SK hynix 실적 주가", "보유종목", "한국", ["000660"]),
       ("아이온큐 OR IonQ 실적 주가", "보유종목", "미국", ["IONQ"]),
@@ -702,7 +815,6 @@ def fetch_news():
           "한국",
           ["009900", "067370", "336260"],
       ),
-      # 2) 보유종목 섹터뉴스
       (
           "철강 OR 2차전지 OR 리튬 수주 실적 전망",
           "보유종목 섹터뉴스",
@@ -721,7 +833,6 @@ def fetch_news():
           "글로벌",
           [],
       ),
-      # 3) 세계 증시동향
       (
           "골드만삭스 OR JP모건 OR 모건스탠리 증시 전망",
           "세계 증시동향",
@@ -729,13 +840,13 @@ def fetch_news():
           [],
       ),
       (
-          "연준 Fed 금리 파월 연준위원 통화정책",
+          "FOMC 연준 Fed 금리 점도표 파월 워시 통화정책",
           "세계 증시동향",
           "미국",
           [],
       ),
       (
-          "관세 백악관 의회 재무장관 경제정책 발언",
+          "월가 증권사 이코노미스트 글로벌 증시 채권 전망",
           "세계 증시동향",
           "글로벌",
           [],
@@ -745,6 +856,10 @@ def fetch_news():
   raw_articles, seen_urls, seen_titles = [], set(), set()
 
   def add_entry(entry, category, region, base_related):
+    if is_noise_political_clash(
+        entry.get("title", ""), entry.get("description", "")
+    ):
+      return
     url = entry["source_url"]
     norm_title = re.sub(r"\W+", "", entry["title"].lower())[:35]
     if url in seen_urls or (norm_title and norm_title in seen_titles):
@@ -769,8 +884,7 @@ def fetch_news():
         "date": entry["published_at"],
         "summary1": entry["title"],
         "summary2": (
-            entry["description"]
-            or "기사 원문을 열어 세부 내용을 확인하세요."
+            entry["description"] or "기사 원문을 열어 세부 내용을 확인하세요."
         ),
         "summary3": (
             "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와"
