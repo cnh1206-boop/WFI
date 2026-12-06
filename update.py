@@ -122,6 +122,11 @@ def fetch_json(url, params=None):
     return json.loads(response.read().decode("utf-8"))
 
 
+def clean_html(value):
+  value = re.sub(r"<[^>]+>", " ", value or "")
+  return " ".join(unescape(value).split())
+
+
 def parse_signed_int(text):
   cleaned = re.sub(r"[^0-9+\-]", "", text or "")
   if not cleaned or cleaned in ("+", "-"):
@@ -140,36 +145,60 @@ def fetch_naver_investor_flow(ticker):
         url,
         headers={
             "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/124.0.0.0 Safari/537.36"
             ),
             "Referer": f"https://finance.naver.com/item/main.naver?code={ticker}",
+            "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
         },
     )
     with urlopen(request, timeout=20) as response:
-      html_text = response.read().decode("euc-kr", errors="replace")
+      raw_bytes = response.read()
+    try:
+      html_text = raw_bytes.decode("euc-kr")
+    except UnicodeDecodeError:
+      html_text = raw_bytes.decode("cp949", errors="replace")
 
-    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, flags=re.S)
+    # 투자자별 매매동향 테이블(class="type2" 중 날짜가 있는 테이블) 탐색
+    tables = re.findall(
+        r'<table[^>]*class="[^"]*type2[^"]*"[^>]*>(.*?)</table>',
+        html_text,
+        flags=re.S | re.I,
+    )
+    target_rows = []
+    for tbl in tables:
+      rows = re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, flags=re.S | re.I)
+      date_rows = []
+      for row in rows:
+        cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
+        if len(cols) >= 7:
+          date_str = clean_html(cols[0])
+          if re.match(r"^\d{4}\.\d{2}\.\d{2}$", date_str):
+            date_rows.append((date_str, cols))
+      if date_rows:
+        target_rows = date_rows
+        break
+
     parsed_days = []
-    for row in rows:
-      cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S)
-      if len(cols) < 7:
-        continue
-      date_str = clean_html(cols[0])
-      if not re.match(r"^\d{4}\.\d{2}\.\d{2}$", date_str):
-        continue
+    for date_str, cols in target_rows:
       # cols[5]: 기관 순매매량, cols[6]: 외국인 순매매량
       inst_net = parse_signed_int(clean_html(cols[5]))
       foreign_net = parse_signed_int(clean_html(cols[6]))
       if inst_net is not None or foreign_net is not None:
         parsed_days.append({
             "date": date_str,
-            "institution_net": inst_net or 0,
-            "foreign_net": foreign_net or 0,
+            "institution_net": inst_net if inst_net is not None else 0,
+            "foreign_net": foreign_net if foreign_net is not None else 0,
         })
       if len(parsed_days) >= 5:
         break
 
     if not parsed_days:
+      print(
+          f"수급 파싱 결과 없음 ({ticker}): 테이블 수={len(tables)}, "
+          f"날짜행 수={len(target_rows)}"
+      )
       return None
 
     latest = parsed_days[0]
@@ -225,10 +254,19 @@ def fetch_quote(item):
     }
 
     if market == "KR" and not is_etf:
+      flow_info.update({
+          "source": "Naver Finance",
+          "as_of": None,
+          "days_count": 0,
+          "foreign_net_latest": None,
+          "institution_net_latest": None,
+          "foreign_net_5d": None,
+          "institution_net_5d": None,
+      })
       kr_flow = fetch_naver_investor_flow(ticker_code)
       if kr_flow:
         flow_info.update(kr_flow)
-      time.sleep(0.1)
+      time.sleep(0.15)
     elif market == "US":
       try:
         info = yf_ticker.info or {}
@@ -276,11 +314,6 @@ def fetch_market_indices():
       fetch_quote({**item, "ticker": item["symbol"], "market": "INDEX"})
       for item in MARKETS
   ]
-
-
-def clean_html(value):
-  value = re.sub(r"<[^>]+>", " ", value or "")
-  return " ".join(unescape(value).split())
 
 
 def parse_pub_date(raw_date):
