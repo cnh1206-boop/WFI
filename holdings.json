@@ -10,6 +10,21 @@
     {"name": "명신산업", "ticker": "009900", "symbol": "009900.KS", "market": "KR"},
     {"name": "선바이오", "ticker": "067370", "symbol": "067370.KQ", "market": "KR"},
     {"name": "두산퓨얼셀", "ticker": "336260", "symbol": "336260.KS", "market": "KR"},
-    {"name": "KODEX 삼성전자SK하이닉스채권혼합50", "ticker": "0177N0", "symbol": "0177N0.KS", "market": "KR"}
+    {"name": "KODEX 삼성전자SK하이닉스채권혼합50", "ticker": "0177N0", "symbol": "0177N0.KS", "market": "KR"},
+    {"name": "삼성전자", "ticker": "005930", "symbol": "005930.KS", "market": "KR"},
+    {"name": "현대차", "ticker": "005380", "symbol": "005380.KS", "market": "KR"},
+    {"name": "NAVER", "ticker": "035420", "symbol": "035420.KS", "market": "KR"},
+    {"name": "한화에어로스페이스", "ticker": "012450", "symbol": "012450.KS", "market": "KR"},
+    {"name": "에코프로", "ticker": "086520", "symbol": "086520.KQ", "market": "KR"},
+    {"name": "알테오젠", "ticker": "196170", "symbol": "196170.KQ", "market": "KR"},
+    {"name": "TIGER 미국S&P500", "ticker": "360750", "symbol": "360750.KS", "market": "KR"},
+    {"name": "TIGER 미국배당다우존스", "ticker": "458730", "symbol": "458730.KS", "market": "KR"},
+    {"name": "엔비디아", "ticker": "NVDA", "symbol": "NVDA", "market": "US"},
+    {"name": "테슬라", "ticker": "TSLA", "symbol": "TSLA", "market": "US"},
+    {"name": "애플", "ticker": "AAPL", "symbol": "AAPL", "market": "US"},
+    {"name": "마이크로소프트", "ticker": "MSFT", "symbol": "MSFT", "market": "US"},
+    {"name": "팔란티어", "ticker": "PLTR", "symbol": "PLTR", "market": "US"},
+    {"name": "Invesco QQQ", "ticker": "QQQ", "symbol": "QQQ", "market": "US"},
+    {"name": "Schwab US Dividend (SCHD)", "ticker": "SCHD", "symbol": "SCHD", "market": "US"}
   ]
 }
