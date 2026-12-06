@@ -16,6 +16,7 @@ import yfinance as yf
 KST = timezone(timedelta(hours=9))
 with open("holdings.json", encoding="utf-8") as holdings_file:
   HOLDINGS = json.load(holdings_file)["holdings"]
+
 MARKETS = [
     {"name": "S&P 500", "symbol": "^GSPC", "region": "미국"},
     {"name": "NASDAQ 종합", "symbol": "^IXIC", "region": "미국"},
@@ -35,6 +36,79 @@ MARKETS = [
 ]
 DART_ETF_CODES = {"453850", "364980", "0131V0", "493810", "0177N0"}
 
+DIRECT_RSS_FEEDS = [
+    {
+        "name": "한국경제 증권",
+        "url": "https://www.hankyung.com/feed/finance",
+        "category": "세계증시·경제",
+        "region": "한국",
+    },
+    {
+        "name": "한국경제 국제",
+        "url": "https://www.hankyung.com/feed/international",
+        "category": "세계증시·경제",
+        "region": "글로벌",
+    },
+    {
+        "name": "매일경제 증권",
+        "url": "https://www.mk.co.kr/rss/50200011/",
+        "category": "세계증시·경제",
+        "region": "한국",
+    },
+    {
+        "name": "매일경제 경제",
+        "url": "https://www.mk.co.kr/rss/30100041/",
+        "category": "세계증시·경제",
+        "region": "한국",
+    },
+    {
+        "name": "연합인포맥스",
+        "url": "https://news.einfomax.co.kr/rss/allArticle.xml",
+        "category": "세계증시·경제",
+        "region": "한국",
+    },
+    {
+        "name": "CNBC Top News",
+        "url": (
+            "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+        ),
+        "category": "세계증시·경제",
+        "region": "미국",
+    },
+    {
+        "name": "CNBC Finance",
+        "url": (
+            "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+        ),
+        "category": "세계증시·경제",
+        "region": "미국",
+    },
+    {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/rssindex",
+        "category": "세계증시·경제",
+        "region": "미국",
+    },
+    {
+        "name": "MarketWatch",
+        "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+        "category": "세계증시·경제",
+        "region": "미국",
+    },
+]
+
+TICKER_KEYWORDS = {
+    "005490": ["posco", "포스코"],
+    "000660": ["sk hynix", "sk하이닉스", "하이닉스"],
+    "IONQ": ["ionq", "아이온큐", "양자컴퓨터"],
+    "364980": ["2차전지", "리튬", "배터리", "lithium", "battery"],
+    "009900": ["명신산업"],
+    "067370": ["선바이오"],
+    "336260": ["두산퓨얼셀", "수소연료전지"],
+    "0131V0": ["우주항공", "aerospace", "space"],
+    "493810": ["ai", "빅테크", "엔비디아", "nvidia"],
+}
+
 
 def now_kst():
   return datetime.now(KST)
@@ -48,16 +122,129 @@ def fetch_json(url, params=None):
     return json.loads(response.read().decode("utf-8"))
 
 
-def fetch_quote(item):
+def parse_signed_int(text):
+  cleaned = re.sub(r"[^0-9+\-]", "", text or "")
+  if not cleaned or cleaned in ("+", "-"):
+    return None
   try:
-    history = yf.Ticker(item["symbol"]).history(
-        period="5d", interval="1d", auto_adjust=False
+    return int(cleaned)
+  except ValueError:
+    return None
+
+
+def fetch_naver_investor_flow(ticker):
+  """네이버 금융 외국인/기관 순매매 동향(최근 5거래일 기준) 수집"""
+  url = f"https://finance.naver.com/item/frgn.naver?code={ticker}"
+  try:
+    request = Request(
+        url,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+            ),
+            "Referer": f"https://finance.naver.com/item/main.naver?code={ticker}",
+        },
+    )
+    with urlopen(request, timeout=20) as response:
+      html_text = response.read().decode("euc-kr", errors="replace")
+
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, flags=re.S)
+    parsed_days = []
+    for row in rows:
+      cols = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S)
+      if len(cols) < 7:
+        continue
+      date_str = clean_html(cols[0])
+      if not re.match(r"^\d{4}\.\d{2}\.\d{2}$", date_str):
+        continue
+      # cols[5]: 기관 순매매량, cols[6]: 외국인 순매매량
+      inst_net = parse_signed_int(clean_html(cols[5]))
+      foreign_net = parse_signed_int(clean_html(cols[6]))
+      if inst_net is not None or foreign_net is not None:
+        parsed_days.append({
+            "date": date_str,
+            "institution_net": inst_net or 0,
+            "foreign_net": foreign_net or 0,
+        })
+      if len(parsed_days) >= 5:
+        break
+
+    if not parsed_days:
+      return None
+
+    latest = parsed_days[0]
+    foreign_5d = sum(d["foreign_net"] for d in parsed_days)
+    inst_5d = sum(d["institution_net"] for d in parsed_days)
+    return {
+        "source": "Naver Finance",
+        "as_of": latest["date"],
+        "days_count": len(parsed_days),
+        "foreign_net_latest": latest["foreign_net"],
+        "institution_net_latest": latest["institution_net"],
+        "foreign_net_5d": foreign_5d,
+        "institution_net_5d": inst_5d,
+    }
+  except Exception as exc:
+    print(f"수급 조회 실패 ({ticker}): {exc}")
+    return None
+
+
+def fetch_quote(item):
+  ticker_code = item["ticker"]
+  market = item["market"]
+  is_etf = ticker_code in DART_ETF_CODES
+  currency = item.get("currency") or (
+      "USD" if market == "US" else "POINTS" if market == "INDEX" else "KRW"
+  )
+
+  try:
+    yf_ticker = yf.Ticker(item["symbol"])
+    history = yf_ticker.history(
+        period="1mo", interval="1d", auto_adjust=False
     )
     closes = history["Close"].dropna()
     if closes.empty:
       raise ValueError("시세 데이터 없음")
+
     price = float(closes.iloc[-1])
     previous = float(closes.iloc[-2]) if len(closes) > 1 else price
+
+    volumes = history["Volume"].dropna() if "Volume" in history else None
+    vol_ratio_20d = None
+    latest_volume = None
+    if volumes is not None and len(volumes) >= 2:
+      latest_volume = int(volumes.iloc[-1])
+      avg_20d = float(volumes.tail(20).mean())
+      if avg_20d > 0:
+        vol_ratio_20d = round((latest_volume / avg_20d) * 100, 1)
+
+    flow_info = {
+        "type": "INDEX" if market == "INDEX" else ("ETF" if is_etf else market),
+        "latest_volume": latest_volume,
+        "volume_ratio_20d": vol_ratio_20d,
+    }
+
+    if market == "KR" and not is_etf:
+      kr_flow = fetch_naver_investor_flow(ticker_code)
+      if kr_flow:
+        flow_info.update(kr_flow)
+      time.sleep(0.1)
+    elif market == "US":
+      try:
+        info = yf_ticker.info or {}
+        inst_held = info.get("institutionalPercentHeld")
+        flow_info["source"] = "Yahoo Finance"
+        flow_info["institutional_held_pct"] = (
+            round(float(inst_held) * 100, 2)
+            if inst_held is not None
+            else None
+        )
+      except Exception:
+        flow_info["source"] = "Yahoo Finance"
+        flow_info["institutional_held_pct"] = None
+    elif is_etf:
+      flow_info["source"] = "Yahoo Finance (Volume)"
+
     return {
         **item,
         "price": round(price, 4),
@@ -65,12 +252,9 @@ def fetch_quote(item):
         "change_percent": (
             round((price - previous) / previous * 100, 4) if previous else 0
         ),
-        "currency": item.get("currency") or (
-            "USD"
-            if item["market"] == "US"
-            else "POINTS" if item["market"] == "INDEX" else "KRW"
-        ),
+        "currency": currency,
         "as_of": str(closes.index[-1].date()),
+        "flow": flow_info,
         "error": None,
     }
   except Exception as exc:
@@ -80,12 +264,9 @@ def fetch_quote(item):
         "price": None,
         "change": None,
         "change_percent": None,
-        "currency": item.get("currency") or (
-            "USD"
-            if item["market"] == "US"
-            else "POINTS" if item["market"] == "INDEX" else "KRW"
-        ),
+        "currency": currency,
         "as_of": None,
+        "flow": None,
         "error": str(exc),
     }
 
@@ -102,50 +283,71 @@ def clean_html(value):
   return " ".join(unescape(value).split())
 
 
-def fetch_rss(query, limit=10):
-  # 1. Google News 검색 쿼리에 최근 7일 제한(when:7d) 강제 추가
-  dated_query = f"{query} when:7d"
-  url = "https://news.google.com/rss/search?" + urlencode(
-      {"q": dated_query, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
-  )
-  cutoff = now_kst() - timedelta(days=7)
+def parse_pub_date(raw_date):
+  if not raw_date:
+    return None
+  raw_date = raw_date.strip()
+  try:
+    dt = parsedate_to_datetime(raw_date)
+    if dt.tzinfo is None:
+      dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(KST)
+  except Exception:
+    pass
+  for fmt in (
+      "%Y-%m-%dT%H:%M:%S%z",
+      "%Y-%m-%dT%H:%M:%SZ",
+      "%Y-%m-%d %H:%M:%S",
+  ):
+    try:
+      dt = datetime.strptime(raw_date, fmt)
+      if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=KST)
+      return dt.astimezone(KST)
+    except Exception:
+      continue
+  return None
 
+
+def parse_rss_xml(url, default_source="뉴스", limit=10):
+  cutoff = now_kst() - timedelta(days=7)
   try:
     request = Request(
-        url, headers={"User-Agent": "Mozilla/5.0 (compatible; WFI-Briefing/1.0)"}
+        url,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+            )
+        },
     )
-    with urlopen(request, timeout=30) as response:
+    with urlopen(request, timeout=25) as response:
       root = ET.fromstring(response.read())
 
     entries = []
-    for item in root.findall("./channel/item"):
+    for item in root.findall(".//item"):
       title = clean_html(item.findtext("title", ""))
-      link = item.findtext("link", "").strip()
+      link = (item.findtext("link") or "").strip()
       source_node = item.find("source")
       source = clean_html(
-          source_node.text if source_node is not None else "Google 뉴스"
+          source_node.text
+          if (source_node is not None and source_node.text)
+          else default_source
       )
       description = clean_html(item.findtext("description", ""))
-      published_raw = item.findtext("pubDate", "").strip()
+      published_raw = (
+          item.findtext("pubDate")
+          or item.findtext("{http://purl.org/dc/elements/1.1/}date")
+          or ""
+      )
 
-      # 2. 발행일(pubDate) 파싱 후 정확히 7일 이내 기사만 통과
-      pub_dt = None
-      if published_raw:
-        try:
-          pub_dt = parsedate_to_datetime(published_raw)
-          if pub_dt.tzinfo is None:
-            pub_dt = pub_dt.replace(tzinfo=timezone.utc)
-          pub_dt = pub_dt.astimezone(KST)
-        except Exception:
-          pub_dt = None
-
+      pub_dt = parse_pub_date(published_raw)
       if pub_dt is not None and pub_dt < cutoff:
         continue
 
       formatted_date = (
           pub_dt.strftime("%Y-%m-%d %H:%M")
           if pub_dt
-          else now_kst().strftime("%Y-%m-%d")
+          else now_kst().strftime("%Y-%m-%d %H:%M")
       )
 
       if title and link:
@@ -155,86 +357,114 @@ def fetch_rss(query, limit=10):
             "source": source,
             "description": description,
             "published_at": formatted_date,
-            "_sort_ts": pub_dt.timestamp() if pub_dt else 0,
+            "_sort_ts": pub_dt.timestamp() if pub_dt else now_kst().timestamp(),
         })
 
-    # 최신순 정렬 후 개수 제한
     entries.sort(key=lambda x: x["_sort_ts"], reverse=True)
     return entries[:limit]
   except Exception as exc:
-    print(f"뉴스 RSS 조회 실패 ({query}): {exc}")
+    print(f"RSS 조회 실패 ({default_source} / {url[:45]}...): {exc}")
     return []
 
 
+def detect_related_tickers(title, description, base_related):
+  if base_related:
+    return base_related
+  text = f"{title} {description}".lower()
+  matched = []
+  for ticker, keywords in TICKER_KEYWORDS.items():
+    if any(kw in text for kw in keywords):
+      matched.append(ticker)
+  return matched
+
+
 def fetch_news():
-  searches = [
-      ("global stock market today S&P 500 Nasdaq", "세계증시·경제", "글로벌", []),
+  google_searches = [
+      ("global stock market S&P 500 Nasdaq", "세계증시·경제", "글로벌", []),
       (
-          "global markets interest rates currency economy",
+          "Fed interest rates inflation currency",
           "세계증시·경제",
           "글로벌",
           [],
       ),
       (
-          "POSCO Holdings OR POSCO홀딩스 stock news",
+          "POSCO Holdings OR POSCO홀딩스 주가",
           "보유종목 뉴스",
           "한국",
           ["005490"],
       ),
-      ("SK hynix OR SK하이닉스 stock news", "보유종목 뉴스", "한국", ["000660"]),
-      ("IonQ stock news", "보유종목 뉴스", "미국", ["IONQ"]),
+      ("SK hynix OR SK하이닉스 반도체", "보유종목 뉴스", "한국", ["000660"]),
+      ("IonQ OR 아이온큐 주가", "보유종목 뉴스", "미국", ["IONQ"]),
+      ("2차전지 OR 리튬 배터리 주가", "보유종목 뉴스", "한국", ["364980"]),
       (
-          "TIGER 2차전지TOP10 OR lithium battery Korea ETF",
-          "보유종목 뉴스",
-          "한국",
-          ["364980"],
-      ),
-      (
-          "명신산업 OR 선바이오 OR 두산퓨얼셀 news",
+          "명신산업 OR 선바이오 OR 두산퓨얼셀",
           "보유종목 뉴스",
           "한국",
           ["009900", "067370", "336260"],
       ),
       (
-          "미국 우주항공 ETF AI 빅테크 covered call 한국",
+          "우주항공 ETF OR AI 빅테크 증시",
           "보유종목 뉴스",
           "글로벌",
           ["0131V0", "493810"],
       ),
   ]
-  raw_articles, seen = [], set()
-  for query, category, region, related in searches:
-    for entry in fetch_rss(query, limit=4):
-      if entry["source_url"] in seen:
-        continue
-      seen.add(entry["source_url"])
-      raw_articles.append({
-          "title": entry["title"],
-          "category": category,
-          "keyword": "보유종목" if related else "세계시장",
-          "region": region,
-          "media": entry["source"],
-          "date": entry["published_at"],
-          "summary1": entry["title"],
-          "summary2": (
-              entry["description"]
-              or "기사 원문을 열어 세부 내용을 확인하세요."
-          ),
-          "summary3": (
-              "최근 7일 이내 보도된 기사입니다. 원문에서 세부 사실관계와 맥락을"
-              " 확인하세요."
-          ),
-          "insight": (
-              "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과"
-              " 공시를 확인하세요."
-          ),
-          "source_url": entry["source_url"],
-          "related_tickers": related,
-          "scraped": False,
-          "_sort_ts": entry["_sort_ts"],
-      })
 
-  # 전체 수집된 기사도 최신순으로 정렬 후 ID 부여
+  raw_articles, seen_urls, seen_titles = [], set(), set()
+
+  def add_entry(entry, category, region, base_related):
+    url = entry["source_url"]
+    norm_title = re.sub(r"\W+", "", entry["title"].lower())[:35]
+    if url in seen_urls or (norm_title and norm_title in seen_titles):
+      return
+    seen_urls.add(url)
+    if norm_title:
+      seen_titles.add(norm_title)
+
+    related = detect_related_tickers(
+        entry["title"], entry["description"], base_related
+    )
+    final_category = "보유종목 뉴스" if related else category
+
+    raw_articles.append({
+        "title": entry["title"],
+        "category": final_category,
+        "keyword": "보유종목" if related else "세계시장",
+        "region": region,
+        "media": entry["source"],
+        "date": entry["published_at"],
+        "summary1": entry["title"],
+        "summary2": (
+            entry["description"]
+            or "기사 원문을 열어 세부 내용을 확인하세요."
+        ),
+        "summary3": (
+            "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와"
+            " 맥락을 확인하세요."
+        ),
+        "insight": (
+            "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과"
+            " 공시를 확인하세요."
+        ),
+        "source_url": url,
+        "related_tickers": related,
+        "scraped": False,
+        "_sort_ts": entry["_sort_ts"],
+    })
+
+  for query, category, region, related in google_searches:
+    rss_url = "https://news.google.com/rss/search?" + urlencode(
+        {"q": f"{query} when:7d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
+    )
+    for entry in parse_rss_xml(rss_url, default_source="Google 뉴스", limit=4):
+      add_entry(entry, category, region, related)
+
+  for feed in DIRECT_RSS_FEEDS:
+    for entry in parse_rss_xml(
+        feed["url"], default_source=feed["name"], limit=5
+    ):
+      add_entry(entry, feed["category"], feed["region"], [])
+
   raw_articles.sort(key=lambda x: x["_sort_ts"], reverse=True)
   articles = []
   for idx, item in enumerate(raw_articles[:30], start=1):
@@ -280,64 +510,3 @@ def fetch_dart_disclosures():
     corp_code = code_map.get(holding["ticker"])
     if not corp_code:
       continue
-    try:
-      result = fetch_json(
-          "https://opendart.fss.or.kr/api/list.json",
-          {
-              "crtfc_key": api_key,
-              "corp_code": corp_code,
-              "bgn_de": start_date,
-              "end_de": end_date,
-              "page_count": 100,
-              "sort": "date",
-              "sort_mth": "desc",
-          },
-      )
-      if result.get("status") not in ("000", "013"):
-        print(f'DART 응답: {holding["name"]}: {result.get("message")}')
-        continue
-      for row in result.get("list", []):
-        receipt_no = row.get("rcept_no", "")
-        disclosures.append({
-            "company": holding["name"],
-            "ticker": holding["ticker"],
-            "title": row.get("report_nm", ""),
-            "date": row.get("rcept_dt", ""),
-            "source_url": (
-                f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={receipt_no}"
-            ),
-            "receipt_no": receipt_no,
-        })
-      time.sleep(0.15)
-    except Exception as exc:
-      print(f'DART 공시 조회 실패: {holding["name"]}: {exc}')
-  disclosures.sort(key=lambda item: item["date"], reverse=True)
-  return disclosures[:50]
-
-
-def main():
-  updated_at = now_kst().strftime("%Y-%m-%d %H:%M KST")
-  portfolio = {
-      "updated_at": updated_at,
-      "indices": fetch_market_indices(),
-      "holdings": [fetch_quote(holding) for holding in HOLDINGS],
-  }
-  news = {"updated_at": updated_at, "articles": fetch_news()}
-  dart_key_configured = bool(os.getenv("OPEN_DART_API_KEY"))
-  disclosures = {
-      "updated_at": updated_at,
-      "configured": dart_key_configured,
-      "items": fetch_dart_disclosures(),
-  }
-  for filename, data in (
-      ("portfolio.json", portfolio),
-      ("news.json", news),
-      ("disclosures.json", disclosures),
-  ):
-    with open(filename, "w", encoding="utf-8") as file:
-      json.dump(data, file, ensure_ascii=False, indent=2)
-    print(f"{filename} 저장 완료")
-
-
-if __name__ == "__main__":
-  main()
