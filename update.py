@@ -141,7 +141,7 @@ def parse_signed_int(val):
     return None
   if isinstance(val, (int, float)):
     return int(round(val))
-  text = str(val).strip()
+  text = str(val).strip().replace("−", "-")
   if not text:
     return None
   cleaned = re.sub(r"[^0-9+\-]", "", text)
@@ -194,113 +194,178 @@ def extract_flow_from_html_table(html_text):
   return parsed_days
 
 
-def extract_flow_from_nextjs(html_text):
-  """Next.js (__next_s / __next_f / __NEXT_DATA__) 내부 데이터에서 수급 행 탐색"""
-  # 1) HTML 내 이스케이프된 JSON/문자열에서 순매수 관련 키 주변 값 추출 시도
-  unescaped = html_text.replace('\\"', '"').replace("\\/", "/")
-  unescaped = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), unescaped)
+def _extract_flow_from_dict(obj):
+  """단일 딕셔너리에서 날짜 및 외국인/기관 순매수 값 추출 시도"""
+  if not isinstance(obj, dict):
+    return None
 
-  # 날짜가 포함된 JSON 객체 후보를 찾아 외국인/기관 순매수 필드를 매핑
-  date_matches = list(
-      re.finditer(r'"(20\d{2}[.\-/]\d{2}[.\-/]\d{2})"', unescaped)
+  date_keys = (
+      "localTrdd",
+      "trdDate",
+      "date",
+      "bizDate",
+      "dt",
+      "baseDate",
+      "stck_bsop_date",
   )
-  if not date_matches:
-    return []
+  foreign_keys = (
+      "frgnPureBuyQuant",
+      "frgnNetBuyQty",
+      "foreignNetBuy",
+      "foreignNet",
+      "frgnNet",
+      "frgnBuyQuant",
+      "frgn_ntby_qty",
+      "foreign",
+  )
+  inst_keys = (
+      "orgPureBuyQuant",
+      "instNetBuyQty",
+      "institutionNetBuy",
+      "institutionNet",
+      "instNet",
+      "orgnNet",
+      "orgBuyQuant",
+      "prsn_ntby_qty",
+      "institution",
+      "organ",
+  )
 
-  # 날짜별 순매수 항목을 수집
-  day_map = {}
-  foreign_patterns = [
-      r'(?:foreign\w*Net\w*|frgn\w*Net\w*|외국인\w*순매수\w*)["\']?\s*[:=]\s*["\']?([+\-−]?[\d,]+)',
-      r'(?:frgn\w*|foreign\w*)[^}\n]{0,80}?(?:net\w*|순매수)[^}\n]{0,30}?[:=]\s*["\']?([+\-−]?[\d,]+)',
-  ]
-  inst_patterns = [
-      r'(?:inst\w*Net\w*|orgn\w*Net\w*|기관\w*순매수\w*)["\']?\s*[:=]\s*["\']?([+\-−]?[\d,]+)',
-      r'(?:inst\w*|orgn\w*)[^}\n]{0,80}?(?:net\w*|순매수)[^}\n]{0,30}?[:=]\s*["\']?([+\-−]?[\d,]+)',
-  ]
-
-  for dm in date_matches[:40]:
-    d_str = normalize_date_str(dm.group(1))
-    if not d_str:
-      continue
-    start = max(0, dm.start() - 350)
-    end = min(len(unescaped), dm.end() + 450)
-    window = unescaped[start:end]
-
-    f_val = None
-    for pat in foreign_patterns:
-      fm = re.search(pat, window, flags=re.I)
-      if fm:
-        f_val = parse_signed_int(fm.group(1).replace("−", "-"))
-        if f_val is not None:
+  date_str = None
+  for dk in date_keys:
+    if dk in obj and obj[dk]:
+      date_str = normalize_date_str(obj[dk])
+      if date_str:
+        break
+  if not date_str:
+    for k, v in obj.items():
+      if any(w in k.lower() for w in ("date", "trd", "dt")):
+        date_str = normalize_date_str(v)
+        if date_str:
           break
+  if not date_str:
+    return None
 
-    i_val = None
-    for pat in inst_patterns:
-      im = re.search(pat, window, flags=re.I)
-      if im:
-        i_val = parse_signed_int(im.group(1).replace("−", "-"))
-        if i_val is not None:
-          break
+  f_val = None
+  for fk in foreign_keys:
+    if fk in obj:
+      f_val = parse_signed_int(obj[fk])
+      if f_val is not None:
+        break
 
-    if f_val is not None or i_val is not None:
-      if d_str not in day_map:
-        day_map[d_str] = {
-            "date": d_str,
-            "institution_net": i_val if i_val is not None else 0,
-            "foreign_net": f_val if f_val is not None else 0,
-        }
+  i_val = None
+  for ik in inst_keys:
+    if ik in obj:
+      i_val = parse_signed_int(obj[ik])
+      if i_val is not None:
+        break
 
-  sorted_days = sorted(day_map.values(), key=lambda x: x["date"], reverse=True)
-  return sorted_days[:5]
+  if f_val is None and i_val is None:
+    return None
+
+  return {
+      "date": date_str,
+      "institution_net": i_val if i_val is not None else 0,
+      "foreign_net": f_val if f_val is not None else 0,
+  }
+
+
+def _walk_json_for_days(node, day_map):
+  if isinstance(node, dict):
+    entry = _extract_flow_from_dict(node)
+    if entry and entry["date"] not in day_map:
+      day_map[entry["date"]] = entry
+    for v in node.values():
+      _walk_json_for_days(v, day_map)
+  elif isinstance(node, list):
+    for item in node:
+      _walk_json_for_days(item, day_map)
 
 
 def fetch_naver_investor_flow(ticker):
-  """네이버 금융 / Npay 증권 외국인/기관 순매매 동향(최근 5거래일 기준) 수집"""
-  candidate_urls = [
-      f"https://finance.naver.com/item/frgn.naver?code={ticker}",
-      f"https://m.stock.naver.com/domestic/stock/{ticker}/investor",
+  """네이버 증권(API / 모바일 / 웹) 외국인·기관 순매매 동향(최근 5거래일) 수집"""
+  headers = {
+      "User-Agent": (
+          "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+          "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+          "Mobile/15E148 Safari/604.1"
+      ),
+      "Referer": f"https://m.stock.naver.com/domestic/stock/{ticker}/total",
+      "Accept": "application/json, text/html, */*",
+      "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
+  }
+
+  api_endpoints = [
+      f"https://m.stock.naver.com/api/stock/{ticker}/investor?page=1&pageSize=10",
+      f"https://api.stock.naver.com/stock/{ticker}/investor?page=1&pageSize=10",
+      f"https://m.stock.naver.com/api/stock/{ticker}/trend?page=1&pageSize=10",
+      f"https://api.stock.naver.com/stock/{ticker}/trend?page=1&pageSize=10",
   ]
-  for url in candidate_urls:
+
+  day_map = {}
+
+  for api_url in api_endpoints:
     try:
-      request = Request(
-          url,
-          headers={
-              "User-Agent": (
-                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                  "AppleWebKit/537.36 (KHTML, like Gecko) "
-                  "Chrome/124.0.0.0 Safari/537.36"
-              ),
-              "Referer": f"https://finance.naver.com/item/main.naver?code={ticker}",
-              "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
-              "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
-          },
-      )
-      with urlopen(request, timeout=20) as response:
-        raw_bytes = response.read()
-      text = decode_bytes(raw_bytes)
+      req = Request(api_url, headers=headers)
+      with urlopen(req, timeout=15) as resp:
+        raw = resp.read()
+      text = decode_bytes(raw).strip()
+      if text.startswith("{") or text.startswith("["):
+        data = json.loads(text)
+        _walk_json_for_days(data, day_map)
+        if day_map:
+          break
+    except Exception:
+      continue
 
-      parsed_days = extract_flow_from_html_table(text)
-      if not parsed_days:
-        parsed_days = extract_flow_from_nextjs(text)
+  if not day_map:
+    page_urls = [
+        f"https://m.stock.naver.com/domestic/stock/{ticker}/investor",
+        f"https://finance.naver.com/item/frgn.naver?code={ticker}",
+    ]
+    for p_url in page_urls:
+      try:
+        req = Request(p_url, headers=headers)
+        with urlopen(req, timeout=20) as resp:
+          html_text = decode_bytes(resp.read())
 
-      if parsed_days:
-        latest = parsed_days[0]
-        foreign_5d = sum(d["foreign_net"] for d in parsed_days)
-        inst_5d = sum(d["institution_net"] for d in parsed_days)
-        return {
-            "source": "Naver Finance",
-            "as_of": latest["date"],
-            "days_count": len(parsed_days),
-            "foreign_net_latest": latest["foreign_net"],
-            "institution_net_latest": latest["institution_net"],
-            "foreign_net_5d": foreign_5d,
-            "institution_net_5d": inst_5d,
-        }
-    except Exception as exc:
-      print(f"수급 조회 실패 ({ticker} / {url}): {exc}")
+        table_days = extract_flow_from_html_table(html_text)
+        if table_days:
+          for d in table_days:
+            day_map[d["date"]] = d
+          break
 
-  print(f"수급 파싱 결과 없음 ({ticker})")
-  return None
+        for m in re.finditer(
+            r'<script[^>]*id=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>',
+            html_text,
+            flags=re.S | re.I,
+        ):
+          try:
+            _walk_json_for_days(json.loads(m.group(1)), day_map)
+          except Exception:
+            pass
+        if day_map:
+          break
+      except Exception as exc:
+        print(f"수급 페이지 조회 실패 ({ticker} / {p_url}): {exc}")
+
+  if not day_map:
+    print(f"수급 파싱 결과 없음 ({ticker})")
+    return None
+
+  sorted_days = sorted(day_map.values(), key=lambda x: x["date"], reverse=True)[:5]
+  latest = sorted_days[0]
+  foreign_5d = sum(d["foreign_net"] for d in sorted_days)
+  inst_5d = sum(d["institution_net"] for d in sorted_days)
+  return {
+      "source": "Naver Finance",
+      "as_of": latest["date"],
+      "days_count": len(sorted_days),
+      "foreign_net_latest": latest["foreign_net"],
+      "institution_net_latest": latest["institution_net"],
+      "foreign_net_5d": foreign_5d,
+      "institution_net_5d": inst_5d,
+  }
 
 
 def fetch_quote(item):
