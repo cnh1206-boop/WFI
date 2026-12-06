@@ -84,12 +84,6 @@ DIRECT_RSS_FEEDS = [
         "region": "미국",
     },
     {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/rssindex",
-        "category": "세계증시·경제",
-        "region": "미국",
-    },
-    {
         "name": "MarketWatch",
         "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
         "category": "세계증시·경제",
@@ -195,7 +189,6 @@ def extract_flow_from_html_table(html_text):
 
 
 def _extract_flow_from_dict(obj):
-  """단일 딕셔너리에서 날짜 및 외국인/기관 순매수 값 추출 시도"""
   if not isinstance(obj, dict):
     return None
 
@@ -283,7 +276,7 @@ def _walk_json_for_days(node, day_map):
 
 
 def fetch_naver_investor_flow(ticker):
-  """네이버 증권(API / 모바일 / 웹) 외국인·기관 순매매 동향(최근 5거래일) 수집"""
+  """국내 개별 종목 외국인·기관 순매매 동향(최근 5거래일) 수집"""
   headers = {
       "User-Agent": (
           "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
@@ -298,11 +291,10 @@ def fetch_naver_investor_flow(ticker):
   api_endpoints = [
       f"https://m.stock.naver.com/api/stock/{ticker}/investor?page=1&pageSize=10",
       f"https://api.stock.naver.com/stock/{ticker}/investor?page=1&pageSize=10",
-      f"https://m.stock.naver.com/api/stock/{ticker}/trend?page=1&pageSize=10",
-      f"https://api.stock.naver.com/stock/{ticker}/trend?page=1&pageSize=10",
   ]
 
   day_map = {}
+  diag_notes = []
 
   for api_url in api_endpoints:
     try:
@@ -313,10 +305,18 @@ def fetch_naver_investor_flow(ticker):
       if text.startswith("{") or text.startswith("["):
         data = json.loads(text)
         _walk_json_for_days(data, day_map)
+        keys_info = (
+            list(data.keys())[:8]
+            if isinstance(data, dict)
+            else f"list[{len(data)}]"
+        )
+        diag_notes.append(f"{api_url.split('?')[0]} -> json keys={keys_info}")
         if day_map:
           break
-    except Exception:
-      continue
+      else:
+        diag_notes.append(f"{api_url.split('?')[0]} -> non-json len={len(text)}")
+    except Exception as exc:
+      diag_notes.append(f"{api_url.split('?')[0]} -> err={exc}")
 
   if not day_map:
     page_urls = [
@@ -335,22 +335,35 @@ def fetch_naver_investor_flow(ticker):
             day_map[d["date"]] = d
           break
 
-        for m in re.finditer(
+        next_blocks = re.findall(
             r'<script[^>]*id=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>',
             html_text,
             flags=re.S | re.I,
-        ):
+        )
+        for block in next_blocks:
           try:
-            _walk_json_for_days(json.loads(m.group(1)), day_map)
+            _walk_json_for_days(json.loads(block), day_map)
           except Exception:
             pass
+
+        script_chunks = re.findall(
+            r"<script[^>]*>(.*?)</script>", html_text, flags=re.S | re.I
+        )
+        has_investor_kw = any(
+            re.search(r"investor|frgn|foreign|순매수", ch, flags=re.I)
+            for ch in script_chunks
+        )
+        diag_notes.append(
+            f"{p_url} -> len={len(html_text)}, scripts={len(script_chunks)}, "
+            f"inv_kw={has_investor_kw}"
+        )
         if day_map:
           break
       except Exception as exc:
-        print(f"수급 페이지 조회 실패 ({ticker} / {p_url}): {exc}")
+        diag_notes.append(f"{p_url} -> err={exc}")
 
   if not day_map:
-    print(f"수급 파싱 결과 없음 ({ticker})")
+    print(f"수급 파싱 결과 없음 ({ticker}): {' | '.join(diag_notes[:4])}")
     return None
 
   sorted_days = sorted(day_map.values(), key=lambda x: x["date"], reverse=True)[:5]
