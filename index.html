@@ -46,7 +46,7 @@
                             <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
                                 <i class="fa-solid fa-magnifying-glass text-sm"></i>
                             </span>
-                            <input type="text" id="searchInput" placeholder="종목, 섹터, 연준·정책 검색..."
+                            <input type="text" id="searchInput" placeholder="종목, 섹터, FOMC·연준·정책 검색..."
                                 class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue dark:text-slate-200">
                         </div>
                     </div>
@@ -66,7 +66,7 @@
             </div>
         </header>
 
-        <!-- 2. 상단 고정 카테고리 탭 (보유종목 / 보유종목 섹터뉴스 / 세계 증시동향 / 전체뉴스 / 스크랩북) -->
+        <!-- 2. 상단 고정 카테고리 탭 -->
         <nav id="categoryNav" class="bg-white/95 dark:bg-slate-800/95 backdrop-blur-xs border-b border-slate-200 dark:border-slate-700 sticky top-16 z-20 shadow-xs">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex space-x-3 sm:space-x-6 overflow-x-auto py-3 no-scrollbar" id="categoryTabs">
@@ -81,6 +81,7 @@
 
         <!-- 3. 메인 콘텐츠 영역 -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <!-- 보유종목 탭 전용 상단 시세·수급·공시 영역 -->
             <section id="portfolioOverviewSection" class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
                 <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
                     <div>
@@ -100,6 +101,44 @@
                 <div class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
                     <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2"><i class="fa-solid fa-file-lines mr-1"></i>최근 보유기업 공시</h3>
                     <div id="disclosureList" class="text-sm text-slate-500">공시 정보를 불러오는 중</div>
+                </div>
+            </section>
+
+            <!-- 세계 증시동향 탭 전용 브리핑 패널 (FOMC·미연준 최신 / 주요 외신 / 세계 증권사 / 증권가 유튜브) -->
+            <section id="worldMarketBriefingPanel" class="hidden lg:col-span-4 space-y-5">
+                <!-- A. FOMC & 미 연준(Fed) 최신 뉴스·발표·일정 -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center">
+                            <i class="fa-solid fa-landmark-dome text-brand-navy dark:text-blue-400 mr-2"></i> FOMC · 미 연준(Fed) 최신 동향 및 발표 요약
+                        </h3>
+                        <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/50 text-brand-blue dark:text-blue-300 font-semibold">기준: 2026-12-06 KST</span>
+                    </div>
+                    <div id="fedBriefingGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+                </div>
+
+                <!-- B. 주요 외신 헤드라인 & 오피니언 요약 -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
+                        <i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 주요 외신 헤드라인 및 오피니언 요약
+                    </h3>
+                    <div id="foreignPressGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+                </div>
+
+                <!-- C. 세계 주요 증권사 오피니언 & 2027 전망 -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
+                        <i class="fa-solid fa-building-columns text-brand-plum mr-2"></i> 세계 주요 증권사 오피니언 요약
+                    </h3>
+                    <div id="brokerageGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+                </div>
+
+                <!-- D. 외국 증권가 인텔리전스 YouTube 최신 방송 요약 -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center">
+                        <i class="fa-brands fa-youtube text-rose-600 mr-2"></i> 증권가 인텔리전스 YouTube 최신 방송 요약
+                    </h3>
+                    <div id="youtubeBriefingGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
                 </div>
             </section>
 
@@ -194,11 +233,96 @@
         const STORAGE_MY_LIST_KEY = 'wfi_my_stock_list_v2';
         const STORAGE_THEME_KEY = 'wfi_dark_mode_v1';
 
+        const FED_AND_FOMC_BRIEFINGS = [
+            {
+                tag: 'FOMC 금리 결정 전망',
+                title: '12월 8~9일 FOMC 정례회의 · 25bp 인상 유력 및 점도표 주목',
+                body: '현재 3.75~4.00% 기준금리에서 25bp 인상(4.00~4.25%) 가능성이 시장을 지배하는 가운데, 50bp 인상 가능성 여부와 함께 2027년 점도표 경로 및 케빈 워시(Kevin Warsh) 연준 의장 기자회견 톤이 핵심 분수령입니다.'
+            },
+            {
+                tag: '물가·고용 지표',
+                title: '근원 PCE·에너지 물가 압력과 11월 고용 둔화(전월 대비 -6,000명)',
+                body: '10월 근원 PCE 상승률(3.3%)과 에너지발 물가 자극이 이어지는 한편, 11월 비농업 고용 감소와 실업률 4.0% 기록이 맞물리며 12월 10일 발표될 11월 CPI 및 내년 금리 인상 횟수(2회 vs 3회) 전망이 엇갈리고 있습니다.'
+            },
+            {
+                tag: '연준 공식 일정·발표',
+                title: 'Federal Reserve Board 최신 발표 및 12월 주요 연설·의회 일정',
+                body: '12월 4일 First Bancorp 합병 승인 발표에 이어, 12월 8~9일 FOMC 회의·경제전망요약(SEP)·기자회견, 12월 10일 Z.1 자금순환 통계, 12월 11일 리사 쿡(Lisa D. Cook) 연설 및 크리스토퍼 월러(Christopher J. Waller) 토론, 12월 30일 FOMC 의사록 공개가 예정되어 있습니다.'
+            },
+            {
+                tag: '글로벌 통화정책 동조',
+                title: '연준 긴축 기조 속 ECB(12/17) 등 주요 중앙은행 금리 경로 연동',
+                body: '미국 연준의 매파적 행보와 2027년 통화정책 시그널이 글로벌 채권금리·달러 인덱스·엔화 환율과 맞물려 위험자산 밸류에이션과 외국인 수급 방향에 직접적인 영향을 주고 있습니다.'
+            }
+        ];
+
+        const FOREIGN_PRESS_SUMMARIES = [
+            {
+                media: '블룸버그 (Bloomberg)',
+                headline: '12월 FOMC 금리 인상 유력 및 2027년 점도표·워시 의장 기자회견 주목',
+                opinion: '25bp 금리 인상이 기정사실화되는 분위기이며, 50bp 가능성과 2027년 점도표 시그널·워시 의장의 발언이 AI 인프라 투자 및 인플레이션 기대를 가를 핵심 변수로 꼽힙니다.'
+            },
+            {
+                media: '월스트리트 저널 (WSJ)',
+                headline: '엔비디아·오픈AI 관련 잡음과 고용 둔화 속 뉴욕증시 변동성 확대',
+                opinion: '오픈AI 모델 기대치 하회와 AI 투자 회수 속도 우려, 11월 고용 감소(-6,000명)와 연준 긴축 기조가 겹치며 기술주 중심 조정이 이어지고 있다는 시각입니다.'
+            },
+            {
+                media: '파이낸셜 타임스 (FT)',
+                headline: '원자재·공급망 분절화 속 에너지·핵심 광물 리스크 재조명',
+                opinion: '지정학적 충돌과 공급망 재편, 에너지 병목 현상이 맞물리면서 원자재 시장의 자본 이동과 리스크 관리 중요성이 부각되고 있습니다.'
+            },
+            {
+                media: 'CNBC',
+                headline: '12월 FOMC 금리 인상 폭 논쟁(25bp vs 50bp)과 연말 증시 반등 기대 공존',
+                opinion: '근원 물가 경계감이 여전해 금리 인상 논의가 이어지나, 일각에서는 에너지 가격 안정과 펀더멘털을 근거로 연말 반등 여지를 보는 시각도 공존합니다.'
+            },
+            {
+                media: '로이터 (Reuters)',
+                headline: '연준의 매파적 기조와 엔/달러 160엔 부근 압박이 증시 반등 시험대',
+                opinion: 'S&P 500 회복 시도가 연준의 2027년 추가 긴축 신호와 AI 테마 피로감에 시험대에 올랐으며, 달러·엔 환율과 유동성 여건이 주요 리스크로 지목됩니다.'
+            },
+            {
+                media: 'AP · 워싱턴 포스트',
+                headline: 'AI 대형주 출렁임·암호화폐 변동성과 고용 둔화 속 밸류에이션 점검',
+                opinion: '연준 의사록의 물가 경계 및 고용 모멘텀 둔화 속에서 AI 자본지출 효율성과 실물경기·정책 경로를 함께 따져보는 흐름이 나타나고 있습니다.'
+            }
+        ];
+
+        const BROKERAGE_SUMMARIES = [
+            { firm: '골드만삭스 (Goldman Sachs)', summary: '2027년 S&P 500 목표치 8,700선 제시. AI 투자 성장세 둔화 흐름 속에서도 이익 기반과 원자재·공급망 변수를 반영한 종목·섹터 선별을 강조합니다.' },
+            { firm: '모건스탠리 (Morgan Stanley)', summary: '2027년 S&P 500 8,700선 제시. AI 도입 확산에 따른 기업 마진·이익 성장 모멘텀을 긍정적으로 보되 연준 긴축 및 업종 차별화를 경계합니다.' },
+            { firm: 'JP모건 (J.P. Morgan)', summary: '2027년 S&P 500 목표치 8,200선 제시. AI를 핵심 성장 동력으로 보면서도 12월 FOMC 금리·점도표와 채권금리·AI 설비투자 불확실성을 함께 점검합니다.' },
+            { firm: '뱅크오브아메리카 (BofA)', summary: '2027년 S&P 500 목표치 7,800선·EPS 성장 14% 전망. AI 핵심 종목의 버블 임계치 미도달을 보면서도 금리 인상 사이클과 설비투자 속도를 주시합니다.' },
+            { firm: '씨티그룹 (Citigroup)', summary: '유럽 증시(STOXX 600 730, FTSE 100 11,800)에 유가 안정과 이익 성장 기대를 두되, 후기 사이클 실적·긴축·지정학 불확실성을 병행 평가합니다.' },
+            { firm: '찰스 슈왑 · 피델리티', summary: '지수 전반보다 종목·섹터 간 괴리(Dispersion)와 고품질 크레딧·자산 다변화를 강조하며, 금리·물가 지표에 따른 변동성 관리에 초점을 맞춥니다.' },
+            { firm: '바클레이즈 · UBS', summary: '2027년 S&P 500 전망으로 바클레이즈는 8,700, UBS는 8,200(WM)/8,900(리서치)을 제시하며 UBS는 금리·물가 부담을 반영해 목표 멀티플을 18.5배로 하향 조정했습니다.' },
+            { firm: '도이체방크 · RBC', summary: '도이체방크는 2027년 S&P 500 9,000선·EPS 19% 성장을 제시하고, RBC는 AI·반도체 투자와 생산성 향상 기대 속에 연준 금리·국채금리·지정학 변수를 단기 하방 리스크로 꼽습니다.' }
+        ];
+
+        const YOUTUBE_INTEL_SUMMARIES = [
+            {
+                channel: 'CNBC Television (Wells Fargo)',
+                title: '12월 연준 금리 인상 가능성과 2027년 초 추가 긴축·채권 전략',
+                summary: '12월 금리 인상이 시장에 상당 부분 반영된 가운데 2027년 1분기 추가 긴축 가능성과 AI 불확실성이 이어지면서, 미국 채권 선호와 방어적 포트폴리오 전략이 논의되었습니다.',
+                url: 'https://www.youtube.com/watch?v=qoRMadOxxOQ'
+            },
+            {
+                channel: '증권가 리서치·시황 방송 요약',
+                title: '12월 FOMC·점도표·워시 의장 진단 및 2027년 월가 S&P 500 전망 비교',
+                summary: '모건스탠리·골드만삭스·JP모건 등의 2027년 전망치 차이와 12월 8~9일 FOMC 금리 결정·점도표 상향 폭에 따른 단기 증시 변동성 대응 포인트를 정리했습니다.',
+                url: 'https://www.youtube.com/watch?v=qoRMadOxxOQ'
+            }
+        ];
+
         const WORLD_MARKET_KEYWORDS = [
             '증권사', '투자은행', '골드만삭스', 'goldman', 'jp모건', 'jpmorgan', '모건스탠리', 'morgan stanley',
-            '뱅크오브아메리카', 'bofa', '씨티', 'citi', '월가', 'wall street', '이코노미스트', '인텔리전스',
-            '연준', 'fed', 'fomc', '파월', 'powell', '기준금리', '금리 인하', '금리 인상', '양적긴축', 'qt', '유동성',
-            '대통령', '백악관', '의회', '상원', '하원', '재무장관', '관세', 'tariff', '재정정책', '규제', '통상', '경제정책'
+            '뱅크오브아메리카', 'bofa', '씨티', 'citi', '찰스 슈왑', 'charles schwab', '피델리티', 'fidelity',
+            '바클레이즈', 'barclays', 'ubs', '도이체방크', 'deutsche bank', 'rbc',
+            '월가', 'wall street', '이코노미스트', '인텔리전스',
+            '연준', 'fed', 'fomc', '점도표', 'sep', '워시', 'warsh', '파월', 'powell',
+            '기준금리', '금리 인하', '금리 인상', '양적긴축', 'qt', '유동성', '근원 pce', 'cpi',
+            '재무장관', '관세', 'tariff', '재정정책', '규제', '통상', '경제정책'
         ];
 
         const SECTOR_CONTEXT_KEYWORDS = [
@@ -222,6 +346,60 @@
 
         function safeUrl(value) {
             return /^https:\/\//i.test(String(value || '')) ? escapeHtml(value) : '#';
+        }
+
+        function renderWorldMarketBriefings() {
+            const fedEl = document.getElementById('fedBriefingGrid');
+            if (fedEl) {
+                fedEl.innerHTML = FED_AND_FOMC_BRIEFINGS.map(item => `
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-900/80 p-4 border border-slate-200/80 dark:border-slate-700">
+                        <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded bg-brand-navy/10 text-brand-navy dark:bg-blue-900/40 dark:text-blue-300 mb-1.5">${escapeHtml(item.tag)}</span>
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5">${escapeHtml(item.title)}</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.body)}</p>
+                    </div>
+                `).join('');
+            }
+
+            const pressEl = document.getElementById('foreignPressGrid');
+            if (pressEl) {
+                pressEl.innerHTML = FOREIGN_PRESS_SUMMARIES.map(item => `
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-900/80 p-4 border border-slate-200/80 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs font-bold text-brand-blue dark:text-blue-400 mb-1">${escapeHtml(item.media)}</div>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5 leading-snug">${escapeHtml(item.headline)}</h4>
+                        </div>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mt-1">${escapeHtml(item.opinion)}</p>
+                    </div>
+                `).join('');
+            }
+
+            const brokerEl = document.getElementById('brokerageGrid');
+            if (brokerEl) {
+                brokerEl.innerHTML = BROKERAGE_SUMMARIES.map(item => `
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-900/80 p-4 border border-slate-200/80 dark:border-slate-700">
+                        <h4 class="text-xs font-bold text-brand-plum dark:text-purple-300 mb-1">${escapeHtml(item.firm)}</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.summary)}</p>
+                    </div>
+                `).join('');
+            }
+
+            const ytEl = document.getElementById('youtubeBriefingGrid');
+            if (ytEl) {
+                ytEl.innerHTML = YOUTUBE_INTEL_SUMMARIES.map(item => `
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-900/80 p-4 border border-slate-200/80 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400 mb-1"><i class="fa-brands fa-youtube mr-1"></i>${escapeHtml(item.channel)}</div>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5">${escapeHtml(item.title)}</h4>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.summary)}</p>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-slate-200/70 dark:border-slate-700/70">
+                            <a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-blue hover:underline">
+                                방송 보기 <i class="fa-solid fa-arrow-up-right-from-square ml-0.5 text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                `).join('');
+            }
         }
 
         function initTheme() {
@@ -433,11 +611,22 @@
 
         function syncOverviewVisibility() {
             const overviewSection = document.getElementById('portfolioOverviewSection');
-            if (!overviewSection) return;
-            if (currentCategory === '보유종목') {
-                overviewSection.classList.remove('hidden');
-            } else {
-                overviewSection.classList.add('hidden');
+            const worldPanel = document.getElementById('worldMarketBriefingPanel');
+
+            if (overviewSection) {
+                if (currentCategory === '보유종목') {
+                    overviewSection.classList.remove('hidden');
+                } else {
+                    overviewSection.classList.add('hidden');
+                }
+            }
+
+            if (worldPanel) {
+                if (currentCategory === '세계 증시동향') {
+                    worldPanel.classList.remove('hidden');
+                } else {
+                    worldPanel.classList.add('hidden');
+                }
             }
         }
 
@@ -754,8 +943,8 @@
                 titleEl.innerHTML = `<i class="fa-solid fa-bookmark text-brand-plum mr-2"></i> 스크랩한 뉴스`;
                 descEl.innerText = '북마크해 둔 중요 기사만 모아서 봅니다.';
             } else if (currentCategory === '세계 증시동향') {
-                titleEl.innerHTML = `<i class="fa-solid fa-globe text-brand-blue mr-2"></i> 세계 증시동향`;
-                descEl.innerText = '주요 증권사·증권가 대표·경제 인텔리전스·미 연준 정책 및 연준/정치인 경제 발언 뉴스입니다.';
+                titleEl.innerHTML = `<i class="fa-solid fa-globe text-brand-blue mr-2"></i> 세계 증시동향 피드`;
+                descEl.innerText = 'FOMC·미 연준 최신 발표, 주요 외신·증권사 오피니언 및 관련 뉴스를 보여줍니다.';
             } else if (currentCategory === '보유종목 섹터뉴스') {
                 titleEl.innerHTML = `<i class="fa-solid fa-layer-group text-brand-blue mr-2"></i> 보유종목 섹터뉴스`;
                 descEl.innerText = '보유종목이 속한 전체 섹터·업종·공급망·경쟁사 뉴스입니다.';
@@ -935,6 +1124,7 @@
         }
 
         initTheme();
+        renderWorldMarketBriefings();
         loadPortfolio();
         loadAutoNews();
     </script>
