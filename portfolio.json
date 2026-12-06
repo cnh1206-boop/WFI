@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 16:03 KST",
+  "updated_at": "2026-12-06 16:19 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -196,7 +196,14 @@
       "flow": {
         "type": "KR",
         "latest_volume": 231921,
-        "volume_ratio_20d": 113.6
+        "volume_ratio_20d": 113.6,
+        "source": "Naver Finance",
+        "as_of": null,
+        "days_count": 0,
+        "foreign_net_latest": null,
+        "institution_net_latest": null,
+        "foreign_net_5d": null,
+        "institution_net_5d": null
       },
       "error": null
     },
@@ -213,7 +220,14 @@
       "flow": {
         "type": "KR",
         "latest_volume": 5719607,
-        "volume_ratio_20d": 143.8
+        "volume_ratio_20d": 143.8,
+        "source": "Naver Finance",
+        "as_of": null,
+        "days_count": 0,
+        "foreign_net_latest": null,
+        "institution_net_latest": null,
+        "foreign_net_5d": null,
+        "institution_net_5d": null
       },
       "error": null
     },
@@ -321,7 +335,14 @@
       "flow": {
         "type": "KR",
         "latest_volume": 256017,
-        "volume_ratio_20d": 118.1
+        "volume_ratio_20d": 118.1,
+        "source": "Naver Finance",
+        "as_of": null,
+        "days_count": 0,
+        "foreign_net_latest": null,
+        "institution_net_latest": null,
+        "foreign_net_5d": null,
+        "institution_net_5d": null
       },
       "error": null
     },
@@ -338,7 +359,14 @@
       "flow": {
         "type": "KR",
         "latest_volume": 3337,
-        "volume_ratio_20d": 86.4
+        "volume_ratio_20d": 86.4,
+        "source": "Naver Finance",
+        "as_of": null,
+        "days_count": 0,
+        "foreign_net_latest": null,
+        "institution_net_latest": null,
+        "foreign_net_5d": null,
+        "institution_net_5d": null
       },
       "error": null
     },
@@ -355,7 +383,14 @@
       "flow": {
         "type": "KR",
         "latest_volume": 860614,
-        "volume_ratio_20d": 148.9
+        "volume_ratio_20d": 148.9,
+        "source": "Naver Finance",
+        "as_of": null,
+        "days_count": 0,
+        "foreign_net_latest": null,
+        "institution_net_latest": null,
+        "foreign_net_5d": null,
+        "institution_net_5d": null
       },
       "error": null
     },
