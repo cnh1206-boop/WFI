@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Intelligence Dashboard - 내 종목 · 시장 브리핑</title>
+    <title>Global Intelligence Dashboard - 내 종목 · 맞춤 브리핑</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -46,7 +46,7 @@
                             <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
                                 <i class="fa-solid fa-magnifying-glass text-sm"></i>
                             </span>
-                            <input type="text" id="searchInput" placeholder="종목명, 업종, 키워드 검색..."
+                            <input type="text" id="searchInput" placeholder="종목명, 관심 키워드 검색..."
                                 class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue dark:text-slate-200">
                         </div>
                     </div>
@@ -66,7 +66,7 @@
             </div>
         </header>
 
-        <!-- 2. 상단 카테고리 탭 (고정 섹터 제거, 내 종목·시장 중심) -->
+        <!-- 2. 상단 보기 모드 탭 (고정 섹터 없음) -->
         <nav class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 shadow-xs">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex space-x-3 sm:space-x-6 overflow-x-auto py-3 no-scrollbar" id="categoryTabs">
@@ -78,11 +78,18 @@
             </div>
         </nav>
 
-        <!-- 3. 내 종목 빠른 필터 바 -->
-        <div class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-700 py-2">
-            <div id="stockKeywordBar" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2 overflow-x-auto no-scrollbar">
-                <span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-building text-brand-plum mr-1"></i> 내 종목 필터:</span>
-                <button onclick="filterStockFocus('ALL')" data-focus="ALL" class="stock-focus-chip shrink-0 text-xs px-3 py-1 rounded-md bg-brand-blue text-white font-medium transition">#내종목전체</button>
+        <!-- 3. 내 종목 및 사용자 맞춤 관심 키워드 바 -->
+        <div class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-700 py-2.5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+                <div id="stockKeywordBar" class="flex items-center space-x-2 overflow-x-auto no-scrollbar py-0.5 flex-1"></div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <input type="text" id="newInterestKeywordInput" placeholder="관심 단어 추가 (예: 금리, 실적)"
+                        onkeydown="if(event.key==='Enter') addInterestKeyword()"
+                        class="w-36 sm:w-44 px-2.5 py-1 text-xs rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-blue">
+                    <button onclick="addInterestKeyword()" class="text-xs px-2.5 py-1 rounded-md bg-brand-navy text-white hover:bg-blue-900 font-medium transition">
+                        + 키워드
+                    </button>
+                </div>
             </div>
         </div>
 
@@ -116,7 +123,7 @@
             <div class="lg:col-span-3 space-y-6">
                 <div class="flex justify-between items-center">
                     <h2 id="newsSectionTitle" class="text-lg font-bold text-slate-900 dark:text-white flex items-center">
-                        <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관련 업계 뉴스
+                        <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관심 정보 뉴스
                     </h2>
                     <span id="newsCount" class="text-xs text-slate-500 font-medium">로딩중...</span>
                 </div>
@@ -148,7 +155,7 @@
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-700">
                 <div>
                     <h3 class="text-base font-bold text-slate-900 dark:text-white">내 종목 추가 · 삭제 · 순서 관리</h3>
-                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목의 회사와 업계 뉴스를 중심으로 보여줍니다. 자유롭게 지우고 추가하세요.</p>
+                    <p class="text-xs text-slate-500 mt-0.5">등록한 종목과 관심 키워드에 맞는 정보만 골라 볼 수 있습니다.</p>
                 </div>
                 <button onclick="closeStockSelectorModal()" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
                     <i class="fa-solid fa-xmark text-lg"></i>
@@ -192,6 +199,7 @@
 
     <script>
         const STORAGE_MY_LIST_KEY = 'wfi_my_stock_list_v2';
+        const STORAGE_INTEREST_KEYWORDS_KEY = 'wfi_interest_keywords_v1';
         const STORAGE_THEME_KEY = 'wfi_dark_mode_v1';
 
         let newsData = [];
@@ -199,9 +207,10 @@
         let disclosuresData = null;
         let poolHoldings = [];
         let myStockList = [];
+        let interestKeywords = [];
 
         let currentCategory = '내종목';
-        let currentStockFocus = 'ALL';
+        let currentFocusFilter = { type: 'ALL', value: 'ALL' };
         let currentMedia = 'all';
 
         function escapeHtml(value) {
@@ -289,6 +298,55 @@
             }
         }
 
+        function loadInterestKeywords() {
+            try {
+                const raw = localStorage.getItem(STORAGE_INTEREST_KEYWORDS_KEY);
+                if (raw !== null) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed)) {
+                        interestKeywords = parsed.map(k => String(k).trim()).filter(Boolean);
+                        return;
+                    }
+                }
+            } catch (_) {}
+            interestKeywords = [];
+        }
+
+        function saveInterestKeywords() {
+            try {
+                localStorage.setItem(STORAGE_INTEREST_KEYWORDS_KEY, JSON.stringify(interestKeywords));
+            } catch (_) {}
+            renderStockKeywordBar();
+        }
+
+        function addInterestKeyword() {
+            const input = document.getElementById('newInterestKeywordInput');
+            if (!input) return;
+            const word = (input.value || '').trim();
+            if (!word) return;
+            if (!interestKeywords.includes(word)) {
+                interestKeywords.push(word);
+                saveInterestKeywords();
+            }
+            input.value = '';
+            currentFocusFilter = { type: 'KEYWORD', value: word };
+            if (currentCategory !== '내종목') {
+                filterCategory('내종목');
+            } else {
+                renderStockKeywordBar();
+                renderNews();
+            }
+        }
+
+        function removeInterestKeyword(word) {
+            interestKeywords = interestKeywords.filter(k => k !== word);
+            if (currentFocusFilter.type === 'KEYWORD' && currentFocusFilter.value === word) {
+                currentFocusFilter = { type: 'ALL', value: 'ALL' };
+            }
+            saveInterestKeywords();
+            renderNews();
+        }
+
         function loadMyStockList() {
             const queryList = parseQueryStocks();
             if (queryList) {
@@ -335,21 +393,37 @@
             const bar = document.getElementById('stockKeywordBar');
             if (!bar) return;
 
-            if (currentStockFocus !== 'ALL' && !myStockList.some(s => String(s.ticker).toUpperCase() === currentStockFocus)) {
-                currentStockFocus = 'ALL';
+            if (
+                currentFocusFilter.type === 'STOCK' &&
+                !myStockList.some(s => String(s.ticker).toUpperCase() === currentFocusFilter.value)
+            ) {
+                currentFocusFilter = { type: 'ALL', value: 'ALL' };
             }
 
-            const baseLabel = `<span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-building text-brand-plum mr-1"></i> 내 종목 필터:</span>`;
-            const allChip = `<button onclick="filterStockFocus('ALL')" data-focus="ALL" class="stock-focus-chip shrink-0 text-xs px-3 py-1 rounded-md ${currentStockFocus === 'ALL' ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#내종목전체</button>`;
+            const allActive = currentFocusFilter.type === 'ALL';
+            const baseLabel = `<span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-sliders text-brand-plum mr-1"></i> 내 포커스:</span>`;
+            const allChip = `<button onclick="filterFocus('ALL', 'ALL')" class="shrink-0 text-xs px-3 py-1 rounded-md ${allActive ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#내종목+키워드</button>`;
 
             const stockChips = myStockList.map(item => {
                 const ticker = String(item.ticker).toUpperCase();
-                const label = item.name && item.name !== ticker ? `${item.name}` : ticker;
-                const active = currentStockFocus === ticker;
-                return `<button onclick="filterStockFocus('${escapeHtml(ticker)}')" data-focus="${escapeHtml(ticker)}" class="stock-focus-chip shrink-0 text-xs px-3 py-1 rounded-md ${active ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#${escapeHtml(label)}</button>`;
+                const label = item.name && item.name !== ticker ? item.name : ticker;
+                const active = currentFocusFilter.type === 'STOCK' && currentFocusFilter.value === ticker;
+                return `<button onclick="filterFocus('STOCK', '${escapeHtml(ticker)}')" class="shrink-0 text-xs px-3 py-1 rounded-md ${active ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#${escapeHtml(label)}</button>`;
             }).join('');
 
-            bar.innerHTML = baseLabel + allChip + stockChips;
+            const kwChips = interestKeywords.map(word => {
+                const active = currentFocusFilter.type === 'KEYWORD' && currentFocusFilter.value === word;
+                return `
+                    <span class="inline-flex items-center shrink-0 text-xs rounded-md border ${active ? 'bg-brand-plum text-white border-brand-plum font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'} overflow-hidden transition">
+                        <button onclick="filterFocus('KEYWORD', '${escapeHtml(word)}')" class="px-2.5 py-1">#${escapeHtml(word)}</button>
+                        <button onclick="removeInterestKeyword('${escapeHtml(word)}')" title="키워드 삭제" class="px-1.5 py-1 hover:bg-black/10 transition">
+                            <i class="fa-solid fa-xmark text-[10px]"></i>
+                        </button>
+                    </span>
+                `;
+            }).join('');
+
+            bar.innerHTML = baseLabel + allChip + stockChips + kwChips;
         }
 
         function getRenderedHoldings() {
@@ -686,6 +760,10 @@
             renderNews();
         }
 
+        function getNewsTextBlob(item) {
+            return `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
+        }
+
         function isArticleRelatedToStock(item, stockEntry) {
             const ticker = String(stockEntry.ticker || '').trim().toUpperCase();
             const name = String(stockEntry.name || '').trim().toLowerCase();
@@ -695,7 +773,7 @@
 
             if (ticker && related.includes(ticker)) return true;
 
-            const haystack = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
+            const haystack = getNewsTextBlob(item);
             if (name && name.length >= 2 && name !== ticker.toLowerCase() && haystack.includes(name)) {
                 return true;
             }
@@ -703,6 +781,12 @@
                 return true;
             }
             return false;
+        }
+
+        function isArticleMatchingKeyword(item, word) {
+            const target = String(word || '').trim().toLowerCase();
+            if (!target) return false;
+            return getNewsTextBlob(item).includes(target);
         }
 
         function renderNews() {
@@ -715,19 +799,14 @@
             } else if (currentCategory === '세계증시·경제') {
                 titleEl.innerHTML = `<i class="fa-solid fa-globe text-brand-blue mr-2"></i> 세계증시·경제 뉴스`;
             } else if (currentCategory === '전체') {
-                titleEl.innerHTML = `<i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 전체 시장 뉴스`;
+                titleEl.innerHTML = `<i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 전체 뉴스`;
             } else {
-                titleEl.innerHTML = `<i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관련 업계 뉴스`;
+                titleEl.innerHTML = `<i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 내 종목 · 관심 키워드 뉴스`;
             }
-
-            const targetStocks = currentStockFocus === 'ALL'
-                ? myStockList
-                : myStockList.filter(s => String(s.ticker).toUpperCase() === currentStockFocus);
 
             let filtered = newsData.filter(item => {
                 const matchMedia = (currentMedia === 'all' || (item.media && item.media.toLowerCase().includes(currentMedia.toLowerCase())));
-                const textBlob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
-                const matchSearch = !searchVal || textBlob.includes(searchVal);
+                const matchSearch = !searchVal || getNewsTextBlob(item).includes(searchVal);
 
                 if (currentCategory === '스크랩북') {
                     return Boolean(item.scraped) && matchMedia && matchSearch;
@@ -739,18 +818,26 @@
                     return matchMedia && matchSearch;
                 }
 
-                // 기본('내종목'): 등록한 내 종목(또는 선택한 개별 종목)과 관련된 기사 위주
-                if (!targetStocks.length) return false;
-                const matchStock = targetStocks.some(stock => isArticleRelatedToStock(item, stock));
-                return matchStock && matchMedia && matchSearch;
+                // 기본('내종목'): 선택된 포커스(개별 종목 / 관심 키워드 / 내종목+키워드 전체) 기준
+                if (currentFocusFilter.type === 'STOCK') {
+                    const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
+                    return Boolean(targetStock && isArticleRelatedToStock(item, targetStock)) && matchMedia && matchSearch;
+                }
+                if (currentFocusFilter.type === 'KEYWORD') {
+                    return isArticleMatchingKeyword(item, currentFocusFilter.value) && matchMedia && matchSearch;
+                }
+
+                const matchAnyStock = myStockList.some(stock => isArticleRelatedToStock(item, stock));
+                const matchAnyKeyword = interestKeywords.some(word => isArticleMatchingKeyword(item, word));
+                return (matchAnyStock || matchAnyKeyword) && matchMedia && matchSearch;
             });
 
             document.getElementById('newsCount').innerText = `총 ${filtered.length}건`;
 
             if (filtered.length === 0) {
-                const emptyMsg = currentCategory === '내종목' && myStockList.length === 0
-                    ? '등록된 내 종목이 없습니다. 상단에서 종목을 추가해 보세요.'
-                    : '등록하신 종목·업계와 직접 일치하는 최신 뉴스가 아직 없습니다. [전체뉴스] 또는 [세계증시·경제] 탭에서 시장 흐름을 확인해 보세요.';
+                const emptyMsg = currentCategory === '내종목' && myStockList.length === 0 && interestKeywords.length === 0
+                    ? '등록된 종목이나 관심 키워드가 없습니다. 종목을 추가하거나 보고 싶은 단어를 키워드로 넣어보세요.'
+                    : '현재 내 종목·관심 키워드와 일치하는 뉴스가 아직 없습니다. [전체뉴스] 또는 [세계증시·경제]에서 시장 전체 기사를 확인해 보세요.';
                 feed.innerHTML = `
                     <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-10 text-center text-slate-400 space-y-3">
                         <i class="fa-solid fa-folder-open text-4xl"></i>
@@ -821,11 +908,10 @@
             renderNews();
         }
 
-        function filterStockFocus(focusKey) {
-            currentStockFocus = String(focusKey || 'ALL').toUpperCase();
-            if (currentStockFocus !== 'ALL' && currentCategory !== '내종목') {
+        function filterFocus(type, value) {
+            currentFocusFilter = { type, value };
+            if (currentCategory !== '내종목') {
                 filterCategory('내종목');
-                return;
             }
             renderStockKeywordBar();
             renderNews();
@@ -891,6 +977,7 @@
         }
 
         initTheme();
+        loadInterestKeywords();
         loadPortfolio();
         loadAutoNews();
     </script>
