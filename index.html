@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Intelligence Dashboard - 세계 증시동향 · 보유종목·전체섹터</title>
+    <title>Global Intelligence Dashboard - 보유종목 · 보유종목 섹터뉴스 · 세계 증시동향</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -66,11 +66,12 @@
             </div>
         </header>
 
-        <!-- 2. 상단 카테고리 탭 (세계 증시동향 / 보유종목·전체섹터) -->
+        <!-- 2. 상단 카테고리 탭 (보유종목 / 보유종목 섹터뉴스 / 세계 증시동향) -->
         <nav class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 shadow-xs">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex space-x-3 sm:space-x-6 overflow-x-auto py-3 no-scrollbar" id="categoryTabs">
-                    <button onclick="filterCategory('보유종목·전체섹터')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-semibold bg-brand-navy text-white shadow-xs transition">보유종목·전체섹터</button>
+                    <button onclick="filterCategory('보유종목')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-semibold bg-brand-navy text-white shadow-xs transition">보유종목</button>
+                    <button onclick="filterCategory('보유종목 섹터뉴스')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">보유종목 섹터뉴스</button>
                     <button onclick="filterCategory('세계 증시동향')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">세계 증시동향</button>
                     <button onclick="filterCategory('전체')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">전체뉴스</button>
                     <button onclick="filterCategory('스크랩북')" class="category-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">스크랩북</button>
@@ -124,9 +125,9 @@
                 <div class="flex flex-wrap justify-between items-center gap-2">
                     <div>
                         <h2 id="newsSectionTitle" class="text-lg font-bold text-slate-900 dark:text-white flex items-center">
-                            <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 보유종목 · 전체섹터 뉴스
+                            <i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 보유종목
                         </h2>
-                        <p id="newsSectionDesc" class="text-xs text-slate-500 mt-0.5">등록한 보유종목과 해당 섹터·관심 키워드 중심 뉴스를 보여줍니다.</p>
+                        <p id="newsSectionDesc" class="text-xs text-slate-500 mt-0.5">등록한 보유종목 기업 자체와 직접 연관된 뉴스를 보여줍니다.</p>
                     </div>
                     <span id="newsCount" class="text-xs text-slate-500 font-medium">로딩중...</span>
                 </div>
@@ -219,6 +220,12 @@
             '대통령', '백악관', '의회', '상원', '하원', '재무장관', '관세', 'tariff', '재정정책', '규제', '통상', '경제정책'
         ];
 
+        const SECTOR_CONTEXT_KEYWORDS = [
+            '섹터', '업종', '밸류체인', '공급망', '수주', '원자재', '마진', '실적 전망', '점유율', '경쟁사',
+            '철강', '리튬', '양극재', '배터리', '반도체', 'hbm', '파운드리', 'ai', '인공지능', '바이오', '신약',
+            '조선', '방산', '우주항공', '원전', '전력', '수소', '연료전지', '자동차', '모빌리티', '국채', '채권', '금리'
+        ];
+
         let newsData = [];
         let portfolioData = null;
         let disclosuresData = null;
@@ -226,7 +233,7 @@
         let myStockList = [];
         let interestKeywords = [];
 
-        let currentCategory = '보유종목·전체섹터';
+        let currentCategory = '보유종목';
         let currentFocusFilter = { type: 'ALL', value: 'ALL' };
         let currentMedia = 'all';
 
@@ -360,8 +367,8 @@
             }
             input.value = '';
             currentFocusFilter = { type: 'KEYWORD', value: word };
-            if (currentCategory !== '보유종목·전체섹터') {
-                filterCategory('보유종목·전체섹터');
+            if (currentCategory !== '보유종목 섹터뉴스') {
+                filterCategory('보유종목 섹터뉴스');
             } else {
                 renderStockKeywordBar();
                 renderNews();
@@ -431,8 +438,8 @@
             }
 
             const allActive = currentFocusFilter.type === 'ALL';
-            const baseLabel = `<span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-sliders text-brand-plum mr-1"></i> 섹터·종목 필터:</span>`;
-            const allChip = `<button onclick="filterFocus('ALL', 'ALL')" class="shrink-0 text-xs px-3 py-1 rounded-md ${allActive ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#내종목+섹터전체</button>`;
+            const baseLabel = `<span class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1"><i class="fa-solid fa-sliders text-brand-plum mr-1"></i> 필터:</span>`;
+            const allChip = `<button onclick="filterFocus('ALL', 'ALL')" class="shrink-0 text-xs px-3 py-1 rounded-md ${allActive ? 'bg-brand-blue text-white font-medium' : 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:border-brand-blue'} transition">#내종목전체</button>`;
 
             const stockChips = myStockList.map(item => {
                 const ticker = String(item.ticker).toUpperCase();
@@ -804,7 +811,7 @@
             return WORLD_MARKET_KEYWORDS.some(kw => blob.includes(kw.toLowerCase()));
         }
 
-        function isArticleRelatedToStock(item, stockEntry) {
+        function isArticleDirectlyForStock(item, stockEntry) {
             const ticker = String(stockEntry.ticker || '').trim().toUpperCase();
             const name = String(stockEntry.name || '').trim().toLowerCase();
             const related = Array.isArray(item.related_tickers)
@@ -813,6 +820,10 @@
 
             if (ticker && related.includes(ticker)) return true;
 
+            const titleAndLead = `${item.title || ''} ${item.summary1 || ''}`.toLowerCase();
+            if (name && name.length >= 2 && name !== ticker.toLowerCase() && titleAndLead.includes(name)) {
+                return true;
+            }
             const haystack = getNewsTextBlob(item);
             if (name && name.length >= 2 && name !== ticker.toLowerCase() && haystack.includes(name)) {
                 return true;
@@ -821,6 +832,18 @@
                 return true;
             }
             return false;
+        }
+
+        function isArticleForHoldingSector(item) {
+            const cat = String(item.category || '');
+            if (cat === '보유종목 섹터뉴스' || cat === '보유종목·전체섹터') return true;
+
+            const blob = getNewsTextBlob(item);
+            const matchAnyStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
+            const matchAnyCustomKeyword = interestKeywords.some(word => blob.includes(String(word).trim().toLowerCase()));
+            const matchSectorContext = SECTOR_CONTEXT_KEYWORDS.some(kw => blob.includes(kw.toLowerCase()));
+
+            return matchAnyCustomKeyword || (matchAnyStock && matchSectorContext);
         }
 
         function isArticleMatchingKeyword(item, word) {
@@ -841,12 +864,15 @@
             } else if (currentCategory === '세계 증시동향') {
                 titleEl.innerHTML = `<i class="fa-solid fa-globe text-brand-blue mr-2"></i> 세계 증시동향`;
                 descEl.innerText = '주요 증권사·증권가 대표·경제 인텔리전스·미 연준 정책 및 연준/정치인 경제 발언 뉴스입니다.';
+            } else if (currentCategory === '보유종목 섹터뉴스') {
+                titleEl.innerHTML = `<i class="fa-solid fa-layer-group text-brand-blue mr-2"></i> 보유종목 섹터뉴스`;
+                descEl.innerText = '보유종목이 속한 업종·공급망·경쟁사 및 직접 추가한 섹터/관심 키워드 뉴스입니다.';
             } else if (currentCategory === '전체') {
                 titleEl.innerHTML = `<i class="fa-solid fa-newspaper text-brand-blue mr-2"></i> 전체뉴스`;
                 descEl.innerText = '수집된 전체 뉴스 원문을 확인합니다.';
             } else {
-                titleEl.innerHTML = `<i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 보유종목 · 전체섹터`;
-                descEl.innerText = '등록한 보유종목과 관련 섹터·관심 키워드 중심 뉴스입니다.';
+                titleEl.innerHTML = `<i class="fa-solid fa-bolt text-brand-blue mr-2"></i> 보유종목`;
+                descEl.innerText = '등록한 보유종목 기업과 직접 연결된 뉴스를 보여줍니다.';
             }
 
             let filtered = newsData.filter(item => {
@@ -862,32 +888,42 @@
                 if (currentCategory === '전체') {
                     return matchMedia && matchSearch;
                 }
+                if (currentCategory === '보유종목 섹터뉴스') {
+                    if (currentFocusFilter.type === 'STOCK') {
+                        const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
+                        return Boolean(targetStock && isArticleDirectlyForStock(item, targetStock)) && matchMedia && matchSearch;
+                    }
+                    if (currentFocusFilter.type === 'KEYWORD') {
+                        return isArticleMatchingKeyword(item, currentFocusFilter.value) && matchMedia && matchSearch;
+                    }
+                    const matchSector = isArticleForHoldingSector(item);
+                    const matchStock = myStockList.some(stock => isArticleDirectlyForStock(item, stock));
+                    return (matchSector || matchStock) && matchMedia && matchSearch;
+                }
 
-                // 기본('보유종목·전체섹터')
+                // 기본('보유종목')
                 if (currentFocusFilter.type === 'STOCK') {
                     const targetStock = myStockList.find(s => String(s.ticker).toUpperCase() === currentFocusFilter.value);
-                    return Boolean(targetStock && isArticleRelatedToStock(item, targetStock)) && matchMedia && matchSearch;
+                    return Boolean(targetStock && isArticleDirectlyForStock(item, targetStock)) && matchMedia && matchSearch;
                 }
                 if (currentFocusFilter.type === 'KEYWORD') {
                     return isArticleMatchingKeyword(item, currentFocusFilter.value) && matchMedia && matchSearch;
                 }
 
-                const matchAnyStock = myStockList.some(stock => isArticleRelatedToStock(item, stock));
-                const matchAnyKeyword = interestKeywords.some(word => isArticleMatchingKeyword(item, word));
-                return (matchAnyStock || matchAnyKeyword) && matchMedia && matchSearch;
+                return myStockList.some(stock => isArticleDirectlyForStock(item, stock)) && matchMedia && matchSearch;
             });
 
             document.getElementById('newsCount').innerText = `총 ${filtered.length}건`;
 
             if (filtered.length === 0) {
-                const emptyMsg = currentCategory === '보유종목·전체섹터' && myStockList.length === 0 && interestKeywords.length === 0
-                    ? '등록된 보유종목이나 섹터·키워드가 없습니다. 종목이나 관심 단어를 추가해 보세요.'
-                    : '현재 조건에 일치하는 뉴스가 없습니다. [세계 증시동향] 또는 [전체뉴스] 탭도 확인해 보세요.';
+                const emptyMsg = currentCategory === '보유종목' && myStockList.length === 0
+                    ? '등록된 보유종목이 없습니다. [내 종목 편집]에서 종목을 추가해 보세요.'
+                    : '현재 조건에 일치하는 뉴스가 없습니다. [보유종목 섹터뉴스] 또는 [세계 증시동향] 탭도 확인해 보세요.';
                 feed.innerHTML = `
                     <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-10 text-center text-slate-400 space-y-3">
                         <i class="fa-solid fa-folder-open text-4xl"></i>
                         <p class="text-sm font-medium">${escapeHtml(emptyMsg)}</p>
-                        ${currentCategory === '보유종목·전체섹터' ? `<button onclick="filterCategory('세계 증시동향')" class="text-xs px-3.5 py-1.5 rounded-lg bg-brand-blue text-white font-semibold hover:bg-blue-700 transition">세계 증시동향 보기</button>` : ''}
+                        ${currentCategory === '보유종목' ? `<button onclick="filterCategory('보유종목 섹터뉴스')" class="text-xs px-3.5 py-1.5 rounded-lg bg-brand-blue text-white font-semibold hover:bg-blue-700 transition">보유종목 섹터뉴스 보기</button>` : ''}
                     </div>
                 `;
                 return;
@@ -938,7 +974,8 @@
         function filterCategory(cat) {
             currentCategory = cat;
             const tabLabels = {
-                '보유종목·전체섹터': '보유종목·전체섹터',
+                '보유종목': '보유종목',
+                '보유종목 섹터뉴스': '보유종목 섹터뉴스',
                 '세계 증시동향': '세계 증시동향',
                 '전체': '전체뉴스',
                 '스크랩북': '스크랩북'
@@ -955,8 +992,9 @@
 
         function filterFocus(type, value) {
             currentFocusFilter = { type, value };
-            if (currentCategory !== '보유종목·전체섹터') {
-                filterCategory('보유종목·전체섹터');
+            if (currentCategory !== '보유종목' && currentCategory !== '보유종목 섹터뉴스') {
+                filterCategory('보유종목');
+                return;
             }
             renderStockKeywordBar();
             renderNews();
@@ -1007,7 +1045,7 @@
             newsData.unshift({
                 id: Date.now(),
                 title: title,
-                category: "보유종목·전체섹터",
+                category: currentCategory === '세계 증시동향' ? "세계 증시동향" : "보유종목",
                 region: "글로벌",
                 media: "수동등록",
                 date: "방금 전",
