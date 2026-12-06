@@ -658,25 +658,35 @@ def detect_related_tickers(title, description, base_related):
   return matched
 
 
+def is_direct_holding_article(title, description, related_tickers):
+  if related_tickers:
+    return True
+  text = f"{title} {description}".lower()
+  for keywords in TICKER_DIRECT_KEYWORDS.values():
+    if any(kw.lower() in text for kw in keywords):
+      return True
+  for holding in HOLDINGS:
+    name = str(holding.get("name", "")).strip().lower()
+    if name and len(name) >= 2 and name in text:
+      return True
+  return False
+
+
 def classify_news_category(title, description, query_category, related_tickers):
   text = f"{title} {description}".lower()
 
-  if query_category == "보유종목" and related_tickers:
+  # 1순위: 보유종목 직접 뉴스
+  if is_direct_holding_article(title, description, related_tickers):
     return "보유종목"
 
-  if related_tickers:
-    return "보유종목"
-
-  if query_category == "보유종목 섹터뉴스" or any(
-      kw.lower() in text for kw in HOLDING_SECTOR_KEYWORDS
-  ):
+  # 2순위: 보유종목 섹터뉴스 (직접 종목 기사가 아닌 업종/밸류체인/산업 기사)
+  sector_hits = sum(
+      1 for kw in HOLDING_SECTOR_KEYWORDS if kw.lower() in text
+  )
+  if query_category == "보유종목 섹터뉴스" or sector_hits >= 1:
     return "보유종목 섹터뉴스"
 
-  if query_category == "세계 증시동향" or any(
-      kw.lower() in text for kw in WORLD_MARKET_KEYWORDS
-  ):
-    return "세계 증시동향"
-
+  # 3순위: 세계 증시동향
   return "세계 증시동향"
 
 
@@ -711,7 +721,7 @@ def fetch_news():
           "글로벌",
           [],
       ),
-      # 3) 세계 증시동향 (증권사·증권가 대표·경제 인텔리전스·연준·정치인 정책/발언)
+      # 3) 세계 증시동향
       (
           "골드만삭스 OR JP모건 OR 모건스탠리 증시 전망",
           "세계 증시동향",
