@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 17:30 KST",
+  "updated_at": "2026-12-06 17:32 KST",
   "articles": [
     {
       "id": 1,
@@ -482,19 +482,21 @@
     },
     {
       "id": 30,
-      "title": "비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 - 매일경제",
+      "title": "친환경 연료전지 사업 확대 속도…산업계, 생산시설 투자·공급계약 잇따라 - 스트레이트뉴스",
       "category": "보유종목 뉴스",
       "keyword": "보유종목",
-      "region": "미국",
-      "media": "매일경제",
-      "date": "2026-12-06 08:46",
-      "summary1": "비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 - 매일경제",
-      "summary2": "비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 매일경제",
+      "region": "한국",
+      "media": "스트레이트뉴스",
+      "date": "2026-12-06 08:30",
+      "summary1": "친환경 연료전지 사업 확대 속도…산업계, 생산시설 투자·공급계약 잇따라 - 스트레이트뉴스",
+      "summary2": "친환경 연료전지 사업 확대 속도…산업계, 생산시설 투자·공급계약 잇따라 스트레이트뉴스",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "관련 보유 종목 또는 시장 동향 뉴스입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ycWFEQVRRZFBtcDhPYUxnUXg0U1pDSng2bkVQU2RnLXM2aFVESVBnLTMtRElYYlBRVnNwejRWRGNjMG85VUpZZXNQSEc5Q0cwOXc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjX2RMc3VkSFZLUXZNSFItSXVHV0dycG9MV0sxRGVyUmM5ZTBoNlpoMVVBN1l5ZkdHZ19FaDVQSzJxeWNsbDJiOTZ6OGRLNGFLbTAtY29HY2NqQUxxUEp3bEZxZTE3NlV5UVNjR19nZFB5RjJnZ2J30gF3QVVfeXFMUGNfZExzdWRIVktRdk1IUi1JdUdXR3Jwb0xXSzFEZXJSYzllMGg2WmgxVUE3WXlmR0dnX0VoNVBLMnF5Y2xsMmI5Nno4ZEs0YUttMC1jb0djY2pBTHFQSndsRnFlMTc2VXlRU2NHX2dkUHlGMmdnYnc?oc=5",
       "related_tickers": [
-        "IONQ"
+        "009900",
+        "067370",
+        "336260"
       ],
       "scraped": false
     }
