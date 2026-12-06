@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 15:45 KST",
+  "updated_at": "2026-12-06 16:03 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -12,6 +12,11 @@
       "change_percent": -1.4706,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 4973020000,
+        "volume_ratio_20d": 94.2
+      },
       "error": null
     },
     {
@@ -25,6 +30,11 @@
       "change_percent": -2.3664,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 8907170000,
+        "volume_ratio_20d": 91.0
+      },
       "error": null
     },
     {
@@ -38,6 +48,11 @@
       "change": -0.054,
       "change_percent": -1.0638,
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 0,
+        "volume_ratio_20d": null
+      },
       "error": null
     },
     {
@@ -51,6 +66,11 @@
       "change_percent": -6.3966,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 0,
+        "volume_ratio_20d": null
+      },
       "error": null
     },
     {
@@ -64,6 +84,11 @@
       "change_percent": -0.7742,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 639690000,
+        "volume_ratio_20d": 88.5
+      },
       "error": null
     },
     {
@@ -77,6 +102,11 @@
       "change_percent": -5.0146,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 261700,
+        "volume_ratio_20d": 114.3
+      },
       "error": null
     },
     {
@@ -90,6 +120,11 @@
       "change_percent": -5.917,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 732000,
+        "volume_ratio_20d": 151.6
+      },
       "error": null
     },
     {
@@ -103,6 +138,11 @@
       "change_percent": -2.7028,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 243300000,
+        "volume_ratio_20d": 128.0
+      },
       "error": null
     },
     {
@@ -116,6 +156,11 @@
       "change_percent": -1.1719,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 3399600000,
+        "volume_ratio_20d": 106.1
+      },
       "error": null
     },
     {
@@ -129,6 +174,11 @@
       "change_percent": -0.313,
       "currency": "POINTS",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "INDEX",
+        "latest_volume": 17496300,
+        "volume_ratio_20d": 82.8
+      },
       "error": null
     }
   ],
@@ -143,6 +193,11 @@
       "change_percent": -3.1599,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "KR",
+        "latest_volume": 231921,
+        "volume_ratio_20d": 113.6
+      },
       "error": null
     },
     {
@@ -155,6 +210,11 @@
       "change_percent": -6.2827,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "KR",
+        "latest_volume": 5719607,
+        "volume_ratio_20d": 143.8
+      },
       "error": null
     },
     {
@@ -167,6 +227,12 @@
       "change_percent": 0.3579,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "ETF",
+        "latest_volume": 562437,
+        "volume_ratio_20d": 71.5,
+        "source": "Yahoo Finance (Volume)"
+      },
       "error": null
     },
     {
@@ -179,6 +245,13 @@
       "change_percent": -10.537,
       "currency": "USD",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "US",
+        "latest_volume": 73460700,
+        "volume_ratio_20d": 247.9,
+        "source": "Yahoo Finance",
+        "institutional_held_pct": null
+      },
       "error": null
     },
     {
@@ -191,6 +264,12 @@
       "change_percent": -4.7404,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "ETF",
+        "latest_volume": 4853687,
+        "volume_ratio_20d": 129.7,
+        "source": "Yahoo Finance (Volume)"
+      },
       "error": null
     },
     {
@@ -203,6 +282,12 @@
       "change_percent": -1.3223,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "ETF",
+        "latest_volume": 98563,
+        "volume_ratio_20d": 101.8,
+        "source": "Yahoo Finance (Volume)"
+      },
       "error": null
     },
     {
@@ -215,6 +300,12 @@
       "change_percent": -2.9567,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "ETF",
+        "latest_volume": 200706,
+        "volume_ratio_20d": 158.8,
+        "source": "Yahoo Finance (Volume)"
+      },
       "error": null
     },
     {
@@ -227,6 +318,11 @@
       "change_percent": -2.8963,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "KR",
+        "latest_volume": 256017,
+        "volume_ratio_20d": 118.1
+      },
       "error": null
     },
     {
@@ -239,6 +335,11 @@
       "change_percent": 1.2545,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "KR",
+        "latest_volume": 3337,
+        "volume_ratio_20d": 86.4
+      },
       "error": null
     },
     {
@@ -251,6 +352,11 @@
       "change_percent": -10.9256,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "KR",
+        "latest_volume": 860614,
+        "volume_ratio_20d": 148.9
+      },
       "error": null
     },
     {
@@ -263,6 +369,12 @@
       "change_percent": -2.7942,
       "currency": "KRW",
       "as_of": "2026-12-04",
+      "flow": {
+        "type": "ETF",
+        "latest_volume": 7139201,
+        "volume_ratio_20d": 210.1,
+        "source": "Yahoo Finance (Volume)"
+      },
       "error": null
     }
   ]
