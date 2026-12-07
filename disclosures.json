@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07 09:57 KST",
+  "updated_at": "2026-12-07 14:51 KST",
   "configured": true,
   "items": [
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "조회공시요구(풍문또는보도)              ",
+      "date": "20261207",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+      "receipt_no": "20261207800248"
+    },
     {
       "company": "두산퓨얼셀",
       "ticker": "336260",
@@ -393,14 +401,6 @@
       "date": "20261130",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
       "receipt_no": "20261130001662"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261130",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648",
-      "receipt_no": "20261130001648"
     }
   ]
 }
