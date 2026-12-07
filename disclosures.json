@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-07 14:52 KST",
+  "updated_at": "2026-12-07 18:38 KST",
   "configured": true,
   "items": [
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261207",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+      "receipt_no": "20261207000446"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+      "date": "20261207",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+      "receipt_no": "20261207800533"
+    },
     {
       "company": "삼성전자",
       "ticker": "005930",
@@ -9,6 +25,22 @@
       "date": "20261207",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
       "receipt_no": "20261207800248"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "20261207",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+      "receipt_no": "20261207000423"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]증권신고서(합병)",
+      "date": "20261207",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414",
+      "receipt_no": "20261207000414"
     },
     {
       "company": "두산퓨얼셀",
@@ -369,38 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800490",
       "receipt_no": "20261201800490"
-    },
-    {
-      "company": "한화에어로스페이스",
-      "ticker": "012450",
-      "title": "[기재정정]생산중단              ",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800011",
-      "receipt_no": "20261201800011"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "date": "20261130",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000498",
-      "receipt_no": "20261130000498"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261130",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
-      "receipt_no": "20261130001730"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261130",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
-      "receipt_no": "20261130001662"
     }
   ]
 }
