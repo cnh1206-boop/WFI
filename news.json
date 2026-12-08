@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-09 07:45 KST",
+  "updated_at": "2026-12-09 08:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-09 16:50",
+      "summary1": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란",
+      "summary2": "얼라인파트너스, 지난해 가입 추정 “행동주의도 전략 다른 사모펀드” “의무공개매수부터 다른 입장” 회원사 간 가입자격 입장 엇갈려[본 기사는 12월 08일(15:21) 매일경제 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12228918",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“아버님, 올해 얼마 버셨어요?” … 달라진 연말정산 이렇게 준비하세요",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "그 귀한 고정금리인데 인기 최악…보금자리론 외면받는 진짜 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,23 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 07:56",
+      "summary1": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "summary2": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
       "title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +98,23 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
+      "title": "룰루레몬, 신발 사업 전면 철수·감원 단행…연간 매출 가이던스 또 하향",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 07:49",
+      "summary1": "룰루레몬, 신발 사업 전면 철수·감원 단행…연간 매출 가이던스 또 하향",
+      "summary2": "미국 애슬레저 의류 기업 룰루레몬 애슬레티카(NAS:LULU)는 신발(풋웨어) 사업 부문에서 전면 철수하고 관련 인력을 감원한다고 밝혔다.8일(미국 현지 시각) CNBC에 따르면 룰루레몬은 이날 장 마감 후 3분기(8~10월) 실적 발표와 함께 신발 부문을 단계적으로 축소해 내년 상반기 중 모든 신발 제품 판매를 중단하겠다고 발표했다.이에 따라 4분기에만 해당 부문 인력 감원을 포함해 약 3천만~3천500만 달러(약 395억~461억 원)의 구조조정 비용이 발생할 전망이다.나이키 임원 출신으로 지난 9월 초 취임한 하이디 오닐 룰",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448646",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
       "title": "美 금리 인상 '카운트다운'…연말 증시 주도주는 [당신이 알아야 할 7가지]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
       "title": "Lululemon says it will exit footwear category, reports declining sales",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 10,
       "title": "\"삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓\"-KB",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 11,
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 12,
       "title": "현대그린푸드 멕시코사업 '경고등'…매출 회복에도 적자 전환",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "시놉시스, '깜짝실적'에 가이던스 호조…시간외 6% 급등",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "[시사금융용어] 자본시장 대전환위원회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "“저수익 사업 팔고 AI반도체 투자”…日, 기업에 세제 혜택",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "\"코나아이, 지역화폐 예산 확대에 내년 결제대금 24조원 전망\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -242,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "[뉴욕유가] 中 원유 수입 급증 속 나흘만에 상승…WTI, 0.86%↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,25 +338,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "슈퍼마이크로, \"미 법무부 수사 대상 아냐\" 해명…시간외 3%↑",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 07:17",
-      "summary1": "슈퍼마이크로, \"미 법무부 수사 대상 아냐\" 해명…시간외 3%↑",
-      "summary2": "미국 AI 서버 제조업체 슈퍼마이크로컴퓨터(NAS:SMCI)가 자사는 미 법무부(DOJ) 수사의 표적이 아니었다고 밝히면서 주가가 5% 넘게 급등했다.8일(미국 현지 시각) CNBC에 따르면 슈퍼마이크로는 과거 자사와 연관됐던 개인 3명이 엔비디아(NAS:NVDA) 칩을 중국으로 밀반입한 혐의로 기소된 미 법무부 수사와 관련해 자사는 조사 대상이 아니었다고 발표했다.이에 따라 슈퍼마이크로 주가는 시간외 거래에서 정규장 대비 0.76 달러(3.40%) 오른 23.10 달러에 거래됐다.슈퍼마이크로는 성명을 통해 \"당사는 어떠한 위법",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448641",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 22,
       "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -324,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "\"여친과 헤어지고 주식 투자해요\"…청년들 지갑 닫은 이유 [도쿄나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -340,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -356,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” - 글로벌이코노믹",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -388,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -420,23 +450,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 06:47",
-      "summary1": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
-      "summary2": "Follow along as CNBC covers the biggest stock moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 29,
       "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "젠슨 황 해명 일주일 만에…美 검찰서 터진 또 다른 악재",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,7 +482,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "JP모건, 코스피 목표치 6월보다 42% 낮춰…내년 7200 제시 [줍줍리포트] - 서울경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "국채선물, FOMC 'D-1' 강보합…3년물 1틱↑ - KB Think",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -500,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "日, 공항 주변 높이 규제 완화…오사카·도쿄 초고층 개발 탄력받나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -516,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "[뉴욕채권] '전강후약' 베어 플랫…美 생산성 급등 vs 증시 상승 - KB Think",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -532,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -548,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세 - 뉴스1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -561,24 +575,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WaF9ZWVVaeDk5NVNmMXo2dzNyLWRoNkFnMG5FSDdpXzM4ZVVYOV9JVHNTcEJDaFNsMVg4S19CMy1lSENRTmhfbTdTRzlrM21RZ2dQZ04xNTM?oc=5",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "TIKR.com",
-      "date": "2026-12-09 05:04",
-      "summary1": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst - TIKR.com",
-      "summary2": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSndtb2lTSUNLRU1GLTJVM3l3d2FiN2JUTWhFY3RYdkRnOFAtX2Q5cUF1eFRPLVpxVkNMRUVLTFNiOEZkWWRrVnRyZ0RQSk1ldVVxaldlXy1CWTlnaEQ2d1lxcl9wU3lJUmZrMzJ1YnpYRTBodUpHZ1JTSXpTTFVVZzYxS0wtUnJaWnY5X1dMN3lOZHZDU1A1eFpEOHprZHpGb1VoZ3U0LVpWSkktZmhzQkV2N3IzcDdtdjVvOFp2WQ?oc=5",
-      "related_tickers": [
-        "IONQ"
-      ],
       "scraped": false
     }
   ]

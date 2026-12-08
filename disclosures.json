@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-09 07:45 KST",
+  "updated_at": "2026-12-09 08:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "타법인주식및출자증권취득결정              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+      "receipt_no": "20261209800008"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "유상증자결정(종속회사의주요경영사항)              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+      "receipt_no": "20261209800011"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
+      "receipt_no": "20261209800009"
+    },
     {
       "company": "SK하이닉스",
       "ticker": "000660",
@@ -377,30 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
       "receipt_no": "20261201000014"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
-      "receipt_no": "20261201000010"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
-      "receipt_no": "20261201000007"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
-      "receipt_no": "20261201000004"
     }
   ]
 }
