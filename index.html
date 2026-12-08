@@ -125,16 +125,28 @@
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목 (수급 현황 포함)</h3>
                 <div id="holdingsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
 
-                <!-- 종목 차트 (5, 10, 20, 60일선 + 거래량 + 수급/공매도/신용 지표 + 공시·뉴스 연계 AI 코멘트) -->
+                <!-- 종목 차트 (5, 10, 20, 60일선 + 거래량 + 공매도/신용융자 지표 + 공시·뉴스 연계 AI 코멘트) -->
                 <div id="stockChartBox" class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4 space-y-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <h3 id="stockChartTitle" class="text-sm font-semibold text-slate-700 dark:text-slate-300">
                             <i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> 종목 차트
                         </h3>
-                        <div id="chartStockButtons" class="flex flex-wrap gap-1.5"></div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <div id="chartOverlayToggles" class="flex items-center gap-1 text-[11px]">
+                                <button type="button" id="toggleShortOverlayBtn" onclick="toggleChartOverlay('short')"
+                                    class="px-2 py-0.5 rounded border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 font-medium transition">
+                                    공매도 차트
+                                </button>
+                                <button type="button" id="toggleCreditOverlayBtn" onclick="toggleChartOverlay('credit')"
+                                    class="px-2 py-0.5 rounded border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 font-medium transition">
+                                    신용융자 차트
+                                </button>
+                            </div>
+                            <div id="chartStockButtons" class="flex flex-wrap gap-1.5"></div>
+                        </div>
                     </div>
 
-                    <!-- 수급 · 거래량 · 공매도 · 신용거래 요약 바 -->
+                    <!-- 수급 · 거래량 · 공매도 · 신용융자 요약 바 -->
                     <div id="chartIndicatorsBar" class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
                         <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
                             <span class="text-slate-400 block text-[11px]">거래량</span>
@@ -149,7 +161,7 @@
                             <strong id="indShort" class="text-slate-900 dark:text-white">-</strong>
                         </div>
                         <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
-                            <span class="text-slate-400 block text-[11px]">신용거래</span>
+                            <span class="text-slate-400 block text-[11px]">신용융자</span>
                             <strong id="indCredit" class="text-slate-900 dark:text-white">-</strong>
                         </div>
                         <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700 col-span-2 sm:col-span-1">
@@ -176,7 +188,7 @@
                             </span>
                         </div>
                         <p id="aiChartCommentText" class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                            종목을 선택하면 이평선 배열, 거래량·수급, 관련 공시 및 최신 뉴스를 종합한 분석 코멘트를 생성합니다.
+                            종목을 선택하면 이평선 배열, 거래량·수급·공매도·신용융자, 관련 공시 및 최신 뉴스를 종합한 분석 코멘트를 생성합니다.
                         </p>
                         <div id="aiChartContextLinks" class="text-[11px] text-slate-600 dark:text-slate-300 border-t border-blue-200/60 dark:border-slate-700/80 pt-2 space-y-1"></div>
                     </div>
@@ -258,7 +270,7 @@
                         <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center">
                             <i class="fa-solid fa-landmark-dome text-brand-navy dark:text-blue-400 mr-2"></i> FOMC · 미 연준(Fed) 최신 동향 및 발표 요약
                         </h3>
-                        <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/50 text-brand-blue dark:text-blue-300 font-semibold">기준: 2026-12-06 KST</span>
+                        <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/50 text-brand-blue dark:text-blue-300 font-semibold">기준: 2026-12-09 KST</span>
                     </div>
                     <div id="fedBriefingGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
                 </div>
@@ -513,8 +525,12 @@
         let chartInstance = null;
         let candleSeriesInstance = null;
         let volumeSeriesInstance = null;
+        let shortSeriesInstance = null;
+        let creditSeriesInstance = null;
         let maSeriesMap = {};
         let selectedChartTicker = null;
+        let showShortOverlay = true;
+        let showCreditOverlay = true;
 
         let currentCategory = '보유종목';
         let currentMedia = 'all';
@@ -754,6 +770,31 @@
             return `${n > 0 ? '+' : ''}${formatCalcNumber(n)}`;
         }
 
+        function extractSeriesFromRaw(rawSeries, keys) {
+            if (!rawSeries || typeof rawSeries !== 'object') return [];
+            for (const key of keys) {
+                const candidate = rawSeries[key];
+                if (Array.isArray(candidate)) {
+                    const cleaned = candidate
+                        .filter(pt => pt && pt.time && pt.value != null && Number.isFinite(Number(pt.value)))
+                        .map(pt => ({ time: pt.time, value: Number(pt.value) }));
+                    if (cleaned.length) return cleaned;
+                }
+            }
+            const bars = Array.isArray(rawSeries.candles) ? rawSeries.candles : [];
+            return bars
+                .map(b => {
+                    if (!b || !b.time) return null;
+                    for (const key of keys) {
+                        if (b[key] != null && Number.isFinite(Number(b[key]))) {
+                            return { time: b.time, value: Number(b[key]) };
+                        }
+                    }
+                    return null;
+                })
+                .filter(Boolean);
+        }
+
         function findRelatedDisclosures(holding, cleanTicker) {
             const items = (disclosuresData && Array.isArray(disclosuresData.items)) ? disclosuresData.items : [];
             const targetStock = holding || { ticker: cleanTicker, name: '' };
@@ -938,10 +979,36 @@
             updateAiChartComment(holding, rawSeries, bars, maLatestMap, cleanTicker);
         }
 
+        function syncOverlayToggleButtons() {
+            const shortBtn = document.getElementById('toggleShortOverlayBtn');
+            const creditBtn = document.getElementById('toggleCreditOverlayBtn');
+            if (shortBtn) {
+                shortBtn.className = showShortOverlay
+                    ? 'px-2 py-0.5 rounded border border-amber-400/70 bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 font-semibold transition'
+                    : 'px-2 py-0.5 rounded border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700 text-slate-500 dark:text-slate-400 font-medium transition';
+            }
+            if (creditBtn) {
+                creditBtn.className = showCreditOverlay
+                    ? 'px-2 py-0.5 rounded border border-cyan-400/70 bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 font-semibold transition'
+                    : 'px-2 py-0.5 rounded border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700 text-slate-500 dark:text-slate-400 font-medium transition';
+            }
+        }
+
+        function toggleChartOverlay(kind) {
+            if (kind === 'short') showShortOverlay = !showShortOverlay;
+            if (kind === 'credit') showCreditOverlay = !showCreditOverlay;
+            syncOverlayToggleButtons();
+            if (selectedChartTicker) {
+                renderStockChart(selectedChartTicker);
+            }
+        }
+
         function renderStockChart(ticker) {
             const container = document.getElementById('stockChartContainer');
             const titleEl = document.getElementById('stockChartTitle');
             if (!container || typeof LightweightCharts === 'undefined') return;
+
+            syncOverlayToggleButtons();
 
             const cleanKey = normalizeChartTicker(ticker);
             const rawSeries = candlesData[cleanKey] || candlesData[ticker] || [];
@@ -1045,6 +1112,34 @@
                     scaleMargins: { top: 0.8, bottom: 0 },
                 });
                 volumeSeriesInstance.setData(volumeBars);
+            }
+
+            const shortPoints = extractSeriesFromRaw(rawSeries, ['short_series', 'short_selling_series', 'short_volume', 'short_balance']);
+            if (showShortOverlay && shortPoints.length) {
+                shortSeriesInstance = chartInstance.addHistogramSeries({
+                    priceScaleId: 'short_overlay',
+                    color: 'rgba(245, 158, 11, 0.45)',
+                    lastValueVisible: false,
+                });
+                chartInstance.priceScale('short_overlay').applyOptions({
+                    scaleMargins: { top: 0.72, bottom: 0.08 },
+                });
+                shortSeriesInstance.setData(shortPoints);
+            }
+
+            const creditPoints = extractSeriesFromRaw(rawSeries, ['credit_series', 'credit_balance_series', 'credit_balance', 'credit']);
+            if (showCreditOverlay && creditPoints.length) {
+                creditSeriesInstance = chartInstance.addLineSeries({
+                    priceScaleId: 'credit_overlay',
+                    color: '#06b6d4',
+                    lineWidth: 1.8,
+                    priceLineVisible: false,
+                    lastValueVisible: false,
+                });
+                chartInstance.priceScale('credit_overlay').applyOptions({
+                    scaleMargins: { top: 0.68, bottom: 0.12 },
+                });
+                creditSeriesInstance.setData(creditPoints);
             }
 
             chartInstance.timeScale().fitContent();
