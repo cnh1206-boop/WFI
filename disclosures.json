@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08 14:11 KST",
+  "updated_at": "2026-12-08 14:54 KST",
   "configured": true,
   "items": [
+    {
+      "company": "에코프로",
+      "ticker": "086520",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "date": "20261208",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000165",
+      "receipt_no": "20261208000165"
+    },
     {
       "company": "알테오젠",
       "ticker": "196170",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
       "receipt_no": "20261201000003"
-    },
-    {
-      "company": "현대차",
-      "ticker": "005380",
-      "title": "영업(잠정)실적(공정공시)              ",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
-      "receipt_no": "20261201800598"
     }
   ]
 }
