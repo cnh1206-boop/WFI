@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-08 15:27 KST",
+  "updated_at": "2026-12-08 15:35 KST",
   "articles": [
     {
       "id": 1,
+      "title": "목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-09 00:31",
+      "summary1": "목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]",
+      "summary2": "[12월 8일 오후 주식 초고수 순매수 동향] 지주사 SK·통합 앞둔 대한항공도 ‘매수’ 주성엔지니어링·SK하이닉스는 매도미래에셋증권에서 최근 1개월간 투자 수익률 상위 1%를 기..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12228895",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "쏠림 지적에…대전환위·거버넌스포럼 거리두기?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +37,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "맥쿼리증권, 홍광표 리서치본부장 선임",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "퇴근길 지하철도 ‘탄소 실적’…신한금융, 임직원 ‘그린인덱스’ 일상으로 확장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "삼성월렛, 연간 결제액 100조원 시대…가입자도 2000만명 돌파",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -84,7 +103,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“결혼하면 돈 모인다면서요”…한살배기 애아빠 1.8억 빚더미에 깔렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -100,7 +119,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "우리투자증권, 강남권 자산관리 영업망 확대…GS타워에 특화점포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -112,22 +131,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12228763",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
-      "title": "코스콤, 서울·부산서 김장 나눔…취약계층 따뜻한 겨울나기 지원",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-08 21:48",
-      "summary1": "코스콤, 서울·부산서 김장 나눔…취약계층 따뜻한 겨울나기 지원",
-      "summary2": "코스콤이 본격적인 겨울철을 맞아 서울 영등포구와 부산 동구 취약계층의 따뜻한 겨울나기 지원에 나섰다. 지역 자원봉사센터와 손잡고 김장 행사를 후원하는 한편 임직원들이 직접 김장 봉..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12228761",
       "related_tickers": [],
       "scraped": false
     },
@@ -165,6 +168,90 @@
     },
     {
       "id": 11,
+      "title": "[도쿄환시] 달러-엔 상승…日증시 낙폭 축소에 반등",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-08 15:34",
+      "summary1": "[도쿄환시] 달러-엔 상승…日증시 낙폭 축소에 반등",
+      "summary2": "8일 도쿄 외환시장에서 달러-엔 환율이 상승(엔화 약세)했다.연합인포맥스 해외 주요국 외환시세(화면번호 6411)에 따르면 달러-엔 환율은 오후 1시 30분 기준 전장 대비 0.08% 오른 160.488엔에 거래됐다.달러-엔은 장 초반 하락 폭을 키워 오전 9시 반 무렵 160.14엔대까지 떨어졌다.간밤 뉴욕증시에서 엔비디아 등 반도체·인공지능(AI) 관련주가 약세를 보이며 기술주 중심의 나스닥지수와 필라델피아반도체지수가 하락했다.도쿄증시에서도 닛케이지수가 개장 직후 1.70%까지 급락하자 위험회피 심리가 짙어지며 안전통화로 꼽히",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448560",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "[월가 톡톡] 팔란티어 송년회 연 美 예술센터, 사과에 행사 취소까지",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-08 15:33",
+      "summary1": "[월가 톡톡] 팔란티어 송년회 연 美 예술센터, 사과에 행사 취소까지",
+      "summary2": "미국 뉴욕의 한 비영리 예술센터가 인공지능(AI)·방산 기술기업 팔란티어 테크놀로지스(NAS:PLTR)의 송년회를 개최했다가 예술계의 반발에 사과하고 예정된 행사까지 취소하는 소동이 벌어졌다.6일(현지시간) 비즈니스인사이더에 따르면 뉴욕 브루클린의 예술센터 '파이오니어웍스'는 지난 3일 팔란티어 직원들을 위한 송년회를 열었다.스키장을 주제로 꾸며진 행사장에서는 직원들이 인공 눈을 즐기고 기념사진을 찍는 모습이 포착됐다.그러나 현장을 촬영한 영상이 소셜미디어에서 50만회 넘는 조회수를 기록하면서 논란이 확산했다. 팔란티어가 미국 이",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448559",
+      "related_tickers": [
+        "PLTR"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-08 15:21",
+      "summary1": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612086843i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "라이콤 \"日 원피니티와 18억 광증폭기 공급계약\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-08 15:18",
+      "summary1": "라이콤 \"日 원피니티와 18억 광증폭기 공급계약\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120869126",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "AI 회사채 1670억달러…취약국 국채 조달 부담 커지나 : 금융 - 재경일보",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "재경일보",
+      "date": "2026-12-08 15:15",
+      "summary1": "AI 회사채 1670억달러…취약국 국채 조달 부담 커지나 : 금융 - 재경일보",
+      "summary2": "AI 회사채 1670억달러…취약국 국채 조달 부담 커지나 : 금융 재경일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WUmZicnpxdDlHajJYemE2emxMUDFCQ3p2SmFYVm5EVUdYNlhoNjdnUVpMMkVFQVVMMHhRaUR2WFl1U1J4SE9xYkN6OA?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
       "title": "한양증권 DCM 주포들 대거 이직…이준규 상무 등 IBK증권行",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -180,7 +267,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 17,
       "title": "황정욱 연합인포맥스 사장 \"WGBI 편입으로 韓 국채시장 위상 높아질 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +283,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "이형일 \"국고채 발행체계 합리적 개선…전국민 국채투자 시대 열 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +299,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -228,7 +315,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다” - 매일경제 마켓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -244,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "\"AI 회사채 늘어 재정 취약국 국채발행 위협\" - 연합뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,23 +347,23 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "RBA, 기준금리 4.85%로 동결…만장일치 결정(상보)",
+      "id": 22,
+      "title": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
-      "media": "연합인포맥스",
+      "media": "한국경제 증권",
       "date": "2026-12-08 14:53",
-      "summary1": "RBA, 기준금리 4.85%로 동결…만장일치 결정(상보)",
-      "summary2": "호주중앙은행(RBA)이 기준금리를 4.85%로 동결했다.RBA는 8일 통화정책회의를 열고 기준금리인 현금금리 목표치를 기존 4.85%로 유지한다고 발표했다.앞서 RBA는 지난 11월 올해 다섯 번째 금리 인상을 단행했고, 호주 기준금리는 18년 만의 최고 수준으로 올라섰다. 이번 결정은 통화정책위원 9명의 만장일치로 이뤄졌으며, 지난 8월 이후 첫 동결 결정이다.RBA는 성명을 통해 \"위원회는 인플레이션이 지나치게 높은 상태가 지속되어 온 상황을 엄중하게 인식하고 있다\"며 \"인플레이션이 목표 수준으로 복귀할 수 있도록 당분간 긴축",
+      "summary1": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448554",
+      "source_url": "https://www.hankyung.com/article/2026120867436",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,7 +379,23 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
+      "title": "[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-08 14:43",
+      "summary1": "[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612086669i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 25,
       "title": "AI 기업 빚 불어나자…BIS \"재정 취약국 국채 조달 부담 커질 것\" - 머니투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,7 +411,23 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 26,
+      "title": "카카오 인적분할 또 연기…내년 3월로 변경",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-08 14:32",
+      "summary1": "카카오 인적분할 또 연기…내년 3월로 변경",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120866606",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 27,
       "title": "'세금 10조 넘게 아낄 수도'…젠슨 황의 놀라운 '절세 기술'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,39 +443,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "\"반도체 고점\"…번스타인 낮출때 모건스탠리는 \"담아라\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-08 14:23",
-      "summary1": "\"반도체 고점\"…번스타인 낮출때 모건스탠리는 \"담아라\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612086671i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-08 14:22",
-      "summary1": "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수",
-      "summary2": "최근 금융권에서 해킹과 개인정보 유출 사고가 잇따르고 있는 가운데 경찰이 NH투자증권과 삼성증권에 대한 입건 전 조사(내사)에 나선 것으로 알려졌다.8일 금융투자 업계에 따르면 경찰은 최근 NH투자증권과 삼성증권에서 발생한 개인정보 유출 사고에 대한 입건 전 조사에 들어갔다.개인정보 유출범위와 정확한 해킹 경위를 파악하고 해킹 범죄 피의자를 특정하기 위한 취지로 전해진다.삼성증권 관계자는 \"경찰이 개인정보보호위원회(개보위)에 신고된 자료를 토대로 범인을 특정하고 입건하기 위한 기초조사를 진행하는 것으로 파악된다\"며 \"회사에도 사실",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448553",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 28,
       "title": "테슬라 목표주가 최고 $475, 최저 $128… 2026년 주가 전망 총정리 (2026년 12월) - Mitrade",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -374,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 29,
       "title": "2차전지株 동반 급등…증권가 “실적 저점 통과·ESS 모멘텀 기대” - 글로벌이코노믹",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -390,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 30,
       "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -406,7 +493,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 31,
       "title": "China’s November import growth hit five-year high, outpacing exports for second month",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -422,7 +509,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 32,
       "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -438,7 +525,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 33,
       "title": "삽질하던 트럼프 \"이건 내가 갖겠다\"…탐낸 물건 뭐길래",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -454,7 +541,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 34,
       "title": "'해리포터' 출판사, 앤트로픽서 1.9조 받는다…122억 1차 지급",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -470,23 +557,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "\"더 떨어졌네? 지금이 기회\"…초고수들 '줍줍' 나선 종목",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-08 12:06",
-      "summary1": "\"더 떨어졌네? 지금이 기회\"…초고수들 '줍줍' 나선 종목",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612086425i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 35,
       "title": "미래에셋증권 고수익 투자자, 반도체 조정 속 삼성전자 순매수 확대 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -505,7 +576,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 36,
       "title": "美 국무부도 털렸다…해킹에 해외 지급 시스템 중단",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -517,72 +588,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026120863487",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "3년 국고채 금리 장중 3.659%…전 구간 하락 : 금융 - 재경일보",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "재경일보",
-      "date": "2026-12-08 11:50",
-      "summary1": "3년 국고채 금리 장중 3.659%…전 구간 하락 : 금융 - 재경일보",
-      "summary2": "3년 국고채 금리 장중 3.659%…전 구간 하락 : 금융 재경일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wcW9uaGQxeTYydExPd3EtRklGTURqc2syUmFKcGxTYlNwSXlDd19oNEtDZ2JEdDhtWlN1Q1NPcEZnQzk3cHRlc1Rwbw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-08 11:43",
-      "summary1": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120863436",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-08 11:43",
-      "summary1": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612086202i",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.659% - 연합뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "연합뉴스",
-      "date": "2026-12-08 11:42",
-      "summary1": "국고채 금리 일제히 하락…3년물 장중 연 3.659% - 연합뉴스",
-      "summary2": "국고채 금리 일제히 하락…3년물 장중 연 3.659% 연합뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMN2R1V2REcHZEOGppanZMSWJYNVBTbWJxNmwwbXkxSFViT2stQW1vd1czUW1sSER4ZWk2VnprcEVBQUpIVndIeEhma0FrTjBPdm9nZnRpNFpvM3c?oc=5",
       "related_tickers": [],
       "scraped": false
     }
