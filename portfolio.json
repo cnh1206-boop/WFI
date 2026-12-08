@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 07:10 KST",
+  "updated_at": "2026-12-09 07:29 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -32,8 +32,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 7737784000,
-        "volume_ratio_20d": 80.3
+        "latest_volume": 7790109000,
+        "volume_ratio_20d": 80.8
       },
       "error": null
     },
