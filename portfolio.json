@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:01 KST",
+  "updated_at": "2026-12-09 08:11 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -17,6 +17,8 @@
         "latest_volume": 3050025000,
         "volume_ratio_20d": 59.7
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -35,6 +37,8 @@
         "latest_volume": 7790792000,
         "volume_ratio_20d": 80.8
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -53,6 +57,8 @@
         "latest_volume": 0,
         "volume_ratio_20d": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -71,6 +77,8 @@
         "latest_volume": 0,
         "volume_ratio_20d": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -89,6 +97,8 @@
         "latest_volume": 539156618,
         "volume_ratio_20d": 75.5
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -107,6 +117,8 @@
         "latest_volume": 198700,
         "volume_ratio_20d": 87.8
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -125,6 +137,8 @@
         "latest_volume": 664800,
         "volume_ratio_20d": 133.5
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -143,6 +157,8 @@
         "latest_volume": 0,
         "volume_ratio_20d": 0.0
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -161,6 +177,8 @@
         "latest_volume": 0,
         "volume_ratio_20d": 0.0
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -179,6 +197,8 @@
         "latest_volume": 14395700,
         "volume_ratio_20d": 69.4
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     }
   ],
@@ -188,7 +208,7 @@
       "ticker": "005490",
       "symbol": "005490.KS",
       "market": "KR",
-      "price": 290500.0,
+      "price": 289500.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -205,6 +225,8 @@
         "foreign_net_5d": 279640,
         "institution_net_5d": -492608
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -212,7 +234,7 @@
       "ticker": "000660",
       "symbol": "000660.KS",
       "market": "KR",
-      "price": 1261000.0,
+      "price": 1270000.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -229,6 +251,8 @@
         "foreign_net_5d": -523210,
         "institution_net_5d": -1124322
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -247,6 +271,8 @@
         "volume_ratio_20d": 112.9,
         "source": "Yahoo Finance (Volume)"
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -266,6 +292,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -284,6 +312,8 @@
         "volume_ratio_20d": 210.3,
         "source": "Yahoo Finance (Volume)"
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -302,6 +332,8 @@
         "volume_ratio_20d": 21.3,
         "source": "Yahoo Finance (Volume)"
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -320,6 +352,8 @@
         "volume_ratio_20d": 139.5,
         "source": "Yahoo Finance (Volume)"
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -327,7 +361,7 @@
       "ticker": "009900",
       "symbol": "009900.KS",
       "market": "KR",
-      "price": 6640.0,
+      "price": 6610.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -344,6 +378,8 @@
         "foreign_net_5d": -11370,
         "institution_net_5d": 11733
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -351,7 +387,7 @@
       "ticker": "067370",
       "symbol": "067370.KQ",
       "market": "KR",
-      "price": 5920.0,
+      "price": 5790.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -368,6 +404,8 @@
         "foreign_net_5d": 0,
         "institution_net_5d": -5568
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -375,7 +413,7 @@
       "ticker": "336260",
       "symbol": "336260.KS",
       "market": "KR",
-      "price": 30350.0,
+      "price": 30500.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -392,6 +430,8 @@
         "foreign_net_5d": -75938,
         "institution_net_5d": -181365
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -410,6 +450,8 @@
         "volume_ratio_20d": 89.7,
         "source": "Yahoo Finance (Volume)"
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -417,7 +459,7 @@
       "ticker": "005930",
       "symbol": "005930.KS",
       "market": "KR",
-      "price": 186200.0,
+      "price": 187000.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -434,6 +476,8 @@
         "foreign_net_5d": 2905822,
         "institution_net_5d": -2878
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -441,7 +485,7 @@
       "ticker": "005380",
       "symbol": "005380.KS",
       "market": "KR",
-      "price": 270000.0,
+      "price": 270500.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -458,6 +502,8 @@
         "foreign_net_5d": 4222,
         "institution_net_5d": 101967
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -482,6 +528,8 @@
         "foreign_net_5d": -288181,
         "institution_net_5d": -65042
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -489,7 +537,7 @@
       "ticker": "012450",
       "symbol": "012450.KS",
       "market": "KR",
-      "price": 715000.0,
+      "price": 716000.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -506,6 +554,8 @@
         "foreign_net_5d": -11049,
         "institution_net_5d": -35114
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -513,7 +563,7 @@
       "ticker": "086520",
       "symbol": "086520.KQ",
       "market": "KR",
-      "price": 74900.0,
+      "price": 75300.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -530,6 +580,8 @@
         "foreign_net_5d": 167892,
         "institution_net_5d": -207858
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -537,7 +589,7 @@
       "ticker": "196170",
       "symbol": "196170.KQ",
       "market": "KR",
-      "price": 182700.0,
+      "price": 183500.0,
       "change": 0.0,
       "change_percent": 0.0,
       "currency": "KRW",
@@ -554,6 +606,8 @@
         "foreign_net_5d": -60055,
         "institution_net_5d": -23274
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -571,13 +625,15 @@
         "latest_volume": 17749274,
         "volume_ratio_20d": 64.9,
         "source": "Naver Finance",
-        "as_of": "2029.05.78",
+        "as_of": "2026.12.08",
         "days_count": 5,
         "foreign_net_latest": -274357,
         "institution_net_latest": 431867,
-        "foreign_net_5d": -2240141,
-        "institution_net_5d": 2869219
+        "foreign_net_5d": -2771582,
+        "institution_net_5d": 3227553
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -602,6 +658,8 @@
         "foreign_net_5d": -1197132,
         "institution_net_5d": 446757
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -621,6 +679,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -640,6 +700,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -659,6 +721,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -678,6 +742,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -697,6 +763,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -716,6 +784,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     },
     {
@@ -735,6 +805,8 @@
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
+      "short_selling": null,
+      "credit_balance": null,
       "error": null
     }
   ]
