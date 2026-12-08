@@ -724,20 +724,24 @@
             navigator.clipboard?.writeText(window.location.href).then(() => alert('공유 링크가 복사되었습니다.'));
         }
 
-        function filterCategory(category) {
-            currentCategory = category;
-            document.querySelectorAll('.category-btn').forEach(btn => {
-                const active = btn.textContent.trim() === category || (category === '전체' && btn.textContent.trim() === '전체뉴스');
-                btn.className = active
-                    ? 'category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-brand-navy text-white shadow-xs transition'
-                    : 'category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition';
-            });
-            const briefingPanel = document.getElementById('worldMarketBriefingPanel');
-            if (briefingPanel) {
-                briefingPanel.classList.toggle('hidden', category !== '세계 증시동향');
-            }
-            renderNews();
-        }
+       function filterCategory(category) {
+    currentCategory = category;
+    document.querySelectorAll('.category-btn').forEach(btn => {
+        const active = btn.textContent.trim() === category || (category === '전체' && btn.textContent.trim() === '전체뉴스');
+        btn.className = active
+            ? 'category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-brand-navy text-white shadow-xs transition'
+            : 'category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition';
+    });
+    const portfolioSection = document.getElementById('portfolioOverviewSection');
+    if (portfolioSection) {
+        portfolioSection.classList.toggle('hidden', category !== '보유종목');
+    }
+    const briefingPanel = document.getElementById('worldMarketBriefingPanel');
+    if (briefingPanel) {
+        briefingPanel.classList.toggle('hidden', category !== '세계 증시동향');
+    }
+    renderNews();
+}
 
         function filterMedia(media) {
             currentMedia = media;
