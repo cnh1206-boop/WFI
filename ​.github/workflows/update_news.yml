@@ -2,7 +2,6 @@ name: Auto Update Global News
 
 on:
   schedule:
-    # UTC 기준 3시간 간격(하루 8회) -> KST 00, 03, 06, 09, 12, 15, 18, 21시
     - cron: '0 0,3,6,9,12,15,18,21 * * *'
   workflow_dispatch:
 
