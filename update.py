@@ -17,7 +17,10 @@ import yfinance as yf
 KST = timezone(timedelta(hours=9))
 with open("holdings.json", encoding="utf-8") as holdings_file:
   HOLDINGS = json.load(holdings_file)["holdings"]
-
+ANCHOR_FILE = Path("candles.json")
+if os.getenv("FORCE_UPDATE") != "1" and ANCHOR_FILE.exists():
+    if (time.time() - ANCHOR_FILE.stat().st_mtime) / 3600 < 2:
+        raise SystemExit(0)
 MARKETS = [
     {"name": "S&P 500", "symbol": "^GSPC", "region": "미국"},
     {"name": "NASDAQ 종합", "symbol": "^IXIC", "region": "미국"},
