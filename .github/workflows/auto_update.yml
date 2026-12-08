@@ -33,6 +33,7 @@ jobs:
       - name: Run news update script
         env:
           OPEN_DART_API_KEY: ${{ secrets.OPEN_DART_API_KEY }}
+          FORCE_UPDATE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python update.py
 
       - name: Commit and push updated data
