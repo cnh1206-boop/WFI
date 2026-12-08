@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08 08:35 KST",
+  "updated_at": "2026-12-08 13:45 KST",
   "configured": true,
   "items": [
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[첨부정정]증권신고서(합병)",
+      "date": "20261208",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
+      "receipt_no": "20261208000014"
+    },
     {
       "company": "삼성전자",
       "ticker": "005930",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
       "receipt_no": "20261201800598"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "기업설명회(IR)개최(안내공시)              ",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800490",
-      "receipt_no": "20261201800490"
     }
   ]
 }
