@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:07 KST",
+  "updated_at": "2026-12-09 06:25 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -14,8 +14,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 2997787000,
-        "volume_ratio_20d": 58.7
+        "latest_volume": 3044472000,
+        "volume_ratio_20d": 59.6
       },
       "error": null
     },
@@ -32,8 +32,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 7558856000,
-        "volume_ratio_20d": 78.5
+        "latest_volume": 7634190000,
+        "volume_ratio_20d": 79.3
       },
       "error": null
     },
@@ -86,8 +86,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 530685954,
-        "volume_ratio_20d": 74.4
+        "latest_volume": 538358301,
+        "volume_ratio_20d": 75.4
       },
       "error": null
     },
@@ -188,11 +188,11 @@
       "ticker": "005490",
       "symbol": "005490.KS",
       "market": "KR",
-      "price": 267000.0,
-      "change": 6500.0,
-      "change_percent": 2.4952,
+      "price": 290500.0,
+      "change": 23500.0,
+      "change_percent": 8.8,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 208283,
@@ -212,11 +212,11 @@
       "ticker": "000660",
       "symbol": "000660.KS",
       "market": "KR",
-      "price": 1234000.0,
-      "change": -19000.0,
-      "change_percent": -1.5164,
+      "price": 1261000.0,
+      "change": 27000.0,
+      "change_percent": 2.19,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 3073966,
@@ -238,7 +238,7 @@
       "market": "KR",
       "price": 7045.0,
       "change": 20.0,
-      "change_percent": 0.2847,
+      "change_percent": 0.28,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -254,15 +254,15 @@
       "ticker": "IONQ",
       "symbol": "IONQ",
       "market": "US",
-      "price": 31.06,
-      "change": -0.15,
-      "change_percent": -0.4806,
+      "price": 31.05,
+      "change": -0.16,
+      "change_percent": -0.5127,
       "currency": "USD",
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 28875159,
-        "volume_ratio_20d": 97.3,
+        "latest_volume": 32477704,
+        "volume_ratio_20d": 108.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -275,7 +275,7 @@
       "market": "KR",
       "price": 9045.0,
       "change": 635.0,
-      "change_percent": 7.5505,
+      "change_percent": 7.55,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -293,7 +293,7 @@
       "market": "KR",
       "price": 8705.0,
       "change": -45.0,
-      "change_percent": -0.5143,
+      "change_percent": -0.51,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -311,7 +311,7 @@
       "market": "KR",
       "price": 9100.0,
       "change": 140.0,
-      "change_percent": 1.5625,
+      "change_percent": 1.56,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -327,11 +327,11 @@
       "ticker": "009900",
       "symbol": "009900.KS",
       "market": "KR",
-      "price": 6360.0,
-      "change": -10.0,
-      "change_percent": -0.157,
+      "price": 6640.0,
+      "change": 280.0,
+      "change_percent": 4.4,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 114567,
@@ -351,11 +351,11 @@
       "ticker": "067370",
       "symbol": "067370.KQ",
       "market": "KR",
-      "price": 5720.0,
-      "change": 70.0,
-      "change_percent": 1.2389,
+      "price": 5920.0,
+      "change": 200.0,
+      "change_percent": 3.5,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 536,
@@ -375,11 +375,11 @@
       "ticker": "336260",
       "symbol": "336260.KS",
       "market": "KR",
-      "price": 28700.0,
-      "change": -650.0,
-      "change_percent": -2.2147,
+      "price": 30350.0,
+      "change": 1650.0,
+      "change_percent": 5.75,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 392530,
@@ -401,7 +401,7 @@
       "market": "KR",
       "price": 12365.0,
       "change": 65.0,
-      "change_percent": 0.5285,
+      "change_percent": 0.53,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -417,11 +417,11 @@
       "ticker": "005930",
       "symbol": "005930.KS",
       "market": "KR",
-      "price": 185500.0,
-      "change": -3300.0,
-      "change_percent": -1.7479,
+      "price": 186200.0,
+      "change": 700.0,
+      "change_percent": 0.38,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 15903784,
@@ -441,11 +441,11 @@
       "ticker": "005380",
       "symbol": "005380.KS",
       "market": "KR",
-      "price": 268000.0,
-      "change": -1500.0,
-      "change_percent": -0.5566,
+      "price": 270000.0,
+      "change": 2000.0,
+      "change_percent": 0.75,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 265067,
@@ -465,11 +465,11 @@
       "ticker": "035420",
       "symbol": "035420.KS",
       "market": "KR",
-      "price": 161300.0,
-      "change": -900.0,
-      "change_percent": -0.5549,
+      "price": 162900.0,
+      "change": 1600.0,
+      "change_percent": 0.99,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 544795,
@@ -489,11 +489,11 @@
       "ticker": "012450",
       "symbol": "012450.KS",
       "market": "KR",
-      "price": 709000.0,
-      "change": -12000.0,
-      "change_percent": -1.6644,
+      "price": 715000.0,
+      "change": 6000.0,
+      "change_percent": 0.85,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 86648,
@@ -513,11 +513,11 @@
       "ticker": "086520",
       "symbol": "086520.KQ",
       "market": "KR",
-      "price": 69300.0,
-      "change": -700.0,
-      "change_percent": -1.0,
+      "price": 74900.0,
+      "change": 5600.0,
+      "change_percent": 8.08,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 501372,
@@ -537,11 +537,11 @@
       "ticker": "196170",
       "symbol": "196170.KQ",
       "market": "KR",
-      "price": 180600.0,
-      "change": -2400.0,
-      "change_percent": -1.3115,
+      "price": 182700.0,
+      "change": 2100.0,
+      "change_percent": 1.16,
       "currency": "KRW",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "flow": {
         "type": "KR",
         "latest_volume": 251470,
@@ -563,7 +563,7 @@
       "market": "KR",
       "price": 23740.0,
       "change": 40.0,
-      "change_percent": 0.1688,
+      "change_percent": 0.17,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -571,12 +571,12 @@
         "latest_volume": 17749274,
         "volume_ratio_20d": 64.9,
         "source": "Naver Finance",
-        "as_of": "2029.05.78",
+        "as_of": "2026.12.08",
         "days_count": 5,
         "foreign_net_latest": -274357,
         "institution_net_latest": 431867,
-        "foreign_net_5d": -2240141,
-        "institution_net_5d": 2869219
+        "foreign_net_5d": -2771582,
+        "institution_net_5d": 3227553
       },
       "error": null
     },
@@ -587,7 +587,7 @@
       "market": "KR",
       "price": 14765.0,
       "change": -30.0,
-      "change_percent": -0.2028,
+      "change_percent": -0.2,
       "currency": "KRW",
       "as_of": "2026-12-08",
       "flow": {
@@ -616,8 +616,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 220946061,
-        "volume_ratio_20d": 58.6,
+        "latest_volume": 228954744,
+        "volume_ratio_20d": 60.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -635,8 +635,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 39293255,
-        "volume_ratio_20d": 115.6,
+        "latest_volume": 40063397,
+        "volume_ratio_20d": 117.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -654,8 +654,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 33953890,
-        "volume_ratio_20d": 82.8,
+        "latest_volume": 36828353,
+        "volume_ratio_20d": 89.5,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -673,8 +673,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 24661693,
-        "volume_ratio_20d": 90.8,
+        "latest_volume": 26233171,
+        "volume_ratio_20d": 96.3,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -692,8 +692,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 15949689,
-        "volume_ratio_20d": 80.4,
+        "latest_volume": 16542403,
+        "volume_ratio_20d": 83.2,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -711,8 +711,8 @@
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 30369391,
-        "volume_ratio_20d": 56.5,
+        "latest_volume": 31247443,
+        "volume_ratio_20d": 58.1,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -723,15 +723,15 @@
       "ticker": "SCHD",
       "symbol": "SCHD",
       "market": "US",
-      "price": 35.555,
-      "change": 0.085,
-      "change_percent": 0.2396,
+      "price": 35.57,
+      "change": 0.1,
+      "change_percent": 0.2819,
       "currency": "USD",
       "as_of": "2026-12-08",
       "flow": {
         "type": "US",
-        "latest_volume": 23533854,
-        "volume_ratio_20d": 90.7,
+        "latest_volume": 23851747,
+        "volume_ratio_20d": 91.9,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
