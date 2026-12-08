@@ -531,6 +531,33 @@
             return String(ticker || '').replace(/\.(KS|KQ)$/i, '').trim().toUpperCase();
         }
 
+        function getActivePortfolioStocks() {
+            if (Array.isArray(myStockList) && myStockList.length > 0) {
+                return myStockList;
+            }
+            if (portfolioData && Array.isArray(portfolioData.holdings)) {
+                return portfolioData.holdings;
+            }
+            return [];
+        }
+
+        function matchesStockRecord(recordText, stock) {
+            if (!stock) return false;
+            const cleanCode = normalizeChartTicker(stock.ticker);
+            const name = String(stock.name || '').trim().toLowerCase();
+            const catalogHit = STOCK_SEARCH_CATALOG.find(c =>
+                (cleanCode && normalizeChartTicker(c.ticker) === cleanCode) ||
+                (name && c.name.toLowerCase() === name)
+            );
+            const keys = new Set([
+                ...(name && name.length >= 2 ? [name] : []),
+                ...(cleanCode && cleanCode.length >= 2 ? [cleanCode.toLowerCase()] : []),
+                ...((catalogHit && catalogHit.keywords) ? catalogHit.keywords.map(k => k.toLowerCase()) : [])
+            ]);
+            const blob = String(recordText || '').toLowerCase();
+            return Array.from(keys).some(k => k.length >= 2 && blob.includes(k));
+        }
+
         function getSearchQuery() {
             const desk = document.getElementById('searchInput');
             const mob = document.getElementById('searchInputMobile');
@@ -727,37 +754,21 @@
             return `${n > 0 ? '+' : ''}${formatCalcNumber(n)}`;
         }
 
-        function getStockKeywords(holding, cleanTicker) {
-            const name = String(holding?.name || '').trim();
-            const code = normalizeChartTicker(holding?.ticker || cleanTicker);
-            const catalogHit = STOCK_SEARCH_CATALOG.find(c =>
-                normalizeChartTicker(c.ticker) === code || (name && c.name.toLowerCase() === name.toLowerCase())
-            );
-            const keys = new Set([
-                ...(name ? [name.toLowerCase()] : []),
-                ...(code && code.length >= 2 ? [code.toLowerCase()] : []),
-                ...((catalogHit && catalogHit.keywords) ? catalogHit.keywords.map(k => k.toLowerCase()) : [])
-            ]);
-            return Array.from(keys);
-        }
-
         function findRelatedDisclosures(holding, cleanTicker) {
             const items = (disclosuresData && Array.isArray(disclosuresData.items)) ? disclosuresData.items : [];
-            const keys = getStockKeywords(holding, cleanTicker);
-            if (!keys.length) return [];
+            const targetStock = holding || { ticker: cleanTicker, name: '' };
             return items.filter(d => {
-                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`.toLowerCase();
-                return keys.some(k => k.length >= 2 && blob.includes(k));
+                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`;
+                return matchesStockRecord(blob, targetStock);
             }).slice(0, 2);
         }
 
         function findRelatedNews(holding, cleanTicker) {
-            const keys = getStockKeywords(holding, cleanTicker);
-            if (!keys.length) return [];
+            const targetStock = holding || { ticker: cleanTicker, name: '' };
             return (newsData || []).filter(item => {
                 if (isNoisePoliticalClashItem(item)) return false;
-                const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
-                return keys.some(k => k.length >= 2 && blob.includes(k));
+                const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`;
+                return matchesStockRecord(blob, targetStock);
             }).slice(0, 2);
         }
 
@@ -782,7 +793,6 @@
             const prevBar = bars.length > 1 ? bars[bars.length - 2] : null;
             const close = Number(lastBar.close);
             const ma5 = maLatestMap[5];
-            const ma10 = maLatestMap[10];
             const ma20 = maLatestMap[20];
             const ma60 = maLatestMap[60];
 
@@ -1044,9 +1054,9 @@
             const btnWrap = document.getElementById('chartStockButtons');
             if (!btnWrap) return;
             const holdings = (portfolioData && Array.isArray(portfolioData.holdings)) ? portfolioData.holdings : [];
-            const activeTickers = new Set(myStockList.map(s => normalizeChartTicker(s.ticker)));
-            const list = activeTickers.size > 0
-                ? holdings.filter(h => activeTickers.has(normalizeChartTicker(h.ticker)))
+            const activeStocks = getActivePortfolioStocks();
+            const list = activeStocks.length > 0
+                ? holdings.filter(h => activeStocks.some(s => matchesStockRecord(`${h.name || ''} ${h.ticker || ''}`, s)))
                 : holdings;
 
             if (!list.length) {
@@ -1153,9 +1163,9 @@
             }
 
             if (holdingsGrid && portfolioData && Array.isArray(portfolioData.holdings)) {
-                const activeTickers = new Set(myStockList.map(s => normalizeChartTicker(s.ticker)));
-                const list = activeTickers.size > 0
-                    ? portfolioData.holdings.filter(h => activeTickers.has(normalizeChartTicker(h.ticker)))
+                const activeStocks = getActivePortfolioStocks();
+                const list = activeStocks.length > 0
+                    ? portfolioData.holdings.filter(h => activeStocks.some(s => matchesStockRecord(`${h.name || ''} ${h.ticker || ''}`, s)))
                     : portfolioData.holdings;
 
                 holdingsGrid.innerHTML = list.map(item => {
@@ -1191,22 +1201,40 @@
             }
             populateCalcStockOptions();
             renderChartStockButtons();
+            renderDisclosures();
         }
 
         function renderDisclosures() {
             const el = document.getElementById('disclosureList');
             if (!el) return;
             const items = (disclosuresData && Array.isArray(disclosuresData.items)) ? disclosuresData.items : [];
-            if (!items.length) {
-                el.textContent = '최근 14일 내 보유기업 공시 내역이 없습니다.';
+            const activeStocks = getActivePortfolioStocks();
+
+            if (!activeStocks.length) {
+                el.textContent = '등록된 보유종목이 없어 표시할 공시가 없습니다.';
                 return;
             }
-            el.innerHTML = `<ul class="space-y-1.5">${items.slice(0, 8).map(d => `
+
+            const filteredItems = items.filter(d => {
+                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`;
+                return activeStocks.some(stock => matchesStockRecord(blob, stock));
+            });
+
+            if (!filteredItems.length) {
+                el.textContent = '최근 14일 내 보유종목 공시 내역이 없습니다.';
+                if (selectedChartTicker) {
+                    renderStockChart(selectedChartTicker);
+                }
+                return;
+            }
+
+            el.innerHTML = `<ul class="space-y-1.5">${filteredItems.slice(0, 8).map(d => `
                 <li class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-700 dark:text-slate-300">
                     <span><strong class="text-slate-900 dark:text-white">${escapeHtml(d.company)}</strong> · <a href="${safeUrl(d.source_url)}" target="_blank" rel="noopener noreferrer" class="text-brand-blue hover:underline">${escapeHtml(d.title)}</a></span>
                     <span class="text-slate-400">${escapeHtml(d.date || '')}</span>
                 </li>
             `).join('')}</ul>`;
+
             if (selectedChartTicker) {
                 renderStockChart(selectedChartTicker);
             }
