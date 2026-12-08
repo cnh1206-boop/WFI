@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08 15:35 KST",
+  "updated_at": "2026-12-08 20:58 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
+      "date": "20261208",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+      "receipt_no": "20261208800566"
+    },
     {
       "company": "에코프로",
       "ticker": "086520",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
       "receipt_no": "20261201000004"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
-      "receipt_no": "20261201000003"
     }
   ]
 }
