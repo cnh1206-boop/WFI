@@ -319,6 +319,20 @@ def parse_signed_int(val):
     return None
 
 
+def parse_float_val(val):
+  if isinstance(val, bool) or val is None:
+    return None
+  if isinstance(val, (int, float)):
+    return float(val)
+  cleaned = re.sub(r"[^0-9.\-]", "", str(val).strip())
+  if not cleaned or cleaned in (".", "-"):
+    return None
+  try:
+    return float(cleaned)
+  except ValueError:
+    return None
+
+
 def normalize_date_str(val):
   if not val:
     return None
@@ -330,6 +344,94 @@ def normalize_date_str(val):
   if m8:
     return f"{m8.group(1)}.{m8.group(2)}.{m8.group(3)}"
   return None
+
+
+def fetch_kr_short_and_credit(ticker):
+  """국내 종목(6자리)의 공매도·신용융자 관련 수치를 조회합니다."""
+  short_info = {"volume": None, "ratio": None, "source": "Naver Finance"}
+  credit_info = {"balance": None, "rate": None, "source": "Naver Finance"}
+
+  # 1) 모바일 종목 integration API 시도
+  try:
+    int_url = f"https://m.stock.naver.com/api/stock/{ticker}/integration"
+    req = Request(
+        int_url,
+        headers={
+            "User-Agent": "Mozilla/5.0",
+            "Referer": f"https://m.stock.naver.com/domestic/stock/{ticker}/total",
+        },
+    )
+    with urlopen(req, timeout=15) as resp:
+      data = json.loads(resp.read().decode("utf-8"))
+
+    raw_text = json.dumps(data, ensure_ascii=False)
+    m_rate = re.search(
+        r'"(?:creditRatio|creditRate|crdRate|신용비율)"\s*:\s*"?([0-9]+(?:\.[0-9]+)?)"?',
+        raw_text,
+        flags=re.I,
+    )
+    if m_rate:
+      credit_info["rate"] = parse_float_val(m_rate.group(1))
+
+    m_short_vol = re.search(
+        r'"(?:shortSellingVolume|shortSellVol|shortVol|공매도량)"\s*:\s*"?([0-9,]+)"?',
+        raw_text,
+        flags=re.I,
+    )
+    if m_short_vol:
+      short_info["volume"] = parse_signed_int(m_short_vol.group(1))
+
+    m_short_ratio = re.search(
+        r'"(?:shortSellingRatio|shortSellRate|shortRatio|공매도비중)"\s*:\s*"?([0-9]+(?:\.[0-9]+)?)"?',
+        raw_text,
+        flags=re.I,
+    )
+    if m_short_ratio:
+      short_info["ratio"] = parse_float_val(m_short_ratio.group(1))
+  except Exception:
+    pass
+
+  # 2) 웹 종목 메인 페이지 텍스트 보완 파싱
+  if credit_info["rate"] is None or short_info["volume"] is None:
+    try:
+      main_url = f"https://finance.naver.com/item/main.naver?code={ticker}"
+      req = Request(
+          main_url,
+          headers={
+              "User-Agent": (
+                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                  "AppleWebKit/537.36"
+              )
+          },
+      )
+      with urlopen(req, timeout=15) as resp:
+        html_text = decode_bytes(resp.read())
+
+      plain = clean_html(html_text)
+      if credit_info["rate"] is None:
+        m_c = re.search(r"신용비율\s*([0-9]+(?:\.[0-9]+)?)\s*%?", plain)
+        if m_c:
+          credit_info["rate"] = parse_float_val(m_c.group(1))
+
+      if short_info["volume"] is None:
+        m_s = re.search(
+            r"공매도[^\d]{0,15}([0-9,]+)",
+            plain,
+        )
+        if m_s:
+          short_info["volume"] = parse_signed_int(m_s.group(1))
+    except Exception as exc:
+      print(f"공매도/신용 조회 실패 ({ticker}): {exc}")
+
+  has_short = short_info["volume"] is not None or short_info["ratio"] is not None
+  has_credit = (
+      credit_info["balance"] is not None or credit_info["rate"] is not None
+  )
+
+  return (
+      short_info if has_short else None,
+      credit_info if has_credit else None,
+  )
 
 
 def extract_flow_from_html_table(html_text):
@@ -660,6 +762,9 @@ def fetch_quote(item):
         "volume_ratio_20d": vol_ratio_20d,
     }
 
+    short_info = None
+    credit_info = None
+
     if market == "KR" and not is_etf:
       flow_info.update({
           "source": "Naver Finance",
@@ -673,6 +778,12 @@ def fetch_quote(item):
       kr_flow = fetch_naver_investor_flow(ticker_code)
       if kr_flow:
         flow_info.update(kr_flow)
+
+      short_info, credit_info = fetch_kr_short_and_credit(ticker_code)
+      if short_info:
+        flow_info["short_selling"] = short_info
+      if credit_info:
+        flow_info["credit_balance"] = credit_info
       time.sleep(0.15)
     elif market == "US":
       try:
@@ -698,6 +809,8 @@ def fetch_quote(item):
         "currency": currency,
         "as_of": as_of_str,
         "flow": flow_info,
+        "short_selling": short_info,
+        "credit_balance": credit_info,
         "error": None,
     }
   except Exception as exc:
@@ -710,6 +823,8 @@ def fetch_quote(item):
         "currency": currency,
         "as_of": None,
         "flow": None,
+        "short_selling": None,
+        "credit_balance": None,
         "error": str(exc),
     }
 
@@ -780,6 +895,13 @@ def fetch_candles_for_holdings(
           if (q.get("flow") and q["flow"].get("latest_volume") is not None)
           else 0.0
       )
+      short_vol = None
+      if isinstance(q.get("short_selling"), dict):
+        short_vol = q["short_selling"].get("volume")
+      credit_bal = None
+      if isinstance(q.get("credit_balance"), dict):
+        credit_bal = q["credit_balance"].get("balance")
+
       prev_bar = by_date.get(bar_date)
       if prev_bar:
         prev_bar["close"] = p_num
@@ -787,8 +909,12 @@ def fetch_candles_for_holdings(
         prev_bar["low"] = min(float(prev_bar.get("low", p_num)), p_num)
         if vol_num > 0:
           prev_bar["volume"] = vol_num
+        if short_vol is not None:
+          prev_bar["short_volume"] = short_vol
+        if credit_bal is not None:
+          prev_bar["credit_balance"] = credit_bal
       else:
-        by_date[bar_date] = {
+        new_bar = {
             "time": bar_date,
             "open": p_num,
             "high": p_num,
@@ -796,6 +922,11 @@ def fetch_candles_for_holdings(
             "close": p_num,
             "volume": vol_num,
         }
+        if short_vol is not None:
+          new_bar["short_volume"] = short_vol
+        if credit_bal is not None:
+          new_bar["credit_balance"] = credit_bal
+        by_date[bar_date] = new_bar
 
     sorted_bars = sorted(by_date.values(), key=lambda x: x["time"])
     result[ticker] = sorted_bars[-max_bars:]
