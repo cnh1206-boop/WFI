@@ -17,17 +17,23 @@ import yfinance as yf
 KST = timezone(timedelta(hours=9))
 with open("holdings.json", encoding="utf-8") as holdings_file:
   HOLDINGS = json.load(holdings_file)["holdings"]
+
 ANCHOR_FILE = Path("portfolio.json")
 if os.getenv("FORCE_UPDATE") != "1" and ANCHOR_FILE.exists():
-    try:
-        last_str = json.loads(ANCHOR_FILE.read_text(encoding="utf-8")).get("updated_at", "")
-        last_dt = datetime.strptime(last_str.replace(" KST", ""), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
-        if (datetime.now(KST) - last_dt).total_seconds() < 7200:
-            raise SystemExit(0)
-    except SystemExit:
-        raise
-    except Exception:
-        pass
+  try:
+    last_str = json.loads(ANCHOR_FILE.read_text(encoding="utf-8")).get(
+        "updated_at", ""
+    )
+    last_dt = datetime.strptime(
+        last_str.replace(" KST", ""), "%Y-%m-%d %H:%M"
+    ).replace(tzinfo=KST)
+    if (datetime.now(KST) - last_dt).total_seconds() < 7200:
+      raise SystemExit(0)
+  except SystemExit:
+    raise
+  except Exception:
+    pass
+
 MARKETS = [
     {"name": "S&P 500", "symbol": "^GSPC", "region": "미국"},
     {"name": "NASDAQ 종합", "symbol": "^IXIC", "region": "미국"},
@@ -354,6 +360,32 @@ def extract_flow_from_html_table(html_text):
   return parsed_days
 
 
+def fetch_naver_basic_quote(ticker):
+  url = f"https://m.stock.naver.com/api/stock/{ticker}/basic"
+  headers = {
+      "User-Agent": "Mozilla/5.0",
+      "Referer": f"https://m.stock.naver.com/domestic/stock/{ticker}/total",
+  }
+  try:
+    req = Request(url, headers=headers)
+    with urlopen(req, timeout=15) as resp:
+      data = json.loads(resp.read().decode("utf-8"))
+    price = parse_signed_int(data.get("closePrice"))
+    change = parse_signed_int(data.get("compareToPreviousClosePrice"))
+    ratio = float(str(data.get("fluctuationsRatio", "0")).replace(",", ""))
+    traded_at = (data.get("localTradedAt") or "")[:10]
+    if price is not None:
+      return {
+          "price": float(price),
+          "change": float(change or 0),
+          "change_percent": round(ratio, 4),
+          "as_of": traded_at or now_kst().strftime("%Y-%m-%d"),
+      }
+  except Exception as exc:
+    print(f"네이버 시세 조회 실패 ({ticker}): {exc}")
+  return None
+
+
 def _decode_js_string(raw_str):
   try:
     return json.loads(f'"{raw_str}"')
@@ -599,6 +631,19 @@ def fetch_quote(item):
 
     price = float(closes.iloc[-1])
     previous = float(closes.iloc[-2]) if len(closes) > 1 else price
+    as_of_str = str(closes.index[-1].date())
+    change_val = round(price - previous, 4)
+    change_pct_val = (
+        round((price - previous) / previous * 100, 4) if previous else 0
+    )
+
+    if market == "KR":
+      naver_q = fetch_naver_basic_quote(ticker_code)
+      if naver_q:
+        price = naver_q["price"]
+        change_val = naver_q["change"]
+        change_pct_val = naver_q["change_percent"]
+        as_of_str = naver_q["as_of"]
 
     volumes = history["Volume"].dropna() if "Volume" in history else None
     vol_ratio_20d = None
@@ -648,12 +693,10 @@ def fetch_quote(item):
     return {
         **item,
         "price": round(price, 4),
-        "change": round(price - previous, 4),
-        "change_percent": (
-            round((price - previous) / previous * 100, 4) if previous else 0
-        ),
+        "change": change_val,
+        "change_percent": change_pct_val,
         "currency": currency,
-        "as_of": str(closes.index[-1].date()),
+        "as_of": as_of_str,
         "flow": flow_info,
         "error": None,
     }
@@ -671,7 +714,9 @@ def fetch_quote(item):
     }
 
 
-def fetch_candles_for_holdings(holdings, quotes, out_path="candles.json", max_bars=140):
+def fetch_candles_for_holdings(
+    holdings, quotes, out_path="candles.json", max_bars=140
+):
   path = Path(out_path)
   existing = {}
   if path.exists():
