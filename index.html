@@ -124,6 +124,18 @@
                 <div id="marketGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 mb-5"></div>
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목 (수급 현황 포함)</h3>
                 <div id="holdingsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+
+                <!-- 종목 차트 -->
+                <div id="stockChartBox" class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h3 id="stockChartTitle" class="text-sm font-semibold text-slate-700 dark:text-slate-300">
+                            <i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> 종목 차트
+                        </h3>
+                        <div id="chartStockButtons" class="flex flex-wrap gap-1.5"></div>
+                    </div>
+                    <div id="stockChartContainer" class="w-full h-64 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700"></div>
+                </div>
+
                 <div class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
                     <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2"><i class="fa-solid fa-file-lines mr-1"></i>최근 보유기업 공시</h3>
                     <div id="disclosureList" class="text-sm text-slate-500">공시 정보를 확인하는 중...</div>
@@ -448,8 +460,13 @@
         let newsData = [];
         let portfolioData = null;
         let disclosuresData = null;
+        let candlesData = {};
         let poolHoldings = [];
         let myStockList = [];
+
+        let chartInstance = null;
+        let candleSeriesInstance = null;
+        let selectedChartTicker = null;
 
         let currentCategory = '보유종목';
         let currentMedia = 'all';
@@ -460,6 +477,10 @@
 
         function safeUrl(value) {
             return /^https:\/\//i.test(String(value || '')) ? escapeHtml(value) : '#';
+        }
+
+        function normalizeChartTicker(ticker) {
+            return String(ticker || '').replace(/\.(KS|KQ)$/i, '').trim().toUpperCase();
         }
 
         function getSearchQuery() {
@@ -633,6 +654,100 @@
             recalculateAveraging();
         }
 
+        function renderStockChart(ticker) {
+            const container = document.getElementById('stockChartContainer');
+            const titleEl = document.getElementById('stockChartTitle');
+            if (!container || typeof LightweightCharts === 'undefined') return;
+
+            const cleanKey = normalizeChartTicker(ticker);
+            const rawSeries = candlesData[cleanKey] || candlesData[ticker] || [];
+            const bars = Array.isArray(rawSeries) ? rawSeries : (Array.isArray(rawSeries.candles) ? rawSeries.candles : []);
+
+            const matchedHolding = (portfolioData && Array.isArray(portfolioData.holdings))
+                ? portfolioData.holdings.find(h => normalizeChartTicker(h.ticker) === cleanKey)
+                : null;
+            if (titleEl) {
+                titleEl.innerHTML = `<i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> ${escapeHtml(matchedHolding ? matchedHolding.name : (cleanKey || '종목'))} 차트`;
+            }
+
+            container.innerHTML = '';
+            if (!bars.length) {
+                container.innerHTML = '<div class="h-full flex items-center justify-center text-xs text-slate-400">표시할 일봉 차트 데이터가 없습니다.</div>';
+                return;
+            }
+
+            chartInstance = LightweightCharts.createChart(container, {
+                width: container.clientWidth || 600,
+                height: container.clientHeight || 256,
+                layout: {
+                    background: { color: 'transparent' },
+                    textColor: document.documentElement.classList.contains('dark') ? '#cbd5e1' : '#334155',
+                },
+                grid: {
+                    vertLines: { color: 'rgba(148, 163, 184, 0.15)' },
+                    horzLines: { color: 'rgba(148, 163, 184, 0.15)' },
+                },
+                rightPriceScale: { borderVisible: false },
+                timeScale: { borderVisible: false },
+            });
+
+            candleSeriesInstance = chartInstance.addCandlestickSeries({
+                upColor: '#e11d48',
+                downColor: '#2563eb',
+                borderVisible: false,
+                wickUpColor: '#e11d48',
+                wickDownColor: '#2563eb',
+            });
+
+            const formattedBars = bars
+                .filter(b => b && b.time && b.close != null)
+                .map(b => ({
+                    time: b.time,
+                    open: Number(b.open ?? b.close),
+                    high: Number(b.high ?? b.close),
+                    low: Number(b.low ?? b.close),
+                    close: Number(b.close),
+                }));
+
+            candleSeriesInstance.setData(formattedBars);
+            chartInstance.timeScale().fitContent();
+        }
+
+        function renderChartStockButtons() {
+            const btnWrap = document.getElementById('chartStockButtons');
+            if (!btnWrap) return;
+            const holdings = (portfolioData && Array.isArray(portfolioData.holdings)) ? portfolioData.holdings : [];
+            const activeTickers = new Set(myStockList.map(s => normalizeChartTicker(s.ticker)));
+            const list = activeTickers.size > 0
+                ? holdings.filter(h => activeTickers.has(normalizeChartTicker(h.ticker)))
+                : holdings;
+
+            if (!list.length) {
+                btnWrap.innerHTML = '';
+                return;
+            }
+
+            if (!selectedChartTicker || !list.some(h => normalizeChartTicker(h.ticker) === normalizeChartTicker(selectedChartTicker))) {
+                selectedChartTicker = list[0].ticker;
+            }
+
+            btnWrap.innerHTML = list.map(h => {
+                const isActive = normalizeChartTicker(h.ticker) === normalizeChartTicker(selectedChartTicker);
+                return `<button type="button" onclick="selectStockChart('${escapeHtml(h.ticker)}')" class="text-[11px] px-2.5 py-1 rounded-md font-medium transition ${
+                    isActive
+                        ? 'bg-brand-navy text-white'
+                        : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-600'
+                }">${escapeHtml(h.name)}</button>`;
+            }).join('');
+
+            renderStockChart(selectedChartTicker);
+        }
+
+        function selectStockChart(ticker) {
+            selectedChartTicker = ticker;
+            renderChartStockButtons();
+        }
+
         function filterCategory(category) {
             currentCategory = category;
             document.querySelectorAll('.category-btn').forEach(btn => {
@@ -665,6 +780,9 @@
                 sidebarColumn.classList.toggle('hidden', isCalc);
             }
 
+            if (category === '보유종목') {
+                renderChartStockButtons();
+            }
             if (!isCalc) {
                 renderNews();
             }
@@ -708,9 +826,9 @@
             }
 
             if (holdingsGrid && portfolioData && Array.isArray(portfolioData.holdings)) {
-                const activeTickers = new Set(myStockList.map(s => String(s.ticker).replace(/\.(KS|KQ)$/i, '').toUpperCase()));
+                const activeTickers = new Set(myStockList.map(s => normalizeChartTicker(s.ticker)));
                 const list = activeTickers.size > 0
-                    ? portfolioData.holdings.filter(h => activeTickers.has(String(h.ticker || '').toUpperCase()))
+                    ? portfolioData.holdings.filter(h => activeTickers.has(normalizeChartTicker(h.ticker)))
                     : portfolioData.holdings;
 
                 holdingsGrid.innerHTML = list.map(item => {
@@ -726,7 +844,7 @@
                         ? `<div class="text-[11px] text-slate-500 mt-0.5">거래량(20일비) <strong class="text-slate-700 dark:text-slate-200">${escapeHtml(flow.volume_ratio_20d)}%</strong></div>`
                         : '';
                     return `
-                        <div class="rounded-xl bg-slate-50 dark:bg-slate-900/70 p-3.5 border border-slate-200/80 dark:border-slate-700">
+                        <div onclick="selectStockChart('${escapeHtml(item.ticker)}')" class="cursor-pointer rounded-xl bg-slate-50 dark:bg-slate-900/70 p-3.5 border border-slate-200/80 dark:border-slate-700 hover:border-brand-blue transition">
                             <div class="flex items-start justify-between gap-2">
                                 <div>
                                     <div class="text-sm font-bold text-slate-900 dark:text-white">${escapeHtml(item.name)}</div>
@@ -745,6 +863,7 @@
                 }).join('');
             }
             populateCalcStockOptions();
+            renderChartStockButtons();
         }
 
         function renderDisclosures() {
@@ -939,6 +1058,9 @@
             if (icon) {
                 icon.className = isDark ? 'fa-solid fa-sun text-base sm:text-lg text-amber-400' : 'fa-solid fa-moon text-base sm:text-lg';
             }
+            if (selectedChartTicker) {
+                renderStockChart(selectedChartTicker);
+            }
         }
 
         function toggleDarkMode() {
@@ -978,6 +1100,11 @@
             } catch (e) {}
 
             try {
+                const cRes = await fetch('candles.json', { cache: 'no-store' });
+                if (cRes.ok) candlesData = await cRes.json() || {};
+            } catch (e) {}
+
+            try {
                 const dRes = await fetch('disclosures.json', { cache: 'no-store' });
                 if (dRes.ok) disclosuresData = await dRes.json();
             } catch (e) {}
@@ -994,6 +1121,12 @@
             renderDisclosures();
             renderNews();
         }
+
+        window.addEventListener('resize', () => {
+            if (selectedChartTicker && currentCategory === '보유종목') {
+                renderStockChart(selectedChartTicker);
+            }
+        });
 
         document.addEventListener('DOMContentLoaded', initDashboard);
     </script>
