@@ -97,7 +97,7 @@
                     <button onclick="filterCategory('보유종목 섹터뉴스')" class="category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">보유종목 섹터뉴스</button>
                     <button onclick="filterCategory('세계 증시동향')" class="category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">세계 증시동향</button>
                     <button onclick="filterCategory('전체')" class="category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">전체뉴스</button>
-                    <button onclick="filterCategory('스크랩북')" class="category-btn whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">스크랩북</button>
+                   
                 </div>
             </div>
         </nav>
@@ -921,8 +921,7 @@ function formatSignedQty(val) {
             const q = getSearchQuery();
             const filtered = (Array.isArray(newsData) ? newsData : []).filter(item => {
                 if (isNoisePoliticalClashItem(item)) return false;
-                if (currentCategory === '스크랩북' && !item.scraped) return false;
-                if (!['전체', '스크랩북'].includes(currentCategory) && item.category !== currentCategory) return false;
+                if (currentCategory !== '전체' && item.category !== currentCategory) return false;
                 if (currentMedia !== 'all' && !String(item.media || '').toLowerCase().includes(currentMedia.toLowerCase())) return false;
                 if (q) {
                     const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.media || ''}`.toLowerCase();
