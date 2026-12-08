@@ -125,15 +125,61 @@
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목 (수급 현황 포함)</h3>
                 <div id="holdingsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
 
-                <!-- 종목 차트 -->
-                <div id="stockChartBox" class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <!-- 종목 차트 (5, 10, 20, 60일선 + 거래량 + 수급/공매도/신용 지표 + 공시·뉴스 연계 AI 코멘트) -->
+                <div id="stockChartBox" class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
                         <h3 id="stockChartTitle" class="text-sm font-semibold text-slate-700 dark:text-slate-300">
                             <i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> 종목 차트
                         </h3>
                         <div id="chartStockButtons" class="flex flex-wrap gap-1.5"></div>
                     </div>
-                    <div id="stockChartContainer" class="w-full h-64 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700"></div>
+
+                    <!-- 수급 · 거래량 · 공매도 · 신용거래 요약 바 -->
+                    <div id="chartIndicatorsBar" class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
+                            <span class="text-slate-400 block text-[11px]">거래량</span>
+                            <strong id="indVolume" class="text-slate-900 dark:text-white">-</strong>
+                        </div>
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
+                            <span class="text-slate-400 block text-[11px]">외인 / 기관 순매매</span>
+                            <strong id="indFlow" class="text-slate-900 dark:text-white">-</strong>
+                        </div>
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
+                            <span class="text-slate-400 block text-[11px]">공매도</span>
+                            <strong id="indShort" class="text-slate-900 dark:text-white">-</strong>
+                        </div>
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
+                            <span class="text-slate-400 block text-[11px]">신용거래</span>
+                            <strong id="indCredit" class="text-slate-900 dark:text-white">-</strong>
+                        </div>
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700 col-span-2 sm:col-span-1">
+                            <span class="text-slate-400 block text-[11px]">이평선 (5 / 10 / 20 / 60)</span>
+                            <div id="maLegendValues" class="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-semibold mt-0.5">
+                                <span style="color:#f59e0b">5:-</span>
+                                <span style="color:#10b981">10:-</span>
+                                <span style="color:#ec4899">20:-</span>
+                                <span style="color:#8b5cf6">60:-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="stockChartContainer" class="w-full h-80 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700"></div>
+
+                    <!-- AI 차트분석 코멘트 박스 (공시 · 최신 뉴스 · 기술적 지표 연계) -->
+                    <div id="aiChartCommentBox" class="rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border border-blue-200/70 dark:border-slate-700 p-3.5 space-y-2">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-brand-navy dark:text-blue-400 flex items-center">
+                                <i class="fa-solid fa-robot mr-1.5"></i> AI 차트분석 코멘트
+                            </span>
+                            <span id="aiChartSignalBadge" class="text-[11px] px-2 py-0.5 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600 font-semibold">
+                                분석 대기
+                            </span>
+                        </div>
+                        <p id="aiChartCommentText" class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                            종목을 선택하면 이평선 배열, 거래량·수급, 관련 공시 및 최신 뉴스를 종합한 분석 코멘트를 생성합니다.
+                        </p>
+                        <div id="aiChartContextLinks" class="text-[11px] text-slate-600 dark:text-slate-300 border-t border-blue-200/60 dark:border-slate-700/80 pt-2 space-y-1"></div>
+                    </div>
                 </div>
 
                 <div class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4">
@@ -466,6 +512,8 @@
 
         let chartInstance = null;
         let candleSeriesInstance = null;
+        let volumeSeriesInstance = null;
+        let maSeriesMap = {};
         let selectedChartTicker = null;
 
         let currentCategory = '보유종목';
@@ -654,6 +702,232 @@
             recalculateAveraging();
         }
 
+        function calculateSMA(bars, period) {
+            const out = [];
+            let sum = 0;
+            for (let i = 0; i < bars.length; i++) {
+                const val = Number(bars[i].close);
+                sum += val;
+                if (i >= period) {
+                    sum -= Number(bars[i - period].close);
+                }
+                if (i >= period - 1) {
+                    out.push({
+                        time: bars[i].time,
+                        value: Number((sum / period).toFixed(4))
+                    });
+                }
+            }
+            return out;
+        }
+
+        function formatSignedCompact(val) {
+            if (val == null || !Number.isFinite(Number(val))) return '-';
+            const n = Number(val);
+            return `${n > 0 ? '+' : ''}${formatCalcNumber(n)}`;
+        }
+
+        function getStockKeywords(holding, cleanTicker) {
+            const name = String(holding?.name || '').trim();
+            const code = normalizeChartTicker(holding?.ticker || cleanTicker);
+            const catalogHit = STOCK_SEARCH_CATALOG.find(c =>
+                normalizeChartTicker(c.ticker) === code || (name && c.name.toLowerCase() === name.toLowerCase())
+            );
+            const keys = new Set([
+                ...(name ? [name.toLowerCase()] : []),
+                ...(code && code.length >= 2 ? [code.toLowerCase()] : []),
+                ...((catalogHit && catalogHit.keywords) ? catalogHit.keywords.map(k => k.toLowerCase()) : [])
+            ]);
+            return Array.from(keys);
+        }
+
+        function findRelatedDisclosures(holding, cleanTicker) {
+            const items = (disclosuresData && Array.isArray(disclosuresData.items)) ? disclosuresData.items : [];
+            const keys = getStockKeywords(holding, cleanTicker);
+            if (!keys.length) return [];
+            return items.filter(d => {
+                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`.toLowerCase();
+                return keys.some(k => k.length >= 2 && blob.includes(k));
+            }).slice(0, 2);
+        }
+
+        function findRelatedNews(holding, cleanTicker) {
+            const keys = getStockKeywords(holding, cleanTicker);
+            if (!keys.length) return [];
+            return (newsData || []).filter(item => {
+                if (isNoisePoliticalClashItem(item)) return false;
+                const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
+                return keys.some(k => k.length >= 2 && blob.includes(k));
+            }).slice(0, 2);
+        }
+
+        function updateAiChartComment(holding, rawSeries, bars, maLatestMap, cleanTicker) {
+            const badgeEl = document.getElementById('aiChartSignalBadge');
+            const textEl = document.getElementById('aiChartCommentText');
+            const ctxEl = document.getElementById('aiChartContextLinks');
+            if (!badgeEl || !textEl) return;
+
+            const stockName = (holding && holding.name) || cleanTicker || '선택 종목';
+            const relatedDisclosures = findRelatedDisclosures(holding, cleanTicker);
+            const relatedNews = findRelatedNews(holding, cleanTicker);
+
+            if (!bars.length) {
+                badgeEl.textContent = '데이터 없음';
+                textEl.textContent = `${stockName}의 일봉 차트 데이터가 없어 기술적 코멘트를 생성할 수 없습니다.`;
+                if (ctxEl) ctxEl.innerHTML = '';
+                return;
+            }
+
+            const lastBar = bars[bars.length - 1];
+            const prevBar = bars.length > 1 ? bars[bars.length - 2] : null;
+            const close = Number(lastBar.close);
+            const ma5 = maLatestMap[5];
+            const ma10 = maLatestMap[10];
+            const ma20 = maLatestMap[20];
+            const ma60 = maLatestMap[60];
+
+            const parts = [];
+            let signal = '중립·관망';
+
+            if (ma5 != null && ma20 != null && ma60 != null) {
+                if (close > ma5 && ma5 > ma20 && ma20 > ma60) {
+                    signal = '상승 추세 우위';
+                    parts.push(`현재가(${formatCalcNumber(close)})가 5·20·60일선 위에 위치하고 이평선이 정배열 흐름을 보여 상방 모멘텀이 우세합니다.`);
+                } else if (close < ma5 && ma5 < ma20 && ma20 < ma60) {
+                    signal = '하락 추세 주의';
+                    parts.push(`현재가(${formatCalcNumber(close)})가 5·20·60일선 아래에 있어 반등 시 이평선 저항 안착 여부를 확인해야 합니다.`);
+                } else if (close > ma20) {
+                    signal = '단기 반등·지지 테스트';
+                    parts.push(`20일선(${formatCalcNumber(ma20)}) 위에서 거래되며 단기 회복 흐름을 이어가고 있습니다.${ma60 != null ? ` 60일선(${formatCalcNumber(ma60)})과의 이격 흐름도 함께 체크하세요.` : ''}`);
+                } else {
+                    signal = '조정·지지 확인';
+                    parts.push(`20일선(${formatCalcNumber(ma20)}) 아래에서 숨고르기 중이며${ma5 != null ? ` 5일선(${formatCalcNumber(ma5)}) 회복 여부` : ' 단기 지지선 확인'}가 중요합니다.`);
+                }
+            } else if (prevBar) {
+                const diffPct = prevBar.close > 0 ? ((close - prevBar.close) / prevBar.close) * 100 : 0;
+                signal = diffPct >= 0 ? '단기 강세' : '단기 약세';
+                parts.push(`직전일 대비 ${diffPct >= 0 ? '+' : ''}${diffPct.toFixed(2)}% 움직였습니다.`);
+            }
+
+            const flow = (holding && holding.flow) || (rawSeries && rawSeries.flow) || {};
+            if (flow.volume_ratio_20d != null) {
+                const vr = Number(flow.volume_ratio_20d);
+                if (vr >= 150) {
+                    parts.push(`거래량이 20일 평균 대비 ${vr}%로 크게 늘어나 뉴스·공시 이슈가 가격 변동으로 연결되는 구간입니다.`);
+                } else if (vr <= 70) {
+                    parts.push(`거래량이 20일 평균 대비 ${vr}%로 위축되어 이벤트 소화 후 방향성 확인이 필요합니다.`);
+                } else {
+                    parts.push(`거래량은 20일 평균 대비 ${vr}% 수준입니다.`);
+                }
+            }
+
+            if (flow.foreign_net_latest != null || flow.institution_net_latest != null) {
+                const f = Number(flow.foreign_net_latest || 0);
+                const ins = Number(flow.institution_net_latest || 0);
+                parts.push(`수급은 외국인 ${formatSignedCompact(f)}, 기관 ${formatSignedCompact(ins)}으로 집계되었습니다.`);
+            }
+
+            if (relatedDisclosures.length || relatedNews.length) {
+                const leadNews = relatedNews[0];
+                const leadDisc = relatedDisclosures[0];
+                if (leadNews && leadDisc) {
+                    parts.push(`최근 공시('${leadDisc.title}')와 뉴스('${leadNews.title}') 이슈가 겹치며, 해당 재료가 이평선 지지·돌파를 뒷받침하는지 함께 확인해야 합니다.`);
+                } else if (leadNews) {
+                    parts.push(`관련 최신 뉴스('${leadNews.title}') 모멘텀이 차트 상 단기 추세 유지 또는 저항 돌파로 이어지는지 주목할 시점입니다.`);
+                } else if (leadDisc) {
+                    parts.push(`최근 공시('${leadDisc.title}') 발표 이후 거래량과 이평선 반응으로 시장의 소화 강도를 점검해 볼 수 있습니다.`);
+                }
+            } else {
+                parts.push('선택 종목과 직접 매칭된 최신 공시·뉴스가 없어 기술적 지표와 수급 중심으로 해석했습니다.');
+            }
+
+            badgeEl.textContent = signal;
+            textEl.textContent = parts.join(' ');
+
+            if (ctxEl) {
+                const rows = [];
+                relatedDisclosures.forEach(d => {
+                    rows.push(`<div><span class="font-semibold text-brand-navy dark:text-blue-300">[공시 ${escapeHtml(d.date || '')}]</span> <a href="${safeUrl(d.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(d.title || '')}</a></div>`);
+                });
+                relatedNews.forEach(n => {
+                    rows.push(`<div><span class="font-semibold text-brand-plum dark:text-fuchsia-300">[뉴스 ${escapeHtml(n.media || '')}]</span> <a href="${safeUrl(n.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(n.title || '')}</a></div>`);
+                });
+                ctxEl.innerHTML = rows.join('');
+                ctxEl.classList.toggle('hidden', rows.length === 0);
+            }
+        }
+
+        function updateChartIndicatorSummary(holding, rawSeries, bars, maLatestMap, cleanTicker) {
+            const volEl = document.getElementById('indVolume');
+            const flowEl = document.getElementById('indFlow');
+            const shortEl = document.getElementById('indShort');
+            const creditEl = document.getElementById('indCredit');
+            const maLegendEl = document.getElementById('maLegendValues');
+
+            const lastBar = bars.length ? bars[bars.length - 1] : null;
+            const flow = (holding && holding.flow) || (rawSeries && rawSeries.flow) || {};
+            const shortInfo = (holding && (holding.short_selling ?? holding.short)) || (rawSeries && (rawSeries.short_selling ?? rawSeries.short)) || null;
+            const creditInfo = (holding && (holding.credit_balance ?? holding.credit ?? holding.margin)) || (rawSeries && (rawSeries.credit_balance ?? rawSeries.credit ?? rawSeries.margin)) || null;
+
+            if (volEl) {
+                const volVal = (lastBar && lastBar.volume != null)
+                    ? formatCalcNumber(Number(lastBar.volume))
+                    : (flow.volume_ratio_20d != null ? `20일비 ${flow.volume_ratio_20d}%` : '-');
+                volEl.textContent = volVal;
+            }
+
+            if (flowEl) {
+                const fVal = flow.foreign_net_latest;
+                const iVal = flow.institution_net_latest;
+                if (fVal != null || iVal != null) {
+                    flowEl.textContent = `외 ${formatSignedCompact(fVal)} / 기 ${formatSignedCompact(iVal)}`;
+                } else {
+                    flowEl.textContent = '-';
+                }
+            }
+
+            if (shortEl) {
+                if (shortInfo && typeof shortInfo === 'object') {
+                    const sVol = shortInfo.volume ?? shortInfo.qty ?? shortInfo.latest ?? shortInfo.balance;
+                    const sRatio = shortInfo.ratio ?? shortInfo.rate;
+                    shortEl.textContent = sVol != null
+                        ? `${formatCalcNumber(Number(sVol))}${sRatio != null ? ` (${sRatio}%)` : ''}`
+                        : '-';
+                } else if (shortInfo != null) {
+                    shortEl.textContent = String(shortInfo);
+                } else {
+                    shortEl.textContent = '-';
+                }
+            }
+
+            if (creditEl) {
+                if (creditInfo && typeof creditInfo === 'object') {
+                    const cVal = creditInfo.balance ?? creditInfo.amount ?? creditInfo.latest ?? creditInfo.qty;
+                    const cRate = creditInfo.rate ?? creditInfo.ratio;
+                    creditEl.textContent = cVal != null
+                        ? `${formatCalcNumber(Number(cVal))}${cRate != null ? ` (${cRate}%)` : ''}`
+                        : '-';
+                } else if (creditInfo != null) {
+                    creditEl.textContent = String(creditInfo);
+                } else {
+                    creditEl.textContent = '-';
+                }
+            }
+
+            if (maLegendEl) {
+                const dec = (holding && holding.currency === 'USD') ? 2 : 0;
+                const fmtMa = v => (v != null && Number.isFinite(Number(v))) ? formatCalcNumber(Number(v), dec) : '-';
+                maLegendEl.innerHTML = `
+                    <span style="color:#f59e0b">5:${fmtMa(maLatestMap[5])}</span>
+                    <span style="color:#10b981">10:${fmtMa(maLatestMap[10])}</span>
+                    <span style="color:#ec4899">20:${fmtMa(maLatestMap[20])}</span>
+                    <span style="color:#8b5cf6">60:${fmtMa(maLatestMap[60])}</span>
+                `;
+            }
+
+            updateAiChartComment(holding, rawSeries, bars, maLatestMap, cleanTicker);
+        }
+
         function renderStockChart(ticker) {
             const container = document.getElementById('stockChartContainer');
             const titleEl = document.getElementById('stockChartTitle');
@@ -666,22 +940,46 @@
             const matchedHolding = (portfolioData && Array.isArray(portfolioData.holdings))
                 ? portfolioData.holdings.find(h => normalizeChartTicker(h.ticker) === cleanKey)
                 : null;
+
             if (titleEl) {
                 titleEl.innerHTML = `<i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> ${escapeHtml(matchedHolding ? matchedHolding.name : (cleanKey || '종목'))} 차트`;
             }
 
+            const cleanBars = bars
+                .filter(b => b && b.time && b.close != null)
+                .map(b => ({
+                    time: b.time,
+                    open: Number(b.open ?? b.close),
+                    high: Number(b.high ?? b.close),
+                    low: Number(b.low ?? b.close),
+                    close: Number(b.close),
+                    volume: b.volume != null ? Number(b.volume) : null,
+                }));
+
+            const maPeriods = [5, 10, 20, 60];
+            const maLatestMap = {};
+            const maSeriesData = {};
+            maPeriods.forEach(p => {
+                const series = calculateSMA(cleanBars, p);
+                maSeriesData[p] = series;
+                maLatestMap[p] = series.length ? series[series.length - 1].value : null;
+            });
+
+            updateChartIndicatorSummary(matchedHolding, rawSeries, cleanBars, maLatestMap, cleanKey);
+
             container.innerHTML = '';
-            if (!bars.length) {
+            if (!cleanBars.length) {
                 container.innerHTML = '<div class="h-full flex items-center justify-center text-xs text-slate-400">표시할 일봉 차트 데이터가 없습니다.</div>';
                 return;
             }
 
+            const isDark = document.documentElement.classList.contains('dark');
             chartInstance = LightweightCharts.createChart(container, {
                 width: container.clientWidth || 600,
-                height: container.clientHeight || 256,
+                height: container.clientHeight || 320,
                 layout: {
                     background: { color: 'transparent' },
-                    textColor: document.documentElement.classList.contains('dark') ? '#cbd5e1' : '#334155',
+                    textColor: isDark ? '#cbd5e1' : '#334155',
                 },
                 grid: {
                     vertLines: { color: 'rgba(148, 163, 184, 0.15)' },
@@ -698,18 +996,47 @@
                 wickUpColor: '#e11d48',
                 wickDownColor: '#2563eb',
             });
+            candleSeriesInstance.setData(cleanBars.map(({ time, open, high, low, close }) => ({ time, open, high, low, close })));
 
-            const formattedBars = bars
-                .filter(b => b && b.time && b.close != null)
+            const maColors = {
+                5: '#f59e0b',
+                10: '#10b981',
+                20: '#ec4899',
+                60: '#8b5cf6',
+            };
+
+            maSeriesMap = {};
+            maPeriods.forEach(p => {
+                const lineSeries = chartInstance.addLineSeries({
+                    color: maColors[p],
+                    lineWidth: 1.5,
+                    priceLineVisible: false,
+                    lastValueVisible: false,
+                });
+                lineSeries.setData(maSeriesData[p]);
+                maSeriesMap[p] = lineSeries;
+            });
+
+            const volumeBars = cleanBars
+                .filter(b => b.volume != null && Number.isFinite(b.volume))
                 .map(b => ({
                     time: b.time,
-                    open: Number(b.open ?? b.close),
-                    high: Number(b.high ?? b.close),
-                    low: Number(b.low ?? b.close),
-                    close: Number(b.close),
+                    value: b.volume,
+                    color: b.close >= b.open ? 'rgba(225, 29, 72, 0.35)' : 'rgba(37, 99, 235, 0.35)',
                 }));
 
-            candleSeriesInstance.setData(formattedBars);
+            if (volumeBars.length) {
+                volumeSeriesInstance = chartInstance.addHistogramSeries({
+                    priceFormat: { type: 'volume' },
+                    priceScaleId: 'volume',
+                    lastValueVisible: false,
+                });
+                chartInstance.priceScale('volume').applyOptions({
+                    scaleMargins: { top: 0.8, bottom: 0 },
+                });
+                volumeSeriesInstance.setData(volumeBars);
+            }
+
             chartInstance.timeScale().fitContent();
         }
 
@@ -880,6 +1207,9 @@
                     <span class="text-slate-400">${escapeHtml(d.date || '')}</span>
                 </li>
             `).join('')}</ul>`;
+            if (selectedChartTicker) {
+                renderStockChart(selectedChartTicker);
+            }
         }
 
         function renderNews() {
