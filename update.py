@@ -4,6 +4,7 @@ from html import unescape
 from io import BytesIO
 import json
 import os
+from pathlib import Path
 import re
 import time
 from urllib.parse import urlencode
@@ -660,6 +661,93 @@ def fetch_quote(item):
     }
 
 
+def fetch_candles_for_holdings(holdings, quotes, out_path="candles.json", max_bars=140):
+  path = Path(out_path)
+  existing = {}
+  if path.exists():
+    try:
+      existing = json.loads(path.read_text(encoding="utf-8")) or {}
+    except Exception:
+      existing = {}
+
+  quote_by_ticker = {
+      str(q.get("ticker", "")).strip(): q
+      for q in (quotes or [])
+      if q and q.get("ticker")
+  }
+  today_kst_str = now_kst().strftime("%Y-%m-%d")
+
+  result = {}
+  for holding in holdings:
+    ticker = str(holding.get("ticker", "")).strip()
+    symbol = str(holding.get("symbol", "")).strip()
+    if not ticker or not symbol:
+      continue
+
+    by_date = {
+        b["time"]: b
+        for b in (existing.get(ticker) or [])
+        if isinstance(b, dict) and b.get("time")
+    }
+
+    try:
+      hist = yf.Ticker(symbol).history(
+          period="6mo", interval="1d", auto_adjust=False
+      )
+      if hist is not None and not hist.empty:
+        for idx, row in hist.iterrows():
+          close_val = row.get("Close")
+          if close_val is None or close_val != close_val:
+            continue
+          open_val = row.get("Open")
+          high_val = row.get("High")
+          low_val = row.get("Low")
+          vol_val = row.get("Volume")
+          d_str = str(idx.date())
+          c_num = float(close_val)
+          by_date[d_str] = {
+              "time": d_str,
+              "open": float(open_val) if open_val == open_val else c_num,
+              "high": float(high_val) if high_val == high_val else c_num,
+              "low": float(low_val) if low_val == low_val else c_num,
+              "close": c_num,
+              "volume": float(vol_val) if vol_val == vol_val else 0.0,
+          }
+    except Exception as exc:
+      print(f"일봉 조회 실패 ({holding.get('name', ticker)} / {symbol}): {exc}")
+
+    q = quote_by_ticker.get(ticker)
+    if q and q.get("price") is not None:
+      bar_date = q.get("as_of") or today_kst_str
+      p_num = float(q["price"])
+      vol_num = (
+          float(q["flow"]["latest_volume"])
+          if (q.get("flow") and q["flow"].get("latest_volume") is not None)
+          else 0.0
+      )
+      prev_bar = by_date.get(bar_date)
+      if prev_bar:
+        prev_bar["close"] = p_num
+        prev_bar["high"] = max(float(prev_bar.get("high", p_num)), p_num)
+        prev_bar["low"] = min(float(prev_bar.get("low", p_num)), p_num)
+        if vol_num > 0:
+          prev_bar["volume"] = vol_num
+      else:
+        by_date[bar_date] = {
+            "time": bar_date,
+            "open": p_num,
+            "high": p_num,
+            "low": p_num,
+            "close": p_num,
+            "volume": vol_num,
+        }
+
+    sorted_bars = sorted(by_date.values(), key=lambda x: x["time"])
+    result[ticker] = sorted_bars[-max_bars:]
+
+  return result
+
+
 def fetch_market_indices():
   return [
       fetch_quote({**item, "ticker": item["symbol"], "market": "INDEX"})
@@ -995,11 +1083,15 @@ def fetch_dart_disclosures():
 
 def main():
   updated_at = now_kst().strftime("%Y-%m-%d %H:%M KST")
+  holdings_quotes = [fetch_quote(holding) for holding in HOLDINGS]
   portfolio = {
       "updated_at": updated_at,
       "indices": fetch_market_indices(),
-      "holdings": [fetch_quote(holding) for holding in HOLDINGS],
+      "holdings": holdings_quotes,
   }
+  candles = fetch_candles_for_holdings(
+      HOLDINGS, holdings_quotes, out_path="candles.json"
+  )
   news = {"updated_at": updated_at, "articles": fetch_news()}
   dart_key_configured = bool(os.getenv("OPEN_DART_API_KEY"))
   disclosures = {
@@ -1009,6 +1101,7 @@ def main():
   }
   for filename, data in (
       ("portfolio.json", portfolio),
+      ("candles.json", candles),
       ("news.json", news),
       ("disclosures.json", disclosures),
   ):
