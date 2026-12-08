@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 07:03 KST",
+  "updated_at": "2026-12-09 07:10 KST",
   "articles": [
     {
       "id": 1,
@@ -67,6 +67,38 @@
     },
     {
       "id": 5,
+      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-09 07:06",
+      "summary1": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "summary2": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” - 글로벌이코노믹",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "글로벌이코노믹",
+      "date": "2026-12-09 07:05",
+      "summary1": "모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” - 글로벌이코노믹",
+      "summary2": "모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려” 글로벌이코노믹",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3J0TXdNRUNyLWY5WlhTUFlOWVZPX1NhQTk5NzA4UXIxVzQ2d2gyUnJXUEVYUG9sd3Rka05oNkpBQm4tVkpZbU4tUjlucExNZlhGMlJFenE3RnJuTTh3clRVM3NvSE9ENlpISklFUjVQSkVCbU1LcW1ZRWk4RnExYXRB?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "Lululemon says it will exit footwear category, reports declining sales",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +114,23 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
+      "title": "[오늘 재경부 등 경제부처 일정]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 07:00",
+      "summary1": "[오늘 재경부 등 경제부처 일정]",
+      "summary2": "[재정경제부]▲08:00 부총리 대외경제장관회의(서울청사)▲09:00 부총리 비상경제장관회의(서울청사)▲14:00 부총리 기업성장포럼(상장회사회관)▲17:30 부총리 AMRO 소장 예방(비공개)▲2차관 OECD 고위급 투자위원회(프랑스 파리)※비상경제장관회의 개최(08:00)※새로운 시장은 열고, 투자의 길은 넓힙니다\" 현장중심 기업투자·혁신 지원방안(3차) 발표(08:00)※제278차 대외경제장관회의 개최(08:00)※아시아개발은행 2026년 아시아경제전망(보충전망) 발표(09:00)※KDI-브루킹스연구소, \"변화하는 세계 질서",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448640",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "Lululemon has gotten off to a tough start this holiday season",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 10,
       "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 11,
       "title": "Has inflation peaked? This bond giant says yes.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 12,
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "'GDP 나우', 4분기 성장률 '3.1%→1.6%' 대폭 하향…추정 개시 후 최저",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,7 +258,39 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
+      "title": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-09 06:30",
+      "summary1": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120869946",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "\"내년에 쏠쏠하겠네\"…비과세 배당 기대에 금융지주 '쑥' [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-09 06:30",
+      "summary1": "\"내년에 쏠쏠하겠네\"…비과세 배당 기대에 금융지주 '쑥' [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120869886",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -244,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "美 20~30년물 국채 9.1억달러 바이백…최대 한도 대폭 미달(상보)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -276,23 +356,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-09 06:15",
-      "summary1": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "summary2": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 23,
       "title": "앤트로픽, 클로드 암호 해독 금지하는 보안 업데이트 단행",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,25 +372,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[뉴욕증시-1보] 반도체 비껴간 매수세…3대 지수 동반 강세 마감",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 06:08",
-      "summary1": "[뉴욕증시-1보] 반도체 비껴간 매수세…3대 지수 동반 강세 마감",
-      "summary2": "뉴욕증시의 3대 주가지수가 3거래일 만에 동반 상승했다.연방공개시장위원회(FOMC) 회의 결과 발표를 하루 앞두고 경계감이 이어지는 가운데 기술주 내에서 뚜렷한 차별화가 나타났다.엔비디아를 비롯한 반도체주가 약세를 이어갔으나 소프트웨어 관련주가 강세를 보이며 증시 반등을 이끌었다.8일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 318.19포인트(0.63%) 상승한 50,738.80에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 34.54포인트(0.48%) 오른 7,257.08, 나스닥 종합지",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448635",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 24,
       "title": "[속보] 美 반도체지수 0.65%↓…마이크론 1.93% 하락·SK하닉 ADR 2.47% 상승",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -342,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -358,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -374,7 +420,25 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
+      "title": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-09 05:04",
+      "summary1": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst - TIKR.com",
+      "summary2": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSndtb2lTSUNLRU1GLTJVM3l3d2FiN2JUTWhFY3RYdkRnOFAtX2Q5cUF1eFRPLVpxVkNMRUVLTFNiOEZkWWRrVnRyZ0RQSk1ldVVxaldlXy1CWTlnaEQ2d1lxcl9wU3lJUmZrMzJ1YnpYRTBodUpHZ1JTSXpTTFVVZzYxS0wtUnJaWnY5X1dMN3lOZHZDU1A1eFpEOHprZHpGb1VoZ3U0LVpWSkktZmhzQkV2N3IzcDdtdjVvOFp2WQ?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 28,
       "title": "“머스크 형만 믿고 있었는데”…스페이스X 합병 결렬에 테슬라 ‘뚝’",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -393,7 +457,25 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 29,
+      "title": "Posco Holdings Inc (PKX) 주식 움직였습니다 상승 7.54%에 12월8일: 변동 원인 - TradingKey",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TradingKey",
+      "date": "2026-12-09 03:17",
+      "summary1": "Posco Holdings Inc (PKX) 주식 움직였습니다 상승 7.54%에 12월8일: 변동 원인 - TradingKey",
+      "summary2": "Posco Holdings Inc (PKX) 주식 움직였습니다 상승 7.54%에 12월8일: 변동 원인 TradingKey",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkJOTGNLUTZlbmFQeTFvRUJiSWNTOEFLc193UHFGdjFnREE5S3RIRncwQ09pa3BpblJQOGpFT29nRENKb2dCNTcwa2F6REJpaEI5VDdjcUVRZ1FpRHI2U01DbVdWYzRidmxEUDg2VDVvRlNSR0lNa1IxT0FVcXJ5SmdndGF4TVlzZ1IwQ0NB?oc=5",
+      "related_tickers": [
+        "005490"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 30,
       "title": "\"비싼 무기 시대는 끝났다…美 군사전략 뒤흔든 '값싼 드론' [이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -409,7 +491,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 31,
       "title": "텍사스 발전소 삽도 안 떴는데 … 전체 공사비 45% 달라는 美",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -425,7 +507,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 32,
       "title": "美 \"76억달러 추가 송금하라\"… G20 앞두고 대미투자 요구",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -441,7 +523,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 33,
       "title": "철강株 바닥 찍었나…현대제철 12% '쑥'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -457,7 +539,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 34,
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -473,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 35,
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -489,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 36,
       "title": "월가 \"12월 25bp 인상\" 한목소리…관건은 내년 한 번이냐, 두 번이냐 [Fed 워치]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -501,90 +583,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612097780i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "엔비디아 충격 딛고 반등 출발한 美 증시…소프트웨어주 강세 [월가 업&다운]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-09 00:19",
-      "summary1": "엔비디아 충격 딛고 반등 출발한 美 증시…소프트웨어주 강세 [월가 업&다운]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612097784i",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "홀로그램으로 만나는 최애…뉴욕 홀린 K팬덤의 힘",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-09 00:02",
-      "summary1": "홀로그램으로 만나는 최애…뉴욕 홀린 K팬덤의 힘",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612097778i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "컴캐스트 분사 기대에 상승…월가 “넷플릭스가 인수하는 게 적합” [월가 업&다운]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-08 23:16",
-      "summary1": "컴캐스트 분사 기대에 상승…월가 “넷플릭스가 인수하는 게 적합” [월가 업&다운]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612087760i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "테슬라·스페이스X 합병 무산에도 월가 “재추진 가능” [월가 업&다운]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-08 23:07",
-      "summary1": "테슬라·스페이스X 합병 무산에도 월가 “재추진 가능” [월가 업&다운]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612087756i",
-      "related_tickers": [
-        "TSLA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "獨 극우, 州정부 집권…2차대전 이후 80년만",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-08 22:54",
-      "summary1": "獨 극우, 州정부 집권…2차대전 이후 80년만",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120877431",
       "related_tickers": [],
       "scraped": false
     }
