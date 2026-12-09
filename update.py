@@ -27,7 +27,7 @@ if os.getenv("FORCE_UPDATE") != "1" and ANCHOR_FILE.exists():
     last_dt = datetime.strptime(
         last_str.replace(" KST", ""), "%Y-%m-%d %H:%M"
     ).replace(tzinfo=KST)
-    if (datetime.now(KST) - last_dt).total_seconds() < 7200:
+    if (datetime.now(KST) - last_dt).total_seconds() < 3500:
       raise SystemExit(0)
   except SystemExit:
     raise
@@ -108,7 +108,6 @@ DIRECT_RSS_FEEDS = [
     },
 ]
 
-# 순수 정치·사법·탄핵 공방 문구 (단독 등장 + 경제/시장 신호 부재 시에만 제외)
 POLITICAL_CLASH_PHRASES = [
     "사법부 탄압",
     "재판 재개",
@@ -126,7 +125,6 @@ POLITICAL_CLASH_PHRASES = [
     "항소심",
 ]
 
-# 경제·증시·산업·종목 신호가 있으면 정치 언급이 섞여도 살리기 위한 키워드
 ECONOMIC_MARKET_SIGNALS = [
     "증시",
     "코스피",
@@ -181,7 +179,6 @@ ECONOMIC_MARKET_SIGNALS = [
     "m&a",
 ]
 
-# 보유종목 자체와 직접 연관된 키워드
 TICKER_DIRECT_KEYWORDS = {
     "005490": ["posco holdings", "posco홀딩스", "포스코홀딩스"],
     "000660": ["sk hynix", "sk하이닉스", "하이닉스"],
@@ -195,7 +192,6 @@ TICKER_DIRECT_KEYWORDS = {
     "453850": ["ace 미국30년국채액티브", "미국30년국채액티브"],
 }
 
-# 보유종목이 속한 전체 섹터·밸류체인·업종 키워드
 HOLDING_SECTOR_KEYWORDS = [
     "posco",
     "포스코",
@@ -271,9 +267,7 @@ def is_noise_political_clash(title, description=""):
   has_clash = any(
       phrase.lower() in text_lower for phrase in POLITICAL_CLASH_PHRASES
   )
-  if not has_clash:
-    return False
-  return not has_economic_signal(text_lower)
+  return has_clash and not has_economic_signal(text_lower)
 
 
 def now_kst():
@@ -347,24 +341,24 @@ def normalize_date_str(val):
 
 
 def fetch_kr_short_and_credit(ticker):
-  """국내 종목(6자리)의 공매도·신용융자 관련 수치를 조회합니다."""
   short_info = {"volume": None, "ratio": None, "source": "Naver Finance"}
   credit_info = {"balance": None, "rate": None, "source": "Naver Finance"}
+  headers = {"User-Agent": "Mozilla/5.0"}
 
-  # 1) 모바일 종목 integration API 시도
   try:
     int_url = f"https://m.stock.naver.com/api/stock/{ticker}/integration"
     req = Request(
         int_url,
         headers={
-            "User-Agent": "Mozilla/5.0",
+            **headers,
             "Referer": f"https://m.stock.naver.com/domestic/stock/{ticker}/total",
         },
     )
     with urlopen(req, timeout=15) as resp:
-      data = json.loads(resp.read().decode("utf-8"))
+      raw_text = json.dumps(
+          json.loads(resp.read().decode("utf-8")), ensure_ascii=False
+      )
 
-    raw_text = json.dumps(data, ensure_ascii=False)
     m_rate = re.search(
         r'"(?:creditRatio|creditRate|crdRate|신용비율)"\s*:\s*"?([0-9]+(?:\.[0-9]+)?)"?',
         raw_text,
@@ -391,43 +385,30 @@ def fetch_kr_short_and_credit(ticker):
   except Exception:
     pass
 
-  # 2) 웹 종목 메인 페이지 텍스트 보완 파싱
-  if credit_info["rate"] is None or short_info["volume"] is None:
+  for page_url in (
+      f"https://finance.naver.com/item/sise.naver?code={ticker}",
+      f"https://finance.naver.com/item/main.naver?code={ticker}",
+  ):
+    if short_info["volume"] is not None and credit_info["rate"] is not None:
+      break
     try:
-      main_url = f"https://finance.naver.com/item/main.naver?code={ticker}"
-      req = Request(
-          main_url,
-          headers={
-              "User-Agent": (
-                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                  "AppleWebKit/537.36"
-              )
-          },
-      )
-      with urlopen(req, timeout=15) as resp:
-        html_text = decode_bytes(resp.read())
-
-      plain = clean_html(html_text)
+      with urlopen(Request(page_url, headers=headers), timeout=15) as resp:
+        plain = clean_html(decode_bytes(resp.read()))
       if credit_info["rate"] is None:
         m_c = re.search(r"신용비율\s*([0-9]+(?:\.[0-9]+)?)\s*%?", plain)
         if m_c:
           credit_info["rate"] = parse_float_val(m_c.group(1))
-
       if short_info["volume"] is None:
-        m_s = re.search(
-            r"공매도[^\d]{0,15}([0-9,]+)",
-            plain,
-        )
+        m_s = re.search(r"공매도[^\d]{0,15}([0-9,]+)", plain)
         if m_s:
           short_info["volume"] = parse_signed_int(m_s.group(1))
     except Exception as exc:
-      print(f"공매도/신용 조회 실패 ({ticker}): {exc}")
+      print(f"공매도/신용 조회 실패 ({ticker} / {page_url}): {exc}")
 
   has_short = short_info["volume"] is not None or short_info["ratio"] is not None
   has_credit = (
       credit_info["balance"] is not None or credit_info["rate"] is not None
   )
-
   return (
       short_info if has_short else None,
       credit_info if has_credit else None,
@@ -493,16 +474,14 @@ def _decode_js_string(raw_str):
     return json.loads(f'"{raw_str}"')
   except Exception:
     text = raw_str.replace('\\"', '"').replace("\\/", "/")
-    text = re.sub(
+    return re.sub(
         r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), text
     )
-    return text
 
 
 def _extract_flow_from_dict(obj):
   if not isinstance(obj, dict):
     return None
-
   date_keys = (
       "localTrdd",
       "trdDate",
@@ -550,20 +529,22 @@ def _extract_flow_from_dict(obj):
   if not date_str:
     return None
 
-  f_val = None
-  for fk in foreign_keys:
-    if fk in obj:
-      f_val = parse_signed_int(obj[fk])
-      if f_val is not None:
-        break
-
-  i_val = None
-  for ik in inst_keys:
-    if ik in obj:
-      i_val = parse_signed_int(obj[ik])
-      if i_val is not None:
-        break
-
+  f_val = next(
+      (
+          parse_signed_int(obj[fk])
+          for fk in foreign_keys
+          if fk in obj and parse_signed_int(obj[fk]) is not None
+      ),
+      None,
+  )
+  i_val = next(
+      (
+          parse_signed_int(obj[ik])
+          for ik in inst_keys
+          if ik in obj and parse_signed_int(obj[ik]) is not None
+      ),
+      None,
+  )
   if f_val is None and i_val is None:
     return None
 
@@ -591,16 +572,15 @@ def extract_flow_from_scripts(html_text, ticker):
   script_chunks = re.findall(
       r"<script[^>]*>(.*?)</script>", html_text, flags=re.S | re.I
   )
-
-  decoded_payloads = []
-  for chunk in script_chunks:
-    for m in re.finditer(
-        r"self\.__next_f\.push\(\[\s*\d+\s*,\s*\"((?:\\.|[^\"\\])*)\"\s*\]\)",
-        chunk,
-        flags=re.S,
-    ):
-      decoded_payloads.append(_decode_js_string(m.group(1)))
-
+  decoded_payloads = [
+      _decode_js_string(m.group(1))
+      for chunk in script_chunks
+      for m in re.finditer(
+          r"self\.__next_f\.push\(\[\s*\d+\s*,\s*\"((?:\\.|[^\"\\])*)\"\s*\]\)",
+          chunk,
+          flags=re.S,
+      )
+  ]
   combined_stream = (
       "\n".join(decoded_payloads)
       if decoded_payloads
@@ -616,13 +596,12 @@ def extract_flow_from_scripts(html_text, ticker):
     ):
       continue
     try:
-      parsed = json.loads(candidate)
-      _walk_json_for_days(parsed, day_map)
+      _walk_json_for_days(json.loads(candidate), day_map)
     except Exception:
       pass
 
   if day_map:
-    return day_map, combined_stream
+    return day_map
 
   foreign_patterns = [
       r'(?:frgn\w*|foreign\w*|외국인\w*)[^}\n]{0,80}?(?:net\w*|pure\w*|buy\w*|순매수)[^}\n]{0,25}?[:=]\s*["\']?([+\-−]?[\d,]+)',
@@ -630,7 +609,6 @@ def extract_flow_from_scripts(html_text, ticker):
   inst_patterns = [
       r'(?:org\w*|inst\w*|기관\w*)[^}\n]{0,80}?(?:net\w*|pure\w*|buy\w*|순매수)[^}\n]{0,25}?[:=]\s*["\']?([+\-−]?[\d,]+)',
   ]
-
   for dm in re.finditer(
       r'["\']?(20\d{2}[.\-/]\d{2}[.\-/]\d{2}|20\d{6})["\']?', combined_stream
   ):
@@ -640,31 +618,31 @@ def extract_flow_from_scripts(html_text, ticker):
     window = combined_stream[
         max(0, dm.start() - 300) : min(len(combined_stream), dm.end() + 400)
     ]
-
-    f_val = None
-    for pat in foreign_patterns:
-      fm = re.search(pat, window, flags=re.I)
-      if fm:
-        f_val = parse_signed_int(fm.group(1))
-        if f_val is not None:
-          break
-
-    i_val = None
-    for pat in inst_patterns:
-      im = re.search(pat, window, flags=re.I)
-      if im:
-        i_val = parse_signed_int(im.group(1))
-        if i_val is not None:
-          break
-
+    f_val = next(
+        (
+            parse_signed_int(m.group(1))
+            for pat in foreign_patterns
+            for m in [re.search(pat, window, flags=re.I)]
+            if m and parse_signed_int(m.group(1)) is not None
+        ),
+        None,
+    )
+    i_val = next(
+        (
+            parse_signed_int(m.group(1))
+            for pat in inst_patterns
+            for m in [re.search(pat, window, flags=re.I)]
+            if m and parse_signed_int(m.group(1)) is not None
+        ),
+        None,
+    )
     if f_val is not None or i_val is not None:
       day_map[d_str] = {
           "date": d_str,
           "institution_net": i_val if i_val is not None else 0,
           "foreign_net": f_val if f_val is not None else 0,
       }
-
-  return day_map, combined_stream
+  return day_map
 
 
 def fetch_naver_investor_flow(ticker):
@@ -679,35 +657,27 @@ def fetch_naver_investor_flow(ticker):
       "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
       "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
   }
-
   try:
-    req = Request(url, headers=headers)
-    with urlopen(req, timeout=20) as resp:
+    with urlopen(Request(url, headers=headers), timeout=20) as resp:
       html_text = decode_bytes(resp.read())
-
-    day_map, stream_text = extract_flow_from_scripts(html_text, ticker)
+    day_map = extract_flow_from_scripts(html_text, ticker)
     if not day_map:
-      table_days = extract_flow_from_html_table(html_text)
-      for d in table_days:
+      for d in extract_flow_from_html_table(html_text):
         day_map[d["date"]] = d
-
     if not day_map:
       return None
-
     sorted_days = sorted(
         day_map.values(), key=lambda x: x["date"], reverse=True
     )[:5]
     latest = sorted_days[0]
-    foreign_5d = sum(d["foreign_net"] for d in sorted_days)
-    inst_5d = sum(d["institution_net"] for d in sorted_days)
     return {
         "source": "Naver Finance",
         "as_of": latest["date"],
         "days_count": len(sorted_days),
         "foreign_net_latest": latest["foreign_net"],
         "institution_net_latest": latest["institution_net"],
-        "foreign_net_5d": foreign_5d,
-        "institution_net_5d": inst_5d,
+        "foreign_net_5d": sum(d["foreign_net"] for d in sorted_days),
+        "institution_net_5d": sum(d["institution_net"] for d in sorted_days),
     }
   except Exception as exc:
     print(f"수급 조회 실패 ({ticker}): {exc}")
@@ -761,7 +731,6 @@ def fetch_quote(item):
         "latest_volume": latest_volume,
         "volume_ratio_20d": vol_ratio_20d,
     }
-
     short_info = None
     credit_info = None
 
@@ -778,7 +747,6 @@ def fetch_quote(item):
       kr_flow = fetch_naver_investor_flow(ticker_code)
       if kr_flow:
         flow_info.update(kr_flow)
-
       short_info, credit_info = fetch_kr_short_and_credit(ticker_code)
       if short_info:
         flow_info["short_selling"] = short_info
@@ -787,8 +755,7 @@ def fetch_quote(item):
       time.sleep(0.15)
     elif market == "US":
       try:
-        info = yf_ticker.info or {}
-        inst_held = info.get("institutionalPercentHeld")
+        inst_held = (yf_ticker.info or {}).get("institutionalPercentHeld")
         flow_info["source"] = "Yahoo Finance"
         flow_info["institutional_held_pct"] = (
             round(float(inst_held) * 100, 2)
@@ -846,8 +813,8 @@ def fetch_candles_for_holdings(
       if q and q.get("ticker")
   }
   today_kst_str = now_kst().strftime("%Y-%m-%d")
-
   result = {}
+
   for holding in holdings:
     ticker = str(holding.get("ticker", "")).strip()
     symbol = str(holding.get("symbol", "")).strip()
@@ -859,7 +826,6 @@ def fetch_candles_for_holdings(
         for b in (existing.get(ticker) or [])
         if isinstance(b, dict) and b.get("time")
     }
-
     try:
       hist = yf.Ticker(symbol).history(
           period="6mo", interval="1d", auto_adjust=False
@@ -869,12 +835,12 @@ def fetch_candles_for_holdings(
           close_val = row.get("Close")
           if close_val is None or close_val != close_val:
             continue
+          d_str = str(idx.date())
+          c_num = float(close_val)
           open_val = row.get("Open")
           high_val = row.get("High")
           low_val = row.get("Low")
           vol_val = row.get("Volume")
-          d_str = str(idx.date())
-          c_num = float(close_val)
           by_date[d_str] = {
               "time": d_str,
               "open": float(open_val) if open_val == open_val else c_num,
@@ -895,12 +861,16 @@ def fetch_candles_for_holdings(
           if (q.get("flow") and q["flow"].get("latest_volume") is not None)
           else 0.0
       )
-      short_vol = None
-      if isinstance(q.get("short_selling"), dict):
-        short_vol = q["short_selling"].get("volume")
-      credit_bal = None
-      if isinstance(q.get("credit_balance"), dict):
-        credit_bal = q["credit_balance"].get("balance")
+      short_vol = (
+          q["short_selling"].get("volume")
+          if isinstance(q.get("short_selling"), dict)
+          else None
+      )
+      credit_bal = (
+          q["credit_balance"].get("balance")
+          if isinstance(q.get("credit_balance"), dict)
+          else None
+      )
 
       prev_bar = by_date.get(bar_date)
       if prev_bar:
@@ -928,8 +898,9 @@ def fetch_candles_for_holdings(
           new_bar["credit_balance"] = credit_bal
         by_date[bar_date] = new_bar
 
-    sorted_bars = sorted(by_date.values(), key=lambda x: x["time"])
-    result[ticker] = sorted_bars[-max_bars:]
+    result[ticker] = sorted(by_date.values(), key=lambda x: x["time"])[
+        -max_bars:
+    ]
 
   return result
 
@@ -980,7 +951,6 @@ def parse_rss_xml(url, default_source="뉴스", limit=10):
     )
     with urlopen(request, timeout=25) as response:
       root = ET.fromstring(response.read())
-
     entries = []
     for item in root.findall(".//item"):
       title = clean_html(item.findtext("title", ""))
@@ -997,27 +967,22 @@ def parse_rss_xml(url, default_source="뉴스", limit=10):
           or item.findtext("{http://purl.org/dc/elements/1.1/}date")
           or ""
       )
-
       pub_dt = parse_pub_date(published_raw)
       if pub_dt is not None and pub_dt < cutoff:
         continue
-
-      formatted_date = (
-          pub_dt.strftime("%Y-%m-%d %H:%M")
-          if pub_dt
-          else now_kst().strftime("%Y-%m-%d %H:%M")
-      )
-
       if title and link and not is_noise_political_clash(title, description):
         entries.append({
             "title": title,
             "source_url": link,
             "source": source,
             "description": description,
-            "published_at": formatted_date,
+            "published_at": (
+                pub_dt.strftime("%Y-%m-%d %H:%M")
+                if pub_dt
+                else now_kst().strftime("%Y-%m-%d %H:%M")
+            ),
             "_sort_ts": pub_dt.timestamp() if pub_dt else now_kst().timestamp(),
         })
-
     entries.sort(key=lambda x: x["_sort_ts"], reverse=True)
     return entries[:limit]
   except Exception as exc:
@@ -1028,7 +993,6 @@ def parse_rss_xml(url, default_source="뉴스", limit=10):
 def detect_related_tickers(title, description, base_related):
   text = f"{title} {description}".lower()
   matched = list(base_related or [])
-
   for holding in HOLDINGS:
     ticker = str(holding.get("ticker", "")).strip().upper()
     name = str(holding.get("name", "")).strip().lower()
@@ -1041,11 +1005,9 @@ def detect_related_tickers(title, description, base_related):
       matched.append(ticker)
     if name and len(name) >= 2 and name in text and ticker not in matched:
       matched.append(ticker)
-
   for ticker, keywords in TICKER_DIRECT_KEYWORDS.items():
     if any(kw.lower() in text for kw in keywords) and ticker not in matched:
       matched.append(ticker)
-
   return matched
 
 
@@ -1053,29 +1015,31 @@ def is_direct_holding_article(title, description, related_tickers):
   if related_tickers:
     return True
   text = f"{title} {description}".lower()
-  for keywords in TICKER_DIRECT_KEYWORDS.values():
-    if any(kw.lower() in text for kw in keywords):
-      return True
-  for holding in HOLDINGS:
-    name = str(holding.get("name", "")).strip().lower()
-    if name and len(name) >= 2 and name in text:
-      return True
-  return False
+  if any(
+      kw.lower() in text
+      for keywords in TICKER_DIRECT_KEYWORDS.values()
+      for kw in keywords
+  ):
+    return True
+  return any(
+      str(h.get("name", "")).strip().lower() in text
+      for h in HOLDINGS
+      if len(str(h.get("name", "")).strip()) >= 2
+  )
 
 
 def classify_news_category(title, description, query_category, related_tickers):
-  text = f"{title} {description}".lower()
-
   if is_direct_holding_article(title, description, related_tickers):
     return "보유종목"
-
+  text = f"{title} {description}".lower()
   sector_hits = sum(
       1 for kw in HOLDING_SECTOR_KEYWORDS if kw.lower() in text
   )
-  if query_category == "보유종목 섹터뉴스" or sector_hits >= 1:
-    return "보유종목 섹터뉴스"
-
-  return "세계 증시동향"
+  return (
+      "보유종목 섹터뉴스"
+      if (query_category == "보유종목 섹터뉴스" or sector_hits >= 1)
+      else "세계 증시동향"
+  )
 
 
 def fetch_news():
@@ -1204,21 +1168,23 @@ def fetch_dart_disclosures():
     corp_url = "https://opendart.fss.or.kr/api/corpCode.xml?" + urlencode(
         {"crtfc_key": api_key}
     )
-    request = Request(
-        corp_url, headers={"User-Agent": "WFI-Portfolio-Briefing/1.0"}
-    )
-    with urlopen(request, timeout=40) as response:
+    with urlopen(
+        Request(corp_url, headers={"User-Agent": "WFI-Portfolio-Briefing/1.0"}),
+        timeout=40,
+    ) as response:
       archive = zipfile.ZipFile(BytesIO(response.read()))
     xml_name = next(
         name for name in archive.namelist() if name.endswith(".xml")
     )
     root = ET.fromstring(archive.read(xml_name))
-    code_map = {}
-    for node in root.findall("list"):
-      stock_code = (node.findtext("stock_code") or "").strip()
-      corp_code = (node.findtext("corp_code") or "").strip()
-      if stock_code and corp_code:
-        code_map[stock_code] = corp_code
+    code_map = {
+        (node.findtext("stock_code") or "").strip(): (
+            node.findtext("corp_code") or ""
+        ).strip()
+        for node in root.findall("list")
+        if (node.findtext("stock_code") or "").strip()
+        and (node.findtext("corp_code") or "").strip()
+    }
   except Exception as exc:
     print(f"DART 기업코드 목록 조회 실패: {exc}")
     return []
@@ -1279,10 +1245,9 @@ def main():
       HOLDINGS, holdings_quotes, out_path="candles.json"
   )
   news = {"updated_at": updated_at, "articles": fetch_news()}
-  dart_key_configured = bool(os.getenv("OPEN_DART_API_KEY"))
   disclosures = {
       "updated_at": updated_at,
-      "configured": dart_key_configured,
+      "configured": bool(os.getenv("OPEN_DART_API_KEY")),
       "items": fetch_dart_disclosures(),
   }
   for filename, data in (
