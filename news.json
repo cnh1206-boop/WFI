@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-10 03:00 KST",
+  "updated_at": "2026-12-10 04:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "[속보] 연준, 석달만에 다시 인상…고용보다 물가 우선",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-10 13:02",
+      "summary1": "[속보] 연준, 석달만에 다시 인상…고용보다 물가 우선",
+      "summary2": "연준, 기준금리 4.0~4.25%로 만장일치로 0.25%P 인상 고용약화·증시조정 불구 인플레 우려미국 연방준비제도(Fed)가 인플레이션 확산 우려에 3개월만에 다시 기준금리를 인..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12230461",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“모비스 70층입니다, 간만에 웃네요”…CES 앞두고 9.1% 급등",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -20,7 +36,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -39,7 +55,87 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 04:01",
+      "summary1": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+      "summary2": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 03:55",
+      "summary1": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+      "summary2": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 03:46",
+      "summary1": "House advances government shutdown patch, as Senate mulls dueling proposal",
+      "summary2": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 03:46",
+      "summary1": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "summary2": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-10 03:46",
+      "summary1": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "summary2": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -55,7 +151,23 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 10,
+      "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 03:43",
+      "summary1": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "summary2": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "“하도 찍자고 해서”…이런 사진 더 자주 나와야 국민이 편하다 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -71,7 +183,39 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 12,
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-10 03:30",
+      "summary1": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "summary2": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-10 03:21",
+      "summary1": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+      "summary2": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -87,23 +231,23 @@
       "scraped": false
     },
     {
-      "id": 6,
-      "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 02:59",
-      "summary1": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "summary2": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+      "id": 15,
+      "title": "캐나다중앙銀 총재 \"現 금리 적절\"…추가 인상 가능성 문구 삭제(종합)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-10 03:09",
+      "summary1": "캐나다중앙銀 총재 \"現 금리 적절\"…추가 인상 가능성 문구 삭제(종합)",
+      "summary2": "티프 맥클렘 캐나다중앙은행(BOC) 총재는 9일(현지시간) 정책금리 인상 후 \"중립 금리 범위의 중간 수준에 있는 정책금리는 통화정책이 앞으로의 위험에 대응하기에 적절한 위치에 있도록 해준다\"고 했다.맥클렙 총재는 이날 성명에서 \"정책위원회는 무역 갈등이 시작될 당시 은행이 도입했던 부양책이 더 이상 필요하지 않다고 결론 내렸다\"면서 이렇게 말했다.BOC는 이날 통화정책위원회에서 정책금리를 25bp 인상한 2.75%로 확정했다. 2회 연속 인상이다. 맥클렘 총재는 지난 10월 성명과 달리 '정책금리를 추가로 인상할 필요가 있을 수",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448838",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 16,
       "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -119,7 +263,25 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 17,
+      "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It. - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-10 02:53",
+      "summary1": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It. - TIKR.com",
+      "summary2": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It. TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbER6Q0Q3eEt3ZUZNRTExYWxZWVdsUmYtX2d6bGRIa3J6WjRtblcxNFllbTNmRjh0NTlkdC1rR19UdHlwbnRLaXNfVkVzblF2NkpJQXprWTA5UkpGVE9QbnVMRTNSeHloUElKUkRSTlFVOUk5dUg4TFZETVljXzJ2cjhsUWJVaW1WV0ZQUEdaV3ZUNUxxd0Y1VzNrcVBpT1BQeU04Uw?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -135,23 +297,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 02:40",
-      "summary1": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "summary2": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 19,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -167,23 +313,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "[표] 당좌거래정지",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-10 02:38",
-      "summary1": "[표] 당좌거래정지",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12230221",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 20,
       "title": "美퇴직연금, 대체투자 확대 길 열려",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -199,7 +329,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "공정위, 증권사 6곳 현장조사 … 이번엔 퇴직연금 담합 혐의로",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -215,7 +345,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -234,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 23,
       "title": "美 10월 도매재고 전월비 1.0%↑…전달치 상회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -250,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 24,
       "title": "美 11월 기존주택 판매 전월比 6.2% 감소…모기지금리 영향",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -266,87 +396,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 02:24",
-      "summary1": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-      "summary2": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-10 02:24",
-      "summary1": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-      "summary2": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
-      "title": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-10 02:23",
-      "summary1": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
-      "summary2": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 02:22",
-      "summary1": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "summary2": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 02:19",
-      "summary1": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
-      "summary2": "Follow along as CNBC covers the biggest stock market moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 25,
       "title": "\"타운스퀘어, TOWN 발행 계획 공개\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -362,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "캐나다 중앙은행, 금리 25bp 인상…2회 연속으로 2.75%(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -378,23 +428,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-10 01:58",
-      "summary1": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "summary2": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 27,
       "title": "캐나다중앙銀 총재 \"정책금리, 중립 범위 중간 도달…위험 대응에 적절\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -410,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "IonQ Rises 3% as Canaccord Initiates at Buy With $50 Target - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -428,23 +462,23 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "뉴욕증시, FOMC 대기하며 하락 출발",
+      "id": 29,
+      "title": "골드만삭스 \"Fed 내년 한 차례 인상 전망 확인되면, S&P500 1% 상승\" - 한국경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-10 01:49",
-      "summary1": "뉴욕증시, FOMC 대기하며 하락 출발",
-      "summary2": "뉴욕증시의 3대 주가지수는 연방공개시장위원회(FOMC) 결과를 대기하며 하락 출발했다.9일(현지시간) 오전 9시 34분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 15.07포인트(0.03) 하락한 50,723.73을 기록했다. 스탠더드앤드푸어스(S&P) 500지수는 전장 대비 3.99포인트(0.05%) 내린 7,253.09, 나스닥 종합지수는 전장보다 15.50포인트(0.06%) 하락한 24,010.61을 가리켰다.FOMC는 이날부터 이틀간 진행될 예정이다.시장이 연방준비제도(Fed·연준)의 기준금리 25bp 인상을",
+      "region": "글로벌",
+      "media": "한국경제",
+      "date": "2026-12-10 01:39",
+      "summary1": "골드만삭스 \"Fed 내년 한 차례 인상 전망 확인되면, S&P500 1% 상승\" - 한국경제",
+      "summary2": "골드만삭스 \"Fed 내년 한 차례 인상 전망 확인되면, S&P500 1% 상승\" 한국경제",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448833",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11aXZfV1o1Yk5DbWdpalprM3BUYW1rX29YLWpmNGVFOXNtOUJvZXp1SExGQUw2QkVhOGhsc2JMZGs3MjRlcGx2RXFFUWxyVlpnM29Hc1JKNWE2dw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "골드만삭스 \"Fed 내년 한 차례 인상 전망 확인되면, S&P500 1% 상승\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -460,7 +494,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "미 연준 0.25%p 금리 인상 전망…시장 눈길 점도표로 - 재경일보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -476,7 +510,23 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
+      "title": "골드만삭스 \"연준 내년 인상 1회면 S&P500 1% 오른다\" - OBC 뉴스",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "OBC 뉴스",
+      "date": "2026-12-10 00:26",
+      "summary1": "골드만삭스 \"연준 내년 인상 1회면 S&P500 1% 오른다\" - OBC 뉴스",
+      "summary2": "골드만삭스 \"연준 내년 인상 1회면 S&P500 1% 오른다\" OBC 뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtR1BTTzBFazlHSEh3amh4M09SVHhsa0ZUWmE1T0pzV2tNdXhRejMtekxsSkpORGY4bzBOdVBoYmxrc1p6MTZwV0FDbzJQeGlDZ0JtY19TTjgxeXRlb19Vb01ZXzF2RzdjZlE?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
       "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신영의 개장전 요것만]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -494,7 +544,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "IonQ Is Down 57% From Its May High. Needham Still Sees 55% Upside - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -512,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "美 금리 인상 앞두고 뉴욕증시 기술주 약세 출발…AI 투자 위축 우려 [월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -528,7 +578,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -541,58 +591,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-09 23:31",
-      "summary1": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612090394i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-09 23:19",
-      "summary1": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612090391i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "서학개미 손절 고민…테슬라·엔비디아·구글, 본전까지 얼마나 올라야 하나 - 톱스타뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "톱스타뉴스",
-      "date": "2026-12-09 22:42",
-      "summary1": "서학개미 손절 고민…테슬라·엔비디아·구글, 본전까지 얼마나 올라야 하나 - 톱스타뉴스",
-      "summary2": "서학개미 손절 고민…테슬라·엔비디아·구글, 본전까지 얼마나 올라야 하나 톱스타뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41VkNhZGR6VFVIWEQ5SEMwc2xUVVNRWGsxVDNUV1VvQnNBc1NMbVlyZnBpLXIzRE1qb28yTV9yTFpUdHlNWHVzZ3ZhUFI2ZDBxYThtWlkzaGtOaW9UYXRxV3VCN0J4cVpLSmRUQ0QwN3dPUQ?oc=5",
-      "related_tickers": [
-        "IONQ",
-        "NVDA",
-        "TSLA"
-      ],
       "scraped": false
     }
   ]
