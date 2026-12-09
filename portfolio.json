@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 21:00 KST",
+  "updated_at": "2026-12-09 22:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -187,9 +187,9 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6182.04,
-      "change": 8.1699,
-      "change_percent": 0.1323,
+      "price": 6185.3398,
+      "change": 11.4697,
+      "change_percent": 0.1858,
       "currency": "POINTS",
       "as_of": "2026-12-09",
       "flow": {
