@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:36 KST",
+  "updated_at": "2026-12-09 11:47 KST",
   "articles": [
     {
       "id": 1,
@@ -167,22 +167,89 @@
     },
     {
       "id": 11,
-      "title": "[단기자금시장 분석(09일)] 당일 지준 부족",
+      "title": "트럼프 \"美 금리 세계 최저여야…GDP 20~25% 성장해야\"(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-09 11:33",
-      "summary1": "[단기자금시장 분석(09일)] 당일 지준 부족",
-      "summary2": "◇지준 증가▲재정(기타) 2조7천억원▲자금조정예금 만기 5천억원▲기타 5천억원◇지준 감소▲세입(기타) 5조4천억원▲국고여유자금 환수 7조8천억원▲공자기금 환수 21조1천억원▲자금조정예금 5천억원◇콜시장▲공자환수 크게 있어 당일 지준 마이너스로 보이겠으며 지준일 은행간 조정거래 활발할 전망.◇레포시장▲지준일 1+1 롤오버 거래 주를 이루겠으며 타이트했던 시장 반영하여 1일물 대기 발생할 전망.◇전 거래일 동향(08일)▲지준 증가 : 재정 4조5천억원, 한은RP매입(14일) 27조원, 통안채 만기(91일) 7천억원, 공자기금 5천억원,",
+      "date": "2026-12-09 11:44",
+      "summary1": "트럼프 \"美 금리 세계 최저여야…GDP 20~25% 성장해야\"(상보)",
+      "summary2": "도널드 트럼프 미국 대통령이 12월 연방공개시장위원회(FOMC) 회의를 앞두고 미국의 금리가 세계에서 가장 낮은 수준이어야 한다고 연방준비제도(Fed·연준)를 압박했다.트럼프 대통령은 8일(현지 시간) 자신의 소셜미디어 트루스소셜을 통해 \"미국은 세계 어느 나라보다 낮은 금리를 적용받아야 한다\"며 \"과거에는 실제로 그랬다\"고 주장했다.그는 미국이 양호한 경제지표를 발표하고 부를 창출할 때마다 금리 인상으로 성과가 상쇄된다고 지적했다.그러면서 \"경제가 좋은 성과를 내면 신용도가 높아지고 금리는 올라가는 것이 아니라 내려가야 한다\"고",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448740",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448744",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 12,
+      "title": "가온전선, 美에 1.3천억원 규모 버스덕트 공급…역대 최대 단일 수주",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:44",
+      "summary1": "가온전선, 美에 1.3천억원 규모 버스덕트 공급…역대 최대 단일 수주",
+      "summary2": "가온전선[000500]이 미국 초대형 AI데이터센터(AIDC) 프로젝트에서 역대 최대 규모 버스덕트 단일 공급계약을 체결했다. 가온전선의 수주잔고는 약 1조원으로 전년 말보다 5배 증가했다.가온전선은 미국 자회사 LSCUS가 글로벌 AI(인공지능) 기업들이 참여하는 AIDC 프로젝트에 약 1억달러(약 1천340억원) 규모 버스덕트를 공급한다고 9일 밝혔다.이번 계약은 LSCUS의 버스덕트 단일 공급계약 기준 역대 최대 규모다. 올해 상반기 버스덕트 매출인 약 1천80억원을 웃도는 액수다. 공급은 내년부터 시작될 예정이다.북미 AI",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448745",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "美 개인의 주식 매도와 삼성전자 19조원 인수까지 이시각 주요뉴스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:43",
+      "summary1": "美 개인의 주식 매도와 삼성전자 19조원 인수까지 이시각 주요뉴스",
+      "summary2": "삼성전자가 데이터센터 냉각업체를 19조 원에 인수하며 AI 인프라 시장에 본격 진출합니다. 미국 개인투자자의 주식 매도와 엔비디아·앤트로픽 매수 흐름, AI 사이버보안 대응, 정부의 민생 지원책, 2027년 업종별 기업 신용 전망까지 주요 뉴스를 확인하세요. 최신 경제·산업 뉴스를 보려면 구독해 주세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448743",
+      "related_tickers": [
+        "005930",
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "한국재정정보원, 녹색구매 최우수 기관 선정… 기후에너지환경부 장관상 수상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:40",
+      "summary1": "한국재정정보원, 녹색구매 최우수 기관 선정… 기후에너지환경부 장관상 수상",
+      "summary2": "친환경 경영을 위한 한국재정정보원의 노력이 값진 성과로 이어졌습니다.지난 12월 2일, 한국재정정보원이 2025년도 공공기관 녹색구매 이행 우수 기관 시상식에서 준정부기관 최우수 기관으로 선정돼 기후에너지환경부 장관상을 수상했습니다.기후에너지환경부와 한국환경산업기술원은 공공기관의 녹색제품 구매를 촉진하기 위해 926개 기관을 대상으로 매년 우수 기관을 선정하고 있는데요.한국재정정보원은 이번 평가에서 녹색제품 구매액 증가와 녹색구매 제도 이행 노력 등에서 높은 평가를 받았습니다.이에 윤석호 원장은 이번 선정이 모든 임직원이 탄소중립",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448741",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "BNY \"RMP 재개 확고히 예상…연준 조치 없으면 연말 자금시장 경색\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:39",
+      "summary1": "BNY \"RMP 재개 확고히 예상…연준 조치 없으면 연말 자금시장 경색\"",
+      "summary2": "미국 연방준비제도(연준ㆍFed)가 머니마켓의 유동성 압박을 감안해 '지급준비금 관리 매입'(reserve management purchases, RMP)을 재개할 것이라는 전망이 나왔다.뉴욕멜론은행(BNY)의 데이비드 탐 미국 금리 전략가는 8일(현지시간) 보고서에 \"최근 월말 경험 이후, 우리는 연준이 12월에는 RMP를 다시 시행할 것으로 확고하게 예상한다\"면서 \"연준의 조치가 없다면, 연말 자금시장은 지난주와 거의 같은 방식으로 다시 경색될 수 있다\"고 밝혔다.그는 \"11월 말 레포시장은 상당한 경색을 목도했다\"면서 단기 유",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448742",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
       "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -198,23 +265,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "SC \"12월 FOMC 매파적일 듯…시장 영향 하루에 그칠 수도\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:29",
-      "summary1": "SC \"12월 FOMC 매파적일 듯…시장 영향 하루에 그칠 수도\"",
-      "summary2": "스탠다드차타드(SC)는 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC)가 매파적일 것으로 예상하면서도 회의 다음 날 발표되는 소비자물가지수(CPI)가 시장에 더 큰 영향을 미칠 것으로 전망했다.8일(현지시간) 스티브 잉글랜더 SC 북미 거시전략 헤드와 존 데이비스 미국 금리 전략가는 최근 발간한 보고서에서 \"25bp 금리 인상이 시장에 완전히 반영된 데다 다음 날 CPI가 발표된다는 점에서 이번 FOMC가 시장에 큰 영향을 미칠지는 의문\"이라며 이같이 말했다.이들은 연준이 이번 회의에서 기준금리를 25bp 인",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448739",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 17,
       "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -230,25 +281,25 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "\"美증시 다음 주도주, AI와 관련 없을 수도\"",
+      "id": 18,
+      "title": "POSCO Group Donates 10 Billion Won for Year-End Charity Drive - Seoul Economic Daily",
       "category": "보유종목",
       "keyword": "보유종목",
       "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:20",
-      "summary1": "\"美증시 다음 주도주, AI와 관련 없을 수도\"",
-      "summary2": "인공지능(AI) 혁명은 현실이지만 상당수 AI 관련주가 투자 가치가 없다는 점이 드러나면서, 미국 증시의 다음 주도주는 다른 분야가 될 수 있다는 진단이 나왔다.9일 야후파이낸스는 현재 투자자들이 AI 관련주에 피로감을 느끼고 있다며 유튜브에서 'AI 거품 꺼졌는가', '엔비디아(NAS:NVDA) 가치 함정에 빠졌는가', '2027년에 투자할 곳은 어디인가'라는 제목의 영상을 찾고 있다고 설명했다.이는 연말이 몇 주 안 남은 시점에서 투자자들의 심리가 어디로 향하는지 알려주는 대목이다.지난 수년간 AI 관련 주식을 매수하는 것은",
+      "media": "Seoul Economic Daily",
+      "date": "2026-12-09 11:21",
+      "summary1": "POSCO Group Donates 10 Billion Won for Year-End Charity Drive - Seoul Economic Daily",
+      "summary2": "POSCO Group Donates 10 Billion Won for Year-End Charity Drive Seoul Economic Daily",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448737",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNnk1SVFKQzBGbzBBRFQwV1BrSG5TRDUtWkt4M196SHZWWV9icVBmVjFiSHJXQ2NtX0dPbkl5ZmRCUGVIZGt0N1FtajY4cjZWdWdGZHRSSC1pSjl4ZTVwN3k1MXhPY3c4dWstWHNQRzhZei1ZUmVBVFl5X1NUSk41aGtsS05NTlQ1d29XVDJwcUI3UVVzcHVGRmNpR3JENUl6eEE?oc=5",
       "related_tickers": [
-        "NVDA"
+        "005490"
       ],
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -264,39 +315,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "김민석 \"청년 일자리 특위 신속 구성…취업·창업 지원에 박차\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:19",
-      "summary1": "김민석 \"청년 일자리 특위 신속 구성…취업·창업 지원에 박차\"",
-      "summary2": "더불어민주당 김민석 대표는 9일 청년 고용 문제와 관련해 \"청년 일자리 특위를 신속하게 구성하겠다\"고 밝혔다.김 대표는 이날 서울 마포구 더블루 청년당사에서 열린 '청년기구 연석회의'에서 \"청년들이 원하는 좋은 일자리가 어떠한 것일지, 어디에 있는지, 어떻게 지원해야 하는지 취업과 창업 지원 확대에 박차를 가하겠다\"며 이같이 말했다.그는 지난 7일 이재명 대통령 초청으로 가진 당 4선 의원들과의 청와대 만찬에서도 청년 일자리에 관한 논의를 오랜 시간 진행했다고 전했다.그러면서 \"국가는 반도체 초과세수로 일정하게 거시적 호조를 보이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448736",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "[외환] FOMC 경계에 숏커버…1,320원대 초반으로 상승",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:15",
-      "summary1": "[외환] FOMC 경계에 숏커버…1,320원대 초반으로 상승",
-      "summary2": "달러-원 환율이 미국 연방공개시장위원회(FOMC) 결과 발표를 앞둔 숏커버에 1,320원대로 상승했다.9일 서울 외환시장에서 달러-원 환율은 오전 9시 8분 현재 전날 서울장 종가(1,320.20원) 대비 1.10원 오른 1,321.30원에 거래됐다.이날 뉴욕장 종가(1,319.00원) 대비로는 2.30원 오른 수준이다.달러-원은 1,322.00원에서 출발하며 상승했다.특히 올해 마지막 FOMC를 앞두고 전일부터 역외 숏커버 수요가 이어지면서 달러 매수가 우위인 상황이다.미국 연방준비제도(Fed·연준)의 25bp 금리 인상이 확실",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448735",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 20,
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -312,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "[마켓인]“내년에도 K자형 신용도 양극화…AI·고금리가 변수” - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -328,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "美 관세 위협에…베트남, 1.2조원 '초고층 트럼프타워' 짓는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -344,7 +363,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "美로젠버그, 경기 둔화로 연준 금리 인하 전망…2027년 말 10년물 국채금리 4% 예상 - 더구루",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -360,7 +379,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -376,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "항공·여행·IT株에 꽂힌 증권가…목표주가 줄상향",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -392,7 +411,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -408,7 +427,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "“AI 투자 의존도 심화…반도체 가격결정력이 韓 신용도 좌우” - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -424,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "오전장서 삼전닉스 담은 초고수들…현대차그룹주는 차익실현",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -442,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -458,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -474,7 +493,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "\"우리 기술 필요 없다고?\"…장중 30% 가까이 폭락한 바이오주 [종목+]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -490,7 +509,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향 - 디지털데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -506,7 +525,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "아시안계 배우만 지나치고 포옹?…로다주 또 '인종차별' 논란",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -522,7 +541,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "39% 폭락했는데 \"싸다 싸\" 우르르…1조6000억 몰렸다 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -538,7 +557,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "한국투자증권, MMW형 CMA 출시 2주 만에 잔고 1000억 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -554,7 +573,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -566,22 +585,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 - 중앙이코노미뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "중앙이코노미뉴스",
-      "date": "2026-12-09 09:51",
-      "summary1": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 - 중앙이코노미뉴스",
-      "summary2": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 중앙이코노미뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zVV96QlBvVTljUGJGcWNyMVJZMmYzZlR0Z3p0WV93dkJUX2NiOUNDeHhhMFdUc04wNjJaakd4WVgtbi1QV3BJd2pWdTRNb2luZ1B1dXJyenZFbjIwOHZOb2p1ZVRPaEVPZzY2UVhtcElqUQ?oc=5",
       "related_tickers": [],
       "scraped": false
     }
