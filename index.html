@@ -32,7 +32,6 @@
 <body class="h-full bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-sans transition-colors duration-200">
 
     <div class="min-h-full flex flex-col">
-        <!-- 1. 최상단 네비게이션 바 -->
         <header class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 sticky top-0 z-30 shadow-xs">
             <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 md:py-0">
                 <div class="flex items-center justify-between gap-2 md:h-16">
@@ -90,7 +89,6 @@
             </div>
         </header>
 
-        <!-- 2. 상단 고정 카테고리 탭 -->
         <nav id="categoryNav" class="bg-white/95 dark:bg-slate-800/95 backdrop-blur-xs border-b border-slate-200 dark:border-slate-700 sticky top-[84px] md:top-16 z-20 shadow-xs">
             <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
                 <div class="flex space-x-2 sm:space-x-4 overflow-x-auto py-2.5 sm:py-3 no-scrollbar" id="categoryTabs">
@@ -103,7 +101,6 @@
             </div>
         </nav>
 
-        <!-- 3. 메인 콘텐츠 영역 -->
         <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 flex-1 w-full grid grid-cols-1 lg:grid-cols-4 gap-5 sm:gap-8">
             <section id="portfolioOverviewSection" class="lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-4 sm:p-5 shadow-xs">
                 <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
@@ -125,7 +122,6 @@
                 <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">내 종목 (수급 현황 포함)</h3>
                 <div id="holdingsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
 
-                <!-- 종목 차트 (5, 10, 20, 60일선 + 거래량 + 공매도/신용융자 지표 + 공시·뉴스 연계 AI 코멘트) -->
                 <div id="stockChartBox" class="mt-5 border-t border-slate-200 dark:border-slate-700 pt-4 space-y-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <h3 id="stockChartTitle" class="text-sm font-semibold text-slate-700 dark:text-slate-300">
@@ -146,8 +142,11 @@
                         </div>
                     </div>
 
-                    <!-- 수급 · 거래량 · 공매도 · 신용융자 요약 바 -->
-                    <div id="chartIndicatorsBar" class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+                    <div id="chartIndicatorsBar" class="grid grid-cols-2 sm:grid-cols-6 gap-2 text-xs">
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
+                            <span class="text-slate-400 block text-[11px]">현재가</span>
+                            <strong id="indPrice" class="text-slate-900 dark:text-white">-</strong>
+                        </div>
                         <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
                             <span class="text-slate-400 block text-[11px]">거래량</span>
                             <strong id="indVolume" class="text-slate-900 dark:text-white">-</strong>
@@ -164,7 +163,7 @@
                             <span class="text-slate-400 block text-[11px]">신용융자</span>
                             <strong id="indCredit" class="text-slate-900 dark:text-white">-</strong>
                         </div>
-                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700 col-span-2 sm:col-span-1">
+                        <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 px-3 py-2 border border-slate-200/80 dark:border-slate-700">
                             <span class="text-slate-400 block text-[11px]">이평선 (5 / 10 / 20 / 60)</span>
                             <div id="maLegendValues" class="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-semibold mt-0.5">
                                 <span style="color:#f59e0b">5:-</span>
@@ -177,7 +176,6 @@
 
                     <div id="stockChartContainer" class="w-full h-80 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700"></div>
 
-                    <!-- AI 차트분석 코멘트 박스 (공시 · 최신 뉴스 · 기술적 지표 연계) -->
                     <div id="aiChartCommentBox" class="rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border border-blue-200/70 dark:border-slate-700 p-3.5 space-y-2">
                         <div class="flex items-center justify-between gap-2">
                             <span class="text-xs font-bold text-brand-navy dark:text-blue-400 flex items-center">
@@ -200,7 +198,6 @@
                 </div>
             </section>
 
-            <!-- 물타기 계산기 패널 -->
             <section id="averagingCalculatorPanel" class="hidden lg:col-span-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 shadow-xs space-y-5">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <div>
@@ -329,7 +326,6 @@
         </main>
     </div>
 
-    <!-- 내 종목 추가·삭제·순서 관리 모달 -->
     <div id="stockSelectorModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
         <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 max-w-2xl w-full max-h-[88vh] flex flex-col shadow-xl">
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-700">
@@ -407,7 +403,7 @@
             {
                 tag: 'FOMC 금리 결정 전망',
                 title: '12월 8~9일 FOMC 정례회의 · 25bp 인상 유력 및 점도표 주목',
-                body: '현재 3.75~4.00% 기준금리에서 25bp 인상(4.00~4.25%) 가능성이 시장을 지배하는 가운데, 50bp 인상 가능성 여부와 함께 2027년 점도표 경로 및 케빈 워시(Kevin Warsh) 연준 의장 기자회견 톤이 핵심 분수령입니다.'
+                body: '현재 3.75~4.00% 기준금리에서 25bp 인상(4.00~4.25%) 가능성이 시장을 지배하는 가운데 2027년 점도표 경로와 워시 의장 기자회견 발언이 핵심 변수로 꼽힙니다.'
             },
             {
                 tag: '물가·고용 지표',
@@ -548,12 +544,8 @@
         }
 
         function getActivePortfolioStocks() {
-            if (Array.isArray(myStockList) && myStockList.length > 0) {
-                return myStockList;
-            }
-            if (portfolioData && Array.isArray(portfolioData.holdings)) {
-                return portfolioData.holdings;
-            }
+            if (Array.isArray(myStockList) && myStockList.length > 0) return myStockList;
+            if (portfolioData && Array.isArray(portfolioData.holdings)) return portfolioData.holdings;
             return [];
         }
 
@@ -577,8 +569,7 @@
         function getSearchQuery() {
             const desk = document.getElementById('searchInput');
             const mob = document.getElementById('searchInputMobile');
-            const val = (desk && desk.value) || (mob && mob.value) || '';
-            return val.trim().toLowerCase();
+            return (((desk && desk.value) || (mob && mob.value) || '')).trim().toLowerCase();
         }
 
         function syncSearchInputs(sourceEl) {
@@ -590,9 +581,7 @@
         }
 
         function hasEconomicSignalInText(textLower) {
-            if (ECONOMIC_MARKET_SIGNALS.some(sig => textLower.includes(sig.toLowerCase()))) {
-                return true;
-            }
+            if (ECONOMIC_MARKET_SIGNALS.some(sig => textLower.includes(sig.toLowerCase()))) return true;
             return myStockList.some(stock => {
                 const name = String(stock.name || '').trim().toLowerCase();
                 const ticker = String(stock.ticker || '').trim().toLowerCase();
@@ -604,8 +593,7 @@
         function isNoisePoliticalClashItem(item) {
             const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`.toLowerCase();
             const hasClash = POLITICAL_CLASH_PHRASES.some(phrase => blob.includes(phrase.toLowerCase()));
-            if (!hasClash) return false;
-            return !hasEconomicSignalInText(blob);
+            return hasClash && !hasEconomicSignalInText(blob);
         }
 
         function renderWorldMarketBriefings() {
@@ -619,7 +607,6 @@
                     </div>
                 `).join('');
             }
-
             const pressEl = document.getElementById('foreignPressGrid');
             if (pressEl) {
                 pressEl.innerHTML = FOREIGN_PRESS_SUMMARIES.map(item => `
@@ -632,7 +619,6 @@
                     </div>
                 `).join('');
             }
-
             const brokerEl = document.getElementById('brokerageGrid');
             if (brokerEl) {
                 brokerEl.innerHTML = BROKERAGE_SUMMARIES.map(item => `
@@ -642,7 +628,6 @@
                     </div>
                 `).join('');
             }
-
             const ytEl = document.getElementById('youtubeBriefingGrid');
             if (ytEl) {
                 ytEl.innerHTML = YOUTUBE_INTEL_SUMMARIES.map(item => `
@@ -662,10 +647,7 @@
 
         function formatCalcNumber(num, decimals = 0) {
             if (!Number.isFinite(num)) return '-';
-            return num.toLocaleString('ko-KR', {
-                minimumFractionDigits: decimals,
-                maximumFractionDigits: decimals
-            });
+            return num.toLocaleString('ko-KR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
         }
 
         function populateCalcStockOptions() {
@@ -749,17 +731,9 @@
             const out = [];
             let sum = 0;
             for (let i = 0; i < bars.length; i++) {
-                const val = Number(bars[i].close);
-                sum += val;
-                if (i >= period) {
-                    sum -= Number(bars[i - period].close);
-                }
-                if (i >= period - 1) {
-                    out.push({
-                        time: bars[i].time,
-                        value: Number((sum / period).toFixed(4))
-                    });
-                }
+                sum += Number(bars[i].close);
+                if (i >= period) sum -= Number(bars[i - period].close);
+                if (i >= period - 1) out.push({ time: bars[i].time, value: Number((sum / period).toFixed(4)) });
             }
             return out;
         }
@@ -773,43 +747,36 @@
         function extractSeriesFromRaw(rawSeries, keys) {
             if (!rawSeries || typeof rawSeries !== 'object') return [];
             for (const key of keys) {
-                const candidate = rawSeries[key];
-                if (Array.isArray(candidate)) {
-                    const cleaned = candidate
+                if (Array.isArray(rawSeries[key])) {
+                    const cleaned = rawSeries[key]
                         .filter(pt => pt && pt.time && pt.value != null && Number.isFinite(Number(pt.value)))
                         .map(pt => ({ time: pt.time, value: Number(pt.value) }));
                     if (cleaned.length) return cleaned;
                 }
             }
             const bars = Array.isArray(rawSeries.candles) ? rawSeries.candles : [];
-            return bars
-                .map(b => {
-                    if (!b || !b.time) return null;
-                    for (const key of keys) {
-                        if (b[key] != null && Number.isFinite(Number(b[key]))) {
-                            return { time: b.time, value: Number(b[key]) };
-                        }
+            return bars.map(b => {
+                if (!b || !b.time) return null;
+                for (const key of keys) {
+                    if (b[key] != null && Number.isFinite(Number(b[key]))) {
+                        return { time: b.time, value: Number(b[key]) };
                     }
-                    return null;
-                })
-                .filter(Boolean);
+                }
+                return null;
+            }).filter(Boolean);
         }
 
         function findRelatedDisclosures(holding, cleanTicker) {
             const items = (disclosuresData && Array.isArray(disclosuresData.items)) ? disclosuresData.items : [];
             const targetStock = holding || { ticker: cleanTicker, name: '' };
-            return items.filter(d => {
-                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`;
-                return matchesStockRecord(blob, targetStock);
-            }).slice(0, 2);
+            return items.filter(d => matchesStockRecord(`${d.company || ''} ${d.ticker || ''} ${d.title || ''}`, targetStock)).slice(0, 2);
         }
 
         function findRelatedNews(holding, cleanTicker) {
             const targetStock = holding || { ticker: cleanTicker, name: '' };
             return (newsData || []).filter(item => {
                 if (isNoisePoliticalClashItem(item)) return false;
-                const blob = `${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`;
-                return matchesStockRecord(blob, targetStock);
+                return matchesStockRecord(`${item.title || ''} ${item.summary1 || ''} ${item.summary2 || ''} ${item.summary3 || ''} ${item.insight || ''}`, targetStock);
             }).slice(0, 2);
         }
 
@@ -832,10 +799,11 @@
 
             const lastBar = bars[bars.length - 1];
             const prevBar = bars.length > 1 ? bars[bars.length - 2] : null;
-            const close = Number(lastBar.close);
+            const close = Number((holding && holding.price != null) ? holding.price : lastBar.close);
             const ma5 = maLatestMap[5];
             const ma20 = maLatestMap[20];
             const ma60 = maLatestMap[60];
+            const dec = (holding && holding.currency === 'USD') ? 2 : 0;
 
             const parts = [];
             let signal = '중립·관망';
@@ -843,16 +811,16 @@
             if (ma5 != null && ma20 != null && ma60 != null) {
                 if (close > ma5 && ma5 > ma20 && ma20 > ma60) {
                     signal = '상승 추세 우위';
-                    parts.push(`현재가(${formatCalcNumber(close)})가 5·20·60일선 위에 위치하고 이평선이 정배열 흐름을 보여 상방 모멘텀이 우세합니다.`);
+                    parts.push(`현재가(${formatCalcNumber(close, dec)})가 5·20·60일선 위에 위치하고 이평선이 정배열 흐름을 보여 상방 모멘텀이 우세합니다.`);
                 } else if (close < ma5 && ma5 < ma20 && ma20 < ma60) {
                     signal = '하락 추세 주의';
-                    parts.push(`현재가(${formatCalcNumber(close)})가 5·20·60일선 아래에 있어 반등 시 이평선 저항 안착 여부를 확인해야 합니다.`);
+                    parts.push(`현재가(${formatCalcNumber(close, dec)})가 5·20·60일선 아래에 있어 반등 시 이평선 저항 안착 여부를 확인해야 합니다.`);
                 } else if (close > ma20) {
                     signal = '단기 반등·지지 테스트';
-                    parts.push(`20일선(${formatCalcNumber(ma20)}) 위에서 거래되며 단기 회복 흐름을 이어가고 있습니다.${ma60 != null ? ` 60일선(${formatCalcNumber(ma60)})과의 이격 흐름도 함께 체크하세요.` : ''}`);
+                    parts.push(`20일선(${formatCalcNumber(ma20, dec)}) 위에서 거래되며 단기 회복 흐름을 이어가고 있습니다.${ma60 != null ? ` 60일선(${formatCalcNumber(ma60, dec)})과의 이격 흐름도 함께 체크하세요.` : ''}`);
                 } else {
                     signal = '조정·지지 확인';
-                    parts.push(`20일선(${formatCalcNumber(ma20)}) 아래에서 숨고르기 중이며${ma5 != null ? ` 5일선(${formatCalcNumber(ma5)}) 회복 여부` : ' 단기 지지선 확인'}가 중요합니다.`);
+                    parts.push(`20일선(${formatCalcNumber(ma20, dec)}) 아래에서 숨고르기 중이며${ma5 != null ? ` 5일선(${formatCalcNumber(ma5, dec)}) 회복 여부` : ' 단기 지지선 확인'}가 중요합니다.`);
                 }
             } else if (prevBar) {
                 const diffPct = prevBar.close > 0 ? ((close - prevBar.close) / prevBar.close) * 100 : 0;
@@ -863,19 +831,13 @@
             const flow = (holding && holding.flow) || (rawSeries && rawSeries.flow) || {};
             if (flow.volume_ratio_20d != null) {
                 const vr = Number(flow.volume_ratio_20d);
-                if (vr >= 150) {
-                    parts.push(`거래량이 20일 평균 대비 ${vr}%로 크게 늘어나 뉴스·공시 이슈가 가격 변동으로 연결되는 구간입니다.`);
-                } else if (vr <= 70) {
-                    parts.push(`거래량이 20일 평균 대비 ${vr}%로 위축되어 이벤트 소화 후 방향성 확인이 필요합니다.`);
-                } else {
-                    parts.push(`거래량은 20일 평균 대비 ${vr}% 수준입니다.`);
-                }
+                if (vr >= 150) parts.push(`거래량이 20일 평균 대비 ${vr}%로 크게 늘어나 뉴스·공시 이슈가 가격 변동으로 연결되는 구간입니다.`);
+                else if (vr <= 70) parts.push(`거래량이 20일 평균 대비 ${vr}%로 위축되어 이벤트 소화 후 방향성 확인이 필요합니다.`);
+                else parts.push(`거래량은 20일 평균 대비 ${vr}% 수준입니다.`);
             }
 
             if (flow.foreign_net_latest != null || flow.institution_net_latest != null) {
-                const f = Number(flow.foreign_net_latest || 0);
-                const ins = Number(flow.institution_net_latest || 0);
-                parts.push(`수급은 외국인 ${formatSignedCompact(f)}, 기관 ${formatSignedCompact(ins)}으로 집계되었습니다.`);
+                parts.push(`수급은 외국인 ${formatSignedCompact(Number(flow.foreign_net_latest || 0))}, 기관 ${formatSignedCompact(Number(flow.institution_net_latest || 0))}으로 집계되었습니다.`);
             }
 
             if (relatedDisclosures.length || relatedNews.length) {
@@ -897,18 +859,15 @@
 
             if (ctxEl) {
                 const rows = [];
-                relatedDisclosures.forEach(d => {
-                    rows.push(`<div><span class="font-semibold text-brand-navy dark:text-blue-300">[공시 ${escapeHtml(d.date || '')}]</span> <a href="${safeUrl(d.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(d.title || '')}</a></div>`);
-                });
-                relatedNews.forEach(n => {
-                    rows.push(`<div><span class="font-semibold text-brand-plum dark:text-fuchsia-300">[뉴스 ${escapeHtml(n.media || '')}]</span> <a href="${safeUrl(n.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(n.title || '')}</a></div>`);
-                });
+                relatedDisclosures.forEach(d => rows.push(`<div><span class="font-semibold text-brand-navy dark:text-blue-300">[공시 ${escapeHtml(d.date || '')}]</span> <a href="${safeUrl(d.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(d.title || '')}</a></div>`));
+                relatedNews.forEach(n => rows.push(`<div><span class="font-semibold text-brand-plum dark:text-fuchsia-300">[뉴스 ${escapeHtml(n.media || '')}]</span> <a href="${safeUrl(n.source_url)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${escapeHtml(n.title || '')}</a></div>`));
                 ctxEl.innerHTML = rows.join('');
                 ctxEl.classList.toggle('hidden', rows.length === 0);
             }
         }
 
         function updateChartIndicatorSummary(holding, rawSeries, bars, maLatestMap, cleanTicker) {
+            const priceEl = document.getElementById('indPrice');
             const volEl = document.getElementById('indVolume');
             const flowEl = document.getElementById('indFlow');
             const shortEl = document.getElementById('indShort');
@@ -919,22 +878,27 @@
             const flow = (holding && holding.flow) || (rawSeries && rawSeries.flow) || {};
             const shortInfo = (holding && (holding.short_selling ?? holding.short)) || (rawSeries && (rawSeries.short_selling ?? rawSeries.short)) || null;
             const creditInfo = (holding && (holding.credit_balance ?? holding.credit ?? holding.margin)) || (rawSeries && (rawSeries.credit_balance ?? rawSeries.credit ?? rawSeries.margin)) || null;
+            const dec = (holding && holding.currency === 'USD') ? 2 : 0;
+
+            if (priceEl) {
+                const pVal = (holding && holding.price != null)
+                    ? Number(holding.price)
+                    : (lastBar && lastBar.close != null ? Number(lastBar.close) : null);
+                priceEl.textContent = pVal != null ? formatCalcNumber(pVal, dec) : '-';
+            }
 
             if (volEl) {
-                const volVal = (lastBar && lastBar.volume != null)
+                volEl.textContent = (lastBar && lastBar.volume != null)
                     ? formatCalcNumber(Number(lastBar.volume))
                     : (flow.volume_ratio_20d != null ? `20일비 ${flow.volume_ratio_20d}%` : '-');
-                volEl.textContent = volVal;
             }
 
             if (flowEl) {
                 const fVal = flow.foreign_net_latest;
                 const iVal = flow.institution_net_latest;
-                if (fVal != null || iVal != null) {
-                    flowEl.textContent = `외 ${formatSignedCompact(fVal)} / 기 ${formatSignedCompact(iVal)}`;
-                } else {
-                    flowEl.textContent = '-';
-                }
+                flowEl.textContent = (fVal != null || iVal != null)
+                    ? `외 ${formatSignedCompact(fVal)} / 기 ${formatSignedCompact(iVal)}`
+                    : '-';
             }
 
             if (shortEl) {
@@ -943,7 +907,7 @@
                     const sRatio = shortInfo.ratio ?? shortInfo.rate;
                     shortEl.textContent = sVol != null
                         ? `${formatCalcNumber(Number(sVol))}${sRatio != null ? ` (${sRatio}%)` : ''}`
-                        : '-';
+                        : (sRatio != null ? `${sRatio}%` : '-');
                 } else if (shortInfo != null) {
                     shortEl.textContent = String(shortInfo);
                 } else {
@@ -957,7 +921,7 @@
                     const cRate = creditInfo.rate ?? creditInfo.ratio;
                     creditEl.textContent = cVal != null
                         ? `${formatCalcNumber(Number(cVal))}${cRate != null ? ` (${cRate}%)` : ''}`
-                        : '-';
+                        : (cRate != null ? `${cRate}%` : '-');
                 } else if (creditInfo != null) {
                     creditEl.textContent = String(creditInfo);
                 } else {
@@ -966,7 +930,6 @@
             }
 
             if (maLegendEl) {
-                const dec = (holding && holding.currency === 'USD') ? 2 : 0;
                 const fmtMa = v => (v != null && Number.isFinite(Number(v))) ? formatCalcNumber(Number(v), dec) : '-';
                 maLegendEl.innerHTML = `
                     <span style="color:#f59e0b">5:${fmtMa(maLatestMap[5])}</span>
@@ -998,171 +961,146 @@
             if (kind === 'short') showShortOverlay = !showShortOverlay;
             if (kind === 'credit') showCreditOverlay = !showCreditOverlay;
             syncOverlayToggleButtons();
-            if (selectedChartTicker) {
-                renderStockChart(selectedChartTicker);
-            }
+            if (selectedChartTicker) renderStockChart(selectedChartTicker);
+        }
+
+        function resolveChartEntry(ticker) {
+            const target = normalizeChartTicker(ticker);
+            if (!candlesData || typeof candlesData !== 'object') return null;
+            if (candlesData[ticker]) return candlesData[ticker];
+            const foundKey = Object.keys(candlesData).find(k => normalizeChartTicker(k) === target);
+            return foundKey ? candlesData[foundKey] : null;
         }
 
         function renderStockChart(ticker) {
+            syncOverlayToggleButtons();
             const container = document.getElementById('stockChartContainer');
             const titleEl = document.getElementById('stockChartTitle');
             if (!container || typeof LightweightCharts === 'undefined') return;
 
-            syncOverlayToggleButtons();
-
-            const cleanKey = normalizeChartTicker(ticker);
-            const rawSeries = candlesData[cleanKey] || candlesData[ticker] || [];
-            const bars = Array.isArray(rawSeries) ? rawSeries : (Array.isArray(rawSeries.candles) ? rawSeries.candles : []);
-
-            const matchedHolding = (portfolioData && Array.isArray(portfolioData.holdings))
-                ? portfolioData.holdings.find(h => normalizeChartTicker(h.ticker) === cleanKey)
-                : null;
+            const holdings = (portfolioData && Array.isArray(portfolioData.holdings)) ? portfolioData.holdings : [];
+            const holding = holdings.find(h => normalizeChartTicker(h.ticker) === normalizeChartTicker(ticker)) || null;
+            const cleanTicker = normalizeChartTicker(ticker);
 
             if (titleEl) {
-                titleEl.innerHTML = `<i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> ${escapeHtml(matchedHolding ? matchedHolding.name : (cleanKey || '종목'))} 차트`;
+                titleEl.innerHTML = `<i class="fa-solid fa-chart-candlestick mr-1 text-brand-blue"></i> ${escapeHtml((holding && holding.name) || cleanTicker)} 차트`;
             }
 
-            const cleanBars = bars
-                .filter(b => b && b.time && b.close != null)
-                .map(b => ({
-                    time: b.time,
-                    open: Number(b.open ?? b.close),
-                    high: Number(b.high ?? b.close),
-                    low: Number(b.low ?? b.close),
-                    close: Number(b.close),
-                    volume: b.volume != null ? Number(b.volume) : null,
-                }));
+            const rawSeries = resolveChartEntry(ticker);
+            const bars = Array.isArray(rawSeries)
+                ? rawSeries
+                : (rawSeries && Array.isArray(rawSeries.candles) ? rawSeries.candles : []);
 
-            const maPeriods = [5, 10, 20, 60];
-            const maLatestMap = {};
-            const maSeriesData = {};
-            maPeriods.forEach(p => {
-                const series = calculateSMA(cleanBars, p);
-                maSeriesData[p] = series;
-                maLatestMap[p] = series.length ? series[series.length - 1].value : null;
-            });
-
-            updateChartIndicatorSummary(matchedHolding, rawSeries, cleanBars, maLatestMap, cleanKey);
-
+            const isDark = document.documentElement.classList.contains('dark');
             container.innerHTML = '';
-            if (!cleanBars.length) {
-                container.innerHTML = '<div class="h-full flex items-center justify-center text-xs text-slate-400">표시할 일봉 차트 데이터가 없습니다.</div>';
+
+            if (!bars.length) {
+                updateChartIndicatorSummary(holding, rawSeries, [], {}, cleanTicker);
                 return;
             }
 
-            const isDark = document.documentElement.classList.contains('dark');
             chartInstance = LightweightCharts.createChart(container, {
                 width: container.clientWidth || 600,
                 height: container.clientHeight || 320,
                 layout: {
-                    background: { color: 'transparent' },
+                    background: { color: isDark ? '#0f172a' : '#f8fafc' },
                     textColor: isDark ? '#cbd5e1' : '#334155',
                 },
                 grid: {
-                    vertLines: { color: 'rgba(148, 163, 184, 0.15)' },
-                    horzLines: { color: 'rgba(148, 163, 184, 0.15)' },
+                    vertLines: { color: isDark ? '#1e293b' : '#e2e8f0' },
+                    horzLines: { color: isDark ? '#1e293b' : '#e2e8f0' },
                 },
                 rightPriceScale: { borderVisible: false },
-                timeScale: { borderVisible: false },
+                timeScale: { borderVisible: false, timeVisible: false },
             });
 
             candleSeriesInstance = chartInstance.addCandlestickSeries({
-                upColor: '#e11d48',
-                downColor: '#2563eb',
+                upColor: '#ef4444',
+                downColor: '#3b82f6',
                 borderVisible: false,
-                wickUpColor: '#e11d48',
-                wickDownColor: '#2563eb',
+                wickUpColor: '#ef4444',
+                wickDownColor: '#3b82f6',
             });
-            candleSeriesInstance.setData(cleanBars.map(({ time, open, high, low, close }) => ({ time, open, high, low, close })));
+            candleSeriesInstance.setData(bars.map(b => ({
+                time: b.time,
+                open: Number(b.open),
+                high: Number(b.high),
+                low: Number(b.low),
+                close: Number(b.close),
+            })));
 
-            const maColors = {
-                5: '#f59e0b',
-                10: '#10b981',
-                20: '#ec4899',
-                60: '#8b5cf6',
-            };
+            volumeSeriesInstance = chartInstance.addHistogramSeries({
+                priceFormat: { type: 'volume' },
+                priceScaleId: 'vol',
+            });
+            chartInstance.priceScale('vol').applyOptions({
+                scaleMargins: { top: 0.8, bottom: 0 },
+            });
+            volumeSeriesInstance.setData(bars.map(b => ({
+                time: b.time,
+                value: Number(b.volume || 0),
+                color: Number(b.close) >= Number(b.open) ? 'rgba(239, 68, 68, 0.35)' : 'rgba(59, 130, 246, 0.35)',
+            })));
 
+            const maColors = { 5: '#f59e0b', 10: '#10b981', 20: '#ec4899', 60: '#8b5cf6' };
+            const maLatestMap = {};
             maSeriesMap = {};
-            maPeriods.forEach(p => {
-                const lineSeries = chartInstance.addLineSeries({
-                    color: maColors[p],
+            [5, 10, 20, 60].forEach(period => {
+                const line = chartInstance.addLineSeries({
+                    color: maColors[period],
                     lineWidth: 1.5,
                     priceLineVisible: false,
-                    lastValueVisible: false,
                 });
-                lineSeries.setData(maSeriesData[p]);
-                maSeriesMap[p] = lineSeries;
+                const pts = calculateSMA(bars, period);
+                line.setData(pts);
+                maSeriesMap[period] = line;
+                if (pts.length) maLatestMap[period] = pts[pts.length - 1].value;
             });
 
-            const volumeBars = cleanBars
-                .filter(b => b.volume != null && Number.isFinite(b.volume))
-                .map(b => ({
-                    time: b.time,
-                    value: b.volume,
-                    color: b.close >= b.open ? 'rgba(225, 29, 72, 0.35)' : 'rgba(37, 99, 235, 0.35)',
-                }));
-
-            if (volumeBars.length) {
-                volumeSeriesInstance = chartInstance.addHistogramSeries({
-                    priceFormat: { type: 'volume' },
-                    priceScaleId: 'volume',
-                    lastValueVisible: false,
-                });
-                chartInstance.priceScale('volume').applyOptions({
-                    scaleMargins: { top: 0.8, bottom: 0 },
-                });
-                volumeSeriesInstance.setData(volumeBars);
-            }
-
-            const shortPoints = extractSeriesFromRaw(rawSeries, ['short_series', 'short_selling_series', 'short_volume', 'short_balance']);
-            if (showShortOverlay && shortPoints.length) {
-                shortSeriesInstance = chartInstance.addHistogramSeries({
-                    priceScaleId: 'short_overlay',
-                    color: 'rgba(245, 158, 11, 0.45)',
-                    lastValueVisible: false,
-                });
-                chartInstance.priceScale('short_overlay').applyOptions({
-                    scaleMargins: { top: 0.72, bottom: 0.08 },
-                });
-                shortSeriesInstance.setData(shortPoints);
-            }
-
-            const creditPoints = extractSeriesFromRaw(rawSeries, ['credit_series', 'credit_balance_series', 'credit_balance', 'credit']);
-            if (showCreditOverlay && creditPoints.length) {
-                creditSeriesInstance = chartInstance.addLineSeries({
-                    priceScaleId: 'credit_overlay',
-                    color: '#06b6d4',
-                    lineWidth: 1.8,
+            const shortPts = extractSeriesFromRaw(rawSeries, ['short_volume', 'short_selling', 'short']);
+            if (showShortOverlay && shortPts.length) {
+                shortSeriesInstance = chartInstance.addLineSeries({
+                    color: '#d97706',
+                    lineWidth: 1.5,
+                    priceScaleId: 'overlay_s',
                     priceLineVisible: false,
-                    lastValueVisible: false,
                 });
-                chartInstance.priceScale('credit_overlay').applyOptions({
-                    scaleMargins: { top: 0.68, bottom: 0.12 },
+                chartInstance.priceScale('overlay_s').applyOptions({ scaleMargins: { top: 0.65, bottom: 0.15 } });
+                shortSeriesInstance.setData(shortPts);
+            }
+
+            const creditPts = extractSeriesFromRaw(rawSeries, ['credit_balance', 'credit', 'margin']);
+            if (showCreditOverlay && creditPts.length) {
+                creditSeriesInstance = chartInstance.addLineSeries({
+                    color: '#06b6d4',
+                    lineWidth: 1.5,
+                    priceScaleId: 'overlay_c',
+                    priceLineVisible: false,
                 });
-                creditSeriesInstance.setData(creditPoints);
+                chartInstance.priceScale('overlay_c').applyOptions({ scaleMargins: { top: 0.65, bottom: 0.15 } });
+                creditSeriesInstance.setData(creditPts);
             }
 
             chartInstance.timeScale().fitContent();
+            updateChartIndicatorSummary(holding, rawSeries, bars, maLatestMap, cleanTicker);
         }
 
         function renderChartStockButtons() {
             const btnWrap = document.getElementById('chartStockButtons');
             if (!btnWrap) return;
-            const holdings = (portfolioData && Array.isArray(portfolioData.holdings)) ? portfolioData.holdings : [];
             const activeStocks = getActivePortfolioStocks();
+            const holdings = (portfolioData && Array.isArray(portfolioData.holdings)) ? portfolioData.holdings : [];
             const list = activeStocks.length > 0
-                ? holdings.filter(h => activeStocks.some(s => matchesStockRecord(`${h.name || ''} ${h.ticker || ''}`, s)))
+                ? activeStocks.map(s => holdings.find(h => matchesStockRecord(`${h.name || ''} ${h.ticker || ''}`, s)) || s)
                 : holdings;
 
             if (!list.length) {
                 btnWrap.innerHTML = '';
                 return;
             }
-
             if (!selectedChartTicker || !list.some(h => normalizeChartTicker(h.ticker) === normalizeChartTicker(selectedChartTicker))) {
                 selectedChartTicker = list[0].ticker;
             }
-
             btnWrap.innerHTML = list.map(h => {
                 const isActive = normalizeChartTicker(h.ticker) === normalizeChartTicker(selectedChartTicker);
                 return `<button type="button" onclick="selectStockChart('${escapeHtml(h.ticker)}')" class="text-[11px] px-2.5 py-1 rounded-md font-medium transition ${
@@ -1190,34 +1128,15 @@
             });
 
             const isCalc = category === '물타기 계산기';
-            const portfolioSection = document.getElementById('portfolioOverviewSection');
-            if (portfolioSection) {
-                portfolioSection.classList.toggle('hidden', category !== '보유종목');
-            }
-            const briefingPanel = document.getElementById('worldMarketBriefingPanel');
-            if (briefingPanel) {
-                briefingPanel.classList.toggle('hidden', category !== '세계 증시동향');
-            }
-            const calcPanel = document.getElementById('averagingCalculatorPanel');
-            if (calcPanel) {
-                calcPanel.classList.toggle('hidden', !isCalc);
-                if (isCalc) populateCalcStockOptions();
-            }
-            const newsMainColumn = document.getElementById('newsMainColumn');
-            if (newsMainColumn) {
-                newsMainColumn.classList.toggle('hidden', isCalc);
-            }
-            const sidebarColumn = document.getElementById('sidebarColumn');
-            if (sidebarColumn) {
-                sidebarColumn.classList.toggle('hidden', isCalc);
-            }
+            document.getElementById('portfolioOverviewSection')?.classList.toggle('hidden', category !== '보유종목');
+            document.getElementById('worldMarketBriefingPanel')?.classList.toggle('hidden', category !== '세계 증시동향');
+            document.getElementById('averagingCalculatorPanel')?.classList.toggle('hidden', !isCalc);
+            document.getElementById('newsMainColumn')?.classList.toggle('hidden', isCalc);
+            document.getElementById('sidebarColumn')?.classList.toggle('hidden', isCalc);
 
-            if (category === '보유종목') {
-                renderChartStockButtons();
-            }
-            if (!isCalc) {
-                renderNews();
-            }
+            if (isCalc) populateCalcStockOptions();
+            if (category === '보유종목') renderChartStockButtons();
+            if (!isCalc) renderNews();
         }
 
         function filterMedia(media) {
@@ -1310,16 +1229,9 @@
                 return;
             }
 
-            const filteredItems = items.filter(d => {
-                const blob = `${d.company || ''} ${d.ticker || ''} ${d.title || ''}`;
-                return activeStocks.some(stock => matchesStockRecord(blob, stock));
-            });
-
+            const filteredItems = items.filter(d => activeStocks.some(stock => matchesStockRecord(`${d.company || ''} ${d.ticker || ''} ${d.title || ''}`, stock)));
             if (!filteredItems.length) {
                 el.textContent = '최근 14일 내 보유종목 공시 내역이 없습니다.';
-                if (selectedChartTicker) {
-                    renderStockChart(selectedChartTicker);
-                }
                 return;
             }
 
@@ -1329,10 +1241,6 @@
                     <span class="text-slate-400">${escapeHtml(d.date || '')}</span>
                 </li>
             `).join('')}</ul>`;
-
-            if (selectedChartTicker) {
-                renderStockChart(selectedChartTicker);
-            }
         }
 
         function renderNews() {
@@ -1362,9 +1270,7 @@
                     ? '등록한 보유종목 기업과 직접 연결된 뉴스를 보여줍니다.'
                     : `${currentCategory === '전체' ? '전체' : currentCategory} 관련 최신 뉴스를 보여줍니다.`;
             }
-            if (countEl) {
-                countEl.textContent = `총 ${filtered.length}건`;
-            }
+            if (countEl) countEl.textContent = `총 ${filtered.length}건`;
 
             if (!filtered.length) {
                 feedEl.innerHTML = `<div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-8 text-center text-sm text-slate-500">조건에 맞는 뉴스가 없습니다.</div>`;
@@ -1484,8 +1390,7 @@
         }
 
         function copyHoldingsJson() {
-            const payload = JSON.stringify({ holdings: myStockList }, null, 2);
-            navigator.clipboard?.writeText(payload).catch(() => {});
+            navigator.clipboard?.writeText(JSON.stringify({ holdings: myStockList }, null, 2)).catch(() => {});
         }
 
         function copyShareUrl() {
@@ -1508,12 +1413,8 @@
         function applyDarkModeState(isDark) {
             document.documentElement.classList.toggle('dark', isDark);
             const icon = document.getElementById('darkModeIcon');
-            if (icon) {
-                icon.className = isDark ? 'fa-solid fa-sun text-base sm:text-lg text-amber-400' : 'fa-solid fa-moon text-base sm:text-lg';
-            }
-            if (selectedChartTicker) {
-                renderStockChart(selectedChartTicker);
-            }
+            if (icon) icon.className = isDark ? 'fa-solid fa-sun text-base sm:text-lg text-amber-400' : 'fa-solid fa-moon text-base sm:text-lg';
+            if (selectedChartTicker && currentCategory === '보유종목') renderStockChart(selectedChartTicker);
         }
 
         function toggleDarkMode() {
@@ -1526,7 +1427,6 @@
             let savedDark = false;
             try { savedDark = localStorage.getItem(STORAGE_THEME_KEY) === '1'; } catch (e) {}
             applyDarkModeState(savedDark);
-
             renderWorldMarketBriefings();
 
             try {
@@ -1539,36 +1439,22 @@
 
             try {
                 const savedStocks = localStorage.getItem(STORAGE_MY_LIST_KEY);
-                if (savedStocks) {
-                    myStockList = JSON.parse(savedStocks);
-                } else if (poolHoldings.length) {
-                    myStockList = poolHoldings.map(h => ({ ticker: h.symbol || h.ticker, name: h.name, market: h.market || 'AUTO' }));
-                }
+                if (savedStocks) myStockList = JSON.parse(savedStocks);
+                else if (poolHoldings.length) myStockList = poolHoldings.map(h => ({ ticker: h.symbol || h.ticker, name: h.name, market: h.market || 'AUTO' }));
             } catch (e) {}
             updateStockCountBadge();
 
-            try {
-                const pRes = await fetch('portfolio.json', { cache: 'no-store' });
-                if (pRes.ok) portfolioData = await pRes.json();
-            } catch (e) {}
-
-            try {
-                const cRes = await fetch('candles.json', { cache: 'no-store' });
-                if (cRes.ok) candlesData = await cRes.json() || {};
-            } catch (e) {}
-
-            try {
-                const dRes = await fetch('disclosures.json', { cache: 'no-store' });
-                if (dRes.ok) disclosuresData = await dRes.json();
-            } catch (e) {}
-
-            try {
-                const nRes = await fetch('news.json', { cache: 'no-store' });
-                if (nRes.ok) {
-                    const nJson = await nRes.json();
-                    newsData = Array.isArray(nJson.articles) ? nJson.articles : [];
-                }
-            } catch (e) {}
+            for (const [file, setter] of [
+                ['portfolio.json', d => { portfolioData = d; }],
+                ['candles.json', d => { candlesData = d || {}; }],
+                ['disclosures.json', d => { disclosuresData = d; }],
+                ['news.json', d => { newsData = Array.isArray(d.articles) ? d.articles : []; }],
+            ]) {
+                try {
+                    const res = await fetch(file, { cache: 'no-store' });
+                    if (res.ok) setter(await res.json());
+                } catch (e) {}
+            }
 
             renderPortfolio();
             renderDisclosures();
@@ -1576,9 +1462,7 @@
         }
 
         window.addEventListener('resize', () => {
-            if (selectedChartTicker && currentCategory === '보유종목') {
-                renderStockChart(selectedChartTicker);
-            }
+            if (selectedChartTicker && currentCategory === '보유종목') renderStockChart(selectedChartTicker);
         });
 
         document.addEventListener('DOMContentLoaded', initDashboard);
