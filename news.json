@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:19 KST",
+  "updated_at": "2026-12-09 11:26 KST",
   "articles": [
     {
       "id": 1,
@@ -167,6 +167,40 @@
     },
     {
       "id": 11,
+      "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 11:25",
+      "summary1": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+      "summary2": "China has put an American seismologist on trial despite U.S. requests for his release, an apparent rebuff to Trump ahead of the Xi meeting.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "\"美증시 다음 주도주, AI와 관련 없을 수도\"",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:20",
+      "summary1": "\"美증시 다음 주도주, AI와 관련 없을 수도\"",
+      "summary2": "인공지능(AI) 혁명은 현실이지만 상당수 AI 관련주가 투자 가치가 없다는 점이 드러나면서, 미국 증시의 다음 주도주는 다른 분야가 될 수 있다는 진단이 나왔다.9일 야후파이낸스는 현재 투자자들이 AI 관련주에 피로감을 느끼고 있다며 유튜브에서 'AI 거품 꺼졌는가', '엔비디아(NAS:NVDA) 가치 함정에 빠졌는가', '2027년에 투자할 곳은 어디인가'라는 제목의 영상을 찾고 있다고 설명했다.이는 연말이 몇 주 안 남은 시점에서 투자자들의 심리가 어디로 향하는지 알려주는 대목이다.지난 수년간 AI 관련 주식을 매수하는 것은",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448737",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -182,7 +216,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "김민석 \"청년 일자리 특위 신속 구성…취업·창업 지원에 박차\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -198,7 +232,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "[외환] FOMC 경계에 숏커버…1,320원대 초반으로 상승",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -214,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -230,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "국채선물, FOMC 앞둔 경계감 속 상승 출발",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -246,7 +280,23 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
+      "title": "[마켓인]“내년에도 K자형 신용도 양극화…AI·고금리가 변수” - 이데일리",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "이데일리",
+      "date": "2026-12-09 11:09",
+      "summary1": "[마켓인]“내년에도 K자형 신용도 양극화…AI·고금리가 변수” - 이데일리",
+      "summary2": "[마켓인]“내년에도 K자형 신용도 양극화…AI·고금리가 변수” 이데일리",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2Z3ZjJYOUMwSGtPdkMxc2xGMGtzR2pSRG85S2hYSVg2YmYybHBqWHJiM1hrSXdBZTUtei1NUV93X2hoOXZHYWVBNlNXWU8xS01nbkxjNndsVHRTZGRlUWJSNWs2QmVjZy1EZXE0R2x6WTJSQ1E0b0JCUEFZMWQ3ZQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "日 증시, FOMC 앞두고 美 반도체주 연동하며 하락",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -264,23 +314,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "[신윤우의 컴온웰스] NEGO and beyond",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:07",
-      "summary1": "[신윤우의 컴온웰스] NEGO and beyond",
-      "summary2": "'네고물량'. 지난 여름 초입 하늘 높은 줄 모르고 오르던 달러-원 환율을 잡은 것의 정체다.다소 생소한 용어인 '네고'는 수출환어음 매입(Negotiation)을 줄여 부르는 말이다. 신용장을 활용한 수출에서 은행이 수출업체의 어음을 미리 사주고 돈을 내주는 것을 지칭한다.어음은 보통 달러 단위로 표기되고 수출업체가 원화를 받아 가는 과정에서 달러를 원화로 바꾸는 환전이 이뤄진다.최근엔 신용장 방식보다는 송금이나 오픈어카운트 방식을 많이 활용하지만 외환시장에서 '네고'는 수출업체가 벌어들인 달러를 원화로 바꾸는 것을 지칭하는 용",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448732",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 20,
       "title": "美 관세 위협에…베트남, 1.2조원 '초고층 트럼프타워' 짓는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -296,7 +330,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "항공·여행·IT株에 꽂힌 증권가…목표주가 줄상향",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -312,7 +346,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -328,7 +362,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "“AI 투자 의존도 심화…반도체 가격결정력이 韓 신용도 좌우” - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -344,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "오전장서 삼전닉스 담은 초고수들…현대차그룹주는 차익실현",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -362,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -378,7 +412,23 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
+      "title": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 - 핀포인트뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "핀포인트뉴스",
+      "date": "2026-12-09 10:28",
+      "summary1": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 - 핀포인트뉴스",
+      "summary2": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 핀포인트뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZldfZF9FVUFFOXVsTElVSDU5dEl4NkNDc0FyNFJMUmNmVW5mZ1l4Mll4MWdCVF9aUTBOZ19Sa0pfYk1LU0dUVFFYby1vMWNpaWtMYTZ2b29SbzdBWER4NnJVXzdZdmo1cGRkT1ZGQUNnaTDSAXdBVV95cUxORE9QMVVoQjZLTzBQSTRja25FZlpKa2d1ZzhOZFB1Qm1raEZhcGRlNjIweTZ2LUk4NUhDb3puTWI5bzlHR0ZOZXd4blk1ZThWVTFsNVRjR004LXY0alRXV1JwZVgwYS1obzhkWHR3MEVyU1U2MFY0cw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 27,
       "title": "\"우리 기술 필요 없다고?\"…장중 30% 가까이 폭락한 바이오주 [종목+]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -394,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향 - 디지털데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -410,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "아시안계 배우만 지나치고 포옹?…로다주 또 '인종차별' 논란",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -426,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "39% 폭락했는데 \"싸다 싸\" 우르르…1조6000억 몰렸다 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -442,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "한국투자증권, MMW형 CMA 출시 2주 만에 잔고 1000억 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -458,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -474,7 +524,23 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
+      "title": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 - 중앙이코노미뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "중앙이코노미뉴스",
+      "date": "2026-12-09 09:51",
+      "summary1": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 - 중앙이코노미뉴스",
+      "summary2": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 중앙이코노미뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zVV96QlBvVTljUGJGcWNyMVJZMmYzZlR0Z3p0WV93dkJUX2NiOUNDeHhhMFdUc04wNjJaakd4WVgtbi1QV3BJd2pWdTRNb2luZ1B1dXJyenZFbjIwOHZOb2p1ZVRPaEVPZzY2UVhtcElqUQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -490,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 35,
       "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -506,23 +572,7 @@
       "scraped": false
     },
     {
-      "id": 32,
-      "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 09:41",
-      "summary1": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-      "summary2": "CNBC's Jim Cramer on Tuesday unloaded on Jensen Huang over how he conducted himself during last week's Senate testimony.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
+      "id": 36,
       "title": "JP모건, 코스피 목표치 42% ‘하향 조정’...\"변동성·투자자 심리 부담\" - JTBC",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -534,54 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MVJxLUZnTWszSjdjR3hLUHFmelVhNjhEUTZqRVBGQ05IeEJMRjVTSzNwcTNOb2haeFFjSGdPZzJzQjZWbFZWVTU5ZV9QckFaYVRFNw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "미국 10년물 금리 5%, 2002년 이후 최고권… 과거 세 번의 5% 뒤 주가·원달러, 한국 투자자가 볼 것 - 네이버 프리미엄콘텐츠",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "네이버 프리미엄콘텐츠",
-      "date": "2026-12-09 09:37",
-      "summary1": "미국 10년물 금리 5%, 2002년 이후 최고권… 과거 세 번의 5% 뒤 주가·원달러, 한국 투자자가 볼 것 - 네이버 프리미엄콘텐츠",
-      "summary2": "미국 10년물 금리 5%, 2002년 이후 최고권… 과거 세 번의 5% 뒤 주가·원달러, 한국 투자자가 볼 것 네이버 프리미엄콘텐츠",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1pOVlpIWWM4OF9DbWcxT3ItNUZJc2NKcWZtaWVickthMmY0V01ZQnZsR2xfX2IwbDRRZURJSWFVcFBhd3FnZnhEZGFsajkzbHlwNUl3WTlSOXNCMXlQaDViNEFyV0REbHBlNlJlRXlselZ2VUhqa0lPSWZEWC1SMTZtOXl3NzlvbUlETDZNVm9RVFFp?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "1만 2500 간다더니 결국…JP모건 코스피 전망 뒤집은 '이유' - 위키트리",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "위키트리",
-      "date": "2026-12-09 09:36",
-      "summary1": "1만 2500 간다더니 결국…JP모건 코스피 전망 뒤집은 '이유' - 위키트리",
-      "summary2": "1만 2500 간다더니 결국…JP모건 코스피 전망 뒤집은 '이유' 위키트리",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BbW5TdXFsRzVWa2JaS1M0QzZiYnl4VGRzOEJQMXhjT0RydW85MWRwakRENGt1NFhhb2FuTC1FQ0tJQk44X2t6cTVJRUZRZ2JsRUJ6SzFR?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-09 09:31",
-      "summary1": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "summary2": "“He was with a man in a black suit, asking her to sign a document.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
