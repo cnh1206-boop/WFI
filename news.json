@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-09 19:00 KST",
+  "updated_at": "2026-12-09 20:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-10 04:22",
+      "summary1": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
+      "summary2": "미래에셋, 글로벌메모리TOP10 한국판 라운드힐 DRAM ETF 中 최대 D램 기업 창신메모리 한미일 대표株들과 함께 투자 대만 난야테크놀로지도 포함국내 삼성전자와 SK하이닉스, ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12230281",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +37,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“하도 찍자고 해서”…이런 사진 더 자주 나와야 국민이 편하다 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "[표] 당좌거래정지",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "美퇴직연금, 대체투자 확대 길 열려",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "공정위, 증권사 6곳 현장조사 … 이번엔 퇴직연금 담합 혐의로",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -133,14 +152,14 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "[단독] 조각투자 사업자에 '6개월'만 배타적운영권 검토",
+      "id": 10,
+      "title": "[단독] 조각투자 발행사에 '6개월'만 배타적운영권 검토",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 증권",
       "date": "2026-12-10 02:31",
-      "summary1": "[단독] 조각투자 사업자에 '6개월'만 배타적운영권 검토",
+      "summary1": "[단독] 조각투자 발행사에 '6개월'만 배타적운영권 검토",
       "summary2": "금융위원회가 장외거래소 본인가를 앞두고 상품 발행에 참여하는 조각투자 혁신금융사업자들에게 6개월 정도 배타적 운영권을 부여하는 방안을 검토하고 있는 것으로 전해졌다. 법률상 혁신금..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -149,23 +168,135 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "[단독] 美 미리캐피털 K밸류업 베팅 … 펀드 비중 절반 한국주식 샀다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-10 02:31",
-      "summary1": "[단독] 美 미리캐피털 K밸류업 베팅 … 펀드 비중 절반 한국주식 샀다",
-      "summary2": "미국 투자사 미리캐피털이 펀드 자금의 절반을 한국 증시에 베팅한 것으로 알려져 눈길을 끌었다. 기업가치 제고를 통해 수익을 창출하는 전략을 펴는 데 한국 증시가 제격이라고 판단해서..",
+      "id": 11,
+      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-09 20:00",
+      "summary1": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "summary2": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12230173",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 19:48",
+      "summary1": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "summary2": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 19:33",
+      "summary1": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "summary2": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "트럼프보다 16개월 더 일하는 워시…굳이 대통령 눈치 볼까[1일1트] - 헤럴드경제",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "헤럴드경제",
+      "date": "2026-12-09 19:30",
+      "summary1": "트럼프보다 16개월 더 일하는 워시…굳이 대통령 눈치 볼까[1일1트] - 헤럴드경제",
+      "summary2": "트럼프보다 16개월 더 일하는 워시…굳이 대통령 눈치 볼까[1일1트] 헤럴드경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14X1JSbk91TE1UYXZwS0FZSmd6anNaX0F3THJTSkg1aUE5c1hOOFBOZlNBcEhpQ0htdGlsb3BreExxNnMxc1BKX1U3RjBBa2p3R0VaRG13?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 19:27",
+      "summary1": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+      "summary2": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 19:19",
+      "summary1": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기",
+      "summary2": "9일 아시아 주요 증시가 미국 연방공개시장위원회(FOMC) 회의 결과 발표를 앞두고 일제히 하락했다. 일본과 홍콩, 대만 증시는 지난밤 미국 반도체주 부진 여파에 내렸고 중국 증시는 정책 기대감이 식으며 약세를 보였다.◇ 일본 = 증시는 미 연방공개시장위원회(FOMC) 회의 결과 발표를 앞두고 관망세가 짙어진 가운데 인공지능(AI) 및 반도체주를 중심으로 장 내내 하락했다.9일 연합인포맥스 세계주가지수(화면번호 6511)에 따르면 닛케이225지수는 전장 대비 657.34포인트(1.10%) 내린 59,354.99에 장을 마감했다.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448821",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-09 19:15",
+      "summary1": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "summary2": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "美정부는 中 반도체 막고, 월가는 中 AI 키웠다...'AI 규제의 역설' - 재외동포신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "재외동포신문",
+      "date": "2026-12-09 19:06",
+      "summary1": "美정부는 中 반도체 막고, 월가는 中 AI 키웠다...'AI 규제의 역설' - 재외동포신문",
+      "summary2": "美정부는 中 반도체 막고, 월가는 中 AI 키웠다...'AI 규제의 역설' 재외동포신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaUJlZDZvMzk2Q1dOTW5kcnJ3SjlCQ1RZM0pKeXU2NFdZUkJnUEV5QTZ1SGp0LTYtWWhycHlRTUtxWUQ4NS1idWV3eHFvLXVkcXo4c1pJbmY4amtDYS1NN3NxME5QcFd3cWVwTQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +312,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 20,
       "title": "IRS 금리 불 플래트닝…外人 매수세 유입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -197,7 +328,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "[채권-마감] 제한된 거래량 속 주가 주시…국고 10년 6.7bp↓ - 연합인포맥스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -213,7 +344,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "[채권-마감] 제한된 거래량 속 주가 주시…국고 10년 6.7bp↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -229,23 +360,23 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 18:48",
-      "summary1": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-      "summary2": "Treasury yields fell on Wednesday as investors await the Federal Reserve's final interest rate decision of 2026 later in the session.",
+      "id": 23,
+      "title": "'게이 사냥?' 日 중고생 4명, 동성애자 남성 유인해 폭행·강도질",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-09 18:50",
+      "summary1": "'게이 사냥?' 日 중고생 4명, 동성애자 남성 유인해 폭행·강도질",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026120902327",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 24,
       "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -261,7 +392,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 25,
       "title": "[외환-마감] FOMC 보고 가자…1,310원 후반대 제자리걸음",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 26,
       "title": "[중국증시-마감] 정책 기대 식으며 약세…물가 지표도 부담",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -293,7 +424,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 27,
       "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -309,23 +440,25 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "id": 28,
+      "title": "SK그룹, AI·반도체 M&A 실탄 확대 - Traders Union",
+      "category": "보유종목",
+      "keyword": "보유종목",
       "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 17:54",
-      "summary1": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
-      "summary2": "일본증시는 미 연방공개시장위원회(FOMC) 회의 결과 발표를 앞두고 관망세가 짙어진 가운데 인공지능(AI) 및 반도체주를 중심으로 장 내내 하락했다.9일 연합인포맥스 세계주가지수(화면번호 6511)에 따르면 닛케이225지수는 전장 대비 657.34포인트(1.10%) 내린 59,354.99에 장을 마감했다. 토픽스지수는 22.35포인트(0.57%) 하락한 3,870.89에 거래를 마쳤다.전일 미국증시에서 반도체 관련주가 하락한 여파로 일본증시에서는 일부 주요 종목을 중심으로 매도세가 우세했다. 장 마감 무렵 소프트뱅크그룹(SBG)의",
+      "media": "Traders Union",
+      "date": "2026-12-09 18:12",
+      "summary1": "SK그룹, AI·반도체 M&A 실탄 확대 - Traders Union",
+      "summary2": "SK그룹, AI·반도체 M&A 실탄 확대 Traders Union",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448816",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzN3M3U3akY3bk02eENrWGRPTmxZWFhlS19VUUZ0TzlMdVM5cWRERGMyVG1ockVpc0VFQ0NSZmV1X19Oc0tmUzlIX2gxeEdHVHZVbnZ6Qk5yS2RJYnVCVUxkR0k4V2tLd3pfT0JyNi1YdTZJOFFZbUoxSnhPbW4yaTA2aFg2Ukt6M3J0ZDZyc1VneWc0Tm04TC0xSm13UGY4b1E?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 29,
       "title": "삼성전자, 美 모덱서스 19조 빅딜…AI 냉각 시장 승부수 - 서울경제TV",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -343,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 30,
       "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -359,30 +492,14 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 17:49",
-      "summary1": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "summary2": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
-      "title": "\"개미·외국인·기관 다 던졌는데\"…코스피 떠받친 큰손 정체",
+      "id": 31,
+      "title": "삼전닉스 '역대급 돈잔치'에…한국 증시 판이 바뀌었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-09 17:48",
-      "summary1": "\"개미·외국인·기관 다 던졌는데\"…코스피 떠받친 큰손 정체",
+      "summary1": "삼전닉스 '역대급 돈잔치'에…한국 증시 판이 바뀌었다",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -391,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 32,
       "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -407,7 +524,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 33,
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -423,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 34,
       "title": "주가 하락에…CB·우선주 자금조달 비상등",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -439,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 35,
       "title": "[단독] 국책銀 보험 자회사 IBK연금·KDB생명 합친다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -455,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 36,
       "title": "삼성SDS·케이엔솔·GST…AI 냉각 인프라주 들썩",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -467,118 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026120999891",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "JP모간 \"韓 밸류업주 내년 다시 주목해야\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-09 17:41",
-      "summary1": "JP모간 \"韓 밸류업주 내년 다시 주목해야\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120999831",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "[포토] 극우 州총리 탄생에…독일 '反 나치 시위'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-09 17:35",
-      "summary1": "[포토] 극우 州총리 탄생에…독일 '反 나치 시위'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120999791",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "아시아 첫 예측시장, 싱가포르 개설 추진",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-09 17:34",
-      "summary1": "아시아 첫 예측시장, 싱가포르 개설 추진",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120999811",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "7년 멈춘 日 LNG선 건조…정부 나선다고 부활 가능할까",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-09 17:34",
-      "summary1": "7년 멈춘 日 LNG선 건조…정부 나선다고 부활 가능할까",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026120999751",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "[채권마감] 20년 금리 7개월만 최저, 한은·재경부발 수급 호재 - 이투데이",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "이투데이",
-      "date": "2026-12-09 17:31",
-      "summary1": "[채권마감] 20년 금리 7개월만 최저, 한은·재경부발 수급 호재 - 이투데이",
-      "summary2": "[채권마감] 20년 금리 7개월만 최저, 한은·재경부발 수급 호재 이투데이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ybTdfbDlZdWNzY3lZSHFXTUJqLXMxY293SEVERjc4VC11Y3FIWTVzNHZ5WVpPYURmZ2JTczBFU0xCMExOaXNSMFpZd3JTcUdDRUlESA?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 17:27",
-      "summary1": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-      "summary2": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합) - 연합뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "연합뉴스",
-      "date": "2026-12-09 17:07",
-      "summary1": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합) - 연합뉴스",
-      "summary2": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합) 연합뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sN1BjZFItRGZxaWRQS3ZNLUFNbUZGUFJXR0RaeXRmRXByZS1VZ3V5MHpuX0ZmSVI0Y3V6aFU5Y0pzZUN2eHNnV3VsamdmeTFqNWd3bkJnOFlXVmM?oc=5",
       "related_tickers": [],
       "scraped": false
     }
