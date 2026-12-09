@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:26 KST",
+  "updated_at": "2026-12-09 11:36 KST",
   "articles": [
     {
       "id": 1,
@@ -167,6 +167,54 @@
     },
     {
       "id": 11,
+      "title": "[단기자금시장 분석(09일)] 당일 지준 부족",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:33",
+      "summary1": "[단기자금시장 분석(09일)] 당일 지준 부족",
+      "summary2": "◇지준 증가▲재정(기타) 2조7천억원▲자금조정예금 만기 5천억원▲기타 5천억원◇지준 감소▲세입(기타) 5조4천억원▲국고여유자금 환수 7조8천억원▲공자기금 환수 21조1천억원▲자금조정예금 5천억원◇콜시장▲공자환수 크게 있어 당일 지준 마이너스로 보이겠으며 지준일 은행간 조정거래 활발할 전망.◇레포시장▲지준일 1+1 롤오버 거래 주를 이루겠으며 타이트했던 시장 반영하여 1일물 대기 발생할 전망.◇전 거래일 동향(08일)▲지준 증가 : 재정 4조5천억원, 한은RP매입(14일) 27조원, 통안채 만기(91일) 7천억원, 공자기금 5천억원,",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448740",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-09 11:30",
+      "summary1": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "summary2": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "SC \"12월 FOMC 매파적일 듯…시장 영향 하루에 그칠 수도\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-09 11:29",
+      "summary1": "SC \"12월 FOMC 매파적일 듯…시장 영향 하루에 그칠 수도\"",
+      "summary2": "스탠다드차타드(SC)는 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC)가 매파적일 것으로 예상하면서도 회의 다음 날 발표되는 소비자물가지수(CPI)가 시장에 더 큰 영향을 미칠 것으로 전망했다.8일(현지시간) 스티브 잉글랜더 SC 북미 거시전략 헤드와 존 데이비스 미국 금리 전략가는 최근 발간한 보고서에서 \"25bp 금리 인상이 시장에 완전히 반영된 데다 다음 날 CPI가 발표된다는 점에서 이번 FOMC가 시장에 큰 영향을 미칠지는 의문\"이라며 이같이 말했다.이들은 연준이 이번 회의에서 기준금리를 25bp 인",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448739",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -182,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "\"美증시 다음 주도주, AI와 관련 없을 수도\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -200,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -216,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "김민석 \"청년 일자리 특위 신속 구성…취업·창업 지원에 박차\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -232,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "[외환] FOMC 경계에 숏커버…1,320원대 초반으로 상승",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,7 +296,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -264,23 +312,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "국채선물, FOMC 앞둔 경계감 속 상승 출발",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:10",
-      "summary1": "국채선물, FOMC 앞둔 경계감 속 상승 출발",
-      "summary2": "국채선물이 9일 상승세로 출발했다.미 연방공개시장위원회(FOMC)의 금리 결정을 하루 앞두고 경계감이 커진 가운데 이날도 외국인 투자자와 증시 등락을 주시하는 모습이다.연합인포맥스에 따르면 3년 국채선물은 이날 오전 9시 7분 현재 전장대비 2틱 오른 103.67, 10년 국채선물은 12틱 높아진 109.65에 거래됐다.외국인 투자자는 3년 국채선물을 109계약, 10년 국채선물을 87계약 순매도했다.간밤 미국채 금리는 상승했다. 뉴욕증시가 상승세를 보인 데 따른 것이다.2년물은 4bp, 10년물은 3.1bp 상승했다.우리나라 3",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448733",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 20,
       "title": "[마켓인]“내년에도 K자형 신용도 양극화…AI·고금리가 변수” - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -296,25 +328,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "日 증시, FOMC 앞두고 美 반도체주 연동하며 하락",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-09 11:07",
-      "summary1": "日 증시, FOMC 앞두고 美 반도체주 연동하며 하락",
-      "summary2": "일본증시는 미국 반도체 관련주 매도세 영향에 하락 개장했다.9일 연합인포맥스 세계주가지수(화면번호 6511)에 따르면 오전 9시 1분 현재 닛케이225지수는 전장 대비 403.86포인트(0.67%) 하락한 59,608.47에 거래됐다. 토픽스지수는 19.32포인트(0.50%) 떨어진 3,873.92를 나타냈다.간밤 뉴욕증시에서는 FOMC 회의 결과 발표를 하루 앞두고 경계감이 이어진 가운데 소프트웨어와 사이버 보안 관련주에 매수세가 유입되며 3대 주가지수는 상승했다. 그러나 엔비디아를 포함한 반도체주는 인공지능(AI) 산업의 성장",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448731",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 21,
       "title": "美 관세 위협에…베트남, 1.2조원 '초고층 트럼프타워' 짓는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -330,7 +344,39 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
+      "title": "美로젠버그, 경기 둔화로 연준 금리 인하 전망…2027년 말 10년물 국채금리 4% 예상 - 더구루",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "더구루",
+      "date": "2026-12-09 10:58",
+      "summary1": "美로젠버그, 경기 둔화로 연준 금리 인하 전망…2027년 말 10년물 국채금리 4% 예상 - 더구루",
+      "summary2": "美로젠버그, 경기 둔화로 연준 금리 인하 전망…2027년 말 10년물 국채금리 4% 예상 더구루",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MVWpQVWRCcjg1NGROOGVmSHV4dnJuQTk4bjF2S3d3bjdNMjJteFhCQk1Ja3VublZoU3MwaTEzZnRtNWJ0aVk3X3ZrbXBTSTJIdnhOdlBDcGtfMnhlalU0RC1DRQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 23,
+      "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-09 10:50",
+      "summary1": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+      "summary2": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 24,
       "title": "항공·여행·IT株에 꽂힌 증권가…목표주가 줄상향",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -346,7 +392,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -362,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "“AI 투자 의존도 심화…반도체 가격결정력이 韓 신용도 좌우” - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -378,7 +424,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "오전장서 삼전닉스 담은 초고수들…현대차그룹주는 차익실현",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -396,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -412,7 +458,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -428,7 +474,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "\"우리 기술 필요 없다고?\"…장중 30% 가까이 폭락한 바이오주 [종목+]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -444,7 +490,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향 - 디지털데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -460,7 +506,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "아시안계 배우만 지나치고 포옹?…로다주 또 '인종차별' 논란",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -476,7 +522,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "39% 폭락했는데 \"싸다 싸\" 우르르…1조6000억 몰렸다 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -492,7 +538,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "한국투자증권, MMW형 CMA 출시 2주 만에 잔고 1000억 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -508,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -524,7 +570,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "한화오션, LNG운반선 10척 3.2조원 '잭팟'...상선 단일 계약 역대 최대 - 중앙이코노미뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -536,54 +582,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zVV96QlBvVTljUGJGcWNyMVJZMmYzZlR0Z3p0WV93dkJUX2NiOUNDeHhhMFdUc04wNjJaakd4WVgtbi1QV3BJd2pWdTRNb2luZ1B1dXJyenZFbjIwOHZOb2p1ZVRPaEVPZzY2UVhtcElqUQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 09:45",
-      "summary1": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "summary2": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-09 09:43",
-      "summary1": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "summary2": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "JP모건, 코스피 목표치 42% ‘하향 조정’...\"변동성·투자자 심리 부담\" - JTBC",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "JTBC",
-      "date": "2026-12-09 09:40",
-      "summary1": "JP모건, 코스피 목표치 42% ‘하향 조정’...\"변동성·투자자 심리 부담\" - JTBC",
-      "summary2": "JP모건, 코스피 목표치 42% ‘하향 조정’...\"변동성·투자자 심리 부담\" JTBC",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MVJxLUZnTWszSjdjR3hLUHFmelVhNjhEUTZqRVBGQ05IeEJMRjVTSzNwcTNOb2haeFFjSGdPZzJzQjZWbFZWVTU5ZV9QckFaYVRFNw?oc=5",
       "related_tickers": [],
       "scraped": false
     }
