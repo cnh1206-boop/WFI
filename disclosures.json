@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-09 17:00 KST",
+  "updated_at": "2026-12-09 18:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
+      "receipt_no": "20261209000475"
+    },
     {
       "company": "SK하이닉스",
       "ticker": "000660",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000098",
       "receipt_no": "20261201000098"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000088",
-      "receipt_no": "20261201000088"
     }
   ]
 }
