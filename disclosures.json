@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-09 16:01 KST",
+  "updated_at": "2026-12-09 17:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
+      "receipt_no": "20261209000448"
+    },
     {
       "company": "선바이오",
       "ticker": "067370",
@@ -9,6 +17,14 @@
       "date": "20261209",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900105",
       "receipt_no": "20261209900105"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "최대주주등소유주식변동신고서              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
+      "receipt_no": "20261209800598"
     },
     {
       "company": "삼성전자",
@@ -41,6 +57,14 @@
       "date": "20261209",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458",
       "receipt_no": "20261209800458"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "풍문또는보도에대한해명(미확정)              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800548",
+      "receipt_no": "20261209800548"
     },
     {
       "company": "SK하이닉스",
@@ -377,30 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000088",
       "receipt_no": "20261201000088"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000072",
-      "receipt_no": "20261201000072"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000050",
-      "receipt_no": "20261201000050"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000046",
-      "receipt_no": "20261201000046"
     }
   ]
 }
