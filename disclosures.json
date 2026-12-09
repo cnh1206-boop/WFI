@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-09 08:23 KST",
+  "updated_at": "2026-12-09 10:47 KST",
   "configured": true,
   "items": [
+    {
+      "company": "선바이오",
+      "ticker": "067370",
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900105",
+      "receipt_no": "20261209900105"
+    },
     {
       "company": "삼성전자",
       "ticker": "005930",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
       "receipt_no": "20261201000015"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
-      "receipt_no": "20261201000014"
     }
   ]
 }
