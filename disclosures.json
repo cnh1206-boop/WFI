@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:00 KST",
+  "updated_at": "2026-12-09 16:01 KST",
   "configured": true,
   "items": [
     {
@@ -33,6 +33,14 @@
       "date": "20261209",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
       "receipt_no": "20261209800009"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "공정거래자율준수프로그램운영현황(안내공시)              ",
+      "date": "20261209",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458",
+      "receipt_no": "20261209800458"
     },
     {
       "company": "SK하이닉스",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000046",
       "receipt_no": "20261201000046"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
-      "receipt_no": "20261201000015"
     }
   ]
 }
