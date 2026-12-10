@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-10 12:00 KST",
+  "updated_at": "2026-12-10 13:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "대출금리 올라도 가계 빚 5.8조 불어…“고가주택·고액 주담대 문턱 높인다”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-10 21:31",
+      "summary1": "대출금리 올라도 가계 빚 5.8조 불어…“고가주택·고액 주담대 문턱 높인다”",
+      "summary2": "은행 자체 주담대 증가 폭 커져 고가주택 위험가중치 최대 4배 지방 스트레스 DSR 2단계 유지대출금리 오름세에도 가계빚 증가세가 좀처럼 꺾이지 않고 있다. 지난달 은행권 가계대출..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12230871",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "인구 5000만명 붕괴 5년 늦춰졌지만…10년간 일할 인구 381만명 줄어",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-10 21:20",
+      "summary1": "인구 5000만명 붕괴 5년 늦춰졌지만…10년간 일할 인구 381만명 줄어",
+      "summary2": "혼인·출산 늘고 외국인 유입 확대 2030년 총인구 5194만명 정점 장기 출산율 전망은 되레 하향 2061년엔 부양인구가 생산인구 추월최근 출산율 반등과 외국인 유입 확대에 힘입..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12230870",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "[속보] 李대통령 지지율 43% ‘제자리’…국민 10명 중 6명 “경제 나쁘다” 평가 [NBS]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "티슈진 이어 디앤디파마텍까지…바이오 베팅 사모펀드 잔혹사",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "[MK시그널] C&F 파이낸셜 매도신호 포착, 수익률 27.5% 달성",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "[MK시그널] 유진테크, DRAM 공정 미세화 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 28.30% 기록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -90,7 +122,7 @@
       "media": "매일경제 증권",
       "date": "2026-12-10 19:05",
       "summary1": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리",
-      "summary2": "최재원의 마켓워치미국 증시가 연방준비제도(Fed)의 기준금리 인상이라는 고비를 넘기면서 반도체주를 중심으로 반등 흐름을 보였다. 시장이 예상했던 수준의 금리 인상이 이뤄진 데다 엔..",
+      "summary2": "최재원의 마켓워치미국 증시가 연방준비제도(Fed)의 기준금리 인상이라는 불확실성을 해소하면서 반도체주를 중심으로 반등 흐름을 보였다. 시장이 예상했던 수준의 금리 인상이 이뤄진 데..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12230743",
@@ -98,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "삼성화재, 업무용 시스템에 외부 침해 정황…“개인정보 유출 없어”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,55 +162,135 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-10 16:23",
-      "summary1": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
-      "summary2": "미국 연방준비제도(Fed·연준)가 기준금리를 추가 인상하면서 한국과 미국의 금리 격차가 다시 1%포인트(p)로 벌어졌다. 한국은행은 올해 하반기에만 세 차례 기준금리를 인상한 데 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12230569",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
-      "title": "워시 “아직 긴축적 아냐”...연준, 내년 2차례 더 인상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-10 15:34",
-      "summary1": "워시 “아직 긴축적 아냐”...연준, 내년 2차례 더 인상",
-      "summary2": "연준, 기준금리 4.0~4.25%로 18명중 17명이 내년 2~3번 인상 워시 “인플레 악화되고 있진 않아”미국 연방준비제도(Fed)가 인플레이션 확산 우려에 3개월만에 다시 기준..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12230531",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 11,
-      "title": "'호미질' 일단 멈춘 호주, 우리 미래일까…연말 커플링 향방은",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "KB금융, 73년생 오병주 손보 대표로 발탁…국민카드·라이프생명 대표 연임",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-10 11:51",
-      "summary1": "'호미질' 일단 멈춘 호주, 우리 미래일까…연말 커플링 향방은",
-      "summary2": "최근 연말을 앞두고 국내 채권시장의 거래량이 제한된 가운데, 호주 채권시장과의 동조성이 커져 관심이 쏠린다.호주중앙은행(RBA)이 한국은행보다 한발 앞서 금리 인상이라는 '호미질'을 시작한 만큼 국고 금리가 호주 국채 금리를 추종할 것이라는 시각이 반영된 것으로 보인다.다만 결정적으로 호주와 한국은 인공지능(AI) 사이클의 수혜 측면에서 상당한 차이가 있는 만큼 동조화가 오래가지 않을 수 있다는 시각도 동시에 제기된다.10일 서울채권시장 참여자들은 국내 채권시장이 연말을 맞아 장이 얇은 상황에서 호주 및 미국 국채 금리 등 대외",
+      "date": "2026-12-10 12:59",
+      "summary1": "KB금융, 73년생 오병주 손보 대표로 발탁…국민카드·라이프생명 대표 연임",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448950",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448965",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 12,
+      "title": "나스닥100 선물, 아시아 장서 낙폭 확대…1.71%↓",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-10 12:47",
+      "summary1": "나스닥100 선물, 아시아 장서 낙폭 확대…1.71%↓",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448964",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "美연준 매파 인상에 전문가들 \"고금리 더 오래 더 높이\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-10 12:43",
+      "summary1": "美연준 매파 인상에 전문가들 \"고금리 더 오래 더 높이\"",
+      "summary2": "미국 연방준비제도(Fed·연준)가 기준금리를 25bp 올리고 내년 추가 인상을 시사하자 일부 전문가들은 연준이 인플레이션을 잡기 위해 고금리를 더 오래 더 높게 끌고 갈 것이라는 신호를 보냈다고 평가했다.연준은 9일(현지시간) 연방공개시장위원회(FOMC) 회의를 마친 뒤 기준금리를 4.00~4.25%로 25bp 인상했다. 지난 9월에 이은 인상으로 10월 회의에서는 금리를 동결했다.시장의 눈길을 끈 건 점도표였다. 더힐에 따르면 FOMC 위원 9명은 내년 말 기준금리가 4.50~4.75%, 8명은 4.75~5.00%가 될 것으로",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448963",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "S&P500 선물, 연준 금리 인상 소화하며 하락…美 국채금리 혼조",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-10 12:32",
+      "summary1": "S&P500 선물, 연준 금리 인상 소화하며 하락…美 국채금리 혼조",
+      "summary2": "10일 오전 아시아 시장에서 미국 주가지수 선물은 미국 연방준비제도(Fed·연준)의 기준금리 인상과 내년 추가 긴축 전망을 소화하며 하락했다. 미국 국채금리는 전반적으로 혼조세를 보였다.연합인포맥스 지수선물 통합화면(화면번호 6520)에 따르면 한국 시각으로 오전 10시25분 기준 E-미니 S&P500 지수 선물은 전장 대비 0.44% 내린 7,232.75에 거래됐다.기술주 중심의 E-미니 나스닥100 지수 선물은 전장 대비 0.79% 하락한 26,667.00을 나타냈다.간밤 뉴욕증시는 연준의 매파적인 금리 전망에 큰 폭의 변동성",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448962",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 12:29",
+      "summary1": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+      "summary2": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "美 셧다운 곧 결정…경제지표 공백 등 파장 재연되나",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-10 12:27",
+      "summary1": "美 셧다운 곧 결정…경제지표 공백 등 파장 재연되나",
+      "summary2": "미국 연방정부의 셧다운(업무 중단) 여부가 12일 0시(이하 현지시간 기준) 결정된다.미 하원은 셧다운을 피하기 위한 임시 예산안을 통과시켰지만, 상원은 셧다운을 막기 위한 연말 대규모 패키지 법안의 처리 절차를 진전시키지 못했다.이번 종합 예산안은 연방 기관들의 운영 자금을 지원하고, 농업·국방 및 기타 분야의 주요 정책 법안들을 포함하고 있었으나 절차적 표결에서 통과에 필요한 60표를 확보하지 못했다.연방정부의 현행 예산 지원 시한은 오는 11일 자정(12일 0시)까지다.상·하원 모두 같은 내용의 예산안을 처리하고 트럼프 대통",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448961",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 12:25",
+      "summary1": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "summary2": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 12:13",
+      "summary1": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "summary2": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,89 +306,23 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "코스피 반등과 삼성전자 모덱서스 인수까지 이시각 주요뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-10 11:40",
-      "summary1": "코스피 반등과 삼성전자 모덱서스 인수까지 이시각 주요뉴스",
-      "summary2": "코스피 상승부터 미국 정부 셧다운 우려까지, 오늘 경제 흐름을 한눈에 살펴봅니다. 국세수입 증가에 따른 재정수지 개선, 삼성전자의 모덱서스 인수 가격 논란, 국민성장펀드 확대와 시장 영향을 확인하세요. 주요 경제·금융 뉴스를 빠르게 전해드립니다. 구독과 알림 설정으로 최신 뉴스를 받아보세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448947",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "\"정오 주문도 당일 도착\"…네이버, 2030년까지 메가 풀필먼트 센터 10여곳 구축",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-10 11:40",
-      "summary1": "\"정오 주문도 당일 도착\"…네이버, 2030년까지 메가 풀필먼트 센터 10여곳 구축",
-      "summary2": "네이버가 오는 2030년까지 2~3만평 수준의 메가 풀필먼트 센터 10여 곳을 구축한다.내년 말 첫 메가 풀필먼트 센터를 열고 서울 전역으로 당일·새벽배송 서비스를 확대한다.김범준 네이버 최고운영책임자(COO)는 10일 성남시 분당구 정자동 네이버 1784에서 열린 물류 기자간담회에서 이러한 내용을 담은 N배송 고도화 및 거점 확장 로드맵을 공개했다.김 COO는 네이버의 신규 물류 자회사 네이버로직스의 초대 대표다. 물류 인프라 투자와 협력사 관리는 네이버로직스가 진행한다.소비자 입장에서 가장 크게 바뀔 변화는 주문 마감 시간 연",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448949",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "건들락 \"신용악화 전형적 징후\"…연준 매파 기조 속 차환 불능 경고",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-10 11:39",
-      "summary1": "건들락 \"신용악화 전형적 징후\"…연준 매파 기조 속 차환 불능 경고",
-      "summary2": "제프리 건들락 더블라인 캐피털 최고경영자(CEO)는 미국 연방준비제도(Fed·연준)의 금리 인상 기조 속에 '신용 악화의 전형적인 징후'를 포착했다고 경고했다.건들락 CEO는 9일(미국 현지 시각) CNBC '클로징 벨' 인터뷰에서 은행 대출 스프레드가 1천bp(10%포인트)를 크게 웃도는 수준까지 뚜렷하게 확대되고 있다며 이같이 밝혔다.향후 수년 내 만기가 돌아오는 대출 물량이 상당하다는 점을 감안하면 이는 우려스러운 대목이라고 CNBC는 전했다.건들락 CEO는 \"이들 대출의 스프레드가 너무 높아 차환(리파이낸싱) 여력이 크게",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448948",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "[단기자금시장 분석(10일)] 당일 지준 잉여",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-10 11:29",
-      "summary1": "[단기자금시장 분석(10일)] 당일 지준 잉여",
-      "summary2": "◇지준 증가▲국고채 만기 25조9천억원▲국고채 이자 7조5천억원▲한은RP매각 만기(7일) 3조원▲재정(국세환급 4천억원, 기타 2조원) 2조4천억원▲자금조정예금 만기 5천억원▲통안계정 만기(28일) 2천억원◇지준 감소▲세입(기타) 6조4천억원▲통안채 발행(2년) 2조원▲한은RP매각(7일) 1조원▲자금조정예금 5천억원▲국고여유자금 환수 4천억원▲통안계정(28일) 2천억원◇콜시장▲지준월 초 은행간 조정거래 제한적인 가운데 양방향 금리 레벨 차이 보이겠음. 외은권역 중심 조달 대기 발생할 전망.◇레포시장▲국고환수 예정되어 있으며 유동성",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448946",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
+      "id": 20,
+      "title": "AI가 암호 약점 찾자 급등한 美 사이버보안주...ETF 투자법은?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 11:23",
-      "summary1": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
-      "summary2": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-10 11:30",
+      "summary1": "AI가 암호 약점 찾자 급등한 美 사이버보안주...ETF 투자법은?",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "source_url": "https://www.hankyung.com/article/202612101548i",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -295,7 +341,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "[오전시황] 美 반도체 훈풍에 5300선 상승…장중 상승폭 축소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -311,23 +357,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "상승폭 축소한 코스피·본격적인 롤오버 장세…국고 3년 1.7bp↑ - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2026-12-10 11:10",
-      "summary1": "상승폭 축소한 코스피·본격적인 롤오버 장세…국고 3년 1.7bp↑ - KB Think",
-      "summary2": "상승폭 축소한 코스피·본격적인 롤오버 장세…국고 3년 1.7bp↑ KB Think",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xRmNJc2syX1A2SklBY3VvR1BtUUdpV2dUWUM4ME52a1NEMDFrN0x3U1VnWklseXd4VS1pM2JrUVQwX1hCa1FuM0xqZUhCbk1pMnd3aEFUbzRsOFpvMHFzYzk4RUFVcXpKNkNURXExT0pWdw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 23,
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -343,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "美, 주택 건설 인허가 절차에 AI 도입…주택난 완화할까?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -359,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "AI가 광고 만들자 이익 '껑충'… 한달 새 80% 뛴 이 종목",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -375,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "연준 ‘금리 나침반’ 점도표 손질…워시, 통화정책 소통 방식 바꾼다 - 아시아투데이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -391,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "코스피, 5300선 등락…개인 매도에 오름폭 축소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -407,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -423,23 +453,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "AI 투자 우려 속 한국 증시 … 수출·실적株로 눈 돌릴 때",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-10 10:36",
-      "summary1": "AI 투자 우려 속 한국 증시 … 수출·실적株로 눈 돌릴 때",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612086942i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 29,
       "title": "이렇게 안 팔릴 수가…16만병 쌓이자 결국 '결혼식'까지 열었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -455,7 +469,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -471,7 +485,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "[장중수급포착] 카페24, 외국인/기관 동시 순매수… 주가 +10.76% - 뉴스핌",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -491,7 +505,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "[장중수급포착] SK네트웍스, 기관 7일 연속 순매수행진... 주가 +3.73% - 뉴스핌",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -511,7 +525,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -527,7 +541,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -543,7 +557,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -559,7 +573,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "한화오션, 3.2조원 LNG운반선 10척 수주…올해 누적 ‘110억 달러’ 돌파 - 포인트데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -572,24 +586,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ObGZYUW5KS3FGT1FnSV9hMFEzUTNVMEdtMkRkVm1qZkRmUGlOcTRpZWJEUF8xTFdyRHlRR0tUbUJfRERvcm40TEUwWlZhazBPS1pSSWp2SmdMbHAxdFNrNEVUVzA0MnJWbEU1OVpIeEnSAXRBVV95cUxNUlVWSVR6OEkxUVF0clpEcE9JeTNsTnByNVJFRFFUTUFjbWNIZzZaUkpORG5id3FrTkJtX2JJOFkzYzFjdWdaSkkyandvZlRacUNyYU1JdTY4a0JwaUY3OUJhZml3Sy1td21OeVpiRDFWUmd3cA?oc=5",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "BeInCrypto",
-      "date": "2026-12-10 09:37",
-      "summary1": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
-      "summary2": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? BeInCrypto",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xTG8wVmhEUUVvdU9leGZBeXFjeFMxdEY3OUpQalBsZUJLWEZmUWpTS01WTm81OVhvLUJkOFN0QlVZTWpSU2hwTEFNY1dFbWNmSFBxeWpvaWVSZzVmRzhwZ3FQdDVya285YTNzUXNGSHdoX053?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
       "scraped": false
     }
   ]
