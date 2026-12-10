@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 20:01 KST",
+  "updated_at": "2026-12-10 21:00 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,120 @@
     },
     {
       "id": 11,
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 21:02",
+      "summary1": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "summary2": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-10 20:50",
+      "summary1": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "summary2": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 20:48",
+      "summary1": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "summary2": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 20:15",
+      "summary1": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+      "summary2": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 20:12",
+      "summary1": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+      "summary2": "Bristol ⁠Myers Squibb ​agreed ​to acquire ​privately held ⁠biotech ‌Halia Therapeutics ⁠for $1.8 billion in cash ‌and additional ​payments, the drugmaker ⁠said.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-10 20:09",
+      "summary1": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "summary2": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "\"벤츠보다 좋다\" \"미쳤다\" 극찬…현대차 주주들 '화색' [분석+]",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-10 20:00",
+      "summary1": "\"벤츠보다 좋다\" \"미쳤다\" 극찬…현대차 주주들 '화색' [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121022856",
+      "related_tickers": [
+        "005380"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "Could IonQ Actually Climb 55%? Or Is Canaccord Totally Wrong? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -180,23 +294,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 19:45",
-      "summary1": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-      "summary2": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
+      "id": 19,
       "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +310,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 20,
       "title": "코닥, 아날로그로 역주행…마이크로필름 되살린다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +326,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 21,
       "title": "[亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 22,
       "title": "필에너지 반등 시작됐다…북미 ESS 이어 전고체 배터리 장비 도전 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 23,
       "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,23 +374,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 19:15",
-      "summary1": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-      "summary2": "Labor department systems supporting unemployment benefits were unavailable in at least eight states.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 24,
       "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,7 +390,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,23 +406,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-10 19:02",
-      "summary1": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
-      "summary2": "Software maker’s revenue projections, growth rate are red flags for investors.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 26,
       "title": "外人 리시브 실종에 IRS 금리 '훌쩍'…현물 대비 상승폭 확대",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -356,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "[채권-마감] 코스피 상승·강세 되돌림…10년 선물 20틱↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -372,23 +438,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 18:51",
-      "summary1": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "summary2": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 28,
       "title": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "獨 11월 CPI 확정치 전년비 2.6%↑…예비치 부합(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "양자암호주 동반 강세…\"5대銀도 도입 추진\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -452,23 +502,7 @@
       "scraped": false
     },
     {
-      "id": 29,
-      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-10 18:16",
-      "summary1": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-      "summary2": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
+      "id": 32,
       "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +518,26 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
+      "title": "국내 증권사, 삼성전자·SK하이닉스 신용거래 제한 완화 - Traders Union",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Traders Union",
+      "date": "2026-12-10 18:09",
+      "summary1": "국내 증권사, 삼성전자·SK하이닉스 신용거래 제한 완화 - Traders Union",
+      "summary2": "국내 증권사, 삼성전자·SK하이닉스 신용거래 제한 완화 Traders Union",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnEwTWw2VW9YN3Ewc2xNZTcweC1mX0FSc3N6QXl2RXBmQmVMd3FqenVuUEdiM3M0T010MFdEUGlnZHVaR2FUQ00wMkt4bXZQZ2RVV0ctU0s1VEtLb0x1Qi1KaUYtUnNhUC02Qlo3WGNYSkpwRFJGYXdlekt6MjJ4N0hFTnAtN24wU214S1pQdGt0TXRpLVJ4Uzd6akpRb1ZNQmI5SDJlOA?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 34,
       "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -500,14 +553,14 @@
       "scraped": false
     },
     {
-      "id": 32,
-      "title": "2년간 묶여 있던 족쇄 풀렸다…하루 만에 '11% 급등'",
+      "id": 35,
+      "title": "\"2년 묶였던 족쇄 풀렸다\"…하루 만에 11% 급등한 회사",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-10 17:44",
-      "summary1": "2년간 묶여 있던 족쇄 풀렸다…하루 만에 '11% 급등'",
+      "summary1": "\"2년 묶였던 족쇄 풀렸다\"…하루 만에 11% 급등한 회사",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -516,7 +569,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -528,56 +581,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121027301",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-10 17:41",
-      "summary1": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121027131",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-10 17:39",
-      "summary1": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121027111",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "'불륜' 젠슨 황 연봉 1달러 됐다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-10 17:38",
-      "summary1": "'불륜' 젠슨 황 연봉 1달러 됐다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121027121",
       "related_tickers": [],
       "scraped": false
     }
