@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-10 17:00 KST",
+  "updated_at": "2026-12-10 18:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "date": "20261210",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+      "receipt_no": "20261210000762"
+    },
     {
       "company": "두산퓨얼셀",
       "ticker": "336260",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000123",
       "receipt_no": "20261201000123"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000101",
-      "receipt_no": "20261201000101"
     }
   ]
 }
