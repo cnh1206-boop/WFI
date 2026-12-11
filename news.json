@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-11 22:00 KST",
+  "updated_at": "2026-12-11 23:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보니",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-12 07:33",
+      "summary1": "“내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보니",
+      "summary2": "새해 1월부터 보험료율 9.5%→10%로 인상 직장인 월 15만원 낼 때 자영업자는 30만원 “저소득 지역가입자 절반 지원 확대”새해 1월부터 국민연금 보험료율이 현행 9.5%에서..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12232375",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득”…노후준비·절세 ‘한 번에’ [배짱 편한 은퇴]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "한공회 올해의 기자상에 본지 신윤재 증권부기자",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "엔·달러 쌀때 쟁여둔다…여행카드 환전 3조 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -110,22 +126,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12232258",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
-      "title": "싸고 가까운 게 최고 … 유럽 대신 日·中 여행 몰린다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-12 02:40",
-      "summary1": "싸고 가까운 게 최고 … 유럽 대신 日·中 여행 몰린다",
-      "summary2": "한국인의 해외 소비 지도가 바뀌고 있다. 미국 달러와 유로 등 서구권 여행지에서 주로 사용되는 통화의 결제 비중은 작아진 데 반해 일본 엔화와 중국 위안화 등 아시아 통화 비중이 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12232252",
       "related_tickers": [],
       "scraped": false
     },
@@ -165,6 +165,150 @@
     },
     {
       "id": 11,
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 23:01",
+      "summary1": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "summary2": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-11 23:00",
+      "summary1": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "summary2": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 22:57",
+      "summary1": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary2": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 22:55",
+      "summary1": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+      "summary2": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 22:47",
+      "summary1": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "summary2": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 22:46",
+      "summary1": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+      "summary2": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "Inside Texas’ AI data center boom: 286 projects and zero customers",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-11 22:36",
+      "summary1": "Inside Texas’ AI data center boom: 286 projects and zero customers",
+      "summary2": "The majority of data centers reviewed by the operator of Texas’ power grid have not secured any customers.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-11 22:30",
+      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary2": "“My wife loves it and calls it her happy place.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-11 22:00",
+      "summary1": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121145866",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,39 +324,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 21:59",
-      "summary1": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "summary2": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 21:59",
-      "summary1": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-      "summary2": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 21,
       "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 22,
       "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,39 +356,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 21:51",
-      "summary1": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
-      "summary2": "Follow along as CNBC highlights the biggest stock market moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-11 21:46",
-      "summary1": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-      "summary2": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 23,
       "title": "빌 게이츠 여권 털렸다…700만건 정보 뚫린 '이곳'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,23 +372,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 21:42",
-      "summary1": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "summary2": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 24,
       "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 25,
       "title": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -340,39 +404,26 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 21:31",
-      "summary1": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-      "summary2": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
+      "id": 26,
+      "title": "삼성전자 시간외 거래 하락에 SK hynix도 약세 - remio",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "remio",
+      "date": "2026-12-11 21:25",
+      "summary1": "삼성전자 시간외 거래 하락에 SK hynix도 약세 - remio",
+      "summary2": "삼성전자 시간외 거래 하락에 SK hynix도 약세 remio",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEU2NnR1dWZDNzBjb1lVUnRGNGhyTkg1T0FpcU02TzQ2dlhjb0dGaTNrLWNPUVZDTVppVE8zb2VkUl80Tk5XUlhlQ21QcEhMMGpuTHlrVnB0R2ZtMGxGdEEzc0JqMkNRMmhxYldVdjlXRV8wX0NWU1MtdG4wejZobA?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-11 21:30",
-      "summary1": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "summary2": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 27,
       "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -388,23 +439,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-11 21:04",
-      "summary1": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-      "summary2": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 28,
       "title": "[경제풍향계] \"연준은 독립적이지 고립된 것은 아니다\" - www.climatepol.com",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,7 +455,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "골드만삭스 \"AI 데이터센터 자금난 번지면 AI주 8~10% 더 내릴 수도\" - 이코노미블록",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -436,7 +471,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "[인사] 국토교통부",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +487,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -468,7 +503,23 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
+      "title": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화 - 디일렉",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "디일렉",
+      "date": "2026-12-11 19:06",
+      "summary1": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화 - 디일렉",
+      "summary2": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화 디일렉",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNGZlUDhPdklRbjVyUGxqcFhHMy1DNFE3dElpVnc3bFJFd3FnaklCbjgwakF0NUhXNkJfR3A4T2VKYjFScU1xMW42czJqU2dkRHJkVGN1aU5FUTEtczEweFFXNG5mQQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
       "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 - 연합인포맥스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -484,7 +535,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -500,7 +551,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "IRS 금리 급락…\"국내 기관 강세 뷰 갖고 유입 관측\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -516,7 +567,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "英 10월 GDP 전월비 0% 성장…예상치 0.1% 하회(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -528,54 +579,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449257",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-11 18:07",
-      "summary1": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612102319i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-11 17:59",
-      "summary1": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121150951",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-11 17:57",
-      "summary1": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121150901",
       "related_tickers": [],
       "scraped": false
     }
