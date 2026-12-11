@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:01 KST",
+  "updated_at": "2026-12-12 06:00 KST",
   "articles": [
     {
       "id": 1,
@@ -19,13 +19,13 @@
     },
     {
       "id": 2,
-      "title": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates",
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week: Live updates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-12 05:02",
-      "summary1": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates",
+      "date": "2026-12-12 06:01",
+      "summary1": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week: Live updates",
       "summary2": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -35,6 +35,170 @@
     },
     {
       "id": 3,
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 06:00",
+      "summary1": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "summary2": "“He was with a man in a black suit, asking her to sign a document.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 05:59",
+      "summary1": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "summary2": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 05:56",
+      "summary1": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+      "summary2": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 05:45",
+      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary2": "“My wife loves it and calls it her happy place.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 05:43",
+      "summary1": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "summary2": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-12 05:42",
+      "summary1": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함",
+      "summary2": "빌 게이츠 마이크로소프트 창업자와 샘 올트먼 오픈AI 최고경영자(CEO), 배우 앤젤리나 졸리 등 세계 주요 인사들의 여권 및 비자 정보가 해외 출입국 시스템 보안 취약점을 통해 노출됐다.11일(현지시간) 영국 BBC 방송은 미국 보안 연구원 이튼 즈비어가 나이지리아와 에티오피아, 가나, 잠비아, 피지, 스리랑카 등 6개국 이민 시스템의 결함을 찾아내 주요 인사들의 일부 가림 처리된 여권·비자 이미지를 공개했다고 보도했다. 이번에 정보가 노출된 것으로 거론된 인사에는 게이츠 창업자와 올트먼 CEO, 졸리 외에도 영국 해리 왕자 부",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449271",
+      "related_tickers": [
+        "MSFT"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 05:37",
+      "summary1": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "summary2": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-12 05:30",
+      "summary1": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com",
+      "summary2": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmtsLVZtWEFYM3I4U2xRVnBqbUh6NzVXbzJmOWVtMTJLV1RQMHJ1cndBOFk0NF9yYXR4SjJPRVA5N1BsYjFjV2VXMnhjM2VQN1E4R1prUEhqdDVXUC0wNElOQW54Ui1HRDdaaFpiT3daYUFFZXdvdWE0a3lBaHBxVUUwbU8xU1ROeTdNSnBtdU0ydDhRcnZ2Tkh0YXhHeW5GS1ZDRkt4MUJ1c0hJcVQteW1EMzg1SzVmUEMxaWpVdzAtSFdnLXlRUDNJVE5DUm5ELVE?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 05:26",
+      "summary1": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "summary2": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 05:23",
+      "summary1": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "summary2": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,39 +214,7 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 04:57",
-      "summary1": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-      "summary2": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
-      "title": "Daylight saving push jeopardizes government funding deal",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 04:53",
-      "summary1": "Daylight saving push jeopardizes government funding deal",
-      "summary2": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
+      "id": 14,
       "title": "[뉴욕 금가격] 유가 급락에 상승 후 반락…0.4%↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,12 +230,12 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 15,
       "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
+      "media": "CNBC Finance",
       "date": "2026-12-12 04:52",
       "summary1": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "summary2": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
@@ -114,7 +246,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 16,
       "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,55 +262,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 03:56",
-      "summary1": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "summary2": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
-      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 03:35",
-      "summary1": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-      "summary2": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
-      "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 03:34",
-      "summary1": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-      "summary2": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 17,
       "title": "IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -196,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +296,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득”…노후준비·절세 ‘한 번에’ [배짱 편한 은퇴]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +312,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -247,23 +331,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 03:15",
-      "summary1": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-      "summary2": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 21,
       "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -279,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 22,
       "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -295,23 +363,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 03:01",
-      "summary1": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "summary2": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 23,
       "title": "한공회 올해의 기자상에 본지 신윤재 증권부기자",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -327,7 +379,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "엔·달러 쌀때 쟁여둔다…여행카드 환전 3조 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -343,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -361,7 +413,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "한투금융, 카디프생명 산다 … 숙원이던 보험업 진출",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -377,7 +429,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "시카고 연은 총재 \"연준 대응 늦었을 가능성…인플레, 수요 과열로 전환\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -393,7 +445,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "美 하원 정보위원 \"젠슨 황, 국가보다 돈 우선시…증언 불만족\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -411,23 +463,7 @@
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "'이베이에 눈독' 게임스톱, 대규모 유상증자 가능성에 12% 급락",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 02:06",
-      "summary1": "'이베이에 눈독' 게임스톱, 대규모 유상증자 가능성에 12% 급락",
-      "summary2": "게임스톱(NYS:GME)의 주가가 대규모 유상증자 가능성에 따른 기존 주주들의 지분 희석 우려로 12% 넘게 급락하고 있다.11일(현지시간) 연합인포맥스 종목현재가(화면번호 7219)를 보면 게임스톱은 이날 오전 11시 59분 현재 뉴욕증시에서 전장 대비 12.29% 하락한 22.13달러에 거래되고 있다. 장중 14.31%까지 낙폭을 키우기도 했다.비디오 게임 전문 소매업체인 게임스톱은 전날 미국 증권거래위원회(SEC)에 제출한 투자설명서에서 최대 6억주의 보통주를 시장가격에 수시로 매각할 수 있는 자금 조달 계획을 공개했다.신주",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449266",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 29,
       "title": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -445,7 +481,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "SK hynix CEO Vows to “Increase the Rewards” for Shareholders. A 6% Slide Tests That Pledge - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -463,7 +499,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -479,7 +515,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -495,7 +531,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -514,7 +550,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -530,7 +566,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -546,7 +582,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "빌 게이츠 여권 털렸다…700만건 정보 뚫린 '이곳'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -558,38 +594,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121153607",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-11 21:39",
-      "summary1": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121153867",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-11 21:35",
-      "summary1": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121153827",
       "related_tickers": [],
       "scraped": false
     }
