@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 16:01 KST",
+  "updated_at": "2026-12-11 17:00 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,14 @@
       "date": "20261211",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800322",
       "receipt_no": "20261211800322"
+    },
+    {
+      "company": "현대차",
+      "ticker": "005380",
+      "title": "특수관계인으로부터기타유가증권매수",
+      "date": "20261211",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
+      "receipt_no": "20261211000544"
     },
     {
       "company": "NAVER",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168",
       "receipt_no": "20261201000168"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000148",
-      "receipt_no": "20261201000148"
     }
   ]
 }
