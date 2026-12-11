@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-11 19:00 KST",
+  "updated_at": "2026-12-11 20:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-12 04:31",
+      "summary1": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+      "summary2": "인공지능(AI) 성장 서사를 떠받쳐온 막대한 자금 조달 구조가 흔들리기 시작했다. 영국 AI 클라우드 기업 엔스케일이 자금난으로 앤트로픽에 연산 능력을 공급할 미국 데이터센터 건설..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/world/12232318",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득”…노후준비·절세 ‘한 번에’ [배짱 편한 은퇴]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "한공회 올해의 기자상에 본지 신윤재 증권부기자",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "엔·달러 쌀때 쟁여둔다…여행카드 환전 3조 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "싸고 가까운 게 최고 … 유럽 대신 日·中 여행 몰린다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -132,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "한투금융, 카디프생명 산다 … 숙원이던 보험업 진출",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,23 +164,119 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "상장사 1530개, 올해 리포트 한 건도 없었다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-12 02:36",
-      "summary1": "상장사 1530개, 올해 리포트 한 건도 없었다",
-      "summary2": "올해 증권사가 발간한 기업분석 보고서가 최근 10년 중 최대치를 기록했지만 정작 전체 상장사 10곳 중 6곳은 보고서가 단 한 건도 나오지 않은 것으로 나타났다. 전체 상장사의 4..",
+      "id": 11,
+      "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 19:48",
+      "summary1": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+      "summary2": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12232227",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-11 19:47",
+      "summary1": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "summary2": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 19:43",
+      "summary1": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary2": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 19:32",
+      "summary1": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "summary2": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "[인사] 국토교통부",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-11 19:31",
+      "summary1": "[인사] 국토교통부",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449261",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-11 19:22",
+      "summary1": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+      "summary2": "11일 아시아 증시는 간밤 미국 증시에서 인공지능(AI) 관련주가 급락한 여파로 일제히 하락했다. 특히 가권지수가 5% 넘게 폭락하고 닛케이지수도 4% 가까이 떨어지는 등 대만과 일본의 약세가 깊었다.◇ 일본 = 증시는 미국증시 급락 여파에 크게 하락했다.연합인포맥스 세계주가지수(화면번호 6511)에 따르면 닛케이225지수는 전 거래일 대비 2,249.43포인트(3.76%) 하락한 57,564.61로 장을 마쳤다. 닛케이지수가 종가 기준 57,000선으로 내려온 것은 지난달 26일 이후 처음이다.토픽스지수는 115.37포인트(2.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-11 19:02",
+      "summary1": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "summary2": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +292,23 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 19,
+      "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 - 연합인포맥스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "연합인포맥스",
+      "date": "2026-12-11 18:54",
+      "summary1": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 - 연합인포맥스",
+      "summary2": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 연합인포맥스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Zb0dxWDh6ckhSZlh2WDh1TXBUbGpQbjRLUW1VcDNtUGFyNmZpaHlJeTF5WDVtX0pMNm5wVFQ0MEdQX3JnTXYzcHJ2TFhMQl9MY2tCbmJIOXJjYUhrTDl3eDBhazRYVWoxdEJLV3c5Wm4?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -196,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "IRS 금리 급락…\"국내 기관 강세 뷰 갖고 유입 관측\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -212,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "英 10월 GDP 전월비 0% 성장…예상치 0.1% 하회(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,39 +356,7 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-11 18:39",
-      "summary1": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀",
-      "summary2": "달러-원 환율이 간밤의 글로벌 달러 강세를 반영해 한때 1,330원대 중반까지 뛰었지만, 오후 들어서는 1,320원대로 되돌려졌다.11일 서울 외환시장에서 달러-원 환율은 오후 3시30분 현재 전장 대비 6.50원 오른 1,327.70원에 거래됐다.이날 달러-원은 1,334.00원에 출발했다. 간밤 공개된 미국 11월 소비자물가지수(CPI)에서 식품·서비스 물가 등이 오르면서 연방준비제도(Fed·연준)의 추가 금리 인상 가능성이 부각되자 달러인덱스는 한때 105.7선까지 올랐다.여기에 인공지능(AI) 데이터센터 자금 조달 우려까지",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-11 18:33",
-      "summary1": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
-      "summary2": "중국 증시가 하락했다. 미국 인공지능(AI) 업계의 자금 조달 우려가 다시 불거지며 아시아 기술주 전반에 매도세가 번진 데다 미국의 대중 반도체 규제 강화 경계감까지 겹쳤다.11일 연합인포맥스에 따르면 상하이종합지수는 전장 대비 0.65% 내린 3,629.10에, 선전종합지수는 0.66% 하락한 2,037.67에 거래를 마쳤다.상하이지수는 1% 가까운 약세로 출발해 장 초반 1% 넘게 떨어졌으나 오후 들어 낙폭을 일부 만회했다. 선전지수도 오전 한때 2% 넘게 빠졌다가 오후 들어 내림 폭을 크게 좁혔다.미국 AI 업계의 자금 조달",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 23,
       "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -276,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 24,
       "title": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 25,
       "title": "'아메리칸 파이' '빈센트'…돈 매클레인 별세, 향년 81세",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +404,23 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 26,
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-11 18:00",
+      "summary1": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "summary2": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 27,
       "title": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 28,
       "title": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -340,14 +452,14 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "대규모 자사주 소각 기대에…SK, 한달새 20% 쑥",
+      "id": 29,
+      "title": "개미들 비명 속 '20%' 뛰었다…뜻밖의 '주가 반전' 쓴 회사",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-11 17:55",
-      "summary1": "대규모 자사주 소각 기대에…SK, 한달새 20% 쑥",
+      "summary1": "개미들 비명 속 '20%' 뛰었다…뜻밖의 '주가 반전' 쓴 회사",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -356,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 30,
       "title": "\"적자\" \"흑자\" 엇갈린 에코프로비엠 전망치",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -374,30 +486,14 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 17:52",
-      "summary1": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "summary2": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "머스크 \"데이터센터 부채 위기? 이미 왔다\"…AI 생태계 위축 경고",
+      "id": 31,
+      "title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "글로벌",
       "media": "한국경제 국제",
       "date": "2026-12-11 17:49",
-      "summary1": "머스크 \"데이터센터 부채 위기? 이미 왔다\"…AI 생태계 위축 경고",
+      "summary1": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -406,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 32,
       "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -424,7 +520,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 33,
       "title": "'가성비칩'에 사활 건 빅테크…\"자체칩 출하 85% 급증\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -440,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 34,
       "title": "이스라엘, 아이젠코트號 출범…중동분쟁 변곡점 맞나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -456,7 +552,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 35,
       "title": "\"이자 받으면 뭐해, 손실인데\"…서학채권개미 '환차손 비명' - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -472,7 +568,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 36,
       "title": "[포토] 영광의 순간…마이클 우드퍼드, 노벨경제학상 수상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,108 +580,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121150651",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "반도체→전력기기 다음 AI 수혜 산업은?…LS전선 통신사업에 쏠리는 눈 - 스트레이트뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "스트레이트뉴스",
-      "date": "2026-12-11 17:04",
-      "summary1": "반도체→전력기기 다음 AI 수혜 산업은?…LS전선 통신사업에 쏠리는 눈 - 스트레이트뉴스",
-      "summary2": "반도체→전력기기 다음 AI 수혜 산업은?…LS전선 통신사업에 쏠리는 눈 스트레이트뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZWS0xeWh6Q0tmdUs1b1czOXVHdk9uc3Fvcm00emFxZEp2LXdmMjJ6Zk5ZcHprSUlpN0hNb0x1aFVQeFR5eDRTaGFLeURUV3ZVMDBtV1JfZzdQU1Rzb3NzNERlSGpwQlBpOVh4LU1wWnVkTXfSAXdBVV95cUxOdDJ4cHZzenA1QThfTVhWaGNNeElPYU5LNjY4S0Y4TVFQS2xBWFRpc1hqWThIWkZ2bUhEeWhRcDhjR1dLVmttNUZKOWUxV09IQjk4QVB1STh5dE5PUUg5UVB4SmZRRWpZNGllX04xbXc5bVdva055Zw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2026-12-11 16:54",
-      "summary1": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 - KB Think",
-      "summary2": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각 KB Think",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rQklvaVJfdGtaUmstUXlFWFRXMG12cDJzSkV2X0VORGZzRW1kRUl2NGdfSHZjeGxWYUFEQktSRklFSlc2bVVEdHRBaFhkMm4yeVE3Y29PUVktc2M3a3UyWUY3T0cwTlFoZEFoYXJ5QTJrUQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합) - 매일경제 마켓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "매일경제 마켓",
-      "date": "2026-12-11 16:48",
-      "summary1": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합) - 매일경제 마켓",
-      "summary2": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합) 매일경제 마켓",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVVU3R1A5a3Jxc0JCQm5oRk9tamNyWmZ5VEEyZzVyQUxhTkxNMmViNkxhNnhFSXVJUUJRblN3TGJGR0lNVDR0OWwyeW5yQnNMS2c?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄 - 핀포인트뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "핀포인트뉴스",
-      "date": "2026-12-11 16:40",
-      "summary1": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄 - 핀포인트뉴스",
-      "summary2": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄 핀포인트뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfQ1VJbkJQc2MzLURnNHpGamxaQTBiRDJqNXFwWGh2NmJqQk1hTmw3QU1WMVNPX1kwV21jSlZGTWZERmR2c1dQUkp3MUc3UHpsdEdSWFIzYXFDVTJhUTBRb2t1UUFzSVVBLWFkUW94MF9nNmvSAXdBVV95cUxNbS1vaGxON1JvbHBpLUhnNUpHNWJnMXEyNTljcndJaDd5R3pUVmFZUnhhd1NQRzFLU0dUSVhvOWpNSmVvQjE1VEJBeF9KYVg3NmYtdWhBY0pNb2hieWpVS2FvRi1kYnJCUF9XaUNPclhBWjhXMXNESQ?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "[칼럼] 삼성전자·SK하이닉스, 지금은 셀(SELL)인가 호들(HODL)인가 - 코인리더스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "코인리더스",
-      "date": "2026-12-11 16:40",
-      "summary1": "[칼럼] 삼성전자·SK하이닉스, 지금은 셀(SELL)인가 호들(HODL)인가 - 코인리더스",
-      "summary2": "[칼럼] 삼성전자·SK하이닉스, 지금은 셀(SELL)인가 호들(HODL)인가 코인리더스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmRnNSRndYbUZLZ1JGdGNxMzdaSkViNDZHVnd1ZHhTd1FFWjVMY2dfcUV2RjdpR3ZkN3NLWVlwdG8wM1I0b2Z5VnNR?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-11 16:26",
-      "summary1": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "summary2": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
       "related_tickers": [],
       "scraped": false
     }
