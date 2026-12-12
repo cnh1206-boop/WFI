@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-12 10:00 KST",
+  "updated_at": "2026-12-12 11:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-12 19:56",
+      "summary1": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
+      "summary2": "빚투 수요 마통으로 쏠려 고금리에 연체부담 늘기도올해 들어 5대 시중은행(KB국민·신한·하나·우리·NH농협)의 신용대출이 4조7000억원 넘게 불어났다. 5년 만에 가장 큰 증가폭..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12232550",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-12 19:29",
+      "summary1": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+      "summary2": "전체 거래대금의 0.6∼1.0% SOXL·엔비디아·SOXS·마이크론 順야간거래가 시작된 미국 증시 첫 주에 거래대금이 403억1000만 달러(약 53조2000억원)에 달했다. 거래..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12232543",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-12 19:04",
+      "summary1": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+      "summary2": "지난 10년, ‘헬스케어·반도체’ 우세 금융주 부진…“내년은 분위기 달라” 연말연초 증시 회복, 순환매 가능성 “산타랠리 기대 추격 매수 경계해야”연말을 앞두고 국내 증시에 ‘산타..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12232534",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "“천만원 모았는데 금융빚은 1348만원”…유독 30대만 이렇다는데, 왜?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "일자리 증가율 3년째 0%대 그쳤다…20대 일자리는 13만개 소멸",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -84,7 +134,103 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 10:58",
+      "summary1": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "summary2": "The government funding bill will extend funding at current levels through March 2027.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 10:31",
+      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary2": "“My wife loves it and calls it her happy place.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "\"5천피 지지 여부 관건…내년 실적 믿음 유효 시 하단 4,800선\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-12 10:05",
+      "summary1": "\"5천피 지지 여부 관건…내년 실적 믿음 유효 시 하단 4,800선\"",
+      "summary2": "코스피가 5천선 초·중반대에서 움직임을 거듭하는 가운데 향후 방향성을 두고 경계감의 시선이 나온다.5천피 하향 돌파를 허용할 경우 하락 가능성을 염두에 두어야 한다는 제언이 나오는 가운데 내년 상반기가 변곡점이라는 목소리가 나온다.12일 연합인포맥스 '업종현재지수'(화면번호 3200)에 따르면 코스피는 전 거래일인 지난 11일 전장 대비 5.36% 하락한 5,064.32에 거래를 마쳤다.지수는 이달 들어 5천선 초·중반대에서 상승과 하락을 오가면서 상당한 변동성을 드러내고 있다.이에 노동길 신한투자증권 연구원은 리포트를 통해 박스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449295",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "환율은 내렸는데 점심값은 왜 그대로일까",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-12 10:05",
+      "summary1": "환율은 내렸는데 점심값은 왜 그대로일까",
+      "summary2": "\"달러-원 환율은 내렸는데 물가는 여전히 높네요.\"최근 광화문과 여의도 일대 직장인들 사이에서 자주 나오는 말이다.12일 서울외환시장에 따르면 지난 6월 5일 장중 1,561.50원까지 치솟았던 달러-원 환율은 이달 7일 1,310.40원까지 내려왔다. 연고점보다 250원 넘게 밀린 것이다. 두 시점의 시장환율로 계산하면 100달러를 사는 데 드는 돈이 2만5천110원 줄었다.은행의 한 외환딜러는 \"달러인덱스는 계속 상승 추세를 그리고 있지만, 하반기에는 달러 매도세가 워낙 강했다\"며 \"지금도 달러인덱스와 비교하면 원화가 강세로",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449296",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 10:02",
+      "summary1": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "summary2": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "하나銀 \"내년 선진국 중 한국 최상위권 성장…환율 하단 1,250원 가능\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-12 10:00",
+      "summary1": "하나銀 \"내년 선진국 중 한국 최상위권 성장…환율 하단 1,250원 가능\"",
+      "summary2": "내년 한국의 경제성장률이 선진국 가운데 최상위권을 기록할 것으로 전망되는 만큼 원화 강세 조건이 충족될 경우 달러-원 환율이 1,250원까지 하락할 수 있다는 분석이 제시됐다.12일 금융권에 따르면 하나은행은 최근 발간한 '2027년 원화 환율 방향성과 주요 요인 점검' 보고서에서 \"성장률 우위와 금리차 축소가 원화를 지지한다\"며 이같이 밝혔다.하나은행은 내년 선진국 가운데 한국의 경제성장률이 두드러진다고 짚었다. 한국은행과 한국개발연구원(KDI)은 우리나라의 내년 실질 국내총생산(GDP) 성장률을 각각 4.1%, 3.9%로 전망",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449294",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "\"누구와도 다투지 않아\"…'117세' 세계 최고령 英 노인 별세",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -100,7 +246,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 16,
       "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -116,7 +262,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 17,
       "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +278,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 18,
       "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,39 +294,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "\"외국인 선물 롤오버 주목…일부만 정리해도 채권시장 약세 압력\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 09:22",
-      "summary1": "\"외국인 선물 롤오버 주목…일부만 정리해도 채권시장 약세 압력\"",
-      "summary2": "국내 채권시장이 다음 주 연말 수급 변수에 민감하게 반응하며 되돌림 약세 압력을 받을 것이라는 전망이 나왔다.외국인의 국채선물 누적 순매수 규모가 큰 상황에서 선물 만기를 앞두고 일부 포지션 정리만 나타나도 단기 구간의 금리 상승 요인이 될 수 있다는 분석이다.12일 신얼·강혜성 상상인증권 연구원은 '갈지자 투심, 짧은 대응을 요구하는 연말 수급시장' 제하 보고서에서 다음주 채권시장이 추세적인 금리 하락보다는 약세 압력을 보일 가능성을 내다봤다.보고서는 차주 채권시장이 뚜렷한 재료에 따라 일방향 견인되기보다는 증시 흐름에 연동된",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449291",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
-      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 09:13",
-      "summary1": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "summary2": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 19,
       "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +310,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 20,
       "title": "5채 가진 중국인 큰손 6채째는 못 샀다…아파트 가격 '뚝' [도쿄나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,23 +326,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 08:40",
-      "summary1": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓",
-      "summary2": "11일(현지시간) 뉴욕 금융시장은 중동의 지정학적 긴장 완화 기대감에 따른 국제유가 급락에 주목하며 움직였다.뉴욕증시 3대 주가지수는 혼조로 마감했다.반도체주를 비롯한 기술주에 강한 반발 매수세가 유입되면서 인공지능(AI) 투자를 둘러싼 불안감에 촉발된 매도세는 일단 진정됐다. 국제유가가 급락한 점도 투자심리 개선에 힘을 보탰다.미국 국채가격은 장기물의 상대적 강세 속에 상승했다. 수익률곡선은 더 평평해졌다.(불 플래트닝)중동 긴장 완화 기대감에 국제유가가 급락하자 인플레이션 우려가 후퇴하면서 국채가격을 끌어올렸다. 다만 전날 급",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449290",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 21,
       "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -244,23 +342,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "국채선물, 美 기술주 반등에 하락…10년물 14틱↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 08:35",
-      "summary1": "국채선물, 美 기술주 반등에 하락…10년물 14틱↓",
-      "summary2": "국채선물은 야간 거래에서 뉴욕증시 기술주의 반등 영향으로 하락했다.12일 서울채권시장에 따르면 3년 국채선물은 야간 거래에서 전일 주간 거래 종가 대비 12틱 내린 103.78에 마감됐다. 외국인은 133계약 순매도했고, 금융투자와 개인은 각각 12계약 및 121계약 순매도했다.10년 국채선물은 14틱 하락한 110.66에 거래를 마쳤다. 외국인과 금융투자는 각각 1계약 및 3계약 순매도했다. 개인은 4계약 순매수했다.3년물 거래량은 전 거래일 122계약에서 157계약으로 늘었다. 10년물 거래량은 203계약에서 48계약으로 줄었",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449289",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 22,
       "title": "국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,23 +374,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' - 더구루",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "더구루",
-      "date": "2026-12-12 08:00",
-      "summary1": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' - 더구루",
-      "summary2": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' 더구루",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9teE5URmpyYU9QbDVxVkFmTWJMOFQ4bVBEQWFiNDNSUHBUZXU3ZUtVeEFoZ0RrRTFpMEl2VDVWODhHTnVSYkhrRzcwOW93OHhYSGVmZUxlZzJ4dUJ1a0R5aHZNMA?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 24,
       "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,23 +390,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 07:52",
-      "summary1": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-      "summary2": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 25,
       "title": "“내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보니",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +406,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -388,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -420,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "마크롱·올트먼·안젤리나 졸리도 털렸다…\"여권정보 유출\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,39 +486,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 07:08",
-      "summary1": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "summary2": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 - 아시아타임즈",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "아시아타임즈",
-      "date": "2026-12-12 07:02",
-      "summary1": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 - 아시아타임즈",
-      "summary2": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 아시아타임즈",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlN1ZiYUZYb3d5Y255MGU1WTlWd2VzWVk5VTktdGZ5OWxmV29jeEFDeDIzcnJwSDJyaE9EOHNlU3l1YnV3M2FvdFR2d0RRUlRfaUpvX3hKYXJ4ZENpUEE?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
+      "id": 31,
       "title": "\"원전주 충분히 떨어졌다\"…투자전략 다시 짜보니",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -496,22 +514,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "국채선물, 美 기술주 반등에 하락…10년물 14틱↓ - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2026-12-12 06:35",
-      "summary1": "국채선물, 美 기술주 반등에 하락…10년물 14틱↓ - KB Think",
-      "summary2": "국채선물, 美 기술주 반등에 하락…10년물 14틱↓ KB Think",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wdVQ1UGJ2cEdzaUpuaTJxaW5GZmpwaE80V0tZNXpkc0tfSmJuMjZESkZyR24xeHVfTmstbHg3WHJPVm53MU5sVlJQdGp2TzAwdTdscGRHZWlEdlAtUlhLRzl0SlM5SGpaZmRoQU9BUnVkZw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
@@ -535,49 +537,51 @@
     },
     {
       "id": 34,
-      "title": "[뉴욕채권] 유가 급락에 5일째 플랫…'10년-2년' 금리차 10bp 초반대로 - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2026-12-12 06:16",
-      "summary1": "[뉴욕채권] 유가 급락에 5일째 플랫…'10년-2년' 금리차 10bp 초반대로 - KB Think",
-      "summary2": "[뉴욕채권] 유가 급락에 5일째 플랫…'10년-2년' 금리차 10bp 초반대로 KB Think",
+      "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-12 05:30",
+      "summary1": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com",
+      "summary2": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note TIKR.com",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KdDJ1NEg0R003NUktUHJLQjcxZ2x1eFdYcFNyLXNvLXpzdGFNOUFpUzFLSG85a0pGQUJxdDNMek9DVmREUTZlOXFpX3lkWWlvR2VxUjlZUk0zRWJtRk1sRnBYUFJGSTBNSlBiVlR4clExZw?oc=5",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmtsLVZtWEFYM3I4U2xRVnBqbUh6NzVXbzJmOWVtMTJLV1RQMHJ1cndBOFk0NF9yYXR4SjJPRVA5N1BsYjFjV2VXMnhjM2VQN1E4R1prUEhqdDVXUC0wNElOQW54Ui1HRDdaaFpiT3daYUFFZXdvdWE0a3lBaHBxVUUwbU8xU1ROeTdNSnBtdU0ydDhRcnZ2Tkh0YXhHeW5GS1ZDRkt4MUJ1c0hJcVQteW1EMzg1SzVmUEMxaWpVdzAtSFdnLXlRUDNJVE5DUm5ELVE?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
       "scraped": false
     },
     {
       "id": 35,
-      "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수 - 매일경제 마켓",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "매일경제 마켓",
-      "date": "2026-12-12 06:12",
-      "summary1": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수 - 매일경제 마켓",
-      "summary2": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수 매일경제 마켓",
+      "region": "미국",
+      "media": "CNBC Finance",
+      "date": "2026-12-12 04:52",
+      "summary1": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary2": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZUDhXc0ttbVVxYjhsUC1jbGVaY3B1MkRmSi1DZzd2YTZ0NFJ3Skw4dExPMkNJSXRZSVRMUFdxODdjUmpEZDdYQjFleDF3RW1TRHc?oc=5",
+      "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 36,
-      "title": "“5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유 - 매일경제 마켓",
+      "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "매일경제 마켓",
-      "date": "2026-12-12 06:08",
-      "summary1": "“5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유 - 매일경제 마켓",
-      "summary2": "“5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유 매일경제 마켓",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-12 04:31",
+      "summary1": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+      "summary2": "인공지능(AI) 성장 서사를 떠받쳐온 막대한 자금 조달 구조가 흔들리기 시작했다. 영국 AI 클라우드 기업 엔스케일이 자금난으로 앤트로픽에 연산 능력을 공급할 미국 데이터센터 건설..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wREVGT3UxOWZMdTRwTV9vMXBuNjV5ZHUxZnh1VXA5MW1NWVllUFVLd2lkVGpVMmJRMmRkUFl1WGo2UGRQRUJSU0hZLVhMZGtKbVE?oc=5",
+      "source_url": "https://www.mk.co.kr/news/world/12232318",
       "related_tickers": [],
       "scraped": false
     }
