@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 23:00 KST",
+  "updated_at": "2026-12-13 00:00 KST",
   "articles": [
     {
       "id": 1,
@@ -19,6 +19,22 @@
     },
     {
       "id": 2,
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 23:45",
+      "summary1": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary2": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "“육휴 중인데 보험료 다 냈다고요?”…놓치기 쉬운 할인 혜택",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,105 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 23:30",
+      "summary1": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "summary2": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 23:23",
+      "summary1": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+      "summary2": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 23:22",
+      "summary1": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "summary2": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 23:16",
+      "summary1": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "summary2": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-12 23:13",
+      "summary1": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant - TIKR.com",
+      "summary2": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjNGSlhjcmFOdklMb0xEbGw0aE1nWmFxYnRZYkNWb1N2YzRMNHhtUjB5R0FLSjJ2VlFyUmdySVBOUHg3Z0x5SXJiX3k3a0J6Qzc1RkJmTERCcG0tTHFrbWJuU3MzZ1h4SldBOXBtd3lLdlk4MS1uYkdCQ3dMcWo4Q1Y5aDg3Y3NHNU5uNVRYZXRnbVhjYlBGSm9ac0puYkFoZ3VxLVd0dG5FQ1dscTBfT2kwRWNVWFp6S3BwSzBOV3Jxb2M?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 23:07",
+      "summary1": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "summary2": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,39 +164,7 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 22:32",
-      "summary1": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
-      "summary2": "“I finally decided on two separate brokerage accounts.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
-      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 22:30",
-      "summary1": "The next stock-market winners are already revealing themselves. Here’s where to look.",
-      "summary2": "Three corners of the market are showing surprising strength during the technology selloff",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
+      "id": 11,
       "title": "Blasts at Serbian defense facility kill seven, injure 1,300",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,23 +180,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 22:17",
-      "summary1": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "summary2": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
+      "id": 12,
       "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,39 +212,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 22:00",
-      "summary1": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-      "summary2": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
-      "title": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 - 강릉뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "강릉뉴스",
-      "date": "2026-12-12 21:55",
-      "summary1": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 - 강릉뉴스",
-      "summary2": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 강릉뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xVUdPcTJMWVE4M0wxVFEtSy1WOGI4OEdRcHZ5dXIwb1VMUE5UQzJKYkdQRVowNEhmWk9FWFJOSlRUUUNyYlpocTByTGdkc1o5eG90clBlX3ZPZTdiWGdrOVpvLWVTc2RuNjh5Yl95bw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 14,
       "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -190,38 +224,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/world/12232593",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 21:30",
-      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "summary2": "“My wife loves it and calls it her happy place.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 21:30",
-      "summary1": "Congress avoided a government shutdown — but get ready for more budget battles next year",
-      "summary2": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
@@ -391,6 +393,24 @@
     },
     {
       "id": 25,
+      "title": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "재경일보",
+      "date": "2026-12-12 16:59",
+      "summary1": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "summary2": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 재경일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rS2ZDNUJXWVRHQXBRb2NfVmlBdlAzdVEtTWJFYXBJSmtkZzJJc2VzY0JadGpzMDhEUGY4WGJJOGhDRm02b3JiUDh5RQ?oc=5",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 26,
       "title": "조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -406,7 +426,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -422,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -438,7 +458,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -456,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -472,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "BNK증권·운용·벤처투자 CEO 외부 인사 영입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -488,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -504,7 +524,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "美, AI 빅테크 '연성 국유화' 부상 - 포쓰저널",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -520,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -536,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "IonQ 이사 존 W. 레이먼드, 주식 약 7만5,000달러어치 매도 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -554,7 +574,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "2026-12-12 일일 미장, 양자 섹터 시황 - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -569,22 +589,6 @@
       "related_tickers": [
         "IONQ"
       ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 11:40",
-      "summary1": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
-      "summary2": "미국 상원이 연방정부 셧다운(일시적 업무정지) 시한을 불과 수 시간 앞두고 임시예산안을 통과시켰다.11일(현지시간) 미국 상원은 대부분의 연방정부 기관에 내년 3월 19일까지 자금을 지원하는 내용의 임시예산안을 찬성 82표, 반대 14표로 가결했다.이번 주 초 하원을 통과한 임시예산안은 도널드 트럼프 미국 대통령에게 이송됐으며, 트럼프 대통령은 서명할 의사를 밝혔다.트럼프 대통령의 서명을 받으면 연방정부는 셧다운을 피할 수 있다.이번 예산안은 연방정부 지출을 대체로 현 수준에서 유지하면서 해군 함정 건조와 군사 사이버 보안 및 인",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449298",
-      "related_tickers": [],
       "scraped": false
     }
   ]
