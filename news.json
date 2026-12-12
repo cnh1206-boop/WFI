@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:00 KST",
+  "updated_at": "2026-12-12 18:01 KST",
   "articles": [
     {
       "id": 1,
@@ -85,6 +85,22 @@
     },
     {
       "id": 6,
+      "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 17:13",
+      "summary1": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+      "summary2": "The U.S. Trade Representative's office said Mexico has \"structural excess capacity and production\" in manufacturing and would propose a response.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "“천만원 모았는데 금융빚은 1348만원”…유독 30대만 이렇다는데, 왜?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -96,22 +112,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12232507",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
-      "title": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-12 16:00",
-      "summary1": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612087347i",
       "related_tickers": [],
       "scraped": false
     },
@@ -217,22 +217,6 @@
     },
     {
       "id": 14,
-      "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-12 15:00",
-      "summary1": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121148396",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
       "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -248,7 +232,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 15,
       "title": "A pro-business mayor is shaking up France’s presidential race",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -264,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 16,
       "title": "BNK증권·운용·벤처투자 CEO 외부 인사 영입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -280,23 +264,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-12 14:20",
-      "summary1": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121257927",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 17,
       "title": "美, AI 빅테크 '연성 국유화' 부상 - 포쓰저널",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -312,23 +280,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-12 12:57",
-      "summary1": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612125758i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 18,
       "title": "IonQ 이사 존 W. 레이먼드, 주식 약 7만5,000달러어치 매도 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -346,7 +298,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 19,
       "title": "2026-12-12 일일 미장, 양자 섹터 시황 - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -364,7 +316,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 20,
       "title": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -380,7 +332,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 21,
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -396,7 +348,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 22,
       "title": "대전환위 \"의무공개매수 지분 70%대 확대 검토 사실 아냐\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -412,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 23,
       "title": "Senate passes funding bill, averting government shutdown with hours to spare",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -428,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 24,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -444,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 25,
       "title": "POSCO Reshuffles Working-Level Executives Ahead of Chairman Selection - Seoul Economic Daily",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -462,7 +414,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 26,
       "title": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -481,7 +433,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 27,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -497,7 +449,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 28,
       "title": "삼성전자·SK하이닉스 메모리 호황, 고객사 자금 조달이 변수 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -516,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 29,
       "title": "\"5천피 지지 여부 관건…내년 실적 믿음 유효 시 하단 4,800선\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -532,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 30,
       "title": "환율은 내렸는데 점심값은 왜 그대로일까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -548,7 +500,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 31,
       "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -564,7 +516,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 32,
       "title": "구글, 이재용 삼성전자 회장 장녀 이원주 씨 데이터 과학자로 채용 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -583,18 +535,66 @@
       "scraped": false
     },
     {
-      "id": 36,
-      "title": "\"누구와도 다투지 않아\"…'117세' 세계 최고령 英 노인 별세",
+      "id": 33,
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 09:45",
+      "summary1": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "summary2": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
+      "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' - 더구루",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "더구루",
+      "date": "2026-12-12 08:00",
+      "summary1": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' - 더구루",
+      "summary2": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁' 더구루",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94WkNnUko5LU53blZ1eFlway1aSm9yWEYtTnFPM3BpOHVIY0d1VENlT3FNbnMzZFVDX2VvNDFWcDF6TU83RXFpVHdTcll2Q3kwblFGdk5CYzMzcjNpWnc?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-12 09:56",
-      "summary1": "\"누구와도 다투지 않아\"…'117세' 세계 최고령 英 노인 별세",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 07:33",
+      "summary1": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "summary2": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121256577",
+      "source_url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 - 아시아타임즈",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "아시아타임즈",
+      "date": "2026-12-12 07:02",
+      "summary1": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 - 아시아타임즈",
+      "summary2": "[힘내라K산업]②빅테크 뚫은 '이재용 세일즈'…삼성 파운드리, 2나노·테일러로 반격 아시아타임즈",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlN1ZiYUZYb3d5Y255MGU1WTlWd2VzWVk5VTktdGZ5OWxmV29jeEFDeDIzcnJwSDJyaE9EOHNlU3l1YnV3M2FvdFR2d0RRUlRfaUpvX3hKYXJ4ZENpUEE?oc=5",
       "related_tickers": [],
       "scraped": false
     }
