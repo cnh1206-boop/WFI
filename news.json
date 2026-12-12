@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:00 KST",
+  "updated_at": "2026-12-12 22:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,38 +51,134 @@
     },
     {
       "id": 4,
-      "title": "A pro-business mayor is shaking up France’s presidential race",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-12 20:17",
-      "summary1": "A pro-business mayor is shaking up France’s presidential race",
-      "summary2": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+      "date": "2026-12-12 21:46",
+      "summary1": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+      "summary2": "The House approved a bill Wednesday restricting Chinese connected vehicles. China urged the U.S. to stop using national security concerns to curb trade.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 5,
-      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 20:05",
-      "summary1": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "summary2": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "media": "MarketWatch",
+      "date": "2026-12-12 21:30",
+      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary2": "“My wife loves it and calls it her happy place.”",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 6,
+      "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-12 21:30",
+      "summary1": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+      "summary2": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 21:06",
+      "summary1": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "summary2": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 21:00",
+      "summary1": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "summary2": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 21:00",
+      "summary1": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "summary2": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 21:00",
+      "summary1": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "summary2": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "폭발 충격에 '규모 2.8' 흔들림…세르비아서 700여명 사상 [종합]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-12 20:48",
+      "summary1": "폭발 충격에 '규모 2.8' 흔들림…세르비아서 700여명 사상 [종합]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121259607",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 13,
       "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -116,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 14,
       "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -134,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 15,
       "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -152,23 +248,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "Around 700 injured, others killed in Serbian defense facility blast",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 19:08",
-      "summary1": "Around 700 injured, others killed in Serbian defense facility blast",
-      "summary2": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 16,
       "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -184,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 17,
       "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -200,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "네타냐후 실각에 커지는 전쟁 종식 기대…韓 반도체에도 훈풍 가능 - 서울경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -216,23 +296,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 18:02",
-      "summary1": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
-      "summary2": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 19,
       "title": "\"남편이 성적으로 집착한다\"…상사 아내가 보낸 사진 100여장 보니 [김대영의 노무스쿨]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,7 +312,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "소음 소송 당한 머스크…만리장성보다 높은 방음벽 짓는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -264,23 +328,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 17:13",
-      "summary1": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
-      "summary2": "The U.S. Trade Representative's office said Mexico has \"structural excess capacity and production\" in manufacturing and would propose a response.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 21,
       "title": "“천만원 모았는데 금융빚은 1348만원”…유독 30대만 이렇다는데, 왜?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -296,25 +344,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "재경일보",
-      "date": "2026-12-12 16:59",
-      "summary1": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
-      "summary2": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 재경일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rS2ZDNUJXWVRHQXBRb2NfVmlBdlAzdVEtTWJFYXBJSmtkZzJJc2VzY0JadGpzMDhEUGY4WGJJOGhDRm02b3JiUDh5RQ?oc=5",
-      "related_tickers": [
-        "TSLA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 22,
       "title": "조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -330,7 +360,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -346,7 +376,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -362,7 +392,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -380,7 +410,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -396,7 +426,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "BNK증권·운용·벤처투자 CEO 외부 인사 영입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -412,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -428,7 +458,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "美, AI 빅테크 '연성 국유화' 부상 - 포쓰저널",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -444,7 +474,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -460,7 +490,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "IonQ 이사 존 W. 레이먼드, 주식 약 7만5,000달러어치 매도 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -478,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "2026-12-12 일일 미장, 양자 섹터 시황 - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -496,7 +526,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -512,7 +542,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -528,7 +558,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "대전환위 \"의무공개매수 지분 70%대 확대 검토 사실 아냐\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -544,7 +574,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -557,43 +587,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "POSCO Reshuffles Working-Level Executives Ahead of Chairman Selection - Seoul Economic Daily",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Seoul Economic Daily",
-      "date": "2026-12-12 11:00",
-      "summary1": "POSCO Reshuffles Working-Level Executives Ahead of Chairman Selection - Seoul Economic Daily",
-      "summary2": "POSCO Reshuffles Working-Level Executives Ahead of Chairman Selection Seoul Economic Daily",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnRiMUVUdWRzMDdrcnVpVkRvZl9EUlBCUDRqNHgybmgwOXlsZzhKN083SEpEQUR3RWZtVG1CdDhqQUZsT0NZR3B2ZFF0VG5aNlZLUGRwc2s0c2RfVTN3V3FibUdzMjZranRVbElWSHpsdndKaUdRdXJuQXJhSllvaVl1cUJpcjV4T0RZbWFpMjctMnhmVEpJNDAtczhHZTk1N25Tbg?oc=5",
-      "related_tickers": [
-        "005490"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "데일리25",
-      "date": "2026-12-12 10:40",
-      "summary1": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
-      "summary2": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 데일리25",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YekJCUGdJUWhrVzEwRl9PeUZjMHcwSzEyU045R3FKOHo5SjFJZGd6RzAwR29NVGlkdUhyNDJUcVBkeDNwcFgyNDhadG9IY29OaGlkY1hSN2JnTWhqaENuWjJtb3BzOFdmN3JMbS1n?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
       "scraped": false
     }
   ]
