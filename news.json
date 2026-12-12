@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-12 20:00 KST",
+  "updated_at": "2026-12-12 21:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-13 05:33",
+      "summary1": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+      "summary2": "미국 통상 정책을 총괄하는 제이미슨 그리어 무역대표부(USTR) 대표가 또 우리나라를 공격하고 나섰다. 이번엔 우리 자동차 업계를 콕 집어서 “중국산 싼 부품으로 미국 경제를 위협..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12232713",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“육휴 중인데 보험료 다 냈다고요?”…놓치기 쉬운 할인 혜택",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +50,39 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "A pro-business mayor is shaking up France’s presidential race",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 20:17",
+      "summary1": "A pro-business mayor is shaking up France’s presidential race",
+      "summary2": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-12 20:05",
+      "summary1": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "summary2": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
       "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -68,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -86,7 +134,25 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
+      "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "네이버페이 머니스토리",
+      "date": "2026-12-12 19:18",
+      "summary1": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
+      "summary2": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) 네이버페이 머니스토리",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRXBZQ18zVGlib1ZWZDFWUWxKSkM0R2RlamFwNVo2Z3lkVnpSdzhZWGplM0VFNDkxbGhYSDJzY2paVzlJVE1Jal91QnBTWmVRY2NoZkRZTFU?oc=5",
+      "related_tickers": [
+        "AAPL"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "Around 700 injured, others killed in Serbian defense facility blast",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -102,7 +168,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -118,7 +184,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 12,
       "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -134,25 +200,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "네이버페이 머니스토리",
-      "date": "2026-12-12 18:19",
-      "summary1": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
-      "summary2": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) 네이버페이 머니스토리",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRXBZQ18zVGlib1ZWZDFWUWxKSkM0R2RlamFwNVo2Z3lkVnpSdzhZWGplM0VFNDkxbGhYSDJzY2paVzlJVE1Jal91QnBTWmVRY2NoZkRZTFU?oc=5",
-      "related_tickers": [
-        "AAPL"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 13,
       "title": "네타냐후 실각에 커지는 전쟁 종식 기대…韓 반도체에도 훈풍 가능 - 서울경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,7 +216,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -184,7 +232,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "\"남편이 성적으로 집착한다\"…상사 아내가 보낸 사진 100여장 보니 [김대영의 노무스쿨]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -200,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "소음 소송 당한 머스크…만리장성보다 높은 방음벽 짓는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -216,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -232,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "“천만원 모았는데 금융빚은 1348만원”…유독 30대만 이렇다는데, 왜?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,7 +296,25 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
+      "title": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "재경일보",
+      "date": "2026-12-12 16:59",
+      "summary1": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "summary2": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 재경일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rS2ZDNUJXWVRHQXBRb2NfVmlBdlAzdVEtTWJFYXBJSmtkZzJJc2VzY0JadGpzMDhEUGY4WGJJOGhDRm02b3JiUDh5RQ?oc=5",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -264,23 +330,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "점심시간도 마음대로 못 줄이는 연준 의장 - 포춘코리아",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "포춘코리아",
-      "date": "2026-12-12 15:30",
-      "summary1": "점심시간도 마음대로 못 줄이는 연준 의장 - 포춘코리아",
-      "summary2": "점심시간도 마음대로 못 줄이는 연준 의장 포춘코리아",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3em1HakRzSWx1ZFh3dDFpVm0yQ1J0ZFlYSVVjdVdaZFpULUdnbnc0eVBuN2pvQzRNVzcyQzZtRkk2U2M5SHlkOWRBMWR3SWRmUkk2bXg4X0l6ajQwLXR2d21aT3ZUTFE1cTM3cUVkbUtOZw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 21,
       "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -296,7 +346,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -312,23 +362,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "일자리 증가율 3년째 0%대 그쳤다…20대 일자리는 13만개 소멸",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-12 15:09",
-      "summary1": "일자리 증가율 3년째 0%대 그쳤다…20대 일자리는 13만개 소멸",
-      "summary2": "지난해 국내 일자리가 전년보다 0.9% 늘어 3년 연속 0%대 증가율에 그쳤다. 20대 일자리가 13만개 줄고 건설 경기 악화로 건설업에서 역대 최대폭으로 감소했다. 11일 국가데..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12232447",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 23,
       "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -346,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -358,38 +392,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121148396",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
-      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 15:00",
-      "summary1": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "summary2": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
-      "title": "A pro-business mayor is shaking up France’s presidential race",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 15:00",
-      "summary1": "A pro-business mayor is shaking up France’s presidential race",
-      "summary2": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
       "related_tickers": [],
       "scraped": false
     },
