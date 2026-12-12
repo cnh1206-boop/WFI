@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 02:01 KST",
+  "updated_at": "2026-12-13 03:01 KST",
   "articles": [
     {
       "id": 1,
@@ -19,22 +19,102 @@
     },
     {
       "id": 2,
-      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "미국",
       "media": "MarketWatch",
-      "date": "2026-12-13 01:35",
-      "summary1": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-      "summary2": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
+      "date": "2026-12-13 02:57",
+      "summary1": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "summary2": "There are a few things to watch for when you are the beneficiary of a Roth.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 3,
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 02:45",
+      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary2": "“My wife loves it and calls it her happy place.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 02:30",
+      "summary1": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "summary2": "“I finally decided on two separate brokerage accounts.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 02:27",
+      "summary1": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "summary2": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-13 02:06",
+      "summary1": "Data breaches hit European budget airlines including Ryanair and Jet2",
+      "summary2": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 02:00",
+      "summary1": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+      "summary2": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
       "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,23 +130,7 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 01:06",
-      "summary1": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-      "summary2": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
+      "id": 9,
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,55 +162,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 00:33",
-      "summary1": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-      "summary2": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 00:30",
-      "summary1": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "summary2": "“My wife loves it and calls it her happy place.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-12 23:45",
-      "summary1": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "summary2": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 11,
       "title": "“육휴 중인데 보험료 다 냈다고요?”…놓치기 쉬운 할인 혜택",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -212,23 +228,23 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "id": 15,
+      "title": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 - 강릉뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-12 23:07",
-      "summary1": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-      "summary2": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+      "region": "글로벌",
+      "media": "강릉뉴스",
+      "date": "2026-12-12 21:55",
+      "summary1": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 - 강릉뉴스",
+      "summary2": "[주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 강릉뉴스",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xVUdPcTJMWVE4M0wxVFEtSy1WOGI4OEdRcHZ5dXIwb1VMUE5UQzJKYkdQRVowNEhmWk9FWFJOSlRUUUNyYlpocTByTGdkc1o5eG90clBlX3ZPZTdiWGdrOVpvLWVTc2RuNjh5Yl95bw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -260,7 +276,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -278,7 +294,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -296,7 +312,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -312,7 +328,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -328,7 +344,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "네타냐후 실각에 커지는 전쟁 종식 기대…韓 반도체에도 훈풍 가능 - 서울경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -344,7 +360,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "“천만원 모았는데 금융빚은 1348만원”…유독 30대만 이렇다는데, 왜?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -360,7 +376,41 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
+      "title": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "재경일보",
+      "date": "2026-12-12 16:59",
+      "summary1": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+      "summary2": "테슬라·빅테크 인재 영입전…삼성 테일러팹 가동 비상 재경일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rS2ZDNUJXWVRHQXBRb2NfVmlBdlAzdVEtTWJFYXBJSmtkZzJJc2VzY0JadGpzMDhEUGY4WGJJOGhDRm02b3JiUDh5RQ?oc=5",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 25,
+      "title": "‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 - 경기일보",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "경기일보",
+      "date": "2026-12-12 15:51",
+      "summary1": "‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 - 경기일보",
+      "summary2": "‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 경기일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJUFNHWnJPaEpDclZPeXJSem95bTJodGZ2UnVwN2dpT2h1TnZfaFZEVTJZVmJESk9TOXEtdDhZSUNsNWZDc2EwWU5Eczl2bzJPSU1UZnpENWp0TU0?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 26,
       "title": "점심시간도 마음대로 못 줄이는 연준 의장 - 포춘코리아",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -376,7 +426,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -392,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -408,7 +458,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -426,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "BNK증권·운용·벤처투자 CEO 외부 인사 영입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -442,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "美, AI 빅테크 '연성 국유화' 부상 - 포쓰저널",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -458,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "IonQ 이사 존 W. 레이먼드, 주식 약 7만5,000달러어치 매도 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -476,7 +526,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "2026-12-12 일일 미장, 양자 섹터 시황 - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -494,7 +544,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -510,7 +560,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "대전환위 \"의무공개매수 지분 70%대 확대 검토 사실 아냐\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -526,7 +576,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "POSCO Reshuffles Working-Level Executives Ahead of Chairman Selection - Seoul Economic Daily",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -541,60 +591,6 @@
       "related_tickers": [
         "005490"
       ],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "데일리25",
-      "date": "2026-12-12 10:40",
-      "summary1": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
-      "summary2": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 데일리25",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YekJCUGdJUWhrVzEwRl9PeUZjMHcwSzEyU045R3FKOHo5SjFJZGd6RzAwR29NVGlkdUhyNDJUcVBkeDNwcFgyNDhadG9IY29OaGlkY1hSN2JnTWhqaENuWjJtb3BzOFdmN3JMbS1n?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "삼성전자·SK하이닉스 메모리 호황, 고객사 자금 조달이 변수 - Traders Union",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Traders Union",
-      "date": "2026-12-12 10:08",
-      "summary1": "삼성전자·SK하이닉스 메모리 호황, 고객사 자금 조달이 변수 - Traders Union",
-      "summary2": "삼성전자·SK하이닉스 메모리 호황, 고객사 자금 조달이 변수 Traders Union",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2NnR2diY3FkQVBzQ2djZTFjVnRfdFhOXzVMOGVyYWFxYkJTODVmZTZGRlFmS3hDY2k1NHBmV2JnOXZ6S3lkbDh0Q00tT1kyQ3NzU2xqSHVYbFZjSXBSWVRxR1ZpTjdnbDVFaDhobk00dlRDbl9EOWt1a0ZQOVB2TWlGMmxMWGUzVFY4UFFmc1VxVXRKUzF4d0lMbG1KcFBkejVlYQ?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "\"5천피 지지 여부 관건…내년 실적 믿음 유효 시 하단 4,800선\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-12 10:05",
-      "summary1": "\"5천피 지지 여부 관건…내년 실적 믿음 유효 시 하단 4,800선\"",
-      "summary2": "코스피가 5천선 초·중반대에서 움직임을 거듭하는 가운데 향후 방향성을 두고 경계감의 시선이 나온다.5천피 하향 돌파를 허용할 경우 하락 가능성을 염두에 두어야 한다는 제언이 나오는 가운데 내년 상반기가 변곡점이라는 목소리가 나온다.12일 연합인포맥스 '업종현재지수'(화면번호 3200)에 따르면 코스피는 전 거래일인 지난 11일 전장 대비 5.36% 하락한 5,064.32에 거래를 마쳤다.지수는 이달 들어 5천선 초·중반대에서 상승과 하락을 오가면서 상당한 변동성을 드러내고 있다.이에 노동길 신한투자증권 연구원은 리포트를 통해 박스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449295",
-      "related_tickers": [],
       "scraped": false
     }
   ]
