@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 14:00 KST",
+  "updated_at": "2026-12-12 15:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -50,7 +50,7 @@
       "market": "INDEX",
       "price": 4.883,
       "change": -0.046,
-      "change_percent": -0.9332,
+      "change_percent": -0.9333,
       "as_of": "2026-12-11",
       "flow": {
         "type": "INDEX",
