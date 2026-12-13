@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-14 05:00 KST",
+  "updated_at": "2026-12-14 06:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "스틱인베스트먼트, 유수홀딩스 인수 추진",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-14 15:01",
+      "summary1": "스틱인베스트먼트, 유수홀딩스 인수 추진",
+      "summary2": "국내 1세대 사모펀드(PEF) 운용사 스틱인베스트먼트가 옛 한진해운 지주사인 유수홀딩스를 인수한다. 최은영 유수홀딩스 회장 일가 지분을 먼저 사들이고 나머지 주식은 공개매수로 모은..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12233225",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "퇴근길 5초가 한 달 지출을 바꿨다 … ‘소비 피크타임’ 막는 비법은",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-14 14:17",
+      "summary1": "퇴근길 5초가 한 달 지출을 바꿨다 … ‘소비 피크타임’ 막는 비법은",
+      "summary2": "미국 USC, UCLA 연구진 발표재테크에 관심이 있는 사람이라면 지출을 잘 관리하는 것도 투자를 잘하는 것만큼 중요한 일입니다. 과거에는 단순히 허리띠를 졸라매고 돈을 아껴 저축..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12232917",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "PBR 1배 미만 1626개 … 코스피 반토막 난 지금, 버핏이라면",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“韓증시 투자하기 좋은 시절 왔다…‘김용범 랠리’ 기대해볼 만” [매플 특강]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "미니애폴리스 연은 총재 \"인플레 지나치게 높아…해야 할 일 있어\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상 - 월요신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,23 +242,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-14 02:33",
-      "summary1": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
-      "summary2": "정부가 다음달 발표할 '2045 중장기 국가발전전략'의 핵심은 '국민의 행복'이다. 성장의 과실을 모두에게 나눈다는 단기 목표를 달성하되, 중장기적으로는 국민 삶의 질을 실질적으로..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12233055",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 16,
       "title": "한국, 높은 취득·상속세에 재산 세수 비중 OECD 1위",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,23 +258,23 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "정부 \"야간 외환거래 늘리면 인센티브\"",
+      "id": 17,
+      "title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 경제",
       "date": "2026-12-14 02:33",
-      "summary1": "정부 \"야간 외환거래 늘리면 인센티브\"",
-      "summary2": "정부가 야간 외환시장 유동성을 높이기 위해 심야에 외환을 거래하는 금융기관에 인센티브를 주는 방안을 검토한다. 또 해외 투자자들이 국내에 원화 현금계좌를 개설하지 않고도 환전·결제..",
+      "summary1": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+      "summary2": "정부가 다음달 발표할 '2045 중장기 국가발전전략'의 핵심은 '국민의 행복'이다. 성장의 과실을 모두에게 나눈다는 단기 목표를 달성하되, 중장기적으로는 국민 삶의 질을 실질적으로..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12233051",
+      "source_url": "https://www.mk.co.kr/news/economy/12233055",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -270,22 +286,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-14 02:27",
-      "summary1": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-      "summary2": "츄이 편요즘 미국 가정에서 강아지나 고양이 사료를 살 때 가장 먼저 떠오르는 이름은 아마존이 아닙니다. 집 현관 앞을 가득 채우는 파란색 배송 상자, 바로 츄이(Chewy · NY..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12233035",
       "related_tickers": [],
       "scraped": false
     },
@@ -307,6 +307,22 @@
     },
     {
       "id": 20,
+      "title": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-14 01:30",
+      "summary1": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121257376",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -354,7 +370,23 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
+      "title": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 22:58",
+      "summary1": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121369717",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 25,
       "title": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 - BeInCrypto",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -372,7 +404,71 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
+      "title": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 22:26",
+      "summary1": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121369527",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 27,
+      "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 20:52",
+      "summary1": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121369157",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 28,
+      "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 20:39",
+      "summary1": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121369117",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 29,
+      "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 20:22",
+      "summary1": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121368947",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 30,
       "title": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포 - 파이낸셜뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -390,7 +486,39 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 31,
+      "title": "'식인 호랑이' 동물원 탈출하자…특공대에 코끼리까지 나섰다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 20:03",
+      "summary1": "'식인 호랑이' 동물원 탈출하자…특공대에 코끼리까지 나섰다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121368657",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 20:00",
+      "summary1": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121151996",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
       "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -406,7 +534,39 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 34,
+      "title": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 18:18",
+      "summary1": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121367871",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 18:18",
+      "summary1": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121367881",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
       "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,181 +578,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449344",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 15:10",
-      "summary1": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
-      "summary2": "삼성전자의 글로벌 고대역폭메모리(HBM) 시장 점유율이 35%까지 오르면서 1위인 SK하이닉스와의 격차가 한 자릿수로 좁혀졌다.13일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 글로벌 HBM 시장에서 매출액 기준 삼성전자의 점유율은 35%로 지난해 같은 기간의 23%에서 12%포인트(p) 상승했다.SK하이닉스는 44%의 점유율로 1위를 유지했으나 지난해 같은 기간의 56%에서 12%p 하락했다.이에 따라 양사의 점유율 격차는 지난해 3분기 33%p에서 올해 3분기 9%p로 1년 만에 24%p 축소됐다.전 분기와 비교하면",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 15:00",
-      "summary1": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
-      "summary2": "이번주(14~18일) 서울 채권시장은 연말에 접어듦에 따라 얇은 장세를 이어가면서, 주가를 예의주시하는 움직임을 여전히 이어갈 것으로 보인다.주가 흐름에 채권이 좌우되는 분위기가 계속 나타나고 있다.오는 15일 국채선물 만기 이후 자리를 비우는 시장 참여자들이 더 늘어나면, 이같은 추세는 더 심화될 수 있다.국내 이벤트로는 오는 15일 오후 2시 신현송 한국은행 총재가 물가안정목표 운영상황 점검 설명회를 연다.최근 국내 물가 흐름에 대한 한은의 분석을 확인할 수 있으며, 향후 통화정책방향에 대한 신 총재의 견해를 엿볼 수 있을 것",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449342",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "기후에너지경제",
-      "date": "2026-12-13 14:08",
-      "summary1": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
-      "summary2": "알리바바, AI 기후서약 참여…빅테크는 제외 기후에너지경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoUmdNREtCOFVNNDR5MDU5OGluX0pSVGhRU0Y0VlFXamhISjJkYU5KYzFZT3BoVlFIcVRiZXN1SHZxellNelEtVEJMZUp5UTRTc21LMlFaMkwwTEsyejhZdV9CNmo?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 13:50",
-      "summary1": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
-      "summary2": "현대건설[000720]은 불가리아 원자력공사(KNPP-NB)와 코즐로두이 원자력발전소 7, 8호기 건설사업의 추가 설계 계약(Engineering Services Contract Plus·ESC+)을 체결했다고 13일 밝혔다.회사는 미국 웨스팅하우스와 컨소시엄을 구성해 이번 프로젝트를 수행한다.이번 계약은 지난 2024년 체결한 설계 계약에 이어 향후 설계·조달·시공(EPC) 본계약 체결에 필요한 기술 및 사업관리 기반을 강화하기 위해 체결됐다.코즐로두이 원전 신규 건설공사는 불가리아 소피아에서 북쪽으로 약 200㎞ 떨어진 기존",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449340",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "프리스탁뉴스",
-      "date": "2026-12-13 13:18",
-      "summary1": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
-      "summary2": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 프리스탁뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQmZEUGw2Uy1YVFFnQS04cXBNRUhkSEdHdjBLWlAzemNnNEJjZXNEUTV3czNZS2RLYjlyV1ItNXJvRk9rNGZRN0hnYTV0eVV1NnQzaFZJOFJCLXBWLVRyZC1JV2t5eVR2TDU2Q3Rfcw?oc=5",
-      "related_tickers": [
-        "009900",
-        "067370",
-        "336260"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "머니S",
-      "date": "2026-12-13 12:47",
-      "summary1": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
-      "summary2": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 머니S",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02Nmt1STYyZkRKOGpGM0UzWW1XS2t5LXBQbWRWVGlQdEdRWjlQLS1OaDhCa3hpX0xaamduTlhNZW5NOHJVNVdoOW1TeG5ObEtJQXJXd0hsOGdOSFpmLWc?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "중앙이코노미뉴스",
-      "date": "2026-12-13 12:00",
-      "summary1": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
-      "summary2": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 중앙이코노미뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yb1ZfZGdmZjdoSHcwTndqM3FaSWo3RTNlSGtZWkplNzlZVWp3bjFFQXZhdXJ2RXVyWVdOV3FaWDZnVXZmWFNfZHBmMTVscE5fNjM0NTlOdnRBZkZWbVdKTW8yN2hjS1FLMFFCbzNXdDlOUQ?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930",
-        "005380"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Traders Union",
-      "date": "2026-12-13 09:23",
-      "summary1": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
-      "summary2": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 Traders Union",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtLMGsydnZZUWtTYUgyWTM5SC1jSDRWTHFoU19laEFEWk03QWlqXzZyMHp5NjZ2WHZjOFl2TlhKMmpFbm9TSkttNWhlN0IwMGVpeGVWMWtYZEhabDAtXzFSbTU0THh1R2pkVmZwaUpmZFlFQ0dIQWlTUTc1UlRLRERPNUJabVhqU3JCcEtubVI2bmQxSWlabU1TMkNDcUlrWmVkbmkxUU45ZHJtVFYw?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "TradingKey",
-      "date": "2026-12-13 07:07",
-      "summary1": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
-      "summary2": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 TradingKey",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWU0RlRKMXhtM0hYeVp5bWxNMFNENnJtVWx0TGdwVFZsbzVFb0pwWkxlb0FZdlVYTXFYc2c2ZW9HSHVCWTNqMEtETjdwdk9XSjJHYTM5b1NWZWJXMjlCNHRrcHM5YjE2djViMzFzT215aF95MUQ1anJ2TlVvbXBZUzQ3c1JqZ19JMEo5Uk51Y3hQcHBHM2ZtNURzZ1ZTeWh6VU5iM043c05ONEZBd3k4WDVna3RaU0Qzbm91Nl9GMkNMekQ2cGJkU1U3ODNVT3BUcDB3OGJwT0pkQQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’ - 세계일보",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "세계일보",
-      "date": "2026-12-13 05:44",
-      "summary1": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’ - 세계일보",
-      "summary2": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’ 세계일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51c0NQZlljZmhzLW5vRWhudjdXN0RVX2M3YkRTaWpuNDltNGg5ajgxSDFCQjFIV1NlM011a2F0SVZ6NlFOcDQyaXFZdWtOX1VmR1p6elQ1OF_SAVRBVV95cUxQSnY4S290dEN1bGlVeFlsdkhEUnBRcnZvTXNpQjU4dUZJNlJlQ1Zsakl6T2M1dHRXZUlabGlySHRkLVJmVFpnZG9pS09nNEo1aVB5R1Y?oc=5",
       "related_tickers": [],
       "scraped": false
     }
