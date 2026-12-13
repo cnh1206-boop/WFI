@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-13 14:00 KST",
+  "updated_at": "2026-12-13 15:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-13 23:41",
+      "summary1": "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
+      "summary2": "한국 장바구니 물가 OECD중 2번째로 낮아 농산물 가격이 떨어지며 소비자 물가 상승폭 제한국제 유가 상승에도 농산물 가격이 하락세를 이어가면서 국내 소비자 물가 상승률이 3개월 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12232858",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "우리銀, 취약층 겨울나기 지원…연탄·난방유 등 기부",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "수확기에 원금 갚는다…농업에도 금융리스 확산",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "택배비 4000원 냈더니 270만원 결제됐어요…연말 사기문자 판친다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "美프린스턴 핵융합연구소장 “인공태양 상용화시 원전 강국 韓 유리”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "삼성 갤럭시, 16년 연속 브랜드 가치 1위",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -81,22 +97,6 @@
       "related_tickers": [
         "005930"
       ],
-      "scraped": false
-    },
-    {
-      "id": 6,
-      "title": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-13 19:22",
-      "summary1": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
-      "summary2": "달러인덱스 상승불구 원화값 227원↑ 반도체 호황·한미 금리차 축소 영향 내년 상반기 원·달러 비동조화 전망글로벌 달러 강세에도 원화 가치가 거침없이 오르고 있다. 통상 달러화 가..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12232792",
-      "related_tickers": [],
       "scraped": false
     },
     {
@@ -133,6 +133,54 @@
     },
     {
       "id": 9,
+      "title": "스카이라이프·드림텍, 4분기 실적 눈높이 '쑥'…인터플렉스·에프에스티는 30%대 하향",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 14:26",
+      "summary1": "스카이라이프·드림텍, 4분기 실적 눈높이 '쑥'…인터플렉스·에프에스티는 30%대 하향",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612136540i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "AI 투자 지형이 바뀐다…2027년 주목할 세 가지 변화",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-13 14:10",
+      "summary1": "AI 투자 지형이 바뀐다…2027년 주목할 세 가지 변화",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612113975i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "'보모가 7만원짜리 샐러드를?'…힐튼 상속녀도 당황했다는데 [한명현의 오피스로그]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 14:00",
+      "summary1": "'보모가 7만원짜리 샐러드를?'…힐튼 상속녀도 당황했다는데 [한명현의 오피스로그]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612102939i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "[뉴욕환시-주간] 올해 마지막 통화정책 결정 봇물…BOJ '하이라이트'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "[뉴욕채권-주간] 이러다 '커브 역전' 올까…어쩌면 더 중요한 PPI",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -180,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -200,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "[발전사 이모저모] 통합한다는데…수천억 들인 사옥은 어쩌나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -216,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "뮤즈 출시 첫날 관심도 피클 턱밑 추격…무한경쟁 시대",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -232,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,7 +296,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -268,7 +316,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -284,7 +332,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "폭락장에 삼성전자 쓸어 담은 부자·초고수…전력·로봇·금융주도 '찜'",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -302,7 +350,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -318,7 +366,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 - 한국면세뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -336,7 +384,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "필수 소비재·배당주·물가채·금…고물가 시대 퇴직연금 지킬 4대 방어 카드",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -352,7 +400,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "무기 더 사려고 돈 늘렸는데…日 발목 잡은 '138조 청구서' [도쿄나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -368,7 +416,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "SK하이닉스 레버리지 ETF 폭락에 아시아 규제당국 감독 강화 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -386,23 +434,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 09:49",
-      "summary1": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612136254i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 27,
       "title": "[팹리스 돋보기] 칩스앤미디어, 피지컬 AI 공략…로열티·中 JV 관건 - 블로터",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,23 +450,7 @@
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "AI 서버에 2만개씩 들어가는 MLCC…日무라타, 증산에 8조원 쏟는다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 09:00",
-      "summary1": "AI 서버에 2만개씩 들어가는 MLCC…日무라타, 증산에 8조원 쏟는다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612114833i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 28,
       "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -450,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -466,7 +482,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -482,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -498,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -516,7 +532,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "Trump signs funding bill to avoid government shutdown",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -532,7 +548,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -548,7 +564,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -564,7 +580,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -576,22 +592,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 04:16",
-      "summary1": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-      "summary2": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
       "related_tickers": [],
       "scraped": false
     }
