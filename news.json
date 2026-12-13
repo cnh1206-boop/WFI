@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 00:00 KST",
+  "updated_at": "2026-12-14 01:00 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,54 @@
     },
     {
       "id": 11,
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-14 00:56",
+      "summary1": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "summary2": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-14 00:46",
+      "summary1": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "summary2": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "4 big things we're watching in the stock market this week",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-14 00:40",
+      "summary1": "4 big things we're watching in the stock market this week",
+      "summary2": "The Street's already shaken confidence in the AI trade will face major tests.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +242,23 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-13 23:50",
+      "summary1": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "summary2": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +274,25 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 18,
+      "title": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 - BeInCrypto",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "BeInCrypto",
+      "date": "2026-12-13 22:54",
+      "summary1": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 - BeInCrypto",
+      "summary2": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 BeInCrypto",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nLUFCSV92OGMzLW9jUGowNUN0S2dGbDU4LVlDa1BqMUxtbE5SYm9TUnV1OVJqOU1YQ1ptdzRrMWNvUWhzWjhFc2htWVlpTGxFVGlQVjlDZjctNVBWaVBTYWxEUmFYY3VkQjZ1NnpfeEg?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -226,73 +308,7 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 22:37",
-      "summary1": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-      "summary2": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 22:33",
-      "summary1": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
-      "summary2": "Celestica had $700.8 million of sold receivables outstanding at the end of Q3, creating a sizable cash-flow tailwind that investors should understand.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 22:30",
-      "summary1": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-      "summary2": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "TIKR.com",
-      "date": "2026-12-13 20:00",
-      "summary1": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? - TIKR.com",
-      "summary2": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSnBYUV8ydTc3OWxKemduMnJIMHl4WlBhYTk0LVVQWkk5QWtjbWpFN3BmM3Q5b1VfUUg3cHZ0Wno2Y1pFdG02emhHeFhkUWN5UUotNWhpRkkxVUcxcHBEYXVFMVRZY3dDWnFrMS1SU09mMHM1LUk3NG9NODdiblBrc1RvYU04dTRoSk51dkNLR3pHYjNPSEdfWnJnUHBKTm9fRHVPVjFSQ2pPbUNEMjctNG04YTNZbF9EVy15Yk4zdmx6eG9lR1BvYjZvc2FhTGtROW5CRQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 20,
       "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -324,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -343,7 +359,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -359,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -375,7 +391,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -391,7 +407,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "[뉴욕환시-주간] 올해 마지막 통화정책 결정 봇물…BOJ '하이라이트'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -407,7 +423,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -427,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -443,7 +459,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -463,7 +479,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 - 한국면세뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -481,7 +497,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -499,7 +515,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -515,7 +531,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -527,22 +543,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 07:30",
-      "summary1": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "summary2": "“I finally decided on two separate brokerage accounts.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
