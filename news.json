@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-13 15:00 KST",
+  "updated_at": "2026-12-13 16:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“패시브 투자가 오히려 기업의 환경 개선 이끈다”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-14 00:20",
+      "summary1": "“패시브 투자가 오히려 기업의 환경 개선 이끈다”",
+      "summary2": "한국증권학회 CAFM 2026 “실적 압박 줄며 환경 투자” ‘트럼프 1.0’ 등장도 분석 “세계화 따른 경제적 격차가 정치적 선택으로 이어져“패시브 투자자가 기업의 환경 성과를..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12232877",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "지수ETF 쏠림에…실종된 순환매",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-14 00:09",
+      "summary1": "지수ETF 쏠림에…실종된 순환매",
+      "summary2": "ETF 거래대금 1년새 4배 급증 하락장서 동조화 현상 높아져 올들어 전업종 하락 14일 달해올해 코스피 시장에서 모든 업종 주가가 일제히 하락한 날이 지난해보다 3배 가까이 늘어..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12232865",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "우리銀, 취약층 겨울나기 지원…연탄·난방유 등 기부",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "수확기에 원금 갚는다…농업에도 금융리스 확산",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "택배비 4000원 냈더니 270만원 결제됐어요…연말 사기문자 판친다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "美프린스턴 핵융합연구소장 “인공태양 상용화시 원전 강국 韓 유리”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "삼성 갤럭시, 16년 연속 브랜드 가치 1위",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -100,7 +132,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "네덜란드서 바라본 아시아 증시…“내년 신고가 경신 어려워” [여의도란도란]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -116,7 +148,58 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
+      "title": "\"죗값 18개월\" 트럼프도 분노…불붙은 미국 촉법소년 처벌법",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-13 15:37",
+      "summary1": "\"죗값 18개월\" 트럼프도 분노…불붙은 미국 촉법소년 처벌법",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121365967",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-13 15:27",
+      "summary1": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
+      "summary2": "챗GPT 개발사 오픈AI가 내년 상반기 기업공개(IPO)를 목표로 상장 준비에 속도를 내고 있다고 12일(현지시간) 비즈니스인사이더는 보도했다.최근 오픈AI 경영진과 상장 시기를 논의한 소식통에 따르면 오픈AI는 IPO 업계 관계자들에게 내년 상반기 상장이 가능할 것으로 낙관한다는 뜻을 전했다.오픈AI는 내년 초를 목표로 가능한 한 빨리 상장 준비를 마치겠다는 입장인 것으로 알려졌다.그동안 새러 프라이어 최고재무책임자(CFO)와 그레그 브록먼 사장 등 오픈AI 경영진은 내년 중 상장 가능성이 크다고만 공개적으로 밝혀 왔다.이번에",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449344",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-13 15:10",
+      "summary1": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
+      "summary2": "삼성전자의 글로벌 고대역폭메모리(HBM) 시장 점유율이 35%까지 오르면서 1위인 SK하이닉스와의 격차가 한 자릿수로 좁혀졌다.13일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 글로벌 HBM 시장에서 매출액 기준 삼성전자의 점유율은 35%로 지난해 같은 기간의 23%에서 12%포인트(p) 상승했다.SK하이닉스는 44%의 점유율로 1위를 유지했으나 지난해 같은 기간의 56%에서 12%p 하락했다.이에 따라 양사의 점유율 격차는 지난해 3분기 33%p에서 올해 3분기 9%p로 1년 만에 24%p 축소됐다.전 분기와 비교하면",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "“주식을 감으로 하냐? 리포트 좀 봐”…6할은 볼 리포트가 없습니다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +215,55 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 14,
+      "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-13 15:00",
+      "summary1": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
+      "summary2": "이번주(14~18일) 서울 채권시장은 연말에 접어듦에 따라 얇은 장세를 이어가면서, 주가를 예의주시하는 움직임을 여전히 이어갈 것으로 보인다.주가 흐름에 채권이 좌우되는 분위기가 계속 나타나고 있다.오는 15일 국채선물 만기 이후 자리를 비우는 시장 참여자들이 더 늘어나면, 이같은 추세는 더 심화될 수 있다.국내 이벤트로는 오는 15일 오후 2시 신현송 한국은행 총재가 물가안정목표 운영상황 점검 설명회를 연다.최근 국내 물가 흐름에 대한 한은의 분석을 확인할 수 있으며, 향후 통화정책방향에 대한 신 총재의 견해를 엿볼 수 있을 것",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449342",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-13 15:00",
+      "summary1": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "summary2": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-13 15:00",
+      "summary1": "Auto industry slump gives booming defense sector a hiring boost",
+      "summary2": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "스카이라이프·드림텍, 4분기 실적 눈높이 '쑥'…인터플렉스·에프에스티는 30%대 하향",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,7 +279,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 18,
       "title": "AI 투자 지형이 바뀐다…2027년 주목할 세 가지 변화",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +295,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 19,
       "title": "'보모가 7만원짜리 샐러드를?'…힐튼 상속녀도 당황했다는데 [한명현의 오피스로그]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 20,
       "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +327,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "[뉴욕환시-주간] 올해 마지막 통화정책 결정 봇물…BOJ '하이라이트'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -212,23 +343,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "[뉴욕채권-주간] 이러다 '커브 역전' 올까…어쩌면 더 중요한 PPI",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 13:41",
-      "summary1": "[뉴욕채권-주간] 이러다 '커브 역전' 올까…어쩌면 더 중요한 PPI",
-      "summary2": "이번 주(14~18일) 뉴욕 채권시장은 미국 연방준비제도(연준ㆍFed)의 통화정책 긴축이 경제성장의 훼손으로 이어질 조짐이 등장할지에 촉각을 기울일 것으로 전망된다.보다 구체적으로는 수익률곡선의 평탄화(커브 플래트닝)가 어느 정도까지 진행될지가 관건이다. 수익률곡선이 좀 더 눕게 되면 경기침체의 전통적 전조로 여겨지는 '커브 역전' 출현 가능성이 부상할 수도 있다.수익률곡선 중 시장이 가장 주시하는 '10년-2년' 구간의 스프레드는 어느덧 10bp 초반대까지 좁혀졌다. 2년 만의 최저치다. '10년-2년' 구간은 직전 긴축 사이클",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449338",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 22,
       "title": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -248,39 +363,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "[발전사 이모저모] 통합한다는데…수천억 들인 사옥은 어쩌나",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 13:00",
-      "summary1": "[발전사 이모저모] 통합한다는데…수천억 들인 사옥은 어쩌나",
-      "summary2": "내년 하반기 통합을 앞둔 발전 5사가 각기 수백억 원을 들여 마련한 본사 사옥의 활용 방안을 고민해야 하는 처지에 놓였다.통합 발전사 본사 입지를 두고 지방자치단체 간 경쟁이 치열해지는 가운데 5개 사옥의 향방에도 관심이 쏠린다.13일 발전업계에 따르면 한국남동·중부·서부·남부·동서발전 등 발전 5사는 모두 본사 사옥을 직접 소유하고 있다.이들 발전사는 지난 2014~2015년 정부의 공공기관 지방 이전 정책에 따라 각각 경남 진주와 충남 보령·태안, 부산, 울산에 사옥을 마련했다.남동발전은 726억원을 들여 경남 진주혁신도시에",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449335",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "뮤즈 출시 첫날 관심도 피클 턱밑 추격…무한경쟁 시대",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-13 13:00",
-      "summary1": "뮤즈 출시 첫날 관심도 피클 턱밑 추격…무한경쟁 시대",
-      "summary2": "메타의 인공지능(AI) 에이전트 '뮤즈(Muse)'가 국내 출시 첫날 검색량에서 '피클(Pickle)'의 80% 선까지 따라붙은 것으로 나타났다.피클이 주도해온 국내 AI 비서 시장에 빅테크가 잇따라 뛰어들면서 이용자 관심을 둘러싼 경쟁도 거세질 것으로 전망됐다.13일 네이버 데이터랩에 따르면 뮤즈 관련 검색어 묶음의 지난 10일 검색지수는 70.80으로 같은 날 피클 관련 검색어 묶음(87.41)의 81% 수준이었다.데이터랩 수치는 실제 검색 횟수가 아니다. 조회 기간(9월1일~12월10일) 중 최댓값을 100으로 둔 상대지수다",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449333",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 23,
       "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -296,7 +379,23 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
+      "title": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "머니S",
+      "date": "2026-12-13 12:47",
+      "summary1": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
+      "summary2": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 머니S",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02Nmt1STYyZkRKOGpGM0UzWW1XS2t5LXBQbWRWVGlQdEdRWjlQLS1OaDhCa3hpX0xaamduTlhNZW5NOHJVNVdoOW1TeG5ObEtJQXJXd0hsOGdOSFpmLWc?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 25,
       "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -316,7 +415,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 26,
       "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -332,7 +431,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 27,
       "title": "폭락장에 삼성전자 쓸어 담은 부자·초고수…전력·로봇·금융주도 '찜'",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -350,7 +449,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 28,
       "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -366,7 +465,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 29,
       "title": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 - 한국면세뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -384,7 +483,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 30,
       "title": "필수 소비재·배당주·물가채·금…고물가 시대 퇴직연금 지킬 4대 방어 카드",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -400,7 +499,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 31,
       "title": "무기 더 사려고 돈 늘렸는데…日 발목 잡은 '138조 청구서' [도쿄나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -416,7 +515,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 32,
       "title": "SK하이닉스 레버리지 ETF 폭락에 아시아 규제당국 감독 강화 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -434,7 +533,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 33,
       "title": "[팹리스 돋보기] 칩스앤미디어, 피지컬 AI 공략…로열티·中 JV 관건 - 블로터",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -450,7 +549,25 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 34,
+      "title": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Traders Union",
+      "date": "2026-12-13 09:23",
+      "summary1": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
+      "summary2": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 Traders Union",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtLMGsydnZZUWtTYUgyWTM5SC1jSDRWTHFoU19laEFEWk03QWlqXzZyMHp5NjZ2WHZjOFl2TlhKMmpFbm9TSkttNWhlN0IwMGVpeGVWMWtYZEhabDAtXzFSbTU0THh1R2pkVmZwaUpmZFlFQ0dIQWlTUTc1UlRLRERPNUJabVhqU3JCcEtubVI2bmQxSWlabU1TMkNDcUlrWmVkbmkxUU45ZHJtVFYw?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 35,
       "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -466,7 +583,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 36,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -478,120 +595,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 07:45",
-      "summary1": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "summary2": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 07:30",
-      "summary1": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "summary2": "“I finally decided on two separate brokerage accounts.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "TradingKey",
-      "date": "2026-12-13 07:07",
-      "summary1": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
-      "summary2": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 TradingKey",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWU0RlRKMXhtM0hYeVp5bWxNMFNENnJtVWx0TGdwVFZsbzVFb0pwWkxlb0FZdlVYTXFYc2c2ZW9HSHVCWTNqMEtETjdwdk9XSjJHYTM5b1NWZWJXMjlCNHRrcHM5YjE2djViMzFzT215aF95MUQ1anJ2TlVvbXBZUzQ3c1JqZ19JMEo5Uk51Y3hQcHBHM2ZtNURzZ1ZTeWh6VU5iM043c05ONEZBd3k4WDVna3RaU0Qzbm91Nl9GMkNMekQ2cGJkU1U3ODNVT3BUcDB3OGJwT0pkQQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 07:01",
-      "summary1": "Trump signs funding bill to avoid government shutdown",
-      "summary2": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 05:42",
-      "summary1": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "summary2": "The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 05:28",
-      "summary1": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "summary2": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-13 04:50",
-      "summary1": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "summary2": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
