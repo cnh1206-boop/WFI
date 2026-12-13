@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 03:00 KST",
+  "updated_at": "2026-12-14 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,6 +51,38 @@
     },
     {
       "id": 4,
+      "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상 - 월요신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "월요신문",
+      "date": "2026-12-14 03:30",
+      "summary1": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상 - 월요신문",
+      "summary2": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상 월요신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzREFVVnlkdjJxbWo2akZqaUMwVk9PR19EODY5VTNWUjRUZmlFSDE4WGp3N1JCV3lubmxWWHBzYklEN2lPVlRfd2tsanV5UC1jVFZmdkJma1NaeGROME5TeG4wWGxTbE0tZWc?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-14 03:15",
+      "summary1": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary2": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "한국, 높은 취득·상속세에 재산 세수 비중 OECD 1위",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "정부 \"야간 외환거래 늘리면 인센티브\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -226,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,23 +338,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-14 00:56",
-      "summary1": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "summary2": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 22,
       "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 - BeInCrypto",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -372,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -388,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -404,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,7 +452,25 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
+      "title": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포 - 파이낸셜뉴스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "파이낸셜뉴스",
+      "date": "2026-12-13 20:18",
+      "summary1": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포 - 파이낸셜뉴스",
+      "summary2": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포 파이낸셜뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdlBZdEhVRG5SSmRrQXRWV2RPbWN4Nmh2SnJtVjQ4cXpYbzE3VWp0OHE4VkJfdEQ1aXFJRXRVRW12RXRFRnBTaUlldEVtdnkwTDBnbWlJVFQzZw?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 30,
       "title": "'식인 호랑이' 동물원 탈출하자…특공대에 코끼리까지 나섰다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,23 +502,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" - 한국경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제",
-      "date": "2026-12-13 18:26",
-      "summary1": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" - 한국경제",
-      "summary2": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" 한국경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZk5sSk5VSmRiU3FKUGJuWDgwRThsUFU5UHdVczR1VnREMHU0QTNjTG5IY3czUWpnSFNqVmZMWlBDRjJ6SnpLMm5YbHdZNGtSM2s4VktTZm5Udw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 32,
       "title": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -500,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -516,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -532,7 +550,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -551,7 +569,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -563,22 +581,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449342",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "기후에너지경제",
-      "date": "2026-12-13 14:08",
-      "summary1": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
-      "summary2": "알리바바, AI 기후서약 참여…빅테크는 제외 기후에너지경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoUmdNREtCOFVNNDR5MDU5OGluX0pSVGhRU0Y0VlFXamhISjJkYU5KYzFZT3BoVlFIcVRiZXN1SHZxellNelEtVEJMZUp5UTRTc21LMlFaMkwwTEsyejhZdV9CNmo?oc=5",
       "related_tickers": [],
       "scraped": false
     }
