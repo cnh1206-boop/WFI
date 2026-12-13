@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 23:00 KST",
+  "updated_at": "2026-12-14 00:00 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,38 @@
     },
     {
       "id": 11,
+      "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-14 00:00",
+      "summary1": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+      "summary2": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-14 00:00",
+      "summary1": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "summary2": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -226,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,119 +274,25 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-13 22:00",
-      "summary1": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "summary2": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-13 20:52",
-      "summary1": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121369157",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 18,
-      "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-13 20:39",
-      "summary1": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "title": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-13 20:00",
+      "summary1": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? - TIKR.com",
+      "summary2": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right? TIKR.com",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121369117",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSnBYUV8ydTc3OWxKemduMnJIMHl4WlBhYTk0LVVQWkk5QWtjbWpFN3BmM3Q5b1VfUUg3cHZ0Wno2Y1pFdG02emhHeFhkUWN5UUotNWhpRkkxVUcxcHBEYXVFMVRZY3dDWnFrMS1SU09mMHM1LUk3NG9NODdiblBrc1RvYU04dTRoSk51dkNLR3pHYjNPSEdfWnJnUHBKTm9fRHVPVjFSQ2pPbUNEMjctNG04YTNZbF9EVy15Yk4zdmx6eG9lR1BvYjZvc2FhTGtROW5CRQ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     },
     {
       "id": 19,
-      "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 20:22",
-      "summary1": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121368947",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "사람 2명 잡아먹은 '식인 호랑이'…탈출 8일만에 생포했다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-13 20:03",
-      "summary1": "사람 2명 잡아먹은 '식인 호랑이'…탈출 8일만에 생포했다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121368657",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 20:00",
-      "summary1": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121151996",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "\"아이에게 사주지 마세요\"…전문가들 경고한 성탄 선물 정체",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-13 18:33",
-      "summary1": "\"아이에게 사주지 마세요\"…전문가들 경고한 성탄 선물 정체",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121368397",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
       "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -370,71 +308,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "[포토] 잿더미로 변한 세르비아 공장",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-13 18:24",
-      "summary1": "[포토] 잿더미로 변한 세르비아 공장",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121367511",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 18:18",
-      "summary1": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121367871",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 18:18",
-      "summary1": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121367881",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "환율·채권, \"원·달러 환율 들썩…추가 상승 제한적\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-13 18:14",
-      "summary1": "환율·채권, \"원·달러 환율 들썩…추가 상승 제한적\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121368051",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 20,
       "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -450,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 21,
       "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -469,7 +343,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 22,
       "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -485,7 +359,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 23,
       "title": "알리바바, AI 기후서약 참여…빅테크는 제외 - 기후에너지경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -501,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 24,
       "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -517,7 +391,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 25,
       "title": "[뉴욕환시-주간] 올해 마지막 통화정책 결정 봇물…BOJ '하이라이트'",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -533,7 +407,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 26,
       "title": "[데스틴파워] 두산퓨얼셀과 함께 성장한 기업, 고객사 의존도는 얼마나 될까 - 프리스탁뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -553,7 +427,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 27,
       "title": "돈부터 낸다는 빅테크…삼성·SK 협상력 커진다 - 머니S",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -569,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 28,
       "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -586,6 +460,140 @@
         "005930",
         "005380"
       ],
+      "scraped": false
+    },
+    {
+      "id": 29,
+      "title": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 - 한국면세뉴스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "한국면세뉴스",
+      "date": "2026-12-13 10:37",
+      "summary1": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 - 한국면세뉴스",
+      "summary2": "SK하이닉스, GSA 어워즈 아시아태평양 부문 2년 연속 수상 한국면세뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94dUstYUtBR3VkdlI4OWFQekhobncxQ1ZtbEo2Y2U3YUNfU3JJcUhoYzFjOWdwZWFZY0dXQ2l3dE1HUGhDTUxSVEJOUm9kNXJwYzljLVpWeDhRQmpSMWtwdENhYk1CNGU3Ync?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 30,
+      "title": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Traders Union",
+      "date": "2026-12-13 09:23",
+      "summary1": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 - Traders Union",
+      "summary2": "SK하이닉스, 아시아태평양 우수 반도체 기업상 2년 연속 수상 Traders Union",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtLMGsydnZZUWtTYUgyWTM5SC1jSDRWTHFoU19laEFEWk03QWlqXzZyMHp5NjZ2WHZjOFl2TlhKMmpFbm9TSkttNWhlN0IwMGVpeGVWMWtYZEhabDAtXzFSbTU0THh1R2pkVmZwaUpmZFlFQ0dIQWlTUTc1UlRLRERPNUJabVhqU3JCcEtubVI2bmQxSWlabU1TMkNDcUlrWmVkbmkxUU45ZHJtVFYw?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 31,
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 08:00",
+      "summary1": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary2": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 07:45",
+      "summary1": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "summary2": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-13 07:30",
+      "summary1": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "summary2": "“I finally decided on two separate brokerage accounts.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
+      "title": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "TradingKey",
+      "date": "2026-12-13 07:07",
+      "summary1": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 - TradingKey",
+      "summary2": "코스피 6%가량 급락, SK하이닉스 10%가량 하락, 키옥시아 12% 이상 폭락 속 일본 및 한국 증시 급락 TradingKey",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWU0RlRKMXhtM0hYeVp5bWxNMFNENnJtVWx0TGdwVFZsbzVFb0pwWkxlb0FZdlVYTXFYc2c2ZW9HSHVCWTNqMEtETjdwdk9XSjJHYTM5b1NWZWJXMjlCNHRrcHM5YjE2djViMzFzT215aF95MUQ1anJ2TlVvbXBZUzQ3c1JqZ19JMEo5Uk51Y3hQcHBHM2ZtNURzZ1ZTeWh6VU5iM043c05ONEZBd3k4WDVna3RaU0Qzbm91Nl9GMkNMekQ2cGJkU1U3ODNVT3BUcDB3OGJwT0pkQQ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Finance",
+      "date": "2026-12-13 03:00",
+      "summary1": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "summary2": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Finance",
+      "date": "2026-12-13 01:00",
+      "summary1": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "summary2": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "related_tickers": [],
       "scraped": false
     }
   ]
