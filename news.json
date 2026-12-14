@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 03:01 KST",
+  "updated_at": "2026-12-15 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -19,6 +19,134 @@
     },
     {
       "id": 2,
+      "title": "시진핑, G20서 트럼프 관세론에 반박…\"보호무역, 경쟁력 못 높여\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-15 03:58",
+      "summary1": "시진핑, G20서 트럼프 관세론에 반박…\"보호무역, 경쟁력 못 높여\"",
+      "summary2": "시진핑 중국 국가주석은 보호무역주의가 새로운 산업과 일자리를 육성하거나 경쟁력을 높일 수 없다며 무역 불균형을 해소하려면 무역 제한이 아닌 협력 확대가 필요하다고 강조했다.시 주석은 14일(현지시간) 이날 플로리다주 마이애미의 트럼프 내셔널 도럴에서 열린 주요 20개국(G20) 정상회의 \"보호무역주의는 새로운 산업이나 일자리를 보호하거나 육성할 수 없으며 우리 중 누구의 경쟁력도 높일 수 없다\"고 말했다.앞서 도널드 트럼프 미국 대통령이 모두발언에서 관세를 미국의 경제성장 동력으로 꼽은 데 대해 사실상 반박한 것이다.시 주석은 \"",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449528",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "Boeing to cut more than 800 workers in Washington state",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 03:56",
+      "summary1": "Boeing to cut more than 800 workers in Washington state",
+      "summary2": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 03:48",
+      "summary1": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "summary2": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 03:46",
+      "summary1": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "summary2": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-15 03:45",
+      "summary1": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
+      "summary2": "The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and what the market is missing about Meta",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "트럼프 G20서 \"시진핑과 AI 안전장치 도입 여부 논의\"",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-15 03:44",
+      "summary1": "트럼프 G20서 \"시진핑과 AI 안전장치 도입 여부 논의\"",
+      "summary2": "도널드 트럼프 미국 대통령은 시진핑 중국 국가주석과 인공지능(AI) 초지능에 대한 안전장치 마련 여부를 논의하고 있다며 양국이 공동으로 안전장치를 마련하는 방안도 논의 대상이라고 밝혔다.트럼프 대통령은 이날 플로리다주 마이애미의 트럼프 내셔널 도럴에서 열린 주요 20개국(G20) 정상회의 모두발언에서 시진핑 중국 국가주석을 거론하며 \"우리는 '초지능'(SI·Superintelligence)에 관해서도 조금 이야기하고 있다\"고 말했다.그러면서 \"안전장치를 마련해야 하는지, 그것이 상호적이어야 하는지, 함께 마련해야 하는지 아니면 별",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449527",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-15 03:29",
+      "summary1": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
+      "summary2": "도널드 트럼프 미국 대통령은 14일(현지시간) \"솔직히 연방준비제도(Fed·연준)가 금리를 인하하기만 한다면 우리는 그 누구도 이전에 본 적 없는 수치를 기록할 것\"이라고 말했다.트럼프 대통령은 이날 플로리다주 마이애미의 트럼프 내셔널 도럴에서 열린 주요 20개국(G20) 정상회의 모두발언에서 이렇게 말하며 \"연준은 제대로 된 일을 하지 않고 있다. 그들은 성장을 억제하고 있다\"고 비판했다.앞서 연방공개시장위원회(FOMC)는 3개월 만에 정책금리를 25bp 추가 인상했다.트럼프 대통령은 \"미국 경제의 GDP 성장률은 여러분도 아마",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449526",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 03:25",
+      "summary1": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
+      "summary2": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +162,23 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 11,
+      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 03:18",
+      "summary1": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "summary2": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,55 +194,7 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 02:58",
-      "summary1": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-      "summary2": "Stocks lost steam on Monday, bogged down by financials and technology.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
-      "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 02:57",
-      "summary1": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-      "summary2": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
-      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 02:51",
-      "summary1": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "summary2": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
+      "id": 13,
       "title": "트럼프 언어로 성장 말한 李대통령…한미 '톱다운' 협상 주목",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,23 +210,7 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 02:48",
-      "summary1": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "summary2": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
+      "id": 14,
       "title": "李대통령 \"G20 다시 위대하게\"…트럼프도 이례적 \"베리 나이스!\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,23 +226,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 02:44",
-      "summary1": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
-      "summary2": "Bristol ⁠Myers ​Squibb said on Monday its experimental blood thinner, milvexian, failed in a late-stage trial to prevent repeat strokes better than a placebo.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 15,
       "title": "KT&G 공격했던 칼 아이칸, 디폴트 위기",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 17,
       "title": "베테랑의 힘 … 하나證 리서치 왕좌 탈환",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 18,
       "title": "ETF 담보대출 1년새 3배 늘어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 19,
       "title": "유가 뚝, 정유 주가도 뚝 … 항공·석화는 치솟아",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "매경·통일연구원 청소년나눔아카데미 졸업식",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 21,
       "title": "현대해상 오너3세 정경선 사장 승진",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 22,
       "title": "기업은 부도, 서민은 연체…금융권으로 부실 번진다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 23,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -306,46 +370,14 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "ECB, 차기 총재 데코스 등 집행부 후보 3인에 \"이의 없어\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-15 02:29",
-      "summary1": "ECB, 차기 총재 데코스 등 집행부 후보 3인에 \"이의 없어\"",
-      "summary2": "유럽중앙은행(ECB) 정책위원회가 차기 총재 및 집행이사 후보자 3명의 임명 권고안에 이의가 없다는 공식 의견서를 채택했다.ECB는 14일(현지시간) 보도자료를 내고 유럽연합(EU) 이사회가 권고한 차기 총재 후보 파블로 에르난데스 데코스 현 국제결제은행(BIS) 사무총장과 집행이사 후보 로랑스 분·마르쿠스 브루너마이어에 대해 이같이 결정했다고 밝혔다.정책위원회는 후보자 3명 모두 EU 기능조약 제283조 2항이 요구하는 통화·은행 분야의 저명성과 전문 경험을 갖췄다고 평가했다. 로랑스 분 후보는 산탄데르 기업투자은행(CIB) 프",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449523",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "李대통령, G20 정상회의 공식 일정 돌입…시진핑과 악수·모디와 대화",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-15 02:12",
-      "summary1": "李대통령, G20 정상회의 공식 일정 돌입…시진핑과 악수·모디와 대화",
-      "summary2": "주요 20개국(G20) 정상회의 참석을 위해 미국 마이애미를 방문 중인 이재명 대통령이 14일(현지시간) 각국 정상들과의 기념촬영을 시작으로 정상회의 공식 일정에 돌입했다.이 대통령은 이날 오전 G20 정상회의가 열리는 미국 마이애미 트럼프 내셔널 도럴 리조트에 도착해 각국 정상들의 영접을 맡은 모니카 크롤리 미국 국무부 의전장과 악수를 나눴다.환한 미소를 지으며 손을 흔든 이 대통령은 행사장 안으로 이동해 도널드 트럼프 미국 대통령을 비롯한 참가국 정상들과 단체 기념사진을 촬영했다.이 과정에서 이 대통령은 나렌드라 모디 인도 총",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449522",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+      "id": 24,
+      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "MarketWatch",
       "date": "2026-12-15 02:00",
-      "summary1": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+      "summary1": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
       "summary2": "‘I left the jewelry box at my father’s house for personal reasons’",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -354,23 +386,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-15 01:50",
-      "summary1": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
-      "summary2": "알베르토 무살렘 미국 세인트루이스 연방준비은행 총재가 인플레이션 억제를 위해 앞으로 몇 차례 추가 금리 인상이 필요하다는 입장을 밝혔다.무살렘 총재는 14일(현지시간) CNBC에 출연해 \"근원 개인소비지출(PCE) 물가상승률이 3.5%에 육박해 지나치게 높고 광범위하다\"며 \"적시에 물가를 2% 목표로 되돌리려면 봄까지 몇 차례 추가 인상이 필요하다고 본다\"고 말했다.그가 제시한 적시 달성 시점은 2028년 하반기다. 미국 경제가 잠재성장률 이상으로 성장하고 노동시장이 균형을 유지한다는 전제를 기반으로 했다.그는 지난 금리 인상이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449521",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 25,
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -386,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "골드만삭스 \"美 증시 투자심리 급랭…AI 기업 실적 신뢰 회복이 반등 변수\" - 우리경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -402,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "모건스탠리 \"美 증시, 긴축 우려 과도…내년 기업이익 14% 증가 전망\" - 우리경제신문",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -414,22 +430,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPNzNySDk3UXVNM2UteDNkdFVJcjR0dE9PZTlmQXF2Z205Q3JNbGR0WkgyYmtaVUxVaVI4NjlMWHkzdFBxYXdMLUdSSTVfX0N6UDN2OEdrUkw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-15 01:11",
-      "summary1": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
-      "summary2": "The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
