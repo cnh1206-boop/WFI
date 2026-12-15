@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-15 16:00 KST",
+  "updated_at": "2026-12-15 17:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+      "receipt_no": "20261215801205"
+    },
     {
       "company": "두산퓨얼셀",
       "ticker": "336260",
@@ -29,10 +37,66 @@
     {
       "company": "현대차",
       "ticker": "005380",
+      "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+      "receipt_no": "20261215801234"
+    },
+    {
+      "company": "현대차",
+      "ticker": "005380",
       "title": "주주명부폐쇄기간또는기준일설정              ",
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
       "receipt_no": "20261215801156"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식매수선택권부여에관한신고",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380",
+      "receipt_no": "20261215000380"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식매수선택권부여에관한신고",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377",
+      "receipt_no": "20261215000377"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식매수선택권부여에관한신고",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372",
+      "receipt_no": "20261215000372"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식매수선택권부여에관한신고",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000361",
+      "receipt_no": "20261215000361"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식매수선택권부여에관한신고",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000356",
+      "receipt_no": "20261215000356"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456",
+      "receipt_no": "20261215801456"
     },
     {
       "company": "두산퓨얼셀",
@@ -337,70 +401,6 @@
       "date": "20261202",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
       "receipt_no": "20261202000255"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059",
-      "receipt_no": "20261202000059"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
-      "receipt_no": "20261202000050"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
-      "receipt_no": "20261202000003"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441",
-      "receipt_no": "20261201000441"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000253",
-      "receipt_no": "20261202000253"
-    },
-    {
-      "company": "POSCO홀딩스",
-      "ticker": "005490",
-      "title": "주요사항보고서(자기주식취득결정)",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223",
-      "receipt_no": "20261201000223"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
-      "receipt_no": "20261201800674"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "조회공시요구(풍문또는보도)              ",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
-      "receipt_no": "20261201800250"
     }
   ]
 }
