@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:00 KST",
+  "updated_at": "2026-12-15 18:00 KST",
   "configured": true,
   "items": [
     {
@@ -89,6 +89,14 @@
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000356",
       "receipt_no": "20261215000356"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680",
+      "receipt_no": "20261215801680"
     },
     {
       "company": "한화에어로스페이스",
@@ -393,14 +401,6 @@
       "date": "20261202",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438",
       "receipt_no": "20261202000438"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
-      "receipt_no": "20261202000255"
     }
   ]
 }
