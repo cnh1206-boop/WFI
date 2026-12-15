@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-15 20:00 KST",
+  "updated_at": "2026-12-15 21:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "올해만 나랏돈 76억원 줄줄 샜다…육아휴직 급여 부정수급 754건 적발",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-16 05:48",
+      "summary1": "올해만 나랏돈 76억원 줄줄 샜다…육아휴직 급여 부정수급 754건 적발",
+      "summary2": "1~10월 육휴 급여 부정수급 현황 작년 연간 부정수급액의 87% 달해 급여 인상에 최대 수급금 510만원↑ 건당 평균 적발액 첫 1000만원 돌파육아휴직급여 부정수급액이 올해 들..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12235018",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "올릭스, 로레알 벤처펀드·美 와이스서 450억원 추가 투자 유치",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "조선 구조조정 10년의 그늘 … 일감 늘었지만 골목 비고 우울 깊어져",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "조선업 무너진 도시, 이혼·우울증 급증",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“퇴직연금 죽어도 깨기 싫었는데”…6만7000명 ‘최후의 보루’ 손댔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -94,22 +110,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12234944",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
-      "title": "[포토] 국민삶 바꾼 혁신 행정 '올해의 정책상' 주역들",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-16 02:43",
-      "summary1": "[포토] 국민삶 바꾼 혁신 행정 '올해의 정책상' 주역들",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12234924",
       "related_tickers": [],
       "scraped": false
     },
@@ -163,6 +163,102 @@
     },
     {
       "id": 11,
+      "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 21:00",
+      "summary1": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "summary2": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 20:56",
+      "summary1": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "summary2": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-15 20:53",
+      "summary1": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+      "summary2": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-15 20:49",
+      "summary1": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+      "summary2": "AstraZeneca has struck ​a deal to buy Rhythm Pharmaceuticals for up to $11.2 billion, ​its third-biggest acquisition ever.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-15 20:17",
+      "summary1": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+      "summary2": "Tesla’s stock saw a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the continent.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-15 20:00",
+      "summary1": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121515366",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +274,39 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
+      "title": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 - 한스경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한스경제",
+      "date": "2026-12-15 20:00",
+      "summary1": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 - 한스경제",
+      "summary2": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 한스경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxYUNXZGJJcXVCWlhKRDFfWDFmcVM4eVlHZVk0MHpZSVR3Nm82MDhUTjNiUGNqMkNyWVcxQWtTcXhXcjVHQjB1U2VTWWZZNzNJR1JXX00tc1l5QzJXZFowb1U4akxlSllQTGxj0gFvQVVfeXFMT0NlT3k2cXUyZTJPSldMdmV1TWdqNUp0VU1mWG1MemJfUDVSTjRqN25zSU5zZnRWaEhRdG9YOGVqdV9Gd2F0aHdEWm5SeUxXVU1pNmRUUzRaT1V0OVZuWjZULUxFeFpNQmNzSWxhYXBN?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 - BeInCrypto",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "BeInCrypto",
+      "date": "2026-12-15 19:53",
+      "summary1": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 - BeInCrypto",
+      "summary2": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 BeInCrypto",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Ul9oYjlhOW5MYUVReTBQcjliZDdqVG5jekFJSzB6WU8wS1prMkdoLXpwbDdRR091RTNXdlhqcVF1TnRYcDBEcFVwamZOenlvdDVyUXZGX0x3QTFEOU5ieE5ScC1kX2N1OGc?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "Read the email threatening to end the Lakers' TV deal",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "한국인 대마도 '스시자로' 싹쓸이에 결국 日정부 나섰다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 23,
       "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -242,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 24,
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,23 +386,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 19:15",
-      "summary1": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-      "summary2": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 25,
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -290,23 +402,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 19:00",
-      "summary1": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "summary2": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 26,
       "title": "[채권-마감] 코스피 '5천선'·외국인 강한 순매수…국고 10년 3.5%대 진입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 27,
       "title": "IRS 금리 전 구간 하락…5년 구간 가장 눌려",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 28,
       "title": "엇갈린 금통위 의견…\"금융여건 이미 제약\" vs \"상황 따라 인상 재가속해야\"(종합)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +450,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 29,
       "title": "[외환-마감] 外人 역대급 달러선물 매수·숏커버…1,340원대로 급등",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -370,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 30,
       "title": "한층 과감해진 시진핑, 힘 빠진 트럼프…中 과잉생산·환율조작 지적 못할 듯 [워싱턴나우+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -386,23 +482,23 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "id": 31,
+      "title": "美 국채금리 숨고르기…1월 추가 금리 인상에 촉각 - OBC 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-15 18:34",
-      "summary1": "Why Oracle’s earnings beat could bring good news for the AI trade",
-      "summary2": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "region": "글로벌",
+      "media": "OBC 뉴스",
+      "date": "2026-12-15 18:36",
+      "summary1": "美 국채금리 숨고르기…1월 추가 금리 인상에 촉각 - OBC 뉴스",
+      "summary2": "美 국채금리 숨고르기…1월 추가 금리 인상에 촉각 OBC 뉴스",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45aFY4RG9GQkxSbWczYzZsalhMdHZzUlNUWm1IbFBxUXRuOVpOVzNMaU5ZT3dmNjkza1l4N1VnbmFTQjY2MG5oLXFVODRuSC1Jd21la0hCM29zWTNvV3JtZUhuRzhkWTVQaHc?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 32,
       "title": "인도 AI 2000억 달러 투자…K-반도체·로봇에 ‘기회의 문’ - 재외동포신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,23 +514,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-15 18:10",
-      "summary1": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "summary2": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 33,
       "title": "AP시스템, 삼성 반도체 협력사 1300억에 인수",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -450,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 34,
       "title": "韓 어뢰발사관 밀반출 의혹에 대만 \"노코멘트\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -466,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 35,
       "title": "6개월만 일했어도 1억3400만원…버핏이 남긴 마지막 선물",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -482,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 36,
       "title": "MS 약점 파고들었다…美 정부기관 80곳, 무더기 해킹 피해",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -494,86 +574,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121519091",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "'1400조' 역대급 잭팟 터진다…투자고수 90%가 추천한 종목",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-15 18:01",
-      "summary1": "'1400조' 역대급 잭팟 터진다…투자고수 90%가 추천한 종목",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121518841",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "투자 고수 톱픽은 하나금융지주 [한경 프리미엄9 TODAY]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-15 18:00",
-      "summary1": "투자 고수 톱픽은 하나금융지주 [한경 프리미엄9 TODAY]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121519931",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "은퇴 임박한 미국인들, 증시 부진에 '노심초사'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-15 17:59",
-      "summary1": "은퇴 임박한 미국인들, 증시 부진에 '노심초사'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121518881",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "필름으로 AI해킹 대비…코닥 주가 다시 달리나",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-15 17:59",
-      "summary1": "필름으로 AI해킹 대비…코닥 주가 다시 달리나",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121518871",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-15 17:51",
-      "summary1": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-      "summary2": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
