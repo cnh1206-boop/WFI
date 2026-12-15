@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:01 KST",
+  "updated_at": "2026-12-15 16:00 KST",
   "configured": true,
   "items": [
     {
@@ -25,6 +25,14 @@
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
       "receipt_no": "20261215000185"
+    },
+    {
+      "company": "현대차",
+      "ticker": "005380",
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261215",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+      "receipt_no": "20261215801156"
     },
     {
       "company": "두산퓨얼셀",
@@ -393,14 +401,6 @@
       "date": "20261201",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
       "receipt_no": "20261201800250"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
-      "receipt_no": "20261201000371"
     }
   ]
 }
