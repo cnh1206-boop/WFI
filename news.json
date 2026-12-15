@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 03:00 KST",
+  "updated_at": "2026-12-16 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,6 +51,118 @@
     },
     {
       "id": 4,
+      "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-16 04:00",
+      "summary1": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+      "summary2": "Longer-dated Treasury yields rose slightly following the latest producer price inflation report.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-16 03:59",
+      "summary1": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+      "summary2": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-16 03:51",
+      "summary1": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "summary2": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Oracle pops 10% as analysts applaud earnings momentum",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-16 03:30",
+      "summary1": "Oracle pops 10% as analysts applaud earnings momentum",
+      "summary2": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-16 03:28",
+      "summary1": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "summary2": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-16 03:23",
+      "summary1": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+      "summary2": "Shopify shares are showing improving momentum, with a potential breakout.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Finance",
+      "date": "2026-12-16 03:22",
+      "summary1": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "summary2": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "올릭스, 로레알 벤처펀드·美 와이스서 450억원 추가 투자 유치",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,23 +178,23 @@
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
+      "id": 12,
+      "title": "트럼프 \"이스라엘 총리, 이란 핵 문제에 강경…내주 방미\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-16 03:02",
-      "summary1": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves on Wall Street.",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-16 03:05",
+      "summary1": "트럼프 \"이스라엘 총리, 이란 핵 문제에 강경…내주 방미\"",
+      "summary2": "도널드 트럼프 미국 대통령은 15일(현지시간) \"이스라엘 신임 총리가 이란의 핵무기 보유를 허용하지 않을 것\"이라고 말했다.트럼프 대통령은 이날 플로리다주(州) 트럼프 내셔널 도럴 마이애미에서 주요 20개국(G20) 정상회의를 계기로 열린 '트럼프 루트' 행사에서 가디 아이젠코트 신임 이스라엘 총리를 언급하며 \"그는 다음 주에 올 것으로 생각한다. 우리는 그와 매우 잘 지낼 것\"이라며 이렇게 말했다.트럼프 대통령은 \"그는 그만큼 강경하다\"면서 \"그 문제에 대해서는 두 사람이 똑같다\"고 했다.트럼프 대통령은 이란에 대해서는 \"매우",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449749",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 13,
       "title": "조선 구조조정 10년의 그늘 … 일감 늘었지만 골목 비고 우울 깊어져",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 14,
       "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 15,
       "title": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 16,
       "title": "조선업 무너진 도시, 이혼·우울증 급증",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,23 +258,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-16 02:48",
-      "summary1": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-      "summary2": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 17,
       "title": "“퇴직연금 죽어도 깨기 싫었는데”…6만7000명 ‘최후의 보루’ 손댔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "시총 100대 기업 75%, 한달새 목표주가 뚝",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "BTS 투어 매출 5.8억달러 1위, 비욘세도 제쳐",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,23 +306,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "Grail's cancer blood test gets U.S. approval",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-16 02:39",
-      "summary1": "Grail's cancer blood test gets U.S. approval",
-      "summary2": "Galleri, which looks for signs of cancer in a single blood draw, is designed for adults aged 50 and older.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 20,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,23 +322,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-16 02:26",
-      "summary1": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-      "summary2": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 21,
       "title": "李대통령 \"잘 키운 모두아이, 열 끌로드 안부럽다\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,23 +338,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-16 02:15",
-      "summary1": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
-      "summary2": "Microsoft is looking cheap, so it may make a good addition to investors' portfolios, according to JPMorgan.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 22,
       "title": "美·中 너머의 성장 방정식…李대통령, 믹타에서 찾는 '경제 영토'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -306,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "李대통령, 믹타 정상들과 공급망 다변화 공조…핵심광물·AI 협력 강화",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "연속으로 금리 올렸던 캐나다, 물가 진정에 긴축 숨 고를 듯",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -370,23 +418,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-16 01:25",
-      "summary1": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-      "summary2": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 27,
       "title": "'자율주행' 테슬라, 유럽 전역 달린다",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -404,23 +436,7 @@
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-16 00:55",
-      "summary1": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
-      "summary2": "올해 11월 미국의 생산자물가지수(PPI)가 에너지 가격 급락에 힘입어 하락했으나 시장 전망치를 웃돌았다.근원 PPI가 예상보다 큰 폭으로 상승한 데다 중간재 가격도 가파른 오름세를 이어가는 등 에너지 가격 하락에도 기저의 인플레이션 압력은 여전한 것으로 나타났다.15일(현지시간) 미 노동부에 따르면 지난달 전 품목(헤드라인) PPI는 계절조정 기준으로 전달 대비 0.1% 하락했다.시장 전망치(-0.2%)를 소폭 웃도는 수준이다. 10월 수치(+0.3→+0.1%)는 하향 조정됐다.11월 PPI는 1년 전 같은 기간 대비로는 5.7",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449744",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 28,
       "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,7 +452,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "샤워실에 펜이 왜?…소름 돋는 70대 청소부에 명문대 뒤집혔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "JP모건, AI 투자 질주 2027년 고비…엔비디아·빅테크 성장 공식 바뀌나 - 제민일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -486,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "무더위 지친 순록에게 맥주 먹인 정치인…동물단체 \"무책임한 행동\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -502,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -518,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와 엔비디아 협업 - Mitrade",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -537,7 +553,23 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
+      "title": "LG이노텍, 반도체 기판에 3조원 투자… AI 반도체 시장 공략 - S저널",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "S저널",
+      "date": "2026-12-15 20:48",
+      "summary1": "LG이노텍, 반도체 기판에 3조원 투자… AI 반도체 시장 공략 - S저널",
+      "summary2": "LG이노텍, 반도체 기판에 3조원 투자… AI 반도체 시장 공략 S저널",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KQTItVmtyNlJvT0d6eEZpODNIVWpMZDBUVnFjV00tc2FvX01VcmZVVWRYTG52dWRrUkNCdFJRRXlCaFoyeGpZTTluODVmRjlRekR5bjNpdzhUNFEybXJSUF8zc2s4cHdhdGZzcnpn?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
       "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -549,38 +581,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121515366",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 - 한스경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한스경제",
-      "date": "2026-12-15 20:00",
-      "summary1": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 - 한스경제",
-      "summary2": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략 한스경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxYUNXZGJJcXVCWlhKRDFfWDFmcVM4eVlHZVk0MHpZSVR3Nm82MDhUTjNiUGNqMkNyWVcxQWtTcXhXcjVHQjB1U2VTWWZZNzNJR1JXX00tc1l5QzJXZFowb1U4akxlSllQTGxj0gFvQVVfeXFMT0NlT3k2cXUyZTJPSldMdmV1TWdqNUp0VU1mWG1MemJfUDVSTjRqN25zSU5zZnRWaEhRdG9YOGVqdV9Gd2F0aHdEWm5SeUxXVU1pNmRUUzRaT1V0OVZuWjZULUxFeFpNQmNzSWxhYXBN?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 - BeInCrypto",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "BeInCrypto",
-      "date": "2026-12-15 19:53",
-      "summary1": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 - BeInCrypto",
-      "summary2": "도이체방크·뱅크오브아메리카, 2027년 미국 증시 전망 BeInCrypto",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Ul9oYjlhOW5MYUVReTBQcjliZDdqVG5jekFJSzB6WU8wS1prMkdoLXpwbDdRR091RTNXdlhqcVF1TnRYcDBEcFVwamZOenlvdDVyUXZGX0x3QTFEOU5ieE5ScC1kX2N1OGc?oc=5",
       "related_tickers": [],
       "scraped": false
     }
