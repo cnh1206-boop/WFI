@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-16 17:00 KST",
+  "updated_at": "2026-12-16 18:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]타인에대한채무보증결정              ",
+      "date": "20261216",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844",
+      "receipt_no": "20261216801844"
+    },
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]장래사업ㆍ경영계획(공정공시)              ",
+      "date": "20261216",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757",
+      "receipt_no": "20261216801757"
+    },
     {
       "company": "에코프로",
       "ticker": "086520",
@@ -385,22 +401,6 @@
       "date": "20261203",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
       "receipt_no": "20261203000080"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261203",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
-      "receipt_no": "20261202000449"
-    },
-    {
-      "company": "POSCO홀딩스",
-      "ticker": "005490",
-      "title": "특수관계인에대한부동산임대",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000319",
-      "receipt_no": "20261202000319"
     }
   ]
 }
