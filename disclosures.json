@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:00 KST",
+  "updated_at": "2026-12-16 16:01 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,14 @@
       "date": "20261216",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900225",
       "receipt_no": "20261216900225"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]증권신고서(합병)",
+      "date": "20261216",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
+      "receipt_no": "20261216000271"
     },
     {
       "company": "SK하이닉스",
@@ -393,14 +401,6 @@
       "date": "20261202",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000319",
       "receipt_no": "20261202000319"
-    },
-    {
-      "company": "POSCO홀딩스",
-      "ticker": "005490",
-      "title": "특수관계인과의내부거래",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000309",
-      "receipt_no": "20261202000309"
     }
   ]
 }
