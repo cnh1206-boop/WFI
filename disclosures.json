@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-16 09:01 KST",
+  "updated_at": "2026-12-16 10:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "에코프로",
+      "ticker": "086520",
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261216",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900225",
+      "receipt_no": "20261216900225"
+    },
     {
       "company": "SK하이닉스",
       "ticker": "000660",
@@ -393,14 +401,6 @@
       "date": "20261202",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000309",
       "receipt_no": "20261202000309"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261202",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438",
-      "receipt_no": "20261202000438"
     }
   ]
 }
