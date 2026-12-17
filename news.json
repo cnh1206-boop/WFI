@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-17 11:00 KST",
+  "updated_at": "2026-12-17 12:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "크리에이츠, 상장 후 첫 중장기 배당정책 발표",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-17 20:21",
+      "summary1": "크리에이츠, 상장 후 첫 중장기 배당정책 발표",
+      "summary2": "2026~2028년 배당성향 15% 이상…2025년 대비 두 배 수준 글로벌 골프테크 기업 크리에이츠(대표이사 석재호)가 상장 이후 첫 중장기 배당정책을 발표하며 주주환원 강화에 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/sports/12236543",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "중앙백신연구소, ASF·구제역 백신 상용화·해외 진출 속도",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -37,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "하나금융 ESG 스타트업 펀드, 후속투자 1000억 유치",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -53,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "이부진 사장도 100억 가까이 물렸다…자사주 산 임원들, 70%가 손실",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -69,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "BNK금융, ESG ‘AAA’…세계 은행 상위 14%",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -85,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "[MK시그널] DXC 테크놀러지 매도신호 포착, 수익률 24.5% 달성",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,24 +114,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12236462",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
-      "title": "“삼성전자, 환율 낮춰도 2027년 최대 이익”…DS투자증권, 목표가 53만원 유지",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-17 18:33",
-      "summary1": "“삼성전자, 환율 낮춰도 2027년 최대 이익”…DS투자증권, 목표가 53만원 유지",
-      "summary2": "DS투자증권이 2027년 원·달러 환율 가정을 하향 조정하고도 삼성전자의 사상 최대 영업이익 전망치를 유지했다. 메모리 공급 제약 속 고대역폭메모리(HBM) 점유율 확대와 파운드리..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12236435",
-      "related_tickers": [
-        "005930"
-      ],
       "scraped": false
     },
     {
@@ -152,88 +150,237 @@
     },
     {
       "id": 10,
-      "title": "롯데바이오, JP모건 헬스케어 콘퍼런스 참가…글로벌 수주 모색",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "호주 11월 실업률 4.8%…예상치 4.9% 소폭 하회(상보)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-17 10:59",
-      "summary1": "롯데바이오, JP모건 헬스케어 콘퍼런스 참가…글로벌 수주 모색",
-      "summary2": "롯데바이오로직스가 세계 최대 규모의 제약·바이오 투자 행사에서 중장기 성장 전략을 공개하고 신규 사업 기회를 모색한다.롯데바이오는 내년 1월 11∼14일(현지시간) 미국 샌프란시스코에서 열리는 '제45회 JP모건 헬스케어 콘퍼런스'에 참가한다고 17일 밝혔다.롯데바이오는 공식 발표 기업으로 선정돼 14일 아시아태평양(APAC) 세션에서 위탁개발생산(CDMO) 사업의 중장기 성장 전략과 글로벌 경쟁력 강화 방안을 발표한다.행사 기간 글로벌 제약·바이오 기업 및 투자자들과 만나 신규 사업 기회를 발굴하고 협력 관계도 확대한다.롯데바이",
+      "date": "2026-12-17 11:57",
+      "summary1": "호주 11월 실업률 4.8%…예상치 4.9% 소폭 하회(상보)",
+      "summary2": "호주 실업률이 시장 예상치를 밑돌았다.17일(현지시간) 호주 통계청(ABS)에 따르면 11월 실업률은 계절조정 기준 4.8%로 집계됐다.이는 전월치(4.9%)와 시장 예상치(4.9%)를 소폭 하회하는 수준이다.전체 취업자 수는 전월보다 1만7천900명 늘며 증가세로 돌아섰지만 시장 예상치인 2만5천명에는 못 미쳤다. 실업자 수는 4천200명 감소했다.정규직 취업자는 4만1천800명 줄었고 시간제 취업자는 5만9천700명 증가했다.경제활동 참가율은 66.5%로 전월과 같았고 시장 예상치(66.7%)보다 낮았다.고용률은 63.3%로",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450077",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450104",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 11,
-      "title": "이창용 전 한은 총재, 지방 이전설에 \"금감원과 달리 취급…매우 유감\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "국내 첫 4조 매출 백화점…신세계 강남점, 새 역사 썼다(종합)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-17 10:54",
-      "summary1": "이창용 전 한은 총재, 지방 이전설에 \"금감원과 달리 취급…매우 유감\"",
-      "summary2": "한국은행이 정부의 지방 이전 추진 움직임에 크게 반발한 가운데 전임 한은 총재도 정부안에 반대 의사를 피력했다.이창용 전 한은 총재는 17일 연합인포맥스와 통화에서 관련 질문에 \"한은을 행정기관과 같이 생각하는 것은 큰 잘못이다\"고 답했다.지방이전 관련 금융감독원과 한은에 대한 정부 방침이 다르다는 점도 지적했다.그는 \"감독기구인 금감원과 달리 취급하는 것은 한은의 금융감독 기능을 인정하지 않는 것으로 매우 유감이다\"고 말했다.hwroh3@yna.co.kr<저작권자 (c) 연합인포맥스, 무단전재 및 재배포 금지, AI 학습 및 활",
+      "date": "2026-12-17 11:53",
+      "summary1": "국내 첫 4조 매출 백화점…신세계 강남점, 새 역사 썼다(종합)",
+      "summary2": "신세계백화점 강남점이 국내 백화점 단일 점포 최초로 연매출 4조 원을 돌파하며 국내 유통업계의 새 이정표를 세웠다.럭셔리 브랜드와 미식, 체험 콘텐츠를 앞세워 전국과 글로벌 고객을 끌어모은 결과로, 글로벌 최상위 백화점들과 어깨를 나란히 하게 됐다.◇ 신세계 강남점, 글로벌 최상위 백화점 점포와 어깨 나란히신세계백화점은 17일 신세계 강남점이 국내 유통업계 최초로 단일 점포 연간 매출 4조 원을 돌파했다고 밝혔다.신세계백화점에 따르면 4조 원 돌파와 함께 신세계 강남점의 올해 연말까지 매출 실적은 글로벌 최상위 백화점 점포인 일본",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450076",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450103",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 12,
-      "title": "[인사] 현대자동차그룹",
+      "title": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
       "category": "보유종목",
       "keyword": "보유종목",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-17 10:50",
-      "summary1": "[인사] 현대자동차그룹",
-      "summary2": "◇부사장 승진[현대차]▲차량개발1담당 이재규 ▲전동화개발담당 정진환 ▲품질본부장 홍기학[기아]▲재경본부장 김승준 ▲유럽권역본부장 장수항[현대건설]▲HMG건설기술연구원장 김재영◇부사장 외부영입[현대오토에버]▲대표이사 신계영◇전무 승진[현대차]▲글로벌수소비즈니스사업부장 박재하◇전무 외부영입[현대차]▲ICT본부 변상경 (서울=연합인포맥스)diju@yna.co.kr",
+      "date": "2026-12-17 11:48",
+      "summary1": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
+      "summary2": "향후 5년 안에 현재 인공지능(AI) 기업 중 절반이 실패할 수 있다는 경고가 나왔다.17일 야후파이낸스에 따르면 존 챔버스 전 시스코 최고경영자(CEO)는 젠슨 황 창립자에 대한 신문 헤드라인이 어지럽지만, 사면초가에 빠진 엔비디아는 괜찮을 것이라며 투자자들에게 가장 큰 위험은 AI 붐이 엄청난 승자를 지속하게 하는 동시에 기업들의 대규모 실패를 남길 것이라는 점이라고 내다봤다.챔버스는 \"AI라는 조류가 모든 배를 띄우지는 않을 것\"이라며 \"아마도 AI 기업 관련 배 중 최대 절반까지는 앞으로 5년 안에 몰락할 것\"이라고 말했다",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450075",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450102",
       "related_tickers": [
-        "005380"
+        "NVDA"
       ],
       "scraped": false
     },
     {
       "id": 13,
-      "title": "올리브영·무신사 입점 공방 일단락…공정위, 추가 조사 안 한다",
+      "title": "디에이치 반포124 입주자 모집공고 연기…18일 목표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-17 10:48",
-      "summary1": "올리브영·무신사 입점 공방 일단락…공정위, 추가 조사 안 한다",
-      "summary2": "공정거래위원회가 CJ[001040]올리브영과 무신사의 오프라인 뷰티 매장 입점 방해 논란과 관련해 추가 조사에 나서지 않기로 가닥을 잡았다.이번 사안과 별개로 공정위는 올해 두 차례 현장조사를 나선 올리브영의 대규모유통업법 위반 혐의에 대해서는 계속 살펴본다는 입장이다.17일 업계 등에 따르면 공정위는 지난 15일과 16일 무신사와 CJ올리브영 관계자를 차례로 불러 개별 면담을 진행했다. 최근 불거진 올리브영의 오프라인 뷰티 매장 입점 방해 의혹과 관련해 양측 입장을 확인하기 위해서다.공정위는 면담에서 무신사 측에 주장을 뒷받침할",
+      "date": "2026-12-17 11:47",
+      "summary1": "디에이치 반포124 입주자 모집공고 연기…18일 목표",
+      "summary2": "서울 서초구 반포주공1단지(1·2·4주구) 재건축 단지인 '디에이치 반포124'의 입주자 모집공고가 당초 예정일인 17일에서 하루 미뤄질 전망이다.17일 관련 업계에 따르면 디에이치 반포124는 이날 입주자 모집공고를 낼 계획이었으나, 서초구청과의 세부 협의가 마무리 되지 않으며 공고가 지연됐다.현대건설은 \"구청과 협의를 진행 중\"이라며 \"18일 입주자 모집공고를 내는 것이 목표\"라고 말했다.내일 모집공고가 이뤄지면 28일 특별공급까지 10일의 간격이 확보돼 기존 분양 일정이 유지될 수 있다.yyhan@yna.co.kr<저작권자",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450074",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450101",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 14,
-      "title": "[IYCMI] 점도표 내년 50bp 인하 전망은 누구…'트럼프 픽' 보먼 유력",
+      "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-17 10:47",
-      "summary1": "[IYCMI] 점도표 내년 50bp 인하 전망은 누구…'트럼프 픽' 보먼 유력",
-      "summary2": "이달 연방공개시장위원회(FOMC)에서 유일하게 내년 금리 인하를 전망한 참가자의 윤곽이 거의 좁혀진 모양새다.도널드 트럼프 1기 행정부 때 연방준비제도(연준ㆍFed)에 입성해 2기 행정부 들어 금융감독 담당 부의장에 오른 미셸 보먼이 주인공이라는 관측에 무게가 실린다.보먼 부의장은 16일(현지시간) 예일대 경영대학원 주최 행사에서 연설한 후 대담에서 내년 금리 전망치 분포에서 가장 하단에 위치한 점이 당신이 맞냐는 질문에 긍정도 부정도 하지 않고 답변을 피해 갔다.보먼 부의장은 대신 미소를 지으면서 농담을 섞어 응수했다. 그는 \"",
+      "date": "2026-12-17 11:44",
+      "summary1": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
+      "summary2": "수출은 늘었지만 소비 회복은 주춤했습니다. 12월 17일 주요뉴스에서 소매판매 감소와 수출 증가, CU 외국인 매출 역대 최대 기록을 살펴봅니다. CJ그룹의 성장 전략, 페루 동포 지원과 재외국민 참정권, 한국은행 지방 이전 논란까지 핵심 내용을 확인하세요. 구독과 알림 설정으로 주요 뉴스를 빠르게 만나보세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450072",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 15,
+      "title": "외국인 9일째 순매도…\"더 팔 수 있다\" 전망 나온 이유 [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-17 11:44",
+      "summary1": "외국인 9일째 순매도…\"더 팔 수 있다\" 전망 나온 이유 [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121755926",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "삼성전자 텍사스에 130조 추가투자…빅테크 겨냥 AI칩 시장 공략 강화 - 중소기업신문",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "중소기업신문",
+      "date": "2026-12-17 11:38",
+      "summary1": "삼성전자 텍사스에 130조 추가투자…빅테크 겨냥 AI칩 시장 공략 강화 - 중소기업신문",
+      "summary2": "삼성전자 텍사스에 130조 추가투자…빅테크 겨냥 AI칩 시장 공략 강화 중소기업신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xX1FIOTY4eDhvbzk1ekV0QkJ4ZmE2NUhxZ1VmaWV5SkJacU5QNzBfTzNtV0hMOVlGMk5ZU3k1MkIzTnlGTC1hWWhGcnZtSS1ua245UE1hMk9vandRSVhRLWZsSWM3N2gwWUpaNw?oc=5",
+      "related_tickers": [
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "[오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-17 11:19",
+      "summary1": "[오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612175936i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 11:09",
+      "summary1": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "summary2": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "초고수들, 오전에 반도체 두고 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-17 11:07",
+      "summary1": "초고수들, 오전에 반도체 두고 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612175889i",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "진원생명과학, 상장폐지 결정 통지받아…22일부터 정리매매",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-17 11:06",
+      "summary1": "진원생명과학, 상장폐지 결정 통지받아…22일부터 정리매매",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121759216",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "\"AI 거품 터져도 살아남는다\"…세계 큰손들 '이 주식' 찍었다",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-17 11:05",
+      "summary1": "\"AI 거품 터져도 살아남는다\"…세계 큰손들 '이 주식' 찍었다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612175841i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
+      "title": "증시·美금리·유가 상승에 전일 되돌림…국고 10년 7.4bp↑ - KB Think",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "KB Think",
+      "date": "2026-12-17 11:03",
+      "summary1": "증시·美금리·유가 상승에 전일 되돌림…국고 10년 7.4bp↑ - KB Think",
+      "summary2": "증시·美금리·유가 상승에 전일 되돌림…국고 10년 7.4bp↑ KB Think",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLdUVRTEpaQzdPUHNiX1hfLUV5QmRrdHdybTRkY1VjTW9SMGZ6Zm80ekhsVENNaHFmcVdUSGhYUTdwSFhteTI3S1d5T1kwc1ZKQjVJVW9hdHVhbG5DYTc3NU5qZXFIUERBTVZQbzZ0elFjZw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 23,
+      "title": "외식비 뛰자 접대비 올리는 日…1인당 10만원까지 인정",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-17 10:45",
+      "summary1": "외식비 뛰자 접대비 올리는 日…1인당 10만원까지 인정",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612175797i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 24,
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -249,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 25,
       "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -265,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 26,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -281,7 +428,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 27,
       "title": "하버드 울고 예일 웃었다…美 연구비 판도 바꾼 트럼프",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -297,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 28,
       "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -313,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 29,
       "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -329,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 30,
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -345,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 31,
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -361,55 +508,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 10:14",
-      "summary1": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "summary2": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
-      "title": "중국서 터진 악재에 휘청…오히려 '저평가 매력' 부각",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-17 10:12",
-      "summary1": "중국서 터진 악재에 휘청…오히려 '저평가 매력' 부각",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612175520i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "한국 증시 30일 폐장…내년 1월4일 오전 10시 개장",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-17 10:12",
-      "summary1": "한국 증시 30일 폐장…내년 1월4일 오전 10시 개장",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121757076",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 32,
       "title": "삼성전자, 미국에 181조원 쏟아붓는다…반도체 공장 3곳 추가 - 코리아데일리",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -427,39 +526,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "김송규 대신자산신탁 대표, '사람 살리는 금융' 동참",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-17 10:05",
-      "summary1": "김송규 대신자산신탁 대표, '사람 살리는 금융' 동참",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121756646",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "예탁결제원, '자본시장 인프라의 이해' 발간",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-17 10:05",
-      "summary1": "예탁결제원, '자본시장 인프라의 이해' 발간",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121756626",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 33,
       "title": "[마켓 인사이트] 다시 뜨는 2차전지…2027년 구조적 턴어라운드 가능할까 - 리더스팩트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -475,7 +542,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 34,
       "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -493,23 +560,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "한국투자증권, ELW 236종목 신규 상장",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-17 09:52",
-      "summary1": "한국투자증권, ELW 236종목 신규 상장",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121755896",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 35,
       "title": "아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -525,7 +576,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "[밤사이 해외뉴스 영상] '트럼프 쇼'로 전락한 G20 정상회의…美 우회하는 세계 정상들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -538,56 +589,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612175351i",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고 - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2026-12-17 09:09",
-      "summary1": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고 - KB Think",
-      "summary2": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고 KB Think",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WUxDYzJ6U1h6S3RENEZVSkI1dWZWOThQYzdGNldOWUc5aG1WOXdfalp2QlJXZ1dJVU44a3hlWUlEd2hIWGpKV3o0YVNJM2JlSTN6TTBkOTl6eEFOVFBwcmVrQUNfSmRpS0l1eWROVVRCQQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "[밤사이 해외뉴스] 日, 주주제안 문턱 높인다…의결권 1% 이상 보유해야 가능",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-17 08:54",
-      "summary1": "[밤사이 해외뉴스] 日, 주주제안 문턱 높인다…의결권 1% 이상 보유해야 가능",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612175345i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "SK hynix Soars 9% as Trump, Xi Agree to “Cooperate in the Chip Sector” - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "TIKR.com",
-      "date": "2026-12-17 08:52",
-      "summary1": "SK hynix Soars 9% as Trump, Xi Agree to “Cooperate in the Chip Sector” - TIKR.com",
-      "summary2": "SK hynix Soars 9% as Trump, Xi Agree to “Cooperate in the Chip Sector” TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0dVNnVScTVxZVlGUk9QQm1LX1U5cWNNalZuMlNIWjNXOUducGxQdlQ4MTdxdzU0b0g3b2h0eWRrYzMyeFJ0UVBobVdaT1dzek1jLWJMdFpSQU1FOW5lMEhWQzE3LXJWYm1XSUZMdlpZZXpiM01pVHg2YjlhY2k3bDVCTkdQQXpMQlM5Si1WWHNmZ3lZblFERWhoRQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
       "scraped": false
     }
   ]
