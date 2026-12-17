@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-17 22:01 KST",
+  "updated_at": "2026-12-17 23:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-18 07:26",
+      "summary1": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+      "summary2": "코스피 2.26% 올라 5153 마감 美반도체지수 5.99% 상승영향 삼성 美투자확대·보안주 랠리도국내 증시가 미국발 반도체 훈풍에 힘입어 2거래일 연속 상승했다. 반도체 대형주,..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12237217",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "한은 “세종 이전에 최소 9600억원 든다”…본점 신축에만 8년 이상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "금융위 고위직 인사 본격화…1급 안창국·박민우 면직",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "국민연금 돈 20년 굴린 최광욱…“자사주 소각·배당 확대로 1만피 가능” [한국의 위대한 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "희소금속·美 제련소에 꽂힌 증권가…고려아연 성장 잠재력 주목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "'1조 규모 케이스케일업 펀드'…스틱인베, 첫 투자처는 이온",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,63 +146,77 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-18 02:33",
-      "summary1": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
-      "summary2": "국내 증시가 미국발 반도체 훈풍에 힘입어 2거래일 연속 상승했다. 반도체 대형주, 보안 관련주가 상승을 주도한 가운데 외국인 투자자들은 10거래일 연속 순매도를 이어가며 주가 상승..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12236984",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 10,
-      "title": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "TIKR.com",
-      "date": "2026-12-17 21:58",
-      "summary1": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? - TIKR.com",
-      "summary2": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0FiS2RtdEZUaEtTdWtacVptakRNNWhiN0Y1MzRmQl9vTEhSUzZxanRXUS1qekoxSlNwTmVwaEM0ckFQYW9iOXg1d0tNZVdoYngzaC15bl9FLUE3cTUxMGJDdjVvVkdiS1g2WnVINmttUjRMZzFUOE51bkR5U0RoZmZzbkdyOVBqS2gwZVNkNTQ2YWJENnVTdmNOMHFGT085aTh2YjhFRjd2UDdyeFdRczIzOU1WRW82d21fdUxobWE?oc=5",
-      "related_tickers": [
-        "IONQ"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 11,
-      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-17 21:54",
-      "summary1": "New York City Council votes on delivery bill Amazon has fought for months",
-      "summary2": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "date": "2026-12-17 23:01",
+      "summary1": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
+      "summary2": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "source_url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 22:56",
+      "summary1": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "summary2": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 12,
+      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 22:53",
+      "summary1": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "summary2": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 22:51",
+      "summary1": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "summary2": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-17 21:51",
+      "date": "2026-12-17 22:43",
       "summary1": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
       "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
@@ -196,55 +226,89 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+      "id": 15,
+      "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 21:51",
-      "summary1": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-      "summary2": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+      "media": "MarketWatch",
+      "date": "2026-12-17 22:43",
+      "summary1": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+      "summary2": "Major food brands are packing healthier ingredients into their soups as they try to turn the category into an all-weather option for protein-hungry consumers.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 21:49",
-      "summary1": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-      "summary2": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 21:48",
-      "summary1": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-      "summary2": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source_url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 16,
+      "title": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-17 22:30",
+      "summary1": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? - TIKR.com",
+      "summary2": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy? TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlB1N0tsQkNSV254Z2pDN0JUVnhPTG14NmtUWkgtSnpfMkpvMWpKbWs1cHNLRHgtNFJleFhGS25MX2o2YTFkdHVNUVdrS1VKN2J2eUZXWHlkUWUzdkFEeHhhMnhjWjVhU29ybldXYWdORHg1ZGNxUXlRSkxlVHBlc1NNMEhZb3pxZF8wd0o1U3o0UmdicVdySlh5Ym5WU1pWWDZGamp2RkpGcmRIOVVRQk9GRnpZUUIzMTYtVnBFRQ?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-17 22:06",
+      "summary1": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+      "summary2": "The social media platform has been ordered to pay the largest fine given under the European Union’s Digital Services Act.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "뉴욕｜美 국채금리 5% 턱밑…유가 반등에 물가 불안 재점화 - OBC 뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "OBC 뉴스",
+      "date": "2026-12-17 21:46",
+      "summary1": "뉴욕｜美 국채금리 5% 턱밑…유가 반등에 물가 불안 재점화 - OBC 뉴스",
+      "summary2": "뉴욕｜美 국채금리 5% 턱밑…유가 반등에 물가 불안 재점화 OBC 뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pd213azYwUExFSUlFVnhGVG5pdXNTREVvUW03VFhQUjV5V3JWZTAwN0l4TUVCbFNSY2RXT0w2M3F2Mk9MMlFYTk16eFZVaE4tUUx6cVNVbTI4VUlFdXU5UEUydEpMdTlDZ1E?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "앞으로 10년, AI가 일으킬 산업 흐름 - 네이버 프리미엄콘텐츠",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "네이버 프리미엄콘텐츠",
+      "date": "2026-12-17 21:35",
+      "summary1": "앞으로 10년, AI가 일으킬 산업 흐름 - 네이버 프리미엄콘텐츠",
+      "summary2": "앞으로 10년, AI가 일으킬 산업 흐름 네이버 프리미엄콘텐츠",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjFXbmRZdXFrb21EZW5nMlkwOS1VcjVqdm42VUt1a1ZCSUVETy0xMlNOX01KZ0lSdDJ6SllzZUpCcHBSY2t3eTlXT3FnSVZJbEQ0Ymh3dl9vemh0SERUN1dadU9rVVQ1a1ZhUW03LUtUZlduT09oZzF4THVHeTU5M2lwNTBKTnF3WWJzU2NxcF95RTBPRDNv?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 21,
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 22,
       "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,39 +356,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-17 21:11",
-      "summary1": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "summary2": "The companies shared an update about the Phase 2 trial on Thursday morning",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Finance",
-      "date": "2026-12-17 21:00",
-      "summary1": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "summary2": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 23,
       "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -342,23 +374,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-17 20:26",
-      "summary1": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-      "summary2": "Andy Jassy, chief executive of Amazon said AWS and the company’s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 24,
       "title": "[美특징주]스틸 다이내믹스, 4분기 EPS 전망치 시장 예상 하회…개장전↓ - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -374,7 +390,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "우리은행, 희망퇴직 접수…최대 31개월치 특별퇴직금 지급",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -390,7 +406,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "대만 중앙은행, 시장 예상대로 기준금리 12.5bp 인상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -406,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028 - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -424,7 +440,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -440,7 +456,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "[채권-마감] 증시·美 금리 상승·外人 순매도…국고 3년 3.5% 상회",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -456,7 +472,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "IRS 금리 상승…현·선물 대비 비교적 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -472,7 +488,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "“결국 믿을 건 미장?” 유명한 글로벌 IB들, 코스피 내년 전망 보수적 [투자360] - 헤럴드경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -488,7 +504,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "삼성, 美 투자 130조 늘려 첨단팹 3곳 추가…빅테크 잡고 관세부담 최소화 - 서울경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -504,7 +520,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "삼성 'HBM 베이스다이 생산' 파운드리 승부수…빅테크 고객 확보 올인 - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -520,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "“한국말고 일본 주목”…1만피 바라봤던 월가의 변심 [머니+] - 에너지경제신문",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -536,7 +552,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세 - 산경투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -552,7 +568,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "[채권마감] 10년금리 2주만 상승, 위험 선호+외인 선물 5일만 매도 - 이투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -564,22 +580,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SV1NoSUNUdG1xbmIyZ19pV0R1YUk5LWc2aWNMU1RHY2laY1JPVnNLanNyMUpLSV9Pd0ZHX0ljRWJPOTViUG5rRGpoN1RGZnVBREQ3Zw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) - 매일경제 마켓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "매일경제 마켓",
-      "date": "2026-12-17 16:48",
-      "summary1": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) - 매일경제 마켓",
-      "summary2": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) 매일경제 마켓",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaVp0LWFkQlV2Z1MzQVZWTHFYWEs5eHNOQ05pSllHSjJEZHkyZW1HX0hmXzk1RFc1eU5aQnFia3dXSlBqQUNSOEc2ZzNiNFJmTXc?oc=5",
       "related_tickers": [],
       "scraped": false
     }
