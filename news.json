@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-17 19:00 KST",
+  "updated_at": "2026-12-17 20:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "한은 “세종 이전에 최소 9600억원 든다”…본점 신축에만 8년 이상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-18 04:57",
+      "summary1": "한은 “세종 이전에 최소 9600억원 든다”…본점 신축에만 8년 이상",
+      "summary2": "한국은행이 본점을 서울에서 세종시로 옮기는 데 최소 9600억원의 비용이 들고, 금고 등 화폐 수급 시설을 갖춘 본점 건물을 새로 짓는 데만 8년 이상 걸릴 것으로 추산했다. 정부..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12237082",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-18 04:48",
+      "summary1": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
+      "summary2": "노조 “협의 없는 기습 이전” 한은, 예산낭비 우려도 지적 “세종 이전땐 1조 넘게 들어” 與권칠승 “신현송 선넘었다”정부의 한국은행 본점 지방 이전 움직임에 한은 총재와 노동조합..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12237078",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "금융위 고위직 인사 본격화…1급 안창국·박민우 면직",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "결국 4대 시중은행 다 뚫렸다…금융위, 22일 비공개회의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "“복붙”, “경위가 의심” 같은 무개념에 대처하는 우리의 자세 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "국민연금 돈 20년 굴린 최광욱…“자사주 소각·배당 확대로 1만피 가능” [한국의 위대한 투자자]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "희소금속·美 제련소에 꽂힌 증권가…고려아연 성장 잠재력 주목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -78,38 +110,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/business/12237041",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
-      "title": "[포토] 통합 대한항공 이륙 준비 끝",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-18 02:40",
-      "summary1": "[포토] 통합 대한항공 이륙 준비 끝",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12237021",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
-      "title": "[포토] 보험범죄 근절한 경찰·보험사 직원들",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-18 02:37",
-      "summary1": "[포토] 보험범죄 근절한 경찰·보험사 직원들",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12237004",
       "related_tickers": [],
       "scraped": false
     },
@@ -147,14 +147,14 @@
     },
     {
       "id": 10,
-      "title": "올해 자사주 산 임원들…10명 중 7명 손실 봤다",
+      "title": "올해 자사주 산 임원들 10명 중 7명 손실 봤다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 증권",
       "date": "2026-12-18 02:33",
-      "summary1": "올해 자사주 산 임원들…10명 중 7명 손실 봤다",
-      "summary2": "올해 자사주를 사들인 코스피 상장사 임원 10명 중 7명이 평가손실을 기록한 것으로 나타났다. 기업 임원은 누구보다 기업의 경영 상황과 실적 전망에 대해 가장 밝은 이들이다. 때..",
+      "summary1": "올해 자사주 산 임원들 10명 중 7명 손실 봤다",
+      "summary2": "올해 자사주를 사들인 코스피 상장사 임원 10명 중 7명이 평가손실을 기록한 것으로 나타났다. 기업 임원은 누구보다 기업의 경영 상황과 실적 전망에 대해 가장 밝은 이들이다. 이..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12236982",
@@ -163,28 +163,108 @@
     },
     {
       "id": 11,
-      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-17 19:02",
-      "summary1": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "summary2": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+      "date": "2026-12-17 20:00",
+      "summary1": "New York City Council votes on delivery bill Amazon has fought for months",
+      "summary2": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "source_url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 12,
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 19:57",
+      "summary1": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "summary2": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 19:30",
+      "summary1": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "summary2": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-17 19:21",
+      "summary1": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+      "summary2": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-17 19:15",
+      "summary1": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "summary2": "“My wife thinks I would be foolish to give him the money.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-17 19:13",
+      "summary1": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓",
+      "summary2": "17일 아시아 증시는 미국증시에서 반도체주가 강세를 보인데 힘입어 기술주를 중심으로 매수세가 유입됐다.일본과 대만 증시는 모두 올랐지만, 홍콩은 약세를 보였다. 중국의 양대 지수는 엇갈리는 흐름을 보였다.◇ 일본 = 일본증시는 인공지능(AI) 및 반도체 관련주 매수세에 힘입어 장 내내 상승 폭을 확대했다.연합인포맥스 세계주가지수(화면번호 6511)에 따르면 닛케이225지수는 전 거래일 대비 1,732.85포인트(2.99%) 상승한 59,765.96으로 장을 마쳤다. 닛케이지수는 종가 기준으로 지난 10일 이후 처음으로 59,000",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450175",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-17 18:54",
+      "date": "2026-12-17 19:12",
       "summary1": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
       "summary2": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
@@ -194,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "[채권-마감] 증시·美 금리 상승·外人 순매도…국고 3년 3.5% 상회",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -226,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "IRS 금리 상승…현·선물 대비 비교적 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -242,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "日여당, 안보 3문서 개정안 승인…핵잠수함 도입 내년도 결론",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,7 +338,23 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
+      "title": "“결국 믿을 건 미장?” 유명한 글로벌 IB들, 코스피 내년 전망 보수적 [투자360] - 헤럴드경제",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "헤럴드경제",
+      "date": "2026-12-17 18:40",
+      "summary1": "“결국 믿을 건 미장?” 유명한 글로벌 IB들, 코스피 내년 전망 보수적 [투자360] - 헤럴드경제",
+      "summary2": "“결국 믿을 건 미장?” 유명한 글로벌 IB들, 코스피 내년 전망 보수적 [투자360] 헤럴드경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSZlc4Y09oYm9SOXlrSmxjTHFqNUZQam1qbFlVSVF3NTdaa2V6R20tRXVxRmVvVXVrREVCNEhUYUlHWkR6a2JvMEs0OUZyLTJLTEM2MmR0OA?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 23,
       "title": "中 상무부 \"미·중, 무역 휴전 합의 추가 연장 이행\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,23 +370,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 18:23",
-      "summary1": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-      "summary2": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 24,
       "title": "[중국증시-마감] 미중 반도체 협력 기대 vs 내수 부진 우려 속 혼조",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,23 +386,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[외환-마감] 코스피 회복에 네고까지…1,340원대로 하락",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-17 18:15",
-      "summary1": "[외환-마감] 코스피 회복에 네고까지…1,340원대로 하락",
-      "summary2": "달러-원 환율이 코스피 반등 속에 이틀간 이어진 급등세를 멈추고 1,340원대로 내려섰다. 수출업체 네고물량이 출회하면서 하락 흐름이 펼쳐졌다.17일 서울 외환시장에서 달러-원 환율은 오후 3시 30분 현재 전장 대비 5.20원 내린 1,344.80원에 거래됐다.1,357.00원으로 출발한 달러-원은 1,350원 안팎에서 움직이다가 오후 들어 낙폭을 키웠다. 1,344.70원에서 저점을 확인한 뒤 횡보했다.지난 15~16일 이틀에 걸쳐 30원 가까이 급등한 데 따른 숨 고르기 장세가 나타났다.반도체주 반등이 분위기를 바꿨다. 간밤",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450170",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 25,
       "title": "정상회담 하루 만에…美中 \"무역휴전 연장\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 26,
       "title": "[포토] '행복 강요' 풍자한 뱅크시 그림",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "채권시장 몰려가는 큰손들…Fed긴축에 美경기둔화 우려",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -370,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "EU·인도, 20년만에 FTA 서명…세계 경제 25% 거대시장 탄생",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -386,7 +450,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 29,
       "title": "삼성, 美 투자 130조 늘려 첨단팹 3곳 추가…빅테크 잡고 관세부담 최소화 - 서울경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -402,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 30,
       "title": "\"28일까지 사야\" 수익률 8% 배당주 [한경 프리미엄9 TODAY]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -418,23 +482,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 17:56",
-      "summary1": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "summary2": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 31,
       "title": "건설업 꺾이면 내수 못 살리는데…정부는 부양 대신 규제 늘렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -450,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -466,7 +514,23 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
+      "title": "TSMC에 밀리고 中에 쫓기더니…이재용의 '181조 승부수' - 한국경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제",
+      "date": "2026-12-17 17:53",
+      "summary1": "TSMC에 밀리고 中에 쫓기더니…이재용의 '181조 승부수' - 한국경제",
+      "summary2": "TSMC에 밀리고 中에 쫓기더니…이재용의 '181조 승부수' 한국경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQkVCV3RlOWlSdzFQS21zUkxlZkZFR0lYcHFtQ3FhcktUdmo1Y1ZEVkhMTzB0N0p0c1NFUTQ4elZiT0xIenN6Wkp6OHBVYXVRWjByYjJBNjM4UQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
       "title": "\"달리는 말에 올라타면 다친다\"…증시 고수들이 찍은 종목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -482,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 35,
       "title": "\"내년 로봇·증권·바이오주 유망\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -498,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 36,
       "title": "삼성 'HBM 베이스다이 생산' 파운드리 승부수…빅테크 고객 확보 올인 - 이데일리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -510,70 +574,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzJqRmV1cjU4Vkplb2FPN3M1c3hoMTdzQnU5QjBjS3hTN01nRnQzNE9XYUIta2NYN19XNFQwZ0dBRHAxOWdYVG5ZZ1B2TVBZRHU1RkoxNzVjOWZ4ckg0bzNEUUxiak9UTm9JSDFqMXBZdWE0b293RXotNVBCd3ZOWA?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "“한국말고 일본 주목”…1만피 바라봤던 월가의 변심 [머니+] - 에너지경제신문",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "에너지경제신문",
-      "date": "2026-12-17 17:13",
-      "summary1": "“한국말고 일본 주목”…1만피 바라봤던 월가의 변심 [머니+] - 에너지경제신문",
-      "summary2": "“한국말고 일본 주목”…1만피 바라봤던 월가의 변심 [머니+] 에너지경제신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yQmxUaFJXU3d4SEtRTzAxNWVYSHBjbnpwbG12NFdwTVVMS3hadG5mT2tqR0MxYjM3M3ptV0ZSQVg3c29GbWJVTE5fVHd2WWhLbFltRHRMNms2Uzg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세 - 산경투데이",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "산경투데이",
-      "date": "2026-12-17 17:05",
-      "summary1": "국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세 - 산경투데이",
-      "summary2": "국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세 산경투데이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QTZDM2p3VDVYaV9wazVhTW9UWFNMNzRDUC1YaU1SODhqSXNiQ0R4dlNHRGhOdUU0Y2tfNTlSd1ZVZEpULW9hWkFPWWg5UlhXb2k0eEdHTnA3T01fcXhWam5qMUlSRGpwZ05ibWNDMFHSAXRBVV95cUxNbG1NcXRaQXF6V0FRc243SW5tVVRxWkdQZThoQVR5dld6cS0tV1cwUlptTlNQQVFFc21qSzhYd05OaGxFSW01R2xPVEw1aDh5WHJvSDhCcjMtQ3llemlfRUxMd2k4TUx6VThkVXlvdEJ1QnJkVg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "국고채 10년물 3.645%…미국발 금리 상승 압력 국내로 번졌다 - 핀포인트뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "핀포인트뉴스",
-      "date": "2026-12-17 17:03",
-      "summary1": "국고채 10년물 3.645%…미국발 금리 상승 압력 국내로 번졌다 - 핀포인트뉴스",
-      "summary2": "국고채 10년물 3.645%…미국발 금리 상승 압력 국내로 번졌다 핀포인트뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OVmJoXzBialZzU0Y0UnluWDFabldPZFNTMjl4dGlrbGNONXliOGhZbUxxZ1VLVXJ2OXV4Y3dXSnBJZ3MySWVUQkpOMTYzSnBVYkVWaDhvSHJSWVgwU1NrWWJCczhDQ3FzSmJUa1pUTjFlOVHSAXdBVV95cUxPdnplYkZCQUFqQUdqMDNBX2FUbXRWOFJ6SGhFOHJNMm04T3hpMlZaSFRJNUxqWXZoemhSQkEtYXVrQW9aeWstU2gwdVlpX25fOFZ5bktOZHRwMmZhUmZSbF8yb0ZUSjloeXRxeFV0MzMyRlEzZnllUQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-17 17:01",
-      "summary1": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-      "summary2": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
       "related_tickers": [],
       "scraped": false
     }
