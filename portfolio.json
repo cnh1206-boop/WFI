@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 07:01 KST",
+  "updated_at": "2026-12-19 08:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -34,8 +34,8 @@
       "as_of": "2026-12-18",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 12680369000,
-        "volume_ratio_20d": 128.6
+        "latest_volume": 12719463000,
+        "volume_ratio_20d": 128.9
       },
       "short_selling": null,
       "credit_balance": null,
@@ -187,11 +187,11 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6120.5898,
-      "change": 69.3101,
-      "change_percent": 1.1454,
+      "price": 6051.2798,
+      "change": 102.5596,
+      "change_percent": 1.7241,
       "currency": "POINTS",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-17",
       "flow": {
         "type": "INDEX",
         "latest_volume": 0,
@@ -625,12 +625,12 @@
         "latest_volume": 32332583,
         "volume_ratio_20d": 125.3,
         "source": "Naver Finance",
-        "as_of": "2026.12.18",
+        "as_of": "2054.02.86",
         "days_count": 5,
         "foreign_net_latest": -401499,
         "institution_net_latest": 352209,
-        "foreign_net_5d": -1724225,
-        "institution_net_5d": 2106456
+        "foreign_net_5d": -1805223,
+        "institution_net_5d": 2086990
       },
       "short_selling": null,
       "credit_balance": null,
