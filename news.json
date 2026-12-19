@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:01 KST",
+  "updated_at": "2026-12-20 00:00 KST",
   "articles": [
     {
       "id": 1,
@@ -99,6 +99,118 @@
     },
     {
       "id": 7,
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 00:00",
+      "summary1": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary2": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 00:00",
+      "summary1": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary2": "“I cannot get my head around spending.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 00:00",
+      "summary1": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "summary2": "How to prepare your kids for those pervasive consumer installment loans.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 23:59",
+      "summary1": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary2": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 23:30",
+      "summary1": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "summary2": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-19 23:30",
+      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary2": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 23:17",
+      "summary1": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+      "summary2": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -116,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 15,
       "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -132,23 +244,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-19 22:45",
-      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary2": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 16,
       "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
       "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,103 +276,23 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-19 22:31",
-      "summary1": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "summary2": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-19 22:20",
-      "summary1": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "summary2": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-19 22:00",
-      "summary1": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "summary2": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-19 22:00",
-      "summary1": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-      "summary2": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-19 22:00",
-      "summary1": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "summary2": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-19 21:20",
-      "summary1": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-      "summary2": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 18,
+      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 22:10",
+      "summary1": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "summary2": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -288,22 +304,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121904797",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-19 21:00",
-      "summary1": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "summary2": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
       "related_tickers": [],
       "scraped": false
     },
@@ -389,6 +389,22 @@
     },
     {
       "id": 25,
+      "title": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "네이버 프리미엄콘텐츠",
+      "date": "2026-12-19 17:00",
+      "summary1": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
+      "summary2": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 네이버 프리미엄콘텐츠",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53MVFoaFJlVEtxZzRSTWdycDhoVGFXS0xBY1dtalNOYXhrQzhtMElocXJuTi1vZXJUdXUwM1FzWWVBdXlVcl91dFlkYlZ4ZzZHSGhfaGRZWWNQME1HWmNIU2UxT2JSazlSeERlQ3l1UDBKYW9VWDhYWlVMb2lXTDNiRU5GdHV0VkV3?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 26,
       "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -422,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -438,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -456,7 +472,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "앤트로픽, 처음으로 시가총액 2조달러 돌파",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -472,7 +488,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -488,7 +504,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -504,7 +520,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -520,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -539,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -555,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -567,22 +583,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121902957",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 14:53",
-      "summary1": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-      "summary2": "지난해 3천500억달러 규모의 대미 투자 약속으로 큰 고비를 넘긴 한미 통상협상이 새로운 국면에 접어들었다.관세율과 투자 규모를 둘러싼 협상이 일단락된 자리에 미국의 대한(對韓) 무역적자라는 보다 구조적인 문제가 등장하면서다.도널드 트럼프 미국 대통령이 무역적자 문제를 주한미군 주둔 비용과 결부해 제기하면서 한국으로서는 수출 확대와 무역흑자 관리라는 상충할 수 있는 두 가지 과제를 동시에 안게 됐다.특히 반도체를 중심으로 한 우리 기업의 수출 경쟁력 강화가 미국의 통상 압박을 키우는 요인으로 작용하고 있다는 점에서 향후 대미 경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450472",
       "related_tickers": [],
       "scraped": false
     }
