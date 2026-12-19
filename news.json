@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-19 11:01 KST",
+  "updated_at": "2026-12-19 12:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-19 20:48",
+      "summary1": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
+      "summary2": "“한국에 무역적자 900억 달러” 적자 줄이려고 안보현안 거론 추가 대미투자 압박 의중 담긴듯도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통령과의 한미정상회담 첫 시작부..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12238336",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-19 20:39",
+      "summary1": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+      "summary2": "고점서 80% 급락한 자화전자 급반등 글로벌 휴머노이드 3사 공급망 진입 기대 교보證, 2028년 영업익 2배 증가 전망스마트폰 카메라의 손떨림을 잡아주는 부품업체 자화전자가 로봇..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12238335",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -85,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -104,7 +136,39 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
+      "title": "금리 내려 2조弗 아끼겠다는 트럼프…연준 압박 뒤에 숨은 국가채무",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 11:55",
+      "summary1": "금리 내려 2조弗 아끼겠다는 트럼프…연준 압박 뒤에 숨은 국가채무",
+      "summary2": "도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)를 향해 세계에서 가장 낮은 수준의 금리를 요구하면서 내세운 것은 물가도, 고용도 아닌 '국가채무'였다.금리 인하를 통해 정부의 이자비용을 줄이고 이를 국가채무 상환에 활용해야 한다는 게 트럼프 대통령의 주장이다.통화정책을 통해 재정 부담을 덜겠다는 구상을 공개적으로 드러낸만큼,중앙은행의 독립성과 재정 건전성을 둘러싼 금융시장의 논쟁도 이어질 것으로 보인다.◇ 세계 최저 금리 요구한 트럼프…2조弗 이자비용 절감 주장트럼프 대통령은 18일(현지시간) 미국 플로리다주 팜비치 마러라",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450457",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 11:00",
+      "summary1": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
+      "summary2": "이달 들어 글로벌 빅테크와 국내 기업이 인공지능 에이전트를 잇달아 내놨지만 출시 효과가 빠지자 검색 관심은 국내 스타트업 '피클'로 쏠린 것으로 나타났다.19일 네이버 데이터랩 검색어 트렌드로 11월 1일부터 12월 17일까지 검색량을 조회한 결과 피클 관련 검색량은 지난 17일 조회 기간 최고치 수준을 유지했다.17일 검색량은 11월 1일과 비교하면 25.5배로 늘었다.피클은 지난 10월 국내 서비스를 시작한 개인형 AI 비서다. 이용자 요청을 받아 식당 예약 전화와 쇼핑 같은 생활 심부름을 대신 처리한다.반면 메타의 '뮤즈'는",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450456",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "하나銀 \"내년 말 유로-원 1,300원대로…원화 펀더멘털 견조\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -120,7 +184,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 12,
       "title": "\"미래대응기금 여유자금, 국내 채권에 70조원 매수 여력\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -136,23 +200,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 10:00",
-      "summary1": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199868i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 13,
       "title": "사상 최대 경상흑자에도 달러 순공급은 37%뿐…이유는",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,55 +216,25 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "NDF, 1,343.00/ 1,343.40원…6.15원↑",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 09:39",
-      "summary1": "NDF, 1,343.00/ 1,343.40원…6.15원↑",
-      "summary2": "뉴욕 차액결제선물환(NDF) 시장에서 달러-원 1개월물이 상승했다.해외브로커들은 19일 달러-원 1개월물이 지난밤 1,343.20원(MID)에 최종 호가됐다고 전했다.최근 1개월물 스와프포인트(-1.05원)를 고려하면 전장 서울외환시장 현물환 종가(1,338.10원) 대비 6.15원 오른 셈이다.매수 호가(BID)는 1,343.00원, 매도 호가(ASK)는 1,343.40원이었다.달러인덱스(DXY)는 106.4 위로 올랐다. 개장 전 106.107까지 밀렸다가 장 후반 오름폭을 키워 마감 직전 고점을 찍었다. 주간으로는 2023년",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450452",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
-      "title": "[외환] 강달러에 2주 연속 상승…1,340원 중반대",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 09:36",
-      "summary1": "[외환] 강달러에 2주 연속 상승…1,340원 중반대",
-      "summary2": "달러-원 환율이 글로벌 달러 강세와 발을 맞춰 1,340원 중반대에서 마감했다.19일 외환시장에서 달러-원 환율은 오전 7시 기준 전 거래일 서울장 종가 대비 5.40원 오른 1,343.50원에 거래됐다.24시간 전과 비교하면 1.50원 상승했다.이번 주로 보면 18.50원 올랐는데, 2주 연속 상승이다.이날 달러-원은 1,342.50원에 거래를 시작한 뒤 네고와 결제 등 양방향 수급을 소화하며 오르내렸다. 오전 한때 1,335.60원까지 내리기도 했다.뉴욕장에서 달러-원은 1,349.80원까지 오르며 1,350원대를 시도했다.달",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450451",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "\"저력 믿는다\"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 테크X]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 09:30",
-      "summary1": "\"저력 믿는다\"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 테크X]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121885806",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 14,
+      "title": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 - ABC뉴스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "ABC뉴스",
+      "date": "2026-12-19 09:17",
+      "summary1": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 - ABC뉴스",
+      "summary2": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 ABC뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WRzlVRFpkNm9vQktpSDJNcUZMOXFVdFVZb0pkdHA0UGMwa0NfMVJhSkpMN2FqUEpMR1hNa1pJXzJjeUt1TzF5TmhPRW8xTjNrVk1lZWtfTUkwRU0wanVoRXdJRdIBZ0FVX3lxTE5IRU9uWk5IS3RYLUsxbzloSXpQZWxxQ2RLaG9NSFpidEtDbXY2X012RDBnU21ibnBrc3ZPMEJnN2ZZS2JCTl83OUpxZFhTekhBYjN4UDlWR183WDRtbkdfbHVNSm9DN1k?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -232,7 +250,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 - 한국신용신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -248,7 +266,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -264,7 +282,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,22 +294,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 08:39",
-      "summary1": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199903i",
       "related_tickers": [],
       "scraped": false
     },
@@ -329,22 +331,6 @@
     },
     {
       "id": 21,
-      "title": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 08:15",
-      "summary1": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121999907",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
       "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -360,7 +346,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 22,
       "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -376,57 +362,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 08:05",
-      "summary1": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121999507",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 08:00",
-      "summary1": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612189145i",
-      "related_tickers": [
-        "005380"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 07:45",
-      "summary1": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612176918i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 23,
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -442,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 24,
       "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등 - 조세일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -460,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 25,
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -476,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 26,
       "title": "달러 '절상' 속...국제 금값 · 은값 '뚝', 엔화도 '절하' - 초이스경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -492,7 +428,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 27,
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -508,41 +444,7 @@
       "scraped": false
     },
     {
-      "id": 32,
-      "title": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 06:24",
-      "summary1": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199865i",
-      "related_tickers": [
-        "005380"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "'빅쇼트' 버리의 절묘한 타이밍…무지성 산타랠리도 갈 수 있다?[월가 백브리핑]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 05:14",
-      "summary1": "'빅쇼트' 버리의 절묘한 타이밍…무지성 산타랠리도 갈 수 있다?[월가 백브리핑]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199826i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 28,
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -558,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 29,
       "title": "“갑자기 통장에 49만원 들어왔어요”…110만가구 받았다는 ‘이 지원금’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -574,7 +476,25 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 30,
+      "title": "Palo Alto Networks, Inc. 12개월 목표주가 440.79달러로 상향, 하락 여지 5% - TradingView",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TradingView",
+      "date": "2026-12-19 04:20",
+      "summary1": "Palo Alto Networks, Inc. 12개월 목표주가 440.79달러로 상향, 하락 여지 5% - TradingView",
+      "summary2": "Palo Alto Networks, Inc. 12개월 목표주가 440.79달러로 상향, 하락 여지 5% TradingView",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsTlJZdm45bWVGaDRMNjExRUI3T2U0VlJUa3pXVWdTYU4xVWhDRGYyWUhfVDM2aGJjSFh2RkNKRlphNjV1RDVIT2FSNm1rbVJsWFBvNFVGQVBfd05YODRrWHA1TjIxSUhrWllhZ2NR?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 31,
       "title": "“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -586,6 +506,86 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/business/12238072",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Finance",
+      "date": "2026-12-19 02:11",
+      "summary1": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary2": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
+      "title": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도 - 이투데이",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "이투데이",
+      "date": "2026-12-18 17:17",
+      "summary1": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도 - 이투데이",
+      "summary2": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도 이투데이",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbE4zRkRyaC12d3BCYmVJZU1PWjFjcDNXeGFKX1JTRUhVY0YtM0FvUGs1Y2tNRDJRcm9VMHZMYlBpbmRfT0NUX29qdmVORzVNNHo5eQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
+      "title": "일본 금리 인상에 미국채까지 상승…국내 국고채 전 구간 오름세 - 재경일보",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "재경일보",
+      "date": "2026-12-18 16:56",
+      "summary1": "일본 금리 인상에 미국채까지 상승…국내 국고채 전 구간 오름세 - 재경일보",
+      "summary2": "일본 금리 인상에 미국채까지 상승…국내 국고채 전 구간 오름세 재경일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aQW5sYmx0VFFpRi1FOEh3cHo3TmRwZUcycVBrVC1STjNWZmllOHEwcS11NnNpanVyQ1p2V2xyVXg4TVBjY0tuWUNFaw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "국고채 금리 전구간 상승…외인 선물 이틀째 순매도 - 스페셜타임스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "스페셜타임스",
+      "date": "2026-12-18 16:52",
+      "summary1": "국고채 금리 전구간 상승…외인 선물 이틀째 순매도 - 스페셜타임스",
+      "summary2": "국고채 금리 전구간 상승…외인 선물 이틀째 순매도 스페셜타임스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pcWxQVFk5ZDlmdDBvQjhnMk56c3Z5UmxRcW1JRmZyQ0NpQzZqbXpOTkc2SXBpZElFUzBLdWprbEFydDdaTk5tZkNNRGVMZHNYVEZFWkNJQWNVWlgxZFBqSUw4d19GanJ6cDd6RWpJSFRqZw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "\"2028년 반도체 공급 과잉 우려는 시기상조\" - 파이낸셜뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "파이낸셜뉴스",
+      "date": "2026-12-18 16:30",
+      "summary1": "\"2028년 반도체 공급 과잉 우려는 시기상조\" - 파이낸셜뉴스",
+      "summary2": "\"2028년 반도체 공급 과잉 우려는 시기상조\" 파이낸셜뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44bzVIRHRCQlZ6MG5mV3NsOTZMMGZaaHFoRDVwYXoyLVNjSEgxeGNjZ1F5RUh0ek9vVmVhd2dObTA2YXM5TlVHRkNVWE9LSjRULWlnSnIyb1EyQQ?oc=5",
       "related_tickers": [],
       "scraped": false
     }
