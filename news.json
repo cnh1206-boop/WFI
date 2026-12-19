@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-19 15:00 KST",
+  "updated_at": "2026-12-19 16:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-20 00:46",
+      "summary1": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
+      "summary2": "국제결제은행(BIS)은 19일 연합뉴스에 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다. 이날 ‘중앙은행의 중앙은행’이라 불리는 BI..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/politics/12238380",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "[속보] 트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -10,7 +26,7 @@
       "media": "매일경제 경제",
       "date": "2026-12-19 22:31",
       "summary1": "[속보] 트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계”",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary2": "도널드 트럼프 미국 대통령이 한미 정상회담에서 한국과의 무역적자를 거론하며 양국 관계가 불공정하다고 밝혔더, 미국이 한국의 안보를 책임지고 있는 만큼 무역에서도 공정한 관계를 만들..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12238347",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,23 +114,39 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
+      "id": 8,
+      "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-19 15:30",
-      "summary1": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
-      "summary2": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 ..",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 15:25",
+      "summary1": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
+      "summary2": "이재명 대통령은 도널드 트럼프 미국 대통령과의 네 번째 정상회담을 마친 뒤 \"두텁게 쌓아온 한미의 우정과 신뢰를 바탕으로 역사적 합의를 차근차근 이행하며 한미동맹의 황금기를 함께 열어가겠다\"고 밝혔다.이 대통령은 19일(현지시간) 엑스(X·옛 트위터)에 \"미국 마러라고에서 트럼프 대통령님과 만나 한미동맹 발전과 한반도 평화 정착 방안을 깊이 논의하는 자리를 마쳤다\"며 이같이 말했다.이 대통령은 \"지난해 경주에서 합의한 핵추진잠수함 연료 조달, 민간 원자력 농축·재처리, 조선 협력이 실질적 진전을 이루도록 양측이 긴밀히 협력해 나가",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12238243",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450475",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
+      "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 15:21",
+      "summary1": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
+      "summary2": "이재명 대통령은 지난해 경주에서 맺은 약속의 이행을 원했고, 도널드 트럼프 미국 대통령은 새로운 청구서를 꺼내 들었다.당초 배석자 명단에 없던 하워드 러트닉 미국 상무부 장관의 등장은 이번 회담에서 미국이 어디에 방점을 두고 있는지를 보여주는 상징적인 장면이었다.한국은 핵추진잠수함과 원자력 등 1년여간 지체된 안보 협상의 정상화에 주력했지만, 미국은 대한(對韓) 무역적자 해소와 한국 기업들의 대미 투자에 관심을 보였다.18일(현지시간) 미국 플로리다주 팜비치 마러라고에서 열린 네 번째 한미 정상회담은 양국이 추구하는 동맹 현대화의",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450474",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -133,7 +165,73 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
+      "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 15:04",
+      "summary1": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
+      "summary2": "이재명 대통령이 네 번째 한미 정상회담을 기념해 도널드 트럼프 미국 대통령에게 황금빛 드라이버를 비롯한 국산 골프용품을 선물했다.평소 골프를 즐기는 트럼프 대통령의 취향을 고려한 맞춤형 선물로, 한미동맹의 황금기를 열어가자는 의미도 담았다.19일 청와대에 따르면 이 대통령이 트럼프 대통령을 위해 준비한 선물은 특별 제작한 골프채와 골프공, 골프 모자 등 세 가지다.가장 눈길을 끄는 것은 황금빛 드라이버다.드라이버에는 '45, 47대 미국 대통령 도널드 트럼프'라는 문구를 각인했다.이재명 정부 출범 이후 한미동맹의 황금기를 열자는",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450473",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-19 15:04",
+      "summary1": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121902957",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-19 15:00",
+      "summary1": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121883486",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 15:00",
+      "summary1": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "summary2": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -152,7 +250,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 16,
       "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,7 +266,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
       "title": "경주에선 합의문, 마러라고에선 신뢰…李·트럼프의 '라이브러리 바' 외교",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -184,7 +282,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -203,7 +301,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "'아역 출신' 유명배우, 성폭행 혐의로 체포…\"집단 음란행위에 영상 촬영·유포\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -219,30 +317,14 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 14:11",
-      "summary1": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
-      "summary2": "지난해 10월 경주 한미 정상회담의 핵심 성과로 꼽혔던 핵추진잠수함 도입과 원자력 협력에 관한 양국 간 협상이 1년여의 지체 끝에 다시 움직이게 됐다.대미 투자 이행 지연과 한미 간 정보공유 문제가 안보 협상의 걸림돌로 작용했지만, 최근 양국 간 협의를 통해 이러한 문제들이 해결되는 방향으로 진전되면서다.미국 플로리다주 팜비치 마러라고에서 18일(현지시간) 열린 한미 정상회담을 계기로 양국은 안보 현안에 대한 협의를 가속하겠다는 의지를 정상 차원에서 재확인했다.경주에서 마련한 정치적 합의를 구체적인 제도와 절차로 옮기는 작업이 내",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450470",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+      "id": 20,
+      "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-19 14:04",
-      "summary1": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+      "summary1": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -251,45 +333,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 14:01",
-      "summary1": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
-      "summary2": "삼성전자의 1천330억달러와 SK하이닉스의 440억달러. 도널드 트럼프 미국 대통령이 한국과의 무역 불균형 문제를 재차 제기하자 우리 정부가 꺼내 든 카드는 다름 아닌 반도체였다.지난해 관세 협상을 통해 3천500억달러 규모의 대미 투자라는 큰 틀의 합의를 끌어냈지만, 이후에도 확대되는 미국의 대한(對韓) 무역적자가 한미 경제외교의 새로운 현안으로 부상하면서다.인공지능(AI) 산업의 성장에 힘입은 반도체 수출 호조가 역설적으로 한국의 통상 부담을 키우는 상황에서, 우리 정부는 기업들의 현지 투자와 미국산 에너지 구매 확대를 통해",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450469",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "靑 \"기업 대미 투자, 3천500억弗 정부 약속과 별개…강제되는 것 아냐\"",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 13:51",
-      "summary1": "靑 \"기업 대미 투자, 3천500억弗 정부 약속과 별개…강제되는 것 아냐\"",
-      "summary2": "청와대가 삼성전자와 SK하이닉스 등 국내 기업들의 대미 투자는 지난해 한미 간 합의한 3천500억달러 규모의 투자 약속과 별개라는 입장을 밝혔다.미국의 대한(對韓) 무역적자 해소 방안으로 신규 반도체 투자 등이 논의됐지만, 개별 기업의 필요에 따른 경영 판단의 영역인 만큼 추가적인 투자가 강제되는 것은 아니라는 설명이다.청와대 고위 관계자는 18일(현지시간) 미국 플로리다주 마이애미에 마련된 프레스센터에서 열린 한미 정상회담 결과 브리핑에서 \"기업의 대미 투자는 정부가 약속한 2천억달러 규모의 투자와 조선 분야 투자 등과는 별개\"",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450468",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 21,
       "title": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -305,7 +349,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -321,7 +365,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "JP모건 선정 '유망 기술주 톱10' - 비즈니스플러스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -337,7 +381,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 - CEO Economy",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -353,7 +397,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -369,7 +413,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "李대통령 \"우리 스스로 방어해야\"…트럼프는 '미군 철수' 엄포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -385,7 +429,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "골드만삭스 “美 연기금, 연말까지 약 630억달러어치 주식 매수 전망” - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -401,7 +445,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -417,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "홋카이도 규모 7.4 지진…日기상청 \"향후 일주일 주의\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -433,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -451,23 +495,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 09:30",
-      "summary1": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121885806",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 31,
       "title": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 - ABC뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -485,7 +513,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -501,7 +529,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 - 한국신용신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -517,7 +545,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -533,7 +561,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -549,7 +577,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "삼성전자·SK하이닉스 목표주가 격차, 메모리 호황 전망에 갈려 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -565,38 +593,6 @@
         "000660",
         "005930"
       ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 08:39",
-      "summary1": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199903i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-19 08:32",
-      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary2": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
       "scraped": false
     }
   ]
