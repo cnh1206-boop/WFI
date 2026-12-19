@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 20:00 KST",
+  "updated_at": "2026-12-19 21:00 KST",
   "articles": [
     {
       "id": 1,
@@ -115,6 +115,22 @@
     },
     {
       "id": 8,
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 21:00",
+      "summary1": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "summary2": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +146,23 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
+      "title": "\"일본행 비행기표까지 끊었는데\"…日 스키장에 무슨 일이",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-19 19:52",
+      "summary1": "\"일본행 비행기표까지 끊었는데\"…日 스키장에 무슨 일이",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121904387",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "Trump presses South Korea on trade gap, troop costs at summit",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +194,25 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
+      "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "네이버페이 머니스토리",
+      "date": "2026-12-19 19:10",
+      "summary1": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
+      "summary2": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) 네이버페이 머니스토리",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRXBZQ18zVGlib1ZWZDFWUWxKSkM0R2RlamFwNVo2Z3lkVnpSdzhZWGplM0VFNDkxbGhYSDJzY2paVzlJVE1Jal91QnBTWmVRY2NoZkRZTFU?oc=5",
+      "related_tickers": [
+        "AAPL"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,25 +244,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "네이버페이 머니스토리",
-      "date": "2026-12-19 17:14",
-      "summary1": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
-      "summary2": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) 네이버페이 머니스토리",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRXBZQ18zVGlib1ZWZDFWUWxKSkM0R2RlamFwNVo2Z3lkVnpSdzhZWGplM0VFNDkxbGhYSDJzY2paVzlJVE1Jal91QnBTWmVRY2NoZkRZTFU?oc=5",
-      "related_tickers": [
-        "AAPL"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 16,
       "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -228,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -246,7 +278,23 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 16:32",
+      "summary1": "Anthropic expands Claude safeguards on AI research",
+      "summary2": "Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -262,7 +310,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -280,7 +328,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "앤트로픽, 처음으로 시가총액 2조달러 돌파",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -296,7 +344,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -312,7 +360,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -328,7 +376,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -344,7 +392,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -363,7 +411,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -379,7 +427,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -395,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -413,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -429,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -445,7 +493,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -464,7 +512,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "'아역 출신' 유명배우, 성폭행 혐의 체포…\"집단 음란행위\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -480,7 +528,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -496,7 +544,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -512,12 +560,12 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
+      "media": "CNBC Finance",
       "date": "2026-12-19 13:28",
       "summary1": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary2": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
@@ -528,7 +576,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "JP모건 선정 '유망 기술주 톱10' - 비즈니스플러스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -540,54 +588,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2N1FybHAyQmdnZ1VDdGpUck4tSU55U1NwVWhBLXdUb3V1TWthcU9PWnQyRFhneFpMUGZleDJ1dm9PdWpmWUR6OWFwZU1pMkp4SE51UlJYN2ZRaWJGSTNhcktReGkySU12dVZPMTlMcw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" - 블루밍비트",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "블루밍비트",
-      "date": "2026-12-19 12:19",
-      "summary1": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" - 블루밍비트",
-      "summary2": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" 블루밍비트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OanZpZ2p5VVNPR2cxaXJkVHJTV0Y0cWIyUkttR1RsS2xSYzJvdWFNUVg5RGkzQzNJU0RZRlNDbDBCM0FsRVlFNWFEVzRpbjNV?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 - CEO Economy",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "CEO Economy",
-      "date": "2026-12-19 12:16",
-      "summary1": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 - CEO Economy",
-      "summary2": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 CEO Economy",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IMjJCTVRyalRpQ1VQUUtMVWg3WXJnV3ZtM0EwNnpCOFlLYU5PUmxtX1V1MmtVZk51bnM0M191Q2lHSUJYLTR1UGxZWWhfN2tnVlpfakJaV0MwQjdIRUQ5c0ZvMmdHaG9I?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 12:14",
-      "summary1": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121901987",
       "related_tickers": [],
       "scraped": false
     }
