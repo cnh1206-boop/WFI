@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 13:01 KST",
+  "updated_at": "2026-12-19 14:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -14,8 +14,8 @@
       "as_of": "2026-12-18",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 6803049000,
-        "volume_ratio_20d": 122.0
+        "latest_volume": 8882850000,
+        "volume_ratio_20d": 156.4
       },
       "short_selling": null,
       "credit_balance": null,
@@ -34,8 +34,8 @@
       "as_of": "2026-12-18",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 12719463000,
-        "volume_ratio_20d": 128.9
+        "latest_volume": 13357710000,
+        "volume_ratio_20d": 135.0
       },
       "short_selling": null,
       "credit_balance": null,
@@ -67,8 +67,8 @@
       "region": "미국",
       "ticker": "^SOX",
       "market": "INDEX",
-      "price": 10194.4121,
-      "change": 14.3818,
+      "price": 10194.4102,
+      "change": 14.3799,
       "change_percent": 0.1413,
       "currency": "POINTS",
       "as_of": "2026-12-18",
@@ -94,7 +94,7 @@
       "as_of": "2026-12-18",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 1240573574,
+        "latest_volume": 1240570000,
         "volume_ratio_20d": 173.6
       },
       "short_selling": null,
