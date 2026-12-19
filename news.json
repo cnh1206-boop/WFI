@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-20 04:00 KST",
+  "updated_at": "2026-12-20 05:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 05:00",
+      "summary1": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "summary2": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,57 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 04:31",
+      "summary1": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "summary2": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 04:31",
+      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-20 03:21",
+      "summary1": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
+      "summary2": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0hyQnE2bW9VXzNBZVNUN0JJeGRUaGxLcjFqbkVzdkt3Y18wZ0xjT0pIQ1NVaE5JNlBrRVFDanBrWWxZeEdWLUVwUWpxd2NYcEJnbE1Wd19qc1pINGpxeGF4TEhDcnctTXd2Q0x5VnZzUTAwUDdta3RTWW1WbzlacDVVdlBVWWZrV3pqR3V4VG1Eb3cyU0xWMExhMWN1elBlMGZRR24zS1VuQ2FnRmpZRmZNcXlRZzhnZGhqZE5CdlAtNXA1VmNjMkhMcUdTQQ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 6,
       "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +132,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "여학생은 마라탕, 직장인은 챗GPT…달라진 고정지출, 소비자물가 편입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +164,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +180,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 12,
       "title": "삼성전자·SK하이닉스 주가 전망, 마이크론 6.22% 하락의 배경 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -133,7 +199,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +215,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 14,
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -165,7 +231,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 15,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -181,7 +247,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -197,55 +263,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 00:00",
-      "summary1": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "summary2": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 00:00",
-      "summary1": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary2": "“I cannot get my head around spending.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 00:00",
-      "summary1": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-      "summary2": "How to prepare your kids for those pervasive consumer installment loans.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 17,
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -261,7 +279,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -277,7 +295,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -293,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -311,7 +329,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -323,22 +341,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12238347",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 - CBC뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "CBC뉴스",
-      "date": "2026-12-19 22:15",
-      "summary1": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 - CBC뉴스",
-      "summary2": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 CBC뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EUl9PRVRjOXNpdWhyWWRycWRhOVZvc25DRVBORTlVNUhvTUpMa2JHamQ1eGR3VWVnc0VVRzBsUzBlM0JLcDdyemtqSnp1cXZMQlF0d2pQb0wyQVZOR1ZOOGdLVQ?oc=5",
       "related_tickers": [],
       "scraped": false
     },
