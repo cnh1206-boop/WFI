@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:00 KST",
+  "updated_at": "2026-12-19 15:00 KST",
   "articles": [
     {
       "id": 1,
@@ -26,7 +26,7 @@
       "media": "매일경제 경제",
       "date": "2026-12-19 20:48",
       "summary1": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
-      "summary2": "“한국에 무역적자 900억 달러” 적자 줄이려고 안보현안 거론 추가 대미투자 압박 의중 담긴듯도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통령과의 한미정상회담 첫 시작부..",
+      "summary2": "“한국에 무역적자 900억달러” 적자 줄이려고 안보현안 거론 추가 대미투자 압박 의중 담긴듯도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통령과의 한미정상회담 첫 시작부터..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12238336",
@@ -153,6 +153,124 @@
     },
     {
       "id": 10,
+      "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 14:53",
+      "summary1": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+      "summary2": "지난해 3천500억달러 규모의 대미 투자 약속으로 큰 고비를 넘긴 한미 통상협상이 새로운 국면에 접어들었다.관세율과 투자 규모를 둘러싼 협상이 일단락된 자리에 미국의 대한(對韓) 무역적자라는 보다 구조적인 문제가 등장하면서다.도널드 트럼프 미국 대통령이 무역적자 문제를 주한미군 주둔 비용과 결부해 제기하면서 한국으로서는 수출 확대와 무역흑자 관리라는 상충할 수 있는 두 가지 과제를 동시에 안게 됐다.특히 반도체를 중심으로 한 우리 기업의 수출 경쟁력 강화가 미국의 통상 압박을 키우는 요인으로 작용하고 있다는 점에서 향후 대미 경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450472",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "경주에선 합의문, 마러라고에선 신뢰…李·트럼프의 '라이브러리 바' 외교",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 14:41",
+      "summary1": "경주에선 합의문, 마러라고에선 신뢰…李·트럼프의 '라이브러리 바' 외교",
+      "summary2": "도널드 트럼프 미국 대통령이 이재명 대통령을 이끌고 향한 곳은 마러라고의 '라이브러리 바(Library Bar)'였다.트럼프 대통령이 평소 가까운 지인들을 접대하는 공간이다. 외국 정상과의 회담 장소로 활용되는 경우는 드물다는 게 청와대의 설명이다.예정에 없던 장소 이동에 급히 테이블과 의자가 마련됐다. 트럼프 대통령은 직접 참석자들의 자리를 챙기고 '오르되브르(Hors d'oeuvre·식전에 제공되는 간단한 음식)'를 가져오도록 했다.소시지와 생선, 카나페 등 간단한 다과와 음료를 나누며 두 정상은 한 시간 넘게 격의 없는 대화",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450471",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "미디어원",
+      "date": "2026-12-19 14:34",
+      "summary1": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
+      "summary2": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 미디어원",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "'아역 출신' 유명배우, 성폭행 혐의로 체포…\"집단 음란행위에 영상 촬영·유포\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-19 14:16",
+      "summary1": "'아역 출신' 유명배우, 성폭행 혐의로 체포…\"집단 음란행위에 영상 촬영·유포\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121902687",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 14:11",
+      "summary1": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
+      "summary2": "지난해 10월 경주 한미 정상회담의 핵심 성과로 꼽혔던 핵추진잠수함 도입과 원자력 협력에 관한 양국 간 협상이 1년여의 지체 끝에 다시 움직이게 됐다.대미 투자 이행 지연과 한미 간 정보공유 문제가 안보 협상의 걸림돌로 작용했지만, 최근 양국 간 협의를 통해 이러한 문제들이 해결되는 방향으로 진전되면서다.미국 플로리다주 팜비치 마러라고에서 18일(현지시간) 열린 한미 정상회담을 계기로 양국은 안보 현안에 대한 협의를 가속하겠다는 의지를 정상 차원에서 재확인했다.경주에서 마련한 정치적 합의를 구체적인 제도와 절차로 옮기는 작업이 내",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450470",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-19 14:04",
+      "summary1": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121902597",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-19 14:01",
+      "summary1": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
+      "summary2": "삼성전자의 1천330억달러와 SK하이닉스의 440억달러. 도널드 트럼프 미국 대통령이 한국과의 무역 불균형 문제를 재차 제기하자 우리 정부가 꺼내 든 카드는 다름 아닌 반도체였다.지난해 관세 협상을 통해 3천500억달러 규모의 대미 투자라는 큰 틀의 합의를 끌어냈지만, 이후에도 확대되는 미국의 대한(對韓) 무역적자가 한미 경제외교의 새로운 현안으로 부상하면서다.인공지능(AI) 산업의 성장에 힘입은 반도체 수출 호조가 역설적으로 한국의 통상 부담을 키우는 상황에서, 우리 정부는 기업들의 현지 투자와 미국산 에너지 구매 확대를 통해",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450469",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "靑 \"기업 대미 투자, 3천500억弗 정부 약속과 별개…강제되는 것 아냐\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -171,71 +289,23 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "靑 \"알래스카 투자 초기 검토 단계…경제적 합리성 있어야\"",
+      "id": 18,
+      "title": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 13:47",
-      "summary1": "靑 \"알래스카 투자 초기 검토 단계…경제적 합리성 있어야\"",
-      "summary2": "청와대가 미국 알래스카 액화천연가스(LNG) 프로젝트에 대한 한국의 투자 참여 여부는 여전히 초기 검토 단계에 있다며 경제적 합리성을 토대로 투자 여부를 결정하겠다는 입장을 재확인했다.미국의 대한(對韓) 무역적자 해소 방안으로 미국산 에너지 구매 확대 가능성을 제시한 것 역시 알래스카 프로젝트에 대한 투자와는 별개의 사안이라고 선을 그었다.청와대 고위 관계자는 18일(현지시간) 미국 플로리다주 마이애미에 마련된 프레스센터에서 열린 한미 정상회담 결과 브리핑에서 알래스카 투자와 관련, \"현재는 초기 검토 단계로 향후 자료를 확보해",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-19 13:39",
+      "summary1": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450467",
+      "source_url": "https://www.hankyung.com/article/2026121902397",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "靑 \"트럼프 주한미군 철수·무역적자 발언, 과도한 해석 삼가야\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 13:42",
-      "summary1": "靑 \"트럼프 주한미군 철수·무역적자 발언, 과도한 해석 삼가야\"",
-      "summary2": "청와대는 도널드 트럼프 미국 대통령이 이재명 대통령과의 정상회담을 앞두고 주한미군 철수 가능성을 언급한 데 대해 무역적자 문제를 제기하는 과정에서 나온 발언이라며 과도한 해석을 경계했다.청와대 고위 관계자는 18일(현지시간) 미국 플로리다주 마이애미에 마련된 프레스센터에서 열린 한미 정상회담 결과 브리핑에서 트럼프 대통령의 주한미군 관련 발언에 대해 \"주로 무역적자와 관련해서 나온 말씀으로 이해된다\"고 밝혔다.이 관계자는 \"한반도 정세나 안보 구도에 따른 발언이라기보다는 상당한 규모의 무역적자가 발생하는 상황에서 미국이 비용을 들",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450466",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "靑 \"한미, 핵잠·원자력 안보 협상 내년 초 재개 추진…협의 가속화 공감대\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 13:38",
-      "summary1": "靑 \"한미, 핵잠·원자력 안보 협상 내년 초 재개 추진…협의 가속화 공감대\"",
-      "summary2": "한국과 미국이 핵추진잠수함 도입과 원자력 협력 등 지난해 경주 정상회담에서 합의한 안보 현안에 대한 실무 협의를 내년 초 재개하는 방안을 추진한다.지난 1년여간 협상이 지체된 만큼 핵추진잠수함 도입에 필요한 양자협정 체결과 국제원자력기구(IAEA) 관련 절차 등 후속 작업에도 속도를 내기로 했다.청와대 고위 관계자는 18일(현지시간) 미국 플로리다주 마이애미에 마련된 프레스센터에서 열린 한미 정상회담 결과 브리핑에서 \"안보 현안을 본격적으로 논의해 나가자는 데 정상 차원의 의견 일치가 있었다\"고 밝혔다.이 관계자는 \"그간 정상 이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450465",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "韓, 美 무역적자 해소에 에너지 구매 확대·반도체 투자 제시",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 13:32",
-      "summary1": "韓, 美 무역적자 해소에 에너지 구매 확대·반도체 투자 제시",
-      "summary2": "한국 정부가 미국의 대(對)한국 무역적자 해소 방안으로 미국산 에너지 구매 확대와 신규 반도체 투자 등을 제시한 것으로 나타났다.지난해 한미 정상회담에서 합의한 대미 투자 약속을 충실히 이행하는 동시에 민간 기업의 신규 투자와 에너지 조달처 다변화 등을 통해 미국의 무역 불균형 문제 제기에 대응하겠다는 것이다.청와대 고위 관계자는 18일(현지시간) 미국 플로리다주 마이애미에 마련된 프레스센터에서 열린 한미 정상회담 결과 브리핑에서 \"미국의 무역적자 문제 제기에 대해 양국 간 기본적인 대응 방향에 대한 의견 교환이 있었다\"고 밝혔다",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450464",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 19,
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -251,7 +321,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "JP모건 선정 '유망 기술주 톱10' - 비즈니스플러스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -262,28 +332,12 @@
       "summary2": "JP모건 선정 '유망 기술주 톱10' 비즈니스플러스",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NSlVzVVMwVDYxaGV1UDhUYVA5cHI2RE9ucjNCb3BIMG5BcUpjUGk3cXNCOVJFLUY2NjhOT3RuU0lmTERVNDhiNzZhT0Q3RnI0eU9MYV9GOEtvVWt0aXlib2RQZjdlZTlKYmJ5Zmp3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2N1FybHAyQmdnZ1VDdGpUck4tSU55U1NwVWhBLXdUb3V1TWthcU9PWnQyRFhneFpMUGZleDJ1dm9PdWpmWUR6OWFwZU1pMkp4SE51UlJYN2ZRaWJGSTNhcktReGkySU12dVZPMTlMcw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" - 블루밍비트",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "블루밍비트",
-      "date": "2026-12-19 12:19",
-      "summary1": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" - 블루밍비트",
-      "summary2": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" 블루밍비트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OanZpZ2p5VVNPR2cxaXJkVHJTV0Y0cWIyUkttR1RsS2xSYzJvdWFNUVg5RGkzQzNJU0RZRlNDbDBCM0FsRVlFNWFEVzRpbjNV?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 21,
       "title": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 - CEO Economy",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -299,7 +353,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -315,7 +369,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "李대통령 \"우리 스스로 방어해야\"…트럼프는 '미군 철수' 엄포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -331,7 +385,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "골드만삭스 “美 연기금, 연말까지 약 630억달러어치 주식 매수 전망” - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -347,7 +401,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -363,7 +417,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "홋카이도 규모 7.4 지진…日기상청 \"향후 일주일 주의\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -379,7 +433,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -397,23 +451,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 10:00",
-      "summary1": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612199868i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 28,
       "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -429,7 +467,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 - ABC뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -447,7 +485,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -463,7 +501,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 - 한국신용신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -479,7 +517,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -495,7 +533,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -511,7 +549,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "삼성전자·SK하이닉스 목표주가 격차, 메모리 호황 전망에 갈려 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -530,7 +568,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -546,7 +584,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -558,38 +596,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-19 08:15",
-      "summary1": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121999907",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-19 08:14",
-      "summary1": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "summary2": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
       "related_tickers": [],
       "scraped": false
     }
