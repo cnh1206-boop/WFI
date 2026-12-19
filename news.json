@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 02:00 KST",
+  "updated_at": "2026-12-20 03:00 KST",
   "articles": [
     {
       "id": 1,
@@ -83,6 +83,22 @@
     },
     {
       "id": 6,
+      "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-20 02:26",
+      "summary1": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
+      "summary2": "도널드 트럼프 미국 대통령이 네 번째 한미 정상회담에서 꺼내 든 두 가지 경제 현안은 한국 외환시장에도 적지 않은 영향을 미칠 것으로 보인다.미국의 기준금리가 세계에서 가장 낮은 수준이 돼야 한다는 트럼프 대통령의 요구와 900억달러에 달한다고 주장한 대한(對韓) 무역적자 문제다.전자가 글로벌 달러화의 방향성을 좌우할 통화정책 변수라면 후자는 한국의 외환 수급에 직접적인 영향을 미칠 수 있는 통상 변수다.미국의 금리 인하가 달러 약세 요인으로 작용할 수 있지만, 무역 불균형 해소를 위한 한국의 대미 투자와 미국산 에너지 구매 확대",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450477",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "삼성전자·SK하이닉스 주가 전망, 마이크론 6.22% 하락의 배경 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -101,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -117,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -133,7 +149,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +165,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -165,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -197,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -213,7 +229,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -229,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -245,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -261,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -279,7 +295,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -295,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -311,7 +327,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -327,7 +343,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -343,7 +359,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -359,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "\"일본행 비행기표까지 끊었는데\"…日 스키장에 무슨 일이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -375,7 +391,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -391,7 +407,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -407,7 +423,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -423,7 +439,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -439,7 +455,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -457,7 +473,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -473,7 +489,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -491,7 +507,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "앤트로픽, 처음으로 시가총액 2조달러 돌파",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -507,7 +523,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -523,7 +539,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -539,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -555,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -571,22 +587,6 @@
         "000660",
         "005930"
       ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 15:04",
-      "summary1": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
-      "summary2": "이재명 대통령이 네 번째 한미 정상회담을 기념해 도널드 트럼프 미국 대통령에게 황금빛 드라이버를 비롯한 국산 골프용품을 선물했다.평소 골프를 즐기는 트럼프 대통령의 취향을 고려한 맞춤형 선물로, 한미동맹의 황금기를 열어가자는 의미도 담았다.19일 청와대에 따르면 이 대통령이 트럼프 대통령을 위해 준비한 선물은 특별 제작한 골프채와 골프공, 골프 모자 등 세 가지다.가장 눈길을 끄는 것은 황금빛 드라이버다.드라이버에는 '45, 47대 미국 대통령 도널드 트럼프'라는 문구를 각인했다.이재명 정부 출범 이후 한미동맹의 황금기를 열자는",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450473",
-      "related_tickers": [],
       "scraped": false
     }
   ]
