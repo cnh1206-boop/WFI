@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-19 17:00 KST",
+  "updated_at": "2026-12-19 18:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-20 02:57",
+      "summary1": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+      "summary2": "마이크론, 분기 역대 최대 실적 2분기 실적 가이던스 기대이하 주가 애프터마켓서 오히려 ‘뚝’ 코스피 혼조세 속 0.06% 하락세계 메모리 반도체 시장 3위인 미국 마이크론테크놀로..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12238408",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +146,23 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
+      "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-19 16:27",
+      "summary1": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121893846",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -148,7 +180,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "앤트로픽, 처음으로 시가총액 2조달러 돌파",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +244,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "애플의 첫 폴더블, 아이폰 듀오 공개... 애플식 환율은 논란 (09.12) - 네이버페이 머니스토리",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -230,7 +262,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -249,7 +281,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -265,7 +297,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -281,7 +313,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -299,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -315,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -334,7 +366,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -350,7 +382,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -369,7 +401,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "'아역 출신' 유명배우, 성폭행 혐의 체포…\"집단 음란행위\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -385,7 +417,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -401,7 +433,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -417,7 +449,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -433,7 +465,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "JP모건 선정 '유망 기술주 톱10' - 비즈니스플러스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -449,7 +481,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "美 증시 '큰손' 돌아오나...\"630억달러 규모 기관 매수 전망\" - 블루밍비트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -465,7 +497,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "금요일 거래서 달러인덱스 0.38% 상승… 금은 1.63% 내린 3,673.60달러 - CEO Economy",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -481,7 +513,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -497,7 +529,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "골드만삭스 “美 연기금, 연말까지 약 630억달러어치 주식 매수 전망” - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -513,7 +545,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -529,25 +561,7 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-19 10:00",
-      "summary1": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612189036i",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 35,
       "title": "공장 늘리는 삼성·하이닉스에 중국발 악재…빅테크 3사, 메모리 계약 축소 압박 - ABC뉴스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -565,7 +579,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -577,22 +591,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 - 한국신용신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국신용신문",
-      "date": "2026-12-19 08:47",
-      "summary1": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 - 한국신용신문",
-      "summary2": "437조 쏟아낸 美 빅테크…우량 회사채 수익률 정크본드 밑돌아 한국신용신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScEQ0NGJYUndvVGxTZDJqdTNXajFUTkZGSnBQeGFUVDJjSFk4bjZ4LThfd1VkVENRVlZmVm42cTNmeExKa0hBcVNRWWdxQ0E1YncwV2dHN0tPemdfZ2xIOGlNWFB4RVJRTDMw?oc=5",
       "related_tickers": [],
       "scraped": false
     }
