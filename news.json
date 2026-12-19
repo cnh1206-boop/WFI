@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-20 05:00 KST",
+  "updated_at": "2026-12-20 06:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 05:30",
+      "summary1": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary2": "“He’s promised to pay me back in full by the end of March.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-20 05:19",
+      "summary1": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
+      "summary2": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUXRVd3QwOVktekNSZVZoRkFzSTRmQ1loa0pvWkczU0Exa0lpenJRaERQaXhBU1JKZjVtVXdaSmFlSjA1YVp5ZEk4R3JLa0UzNHFnVUN2T2I1eUhuRUhkZ1VLb3Y1ci1qMVJHU3QtVlMzamhEamR3UWNmNDliYjR5Qno4LWVoTWRmV3oycUQwcW82UkZmbHNabkMxTzh5cmhBOTlkOUhnNThHaG5YMEJqX3lBY2FaVmNPTmhlVkRoOTh3aFdsaTJKb2MwZVI0VWJjaHpUZlBB?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 05:15",
+      "summary1": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary2": "“I cannot get my head around spending.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,25 +116,25 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
       "region": "한국",
       "media": "TIKR.com",
-      "date": "2026-12-20 03:21",
+      "date": "2026-12-20 04:07",
       "summary1": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
       "summary2": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix TIKR.com",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0hyQnE2bW9VXzNBZVNUN0JJeGRUaGxLcjFqbkVzdkt3Y18wZ0xjT0pIQ1NVaE5JNlBrRVFDanBrWWxZeEdWLUVwUWpxd2NYcEJnbE1Wd19qc1pINGpxeGF4TEhDcnctTXd2Q0x5VnZzUTAwUDdta3RTWW1WbzlacDVVdlBVWWZrV3pqR3V4VG1Eb3cyU0xWMExhMWN1elBlMGZRR24zS1VuQ2FnRmpZRmZNcXlRZzhnZGhqZE5CdlAtNXA1VmNjMkhMcUdTQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVG51T0FPV0xEY3ZTc0wzRExQSS1uT2dFWTR6a0lvZHlodGEzeVY4VmZMSXFVX3lvb0FOTVJGaG9fRHhMX01LcV9GVldRclZiSGZTZTdDNnFmYW8yb3VIb3VuYXlxcWdqV0x1a2JmMFoxRC1hRF9NNHg2Ulg5QjhrTjJBdld2SE5hTV9QdU9FQnZhR2VlbjRxX1l0ajU1ZjJ3VXRCYkpxQlJsR1g4Q2ZncFhvUG1FZ012Wm8xaFZpbGNmMk1tdFFzSXRrUm0?oc=5",
       "related_tickers": [
         "000660"
       ],
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
       "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -100,7 +150,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 10,
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -116,7 +166,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 11,
       "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -132,7 +182,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 12,
       "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -148,7 +198,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "여학생은 마라탕, 직장인은 챗GPT…달라진 고정지출, 소비자물가 편입",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +214,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "삼성전자·SK하이닉스 주가 전망, 마이크론 6.22% 하락의 배경 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -199,7 +249,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -215,7 +265,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -231,39 +281,7 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 00:30",
-      "summary1": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "summary2": "“He’s promised to pay me back in full by the end of March.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 00:13",
-      "summary1": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-      "summary2": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 18,
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -279,7 +297,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -295,7 +313,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -311,7 +329,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -329,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -345,7 +363,23 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
+      "title": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 - CBC뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "CBC뉴스",
+      "date": "2026-12-19 22:15",
+      "summary1": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 - CBC뉴스",
+      "summary2": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목 CBC뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EUl9PRVRjOXNpdWhyWWRycWRhOVZvc25DRVBORTlVNUhvTUpMa2JHamQ1eGR3VWVnc0VVRzBsUzBlM0JLcDdyemtqSnp1cXZMQlF0d2pQb0wyQVZOR1ZOOGdLVQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 24,
       "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -361,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -377,7 +411,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -393,7 +427,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "\"일본행 비행기표까지 끊었는데\"…日 스키장에 무슨 일이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -409,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -425,7 +459,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -441,7 +475,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -457,7 +491,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -473,7 +507,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -491,7 +525,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -507,7 +541,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -525,7 +559,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "앤트로픽, 처음으로 시가총액 2조달러 돌파",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -541,7 +575,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -553,38 +587,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026121903417",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 15:25",
-      "summary1": "李대통령 \"한미동맹 황금기 함께 열겠다…조만간 한국서 다시 만나길\"",
-      "summary2": "이재명 대통령은 도널드 트럼프 미국 대통령과의 네 번째 정상회담을 마친 뒤 \"두텁게 쌓아온 한미의 우정과 신뢰를 바탕으로 역사적 합의를 차근차근 이행하며 한미동맹의 황금기를 함께 열어가겠다\"고 밝혔다.이 대통령은 19일(현지시간) 엑스(X·옛 트위터)에 \"미국 마러라고에서 트럼프 대통령님과 만나 한미동맹 발전과 한반도 평화 정착 방안을 깊이 논의하는 자리를 마쳤다\"며 이같이 말했다.이 대통령은 \"지난해 경주에서 합의한 핵추진잠수함 연료 조달, 민간 원자력 농축·재처리, 조선 협력이 실질적 진전을 이루도록 양측이 긴밀히 협력해 나가",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450475",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-19 15:21",
-      "summary1": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
-      "summary2": "이재명 대통령은 지난해 경주에서 맺은 약속의 이행을 원했고, 도널드 트럼프 미국 대통령은 새로운 청구서를 꺼내 들었다.당초 배석자 명단에 없던 하워드 러트닉 미국 상무부 장관의 등장은 이번 회담에서 미국이 어디에 방점을 두고 있는지를 보여주는 상징적인 장면이었다.한국은 핵추진잠수함과 원자력 등 1년여간 지체된 안보 협상의 정상화에 주력했지만, 미국은 대한(對韓) 무역적자 해소와 한국 기업들의 대미 투자에 관심을 보였다.18일(현지시간) 미국 플로리다주 팜비치 마러라고에서 열린 네 번째 한미 정상회담은 양국이 추구하는 동맹 현대화의",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450474",
       "related_tickers": [],
       "scraped": false
     }
