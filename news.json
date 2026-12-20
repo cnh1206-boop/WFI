@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 00:01 KST",
+  "updated_at": "2026-12-21 01:01 KST",
   "articles": [
     {
       "id": 1,
@@ -168,6 +168,54 @@
     },
     {
       "id": 11,
+      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-21 00:30",
+      "summary1": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "summary2": "Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-21 00:01",
+      "summary1": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "summary2": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "금리 떨어지자 장기채 샀는데…이번엔 인버스 ETF로 몰렸다 - 핀포인트뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "핀포인트뉴스",
+      "date": "2026-12-21 00:00",
+      "summary1": "금리 떨어지자 장기채 샀는데…이번엔 인버스 ETF로 몰렸다 - 핀포인트뉴스",
+      "summary2": "금리 떨어지자 장기채 샀는데…이번엔 인버스 ETF로 몰렸다 핀포인트뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOGNTRnhkVnFtbno0ZnRLTlRaX0txb05rV2hleUl6NWhOSTZzM1BoU1pzOGhpRGRnbWdPdExjQkFscHZLVHg0cDhPLWluVFRVN1Z4QTBMblpWaktfbzR2MkFsNDNBbTRYTUpQaEl6R2xPbkXSAXdBVV95cUxQejFwSjZVYVVHdnBPMlo2VkdVSWxoaXZnYUdoNHhkZ05jTGNRcXppWXE4MkdScnJCRGlZaVRDT1F3dUVkZjc4WjY0TUgtRk9HX0I0SUFDVEZvSk1KTzRtVWxpeDlJUVkzazltQU1nbVhyVGZJMmRiVQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -183,7 +231,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -199,7 +247,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -215,7 +263,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -231,7 +279,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -247,7 +295,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -263,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -279,23 +327,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-20 22:04",
-      "summary1": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "summary2": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 21,
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -311,23 +343,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-20 22:00",
-      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 22,
       "title": "[서학개미 레이더] 미 국채 10년물 4.98%, 2027년 전망 갈렸다 - 코인리더스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -343,7 +359,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "이형일, 경제현안간담회서 산업부·노동부와 초광역특구 추진 논의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -359,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "당정 \"원활한 공공기관 이전 위해 법률 개정…지방 이전 속도감 있게 추진\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -375,7 +391,25 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
+      "title": "[2027 운용전략][신한자산운용] \"이제부턴 AI 검증의 시기…확인된 숫자에 투자하라\" : 네이버 블로그 - Naver Blog",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "Naver Blog",
+      "date": "2026-12-20 18:23",
+      "summary1": "[2027 운용전략][신한자산운용] \"이제부턴 AI 검증의 시기…확인된 숫자에 투자하라\" : 네이버 블로그 - Naver Blog",
+      "summary2": "[2027 운용전략][신한자산운용] \"이제부턴 AI 검증의 시기…확인된 숫자에 투자하라\" : 네이버 블로그 Naver Blog",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXNTdy1ma0M0czdYWnRlcHdPd0Y0OXBVcmRUT1FyVXlkTVFkSXowc2Q4eVBNSU1qaEFRM1M2SG43YlFiZTVteFpjWVpwenAzOXN2aGswMGlpbWs3WHo2ZlRPdmoxaHRMV0VnZjBSV1pZSnduQkF0c2hqai1pMDd4SUdnSEVXR2F4cGJ1OWc1NA?oc=5",
+      "related_tickers": [
+        "035420"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 26,
       "title": "당정 \"경제 선순환 위해 지혜 모아야…정년 연장, 청년 목소리 듣겠다\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -391,7 +425,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "차익실현·美국채금리에 변동성↑…코스피, 한때 7,100선까지 밀려(종합) - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -407,7 +441,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관 - 이투데이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -423,7 +457,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -439,7 +473,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -455,7 +489,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "중국 증시, 올해 월가 낙관론 빗나갔지만…내년 또 상승 베팅 - 아주경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -471,7 +505,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "삼성전자, CES 2027서 의류 관리 기능 강화한 세탁건조기 공개 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -490,7 +524,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "하나증권, 2차전지 비중확대 의견 제시… ESS 수주 우려 걷혔지만 내년 이익 눈높이는 낮춰야 - 한국면세뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -506,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입 - 산경투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -522,23 +556,7 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 - 재경일보",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "재경일보",
-      "date": "2026-12-20 13:04",
-      "summary1": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 - 재경일보",
-      "summary2": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 재경일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NcG5ZcGMwM0JwNkZrb044M0Zib0Z6NlI1bzlrY05xTEJxeGJMSHBFWERZa0lROHFwSzRXZTRwV3ZfM2xUaXNDZmFFYw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 35,
       "title": "옴디아, 내년 D램 가격 상승률 전망 40.9%로 상향 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -556,7 +574,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "방송인 이현이, 삼성전자 부장인 남편보다 수입 많아 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -571,24 +589,6 @@
       "related_tickers": [
         "000660",
         "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "TIKR.com",
-      "date": "2026-12-20 10:18",
-      "summary1": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
-      "summary2": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVZiT0ZibGtBQVFQSl8tcF9JcXVMdlBDZmpEemU1emJQdVUwQzBkRV8xSndISEV1QUh0a1ZvbmdxcUwzN0dMc01xZ3cwaVpRYUZMeWd1THlSa3E1N3pLY2RhbG4xNE9jMVhEb1pzYmFvR09QV2xpSEZ4bjViRDg2WkZZc19zMlpRQkV2OVU1VGxGMzVjNDNLTXR6U01OTDI2VWNNYWs3T1JScms3ZWk0eUlnRFhuNWFhTkFDb2o0d3AwVlZfVFF3QUltRlBLaVVzVnpoMQ?oc=5",
-      "related_tickers": [
-        "000660"
       ],
       "scraped": false
     }
