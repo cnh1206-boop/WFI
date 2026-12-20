@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-21 04:01 KST",
+  "updated_at": "2026-12-21 05:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-21 04:30",
+      "summary1": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary2": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-21 04:06",
+      "summary1": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary2": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,23 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-21 03:19",
-      "summary1": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary2": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 3,
+      "id": 4,
       "title": "3 big things we're watching in the holiday-shortened trading week ahead",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -62,22 +78,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
-      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-21 02:39",
-      "summary1": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-      "summary2": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "related_tickers": [],
       "scraped": false
     },
