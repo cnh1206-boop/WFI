@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:00 KST",
+  "updated_at": "2026-12-20 19:00 KST",
   "articles": [
     {
       "id": 1,
@@ -168,6 +168,118 @@
     },
     {
       "id": 11,
+      "title": "'명품 제국' 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 18:31",
+      "summary1": "'명품 제국' 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122012351",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 18:27",
+      "summary1": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122013031",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 18:26",
+      "summary1": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122013041",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "국힘 필리버스터 예고…일몰 법안 비상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 18:24",
+      "summary1": "국힘 필리버스터 예고…일몰 법안 비상",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122012401",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 18:15",
+      "summary1": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122011931",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "[속보] \"美상원, 국방수권법안 처리 제동\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-20 18:06",
+      "summary1": "[속보] \"美상원, 국방수권법안 처리 제동\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122013317",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "\"무역적자 해결 못하면 미군 철수\"…트럼프, 한국에 '초강수'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-20 17:48",
+      "summary1": "\"무역적자 해결 못하면 미군 철수\"…트럼프, 한국에 '초강수'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122013081",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "당정 \"경제 선순환 위해 지혜 모아야…정년 연장, 청년 목소리 듣겠다\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -183,7 +295,23 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 19,
+      "title": "차익실현·美국채금리에 변동성↑…코스피, 한때 7,100선까지 밀려(종합) - 매일경제 마켓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "매일경제 마켓",
+      "date": "2026-12-20 17:15",
+      "summary1": "차익실현·美국채금리에 변동성↑…코스피, 한때 7,100선까지 밀려(종합) - 매일경제 마켓",
+      "summary2": "차익실현·美국채금리에 변동성↑…코스피, 한때 7,100선까지 밀려(종합) 매일경제 마켓",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aR3dqZG9zV3JTemhrdWtTRkRsX3dqRlB3VEpfdWhzNW9lVmJIQWdEN09tRlNZclpqdDYtY3l0b0JwNnVLbFZSVEJEM2lzc0xRRGc?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "英 명문대 동성애자 총장, 학생과 '부적절 관계' 의혹에 직무 중단",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -199,7 +327,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관 - 이투데이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -215,23 +343,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "코스피200 상장사 4곳 중 1곳...내년에 감사위원 절반 이상 바뀐다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 17:00",
-      "summary1": "코스피200 상장사 4곳 중 1곳...내년에 감사위원 절반 이상 바뀐다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612200768i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 22,
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -247,23 +359,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "VIP는 왜 최대 주주측 지분 60%인 LF를 상대로 주주 행동주의를 개시했나",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 16:53",
-      "summary1": "VIP는 왜 최대 주주측 지분 60%인 LF를 상대로 주주 행동주의를 개시했나",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612163978i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 23,
       "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -279,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 24,
       "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -295,7 +391,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 25,
       "title": "중국 증시, 올해 월가 낙관론 빗나갔지만…내년 또 상승 베팅 - 아주경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -311,7 +407,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 26,
       "title": "'일왕 외동딸' 아이코도 왕이 될 수 없다…日서 불붙은 논쟁",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -327,7 +423,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 27,
       "title": "\"명품백이 5만원이라니 실화야?\"…장사 대박 난 '이곳'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -343,39 +439,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "금값 34%나 폭락하자…한은, 13년 만에 결단 내렸다 [투자톡]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 16:00",
-      "summary1": "금값 34%나 폭락하자…한은, 13년 만에 결단 내렸다 [투자톡]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121882356",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
-      "title": "\"해저케이블 성장 기대\"…LS마린솔루션, 영업이익 전망치 22.8% ↑",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 15:53",
-      "summary1": "\"해저케이블 성장 기대\"…LS마린솔루션, 영업이익 전망치 22.8% ↑",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612201112i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 28,
       "title": "엔비디아 이사회 \"젠슨 황 복귀 불가피했다.…베선트 접촉 첫 인정\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -393,39 +457,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "로빈후드, AI에 주식·코인 거래 맡긴다…그록은 투자자 승인도 필요 없어",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 15:33",
-      "summary1": "로빈후드, AI에 주식·코인 거래 맡긴다…그록은 투자자 승인도 필요 없어",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612201084i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "중국 옷 입고 30분씩 기다린다는데…20대들 몰린 '이곳'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 15:26",
-      "summary1": "중국 옷 입고 30분씩 기다린다는데…20대들 몰린 '이곳'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122010787",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 29,
       "title": "금투협, 종투사 리포트 '중소형주' 25% 의무화 추진",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -441,7 +473,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "하나증권, 2차전지 비중확대 의견 제시… ESS 수주 우려 걷혔지만 내년 이익 눈높이는 낮춰야 - 한국면세뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -457,23 +489,7 @@
       "scraped": false
     },
     {
-      "id": 29,
-      "title": "조희대 탄핵 정국에…필리버스터 예고한 野",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 14:17",
-      "summary1": "조희대 탄핵 정국에…필리버스터 예고한 野",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612201031i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
+      "id": 31,
       "title": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입 - 산경투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -489,7 +505,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 - 재경일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -505,7 +521,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑] - 헤럴드경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -521,7 +537,25 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
+      "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-20 10:18",
+      "summary1": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
+      "summary2": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVZiT0ZibGtBQVFQSl8tcF9JcXVMdlBDZmpEemU1emJQdVUwQzBkRV8xSndISEV1QUh0a1ZvbmdxcUwzN0dMc01xZ3cwaVpRYUZMeWd1THlSa3E1N3pLY2RhbG4xNE9jMVhEb1pzYmFvR09QV2xpSEZ4bjViRDg2WkZZc19zMlpRQkV2OVU1VGxGMzVjNDNLTXR6U01OTDI2VWNNYWs3T1JScms3ZWk0eUlnRFhuNWFhTkFDb2o0d3AwVlZfVFF3QUltRlBLaVVzVnpoMQ?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 35,
       "title": "[美 의존 보고서①] 반도체가 연 수출 1조달러 시대…AI 호황에도 깊어진 성장 편중 - 투데이신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -537,23 +571,7 @@
       "scraped": false
     },
     {
-      "id": 34,
-      "title": "국고채 강세에 ‘단기 과열’ 경계…단기채·인버스 ETF로 자금 - 공감신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "공감신문",
-      "date": "2026-12-20 08:35",
-      "summary1": "국고채 강세에 ‘단기 과열’ 경계…단기채·인버스 ETF로 자금 - 공감신문",
-      "summary2": "국고채 강세에 ‘단기 과열’ 경계…단기채·인버스 ETF로 자금 공감신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVHhBZS03OU04ZXVIblEyZ3R6d3pRY1JXRVJMVHVxZGplSm1meGVBRmdxLVdlY3hKbTdJS1ZHTGdaNExuRFpKQ0tOTkJzY0VEWHBqQThmdkQtbFl2RTA3cFk2bFFmN0xf?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
+      "id": 36,
       "title": "“양자컴퓨팅 임금님은 벌거벗었다”…아이온큐·리게티·IBM의 현주소는 - 글로벌이코노믹",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -568,22 +586,6 @@
       "related_tickers": [
         "IONQ"
       ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-20 08:05",
-      "summary1": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "summary2": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-      "related_tickers": [],
       "scraped": false
     }
   ]
