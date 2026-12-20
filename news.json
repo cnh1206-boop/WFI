@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 21:00 KST",
+  "updated_at": "2026-12-20 22:00 KST",
   "articles": [
     {
       "id": 1,
@@ -168,6 +168,70 @@
     },
     {
       "id": 11,
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-20 22:00",
+      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-20 21:33",
+      "summary1": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "summary2": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-20 21:30",
+      "summary1": "New Berkshire buys push its Delta stake above 10%",
+      "summary2": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 21:00",
+      "summary1": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122010427",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -183,7 +247,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "[서학개미 레이더] 미 국채 10년물 4.98%, 2027년 전망 갈렸다 - 코인리더스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -199,7 +263,23 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 17,
+      "title": "\"우산을 파이프로 착각\"…한국계 교사에 총 쏜 美 요원",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-20 20:43",
+      "summary1": "\"우산을 파이프로 착각\"…한국계 교사에 총 쏜 美 요원",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122014117",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "이형일, 경제현안간담회서 산업부·노동부와 초광역특구 추진 논의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -215,7 +295,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -231,7 +311,23 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
+      "title": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-20 20:21",
+      "summary1": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122014237",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "당정 \"원활한 공공기관 이전 위해 법률 개정…지방 이전 속도감 있게 추진\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -247,7 +343,23 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 22,
+      "title": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-20 20:00",
+      "summary1": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026121892736",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 23,
       "title": "Senate blocks defense policy bill; approves FISA renewal",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -263,7 +375,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 24,
       "title": "유럽, 내달 러 LNG 수입 차단…한겨울 가스값 더 뛰나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -279,7 +391,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 25,
       "title": "9세 소년이 뽑은 카드 한 장…28년 뒤 '75억'에 팔렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -295,7 +407,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 26,
       "title": "'명품 제국' 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -311,7 +423,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 27,
       "title": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -327,7 +439,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 28,
       "title": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -343,23 +455,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "국힘 필리버스터 예고…일몰 법안 비상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 18:24",
-      "summary1": "국힘 필리버스터 예고…일몰 법안 비상",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122012401",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 29,
       "title": "유엔 사무총장 공석…65년만에 대행 체제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -375,55 +471,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 18:20",
-      "summary1": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122013121",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "AI 비서가 주식도 알아서 사고 판다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 18:20",
-      "summary1": "AI 비서가 주식도 알아서 사고 판다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122013101",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 18:15",
-      "summary1": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122011931",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 30,
       "title": "당정 \"경제 선순환 위해 지혜 모아야…정년 연장, 청년 목소리 듣겠다\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -439,7 +487,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "차익실현·美국채금리에 변동성↑…코스피, 한때 7,100선까지 밀려(종합) - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -455,7 +503,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관 - 이투데이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -471,23 +519,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-20 16:59",
-      "summary1": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "summary2": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 33,
       "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -503,7 +535,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -519,7 +551,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "중국 증시, 올해 월가 낙관론 빗나갔지만…내년 또 상승 베팅 - 아주경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -535,7 +567,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "하나증권, 2차전지 비중확대 의견 제시… ESS 수주 우려 걷혔지만 내년 이익 눈높이는 낮춰야 - 한국면세뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -547,38 +579,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03YlNndDE1UTU3eVdYT0RZYmxxNUVVdkQ3QWEwOWFsMkF1YTJSTUx2Y1YtejAxamdQdW4xWU5mc2drV0hIUmlycGNnV2dpQ09hSHVWMEJoMnlrU0h3UWRVMkI4amxLMlkxRmc?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입 - 산경투데이",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "산경투데이",
-      "date": "2026-12-20 14:14",
-      "summary1": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입 - 산경투데이",
-      "summary2": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입 산경투데이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40YjREY2RMektTUEFzM09lSXlXb1dDVTBoQlE0bDZ1dVM3OFJ4cTRXSC1KUGljU1FRV1NCQjBRY01jN1ZhRjZjVHBuM3RFVFpVQ29nZTFfendkWDEtSGNjaEc3UXEtTXlzbG9mdHVxdUfSAXRBVV95cUxQbGswS25RaWVTbXhTMUtzYTN3cDFfOVlTOFJmQ1Q4aUd1R0JlQmlJSVM0c1g3R2ZVbl9OSnBhN2QwT0ZYS1d3WEN4dUU4YldyN0RwdVF5d1hiNnlhbE9JNnlDLVhMcV82RDhUSDNTMEZORXpFUg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 - 재경일보",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "재경일보",
-      "date": "2026-12-20 13:04",
-      "summary1": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 - 재경일보",
-      "summary2": "국고채 금리 하락에 단기채·인버스 ETF 자금 유입 재경일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NcG5ZcGMwM0JwNkZrb044M0Zib0Z6NlI1bzlrY05xTEJxeGJMSHBFWERZa0lROHFwSzRXZTRwV3ZfM2xUaXNDZmFFYw?oc=5",
       "related_tickers": [],
       "scraped": false
     }
