@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-20 10:00 KST",
+  "updated_at": "2026-12-20 11:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“실업급여, 청년들이 챙기는 거 아니었어?”…수급자 3명 중 1명은 60세 이상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-20 19:31",
+      "summary1": "“실업급여, 청년들이 챙기는 거 아니었어?”…수급자 3명 중 1명은 60세 이상",
+      "summary2": "60세 이상 19만5277명, 17년 새 7배 1인당 지급액 181만원…평균 웃돌아노동시장이 고령화하면서 실업급여 수급자 3명 중 1명이 60세 이상인 것으로 나타났다. 60세 이..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/society/12238508",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "슈퍼카 소재 입은 LG 그램…16인치 노트북에서 ‘1㎏의 벽’ 깼다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-20 19:00",
+      "summary1": "슈퍼카 소재 입은 LG 그램…16인치 노트북에서 ‘1㎏의 벽’ 깼다",
+      "summary2": "에어로카본 적용해 무게 990g 한 번 충전에 최대 26시간 사용항공기와 슈퍼카에 쓰이는 초경량 소재가 노트북에 들어갔다. LG전자가 16인치 대화면 노트북의 무게를 1㎏ 아래로..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12238493",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -20,7 +52,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -36,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "“양이 농민을 몰아냈다” … 사유재산권과 임금 노동자를 낳은 ‘인클로저 운동’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -52,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -68,114 +100,84 @@
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "서울 제치고 타이베이 1위…日연말연시 해외여행지 지각변동",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 09:16",
-      "summary1": "서울 제치고 타이베이 1위…日연말연시 해외여행지 지각변동",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612200743i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
-      "title": "'은둔의 로봇 강자' 화낙도 달라졌다…日 증시 밸류업 확산",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 09:04",
-      "summary1": "'은둔의 로봇 강자' 화낙도 달라졌다…日 증시 밸류업 확산",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612200709i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 7,
-      "title": "비은행 CEO 외부 수혈, 경남은행엔 연속성…BNK금융의 통합 포석",
+      "title": "李대통령, 한은 지방이전 반대 국힘에 \"대구·세종에선 독립적 업무 못하나\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-20 09:00",
-      "summary1": "비은행 CEO 외부 수혈, 경남은행엔 연속성…BNK금융의 통합 포석",
-      "summary2": "BNK금융지주가 빈대인 회장 2기 체제의 첫 연말 자회사 인사를 마무리했다.이번 인사에서는 은행과 비은행 계열사에 적용한 인사 기조가 뚜렷하게 엇갈렸다. 비은행 부문에는 외부 출신 전문가를 대거 수혈했지만, 경남은행은 실적 부진에도 현직 행장을 재신임하며 경영 안정에 무게를 뒀다.그룹 내 '투뱅크' 통합 과제에 무게를 둔 인선으로 풀이된다.20일 금융권에 따르면 BNK금융은 지난 18일 자회사CEO후보추천위원회(자추위)를 열고 김태한 행장을 차기 경남은행장 최종 후보로 추천했다.이달 하순 이사회와 주주총회를 거쳐 최종 선임되며,",
+      "date": "2026-12-20 10:29",
+      "summary1": "李대통령, 한은 지방이전 반대 국힘에 \"대구·세종에선 독립적 업무 못하나\"",
+      "summary2": "이재명 대통령이 한국은행의 지방 이전에 반대하는 국민의힘을 향해 국토 균형발전의 필요성을 강조하며 재차 반박했다.중앙은행의 독립성과 지방 이전은 별개의 문제라는 점을 분명히 하면서 한은 역시 공공·행정기관 지방 이전의 예외가 될 수 없다는 기존 입장을 재확인한 것이다.이 대통령은 19일(현지시간) 엑스(X·옛 트위터)에 국민의힘의 한은 지방 이전에 대한 비판을 다룬 기사를 공유하며 \"국민의힘이 집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"고 밝혔다.이어 \"국토균형발전을 위한 공공기관과 행정기관 지방",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450487",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450492",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 8,
-      "title": "투썸, 크리스마스 케이크 검색 1위 '수성'…파리바게뜨 막판 '추격'",
+      "title": "李대통령, 5박9일 순방 마치고 귀국…인사 논란·지지율 하락 등 내치 시험대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-20 09:00",
-      "summary1": "투썸, 크리스마스 케이크 검색 1위 '수성'…파리바게뜨 막판 '추격'",
-      "summary2": "크리스마스를 앞두고 투썸플레이스가 케이크 검색량에서 선두를 지키는 가운데 파리바게뜨가 막판 추격에 나서고 있다.스타벅스와 호텔 케이크의 관심도는 지난 11월보다 낮아진 반면 파리바게뜨와 뚜레쥬르는 투썸플레이스와의 격차를 좁히고 있다.20일 네이버 데이터랩 검색어 트렌드로 지난달 1일부터 이달 17일까지 브랜드별 크리스마스 케이크 검색지수를 비교한 결과, 투썸플레이스가 1위를 차지했다.투썸플레이스의 검색량을 100으로 놓으면 스타벅스는 55.4, 파리바게뜨는 51.2, 뚜레쥬르는 47.8, 주요 호텔(신라·롯데·조선 등)은 44.7",
+      "date": "2026-12-20 10:25",
+      "summary1": "李대통령, 5박9일 순방 마치고 귀국…인사 논란·지지율 하락 등 내치 시험대",
+      "summary2": "이재명 대통령이 주요 20개국(G20) 정상회의와 페루 공식 방문, 한미 정상회담으로 이어진 8일간의 순방 일정을 마치고 19일(현지시간) 귀국길에 오른다.올해 정상외교 일정을 사실상 마무리한 이 대통령은 연말까지 산적한 국내 현안을 챙기며 내년도 국정 운영 방향을 가다듬는 데 집중할 것으로 보인다.특히 순방 기간 잇따른 장관 임명 강행과 대통령 국정 지지율 하락 등으로 정치적 부담이 커진 만큼 민생경제 분야의 성과를 통해 국정 동력을 회복할 수 있을지 주목된다.이 대통령은 이번 순방 기간 학력과 각종 경력 부풀리기 논란이 불거진",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450486",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450491",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 9,
-      "title": "우리銀, 5천819억 규모 해남태양광 주선…국민성장펀드 1천억 지원",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
+      "title": "1월 등장한 아틀라스, 공장 부품도 나른다…올해 성과는",
+      "category": "보유종목",
+      "keyword": "보유종목",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-20 09:00",
-      "summary1": "우리銀, 5천819억 규모 해남태양광 주선…국민성장펀드 1천억 지원",
-      "summary2": "우리은행이 5천819억원 규모의 해남 태양광 발전 사업 금융주선을 완료했다.우리은행은 '해남 태양광 발전사업'의 금융주선을 지난 18일 완료했다고 20일 밝혔다.국민성장펀드가 1천억원의 자금을 지원했으며 첫 태양광 발전사업 지원으로 꼽힌다.해남 태양광 발전사업은 한국남동발전·모아미래도·한아건설이 공동으로 추진하는 사업이다. 전남 해남군 문내면과 황산면 일대에 국내 최대 규모인 400㎿(메가와트)급 태양광 발전시설을 건설해 운영한다. 총사업비는 6천846억원이고, 오는 2028년 준공이 목표다.우리은행은 금융주선기관으로서 사업구조",
+      "date": "2026-12-20 10:24",
+      "summary1": "1월 등장한 아틀라스, 공장 부품도 나른다…올해 성과는",
+      "summary2": "올해 초 세계 최대 IT 전시회 CES에서 화려하게 등장한 현대자동차그룹의 휴머노이드 로봇 '아틀라스'가 1년 만에 실제 공장에서 복잡한 부품 서열 작업을 스스로 완수하며 가파른 성장세를 보여줬다.19일 현대자동차그룹에 따르면 아틀라스는 미국 조지아주 현대차그룹 메타플랜트 아메리카(HMGMA)의 로보틱스 메타플랜트 응용 센터(RMAC)에서 실제 자동차 부품을 운반하고 정렬하는 물류 실증 작업을 완료했다.단순히 지정된 단발성 동작을 반복하던 과거 시연에서 나아가 부품 보관 선반에서 필요한 부품을 인출해 지정된 위치로 옮기는 '부품",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450485",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450490",
+      "related_tickers": [
+        "005380"
+      ],
       "scraped": false
     },
     {
       "id": 10,
-      "title": "한·미 성장률 올리는데 중국은 감속… '안정' 택한 2027년 투자 해법은",
+      "title": "현대건설, 2.1조 규모 파푸아뉴기니 LNG 프로젝트 수주",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 09:00",
-      "summary1": "한·미 성장률 올리는데 중국은 감속… '안정' 택한 2027년 투자 해법은",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "media": "연합인포맥스",
+      "date": "2026-12-20 10:22",
+      "summary1": "현대건설, 2.1조 규모 파푸아뉴기니 LNG 프로젝트 수주",
+      "summary2": "현대건설[000720]이 파푸아뉴기니의 초대형 액화천연가스(LNG) 생산시설을 수주했다.현대건설은 지난 18일 일본의 엔지니어링 기업 JGC와 함께 파푸아뉴기니에 신규 LNG 생산시설을 짓는 '파푸아 LNG 다운스트림 프로젝트' 계약을 완료했다고 20일 밝혔다.이 프로젝트는 파푸아뉴기니의 엘크-앤텔롭 가스전에서 추출된 천연가스를 활용해 연간 약 600만t의 LNG를 공급할 수 있는 시설을 구축하는 공사다.현대건설은 파푸아뉴기니 수도인 포트모르즈비로부터 북서쪽으로 18km 떨어진 곳에 연간 약 400만t의 LNG 생산능력을 갖춘 액",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612163985i",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450489",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 11,
-      "title": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
+      "title": "李대통령, 美 플로리다 습지공원서 순방 기자단과 간담회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-20 08:51",
-      "summary1": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-20 10:06",
+      "summary1": "李대통령, 美 플로리다 습지공원서 순방 기자단과 간담회",
+      "summary2": "미국과 페루 순방 일정을 마무리한 이재명 대통령이 귀국을 앞두고 순방에 동행한 기자단과 소통의 시간을 가졌다.이 대통령은 19일(현지시간) 오후 미국 플로리다주 델레이비치에 있는 와코다햇치 습지(Wakodahatchee Wetlands)에서 청와대 출입기자단과 깜짝 차담회를 진행했다.와코다햇치 습지는 다양한 조류와 야생동물이 서식하는 생태공원으로 습지를 가로지르는 약 1.2㎞ 길이의 산책로가 조성된 곳이다.현장에서 이 대통령은 산책을 하며 국내외 산적한 현안들에 대한 솔직한 생각을 기자들과 공유했다.한편, 이 대통령은 5박 9일동",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612200704i",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450488",
       "related_tickers": [],
       "scraped": false
     },
@@ -213,22 +215,6 @@
     },
     {
       "id": 14,
-      "title": "첫 장기성과급 정산 앞둔 진옥동·임종룡…주가 급락 '아쉽네'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-20 08:30",
-      "summary1": "첫 장기성과급 정산 앞둔 진옥동·임종룡…주가 급락 '아쉽네'",
-      "summary2": "나란히 취임 4년 차를 맞은 진옥동 신한금융지주 회장과 임종룡 우리금융지주 회장이 첫 장기성과급 정산을 앞두고 있다.올해 롤러코스터 장세 속에 최근 금융주 급락이 아쉬운 대목이다. 지난 4년간의 경영성과를 평가해 보상 규모를 결정하는 과정에서 마지막 두 달간의 주가 흐름이 주요 변수로 작용하기 때문이다.20일 금융권에 따르면 신한금융과 우리금융은 이달 말 두 회장이 지난 2023년 취임 당시 부여받은 성과연동주식(PS)의 장기성과 평가 기간을 마무리한다.진 회장과 임 회장은 지난 2023년 3월 각각 신한금융과 우리금융 회장에 취",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450482",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
       "title": "“양자컴퓨팅 임금님은 벌거벗었다”…아이온큐·리게티·IBM의 현주소는 - 글로벌이코노믹",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -246,7 +232,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 15,
       "title": "국고채 금리 단기 과열 경계감 확산…단기채·인버스 ETF로 자금 유입 - Dosya Haber",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -262,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 16,
       "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -278,23 +264,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-20 08:02",
-      "summary1": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
-      "summary2": "최근 고환율이 수출 기업에 유리하다는 공식이 깨지고 있는 가운데 상당수 수출 산업에서 환율 상승에 따른 매출 증가보다 원가 부담이 더 크다는 국책연구기관의 분석이 나왔다.20일 관계부처에 따르면 박지원 대외경제정책연구원(KIEP) 부연구위원은 최근 발표한 '고환율의 산업별 파급효과' 보고서에서 환율이 10% 상승할 경우 생산액 중 수출 비중이 10% 이상인 수출 산업 37개 중 24개에서 생산원가 증가분이 수출 매출 증가분을 상회한다고 분석했다.내수 업종까지 포함하면 전체 82개 산업 중 65개에서 환율 상승에 따른 매출 증가보다",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450481",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 17,
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -310,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 18,
       "title": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -326,39 +296,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "미련 없이 12조 던진 외국인…'개미들 고마워, 잘 먹고 갑니다' [분석+]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 07:39",
-      "summary1": "미련 없이 12조 던진 외국인…'개미들 고마워, 잘 먹고 갑니다' [분석+]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122006317",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-20 07:26",
-      "summary1": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026121896566",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 19,
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -374,7 +312,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 20,
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -390,7 +328,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 21,
       "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -406,7 +344,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 22,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -422,7 +360,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 23,
       "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -440,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 24,
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -456,7 +394,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 25,
       "title": "2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -472,7 +410,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 26,
       "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -490,23 +428,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-20 03:20",
-      "summary1": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-      "summary2": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12238413",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 27,
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -522,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 28,
       "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -538,23 +460,7 @@
       "scraped": false
     },
     {
-      "id": 34,
-      "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-20 02:54",
-      "summary1": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
-      "summary2": "[금융라운지] AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12238404",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
+      "id": 29,
       "title": "[빅테크칼럼] 215조 현금 쥔 삼성전자의 다음 사냥감은?…이재용의 빅픽처 그리고 잠재 M&A 후보 - 뉴스스페이스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -572,7 +478,7 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 30,
       "title": "삼성전자·SK하이닉스 주가 전망…마이크론 급락, 2027년 HBM은 완판 - 미디어원",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -588,6 +494,104 @@
         "000660",
         "005930"
       ],
+      "scraped": false
+    },
+    {
+      "id": 31,
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-20 00:30",
+      "summary1": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "summary2": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-19 23:59",
+      "summary1": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary2": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
+      "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "TIKR.com",
+      "date": "2026-12-19 23:00",
+      "summary1": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? - TIKR.com",
+      "summary2": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti? TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSjF2QmlNdzRWSG5CdzA1MVVWdW9SOE5WX0huYm1LM1ZkVVVOQlJkMDZMM3dYWjVlNEtKU2tpRkVSQTlBWjVpY1p5Z2p0bzNJZ3RueEcteXZxa1NiVFV4NDZTbzVxZUlhZkwxMW4wMWI3UmF2OHNDb2NzbGlQVWM1d0k5Z2pVU0w4N0YwZVZURVJENTdQdUJUM2h2SFZDNXJVdVFKZWY2WTcxdERHek1KcFhiNmg5OXNUNmF2cnR2YjY?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 34,
+      "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-19 20:39",
+      "summary1": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+      "summary2": "고점서 80% 급락한 자화전자 급반등 글로벌 휴머노이드 3사 공급망 진입 기대 교보證, 2028년 영업익 2배 증가 전망스마트폰 카메라의 손떨림을 잡아주는 부품업체 자화전자가 로봇..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12238335",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-19 19:28",
+      "summary1": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
+      "summary2": "韓·美 28개사 실적 196건 분석 이익 증가 후 주가 함께 오른 경우 양국에서 모두 더 많이 확인됐지만 엇박자 비율 한국 42%·미국 50% “시장기대와 이익 지속가능성 봐야”#..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12238324",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "네이버 프리미엄콘텐츠",
+      "date": "2026-12-19 17:00",
+      "summary1": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 - 네이버 프리미엄콘텐츠",
+      "summary2": "27% 익절한 그 주식, 2027년 최선호주가 됐습니다 네이버 프리미엄콘텐츠",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53MVFoaFJlVEtxZzRSTWdycDhoVGFXS0xBY1dtalNOYXhrQzhtMElocXJuTi1vZXJUdXUwM1FzWWVBdXlVcl91dFlkYlZ4ZzZHSGhfaGRZWWNQME1HWmNIU2UxT2JSazlSeERlQ3l1UDBKYW9VWDhYWlVMb2lXTDNiRU5GdHV0VkV3?oc=5",
+      "related_tickers": [],
       "scraped": false
     }
   ]
