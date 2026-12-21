@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-21 17:00 KST",
+  "updated_at": "2026-12-21 18:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "자기주식취득결과보고서",
+      "date": "20261221",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+      "receipt_no": "20261221000336"
+    },
     {
       "company": "한화에어로스페이스",
       "ticker": "012450",
@@ -393,14 +401,6 @@
       "date": "20261207",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
       "receipt_no": "20261207800533"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "조회공시요구(풍문또는보도)              ",
-      "date": "20261207",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
-      "receipt_no": "20261207800248"
     }
   ]
 }
