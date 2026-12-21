@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 21:01 KST",
+  "updated_at": "2026-12-21 22:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -187,9 +187,9 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6168.0801,
-      "change": 47.4902,
-      "change_percent": 0.7759,
+      "price": 6173.9702,
+      "change": 53.3804,
+      "change_percent": 0.8721,
       "currency": "POINTS",
       "as_of": "2026-12-21",
       "flow": {
@@ -625,12 +625,12 @@
         "latest_volume": 20333362,
         "volume_ratio_20d": 80.0,
         "source": "Naver Finance",
-        "as_of": "2026.12.21",
+        "as_of": "2094.80.46",
         "days_count": 5,
         "foreign_net_latest": -698228,
         "institution_net_latest": 733323,
-        "foreign_net_5d": -2398681,
-        "institution_net_5d": 2849218
+        "foreign_net_5d": -2650639,
+        "institution_net_5d": 2935534
       },
       "short_selling": null,
       "credit_balance": null,
