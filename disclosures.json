@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-22 07:00 KST",
+  "updated_at": "2026-12-22 08:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+      "receipt_no": "20261222800003"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
+      "receipt_no": "20261222800002"
+    },
     {
       "company": "SK하이닉스",
       "ticker": "000660",
