@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-21 14:01 KST",
+  "updated_at": "2026-12-21 15:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "단일판매ㆍ공급계약체결              ",
+      "date": "20261221",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290",
+      "receipt_no": "20261221800290"
+    },
     {
       "company": "삼성전자",
       "ticker": "005930",
@@ -393,14 +401,6 @@
       "date": "20261207",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
       "receipt_no": "20261207800248"
-    },
-    {
-      "company": "알테오젠",
-      "ticker": "196170",
-      "title": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "20261207",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
-      "receipt_no": "20261207000423"
     }
   ]
 }
