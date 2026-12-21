@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 23:00 KST",
+  "updated_at": "2026-12-22 00:01 KST",
   "configured": true,
   "items": [
     {
@@ -385,22 +385,6 @@
       "date": "20261208",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
       "receipt_no": "20261208000014"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261207",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
-      "receipt_no": "20261207000446"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "date": "20261207",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
-      "receipt_no": "20261207800533"
     }
   ]
 }
