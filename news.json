@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-21 20:01 KST",
+  "updated_at": "2026-12-21 21:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-22 05:01",
+      "summary1": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
+      "summary2": "英 이코노미스트지 선정 韓, AI인프라 투자 붐 특수한국이 영국 시사주간지 이코노미스트가 선정한 올해 가장 뛰어난 경제 성과를 거둔 국가 2위에 올랐다. 인공지능(AI) 인프라스트..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/world/12239667",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "‘민주적 정당’이라는 믿음의 동굴을 나오며 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -37,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "기업은행, 내년 기업대출 목표 조정…비수도권 늘리고 수도권은 2000억 줄여",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -53,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "25년동안 쉬지않고 샀다…韓, 美주식 1천조원 보유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -69,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "나라경제 커져도 … 성장온기 안돈다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -85,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "이찬진 \"소형 단종레, 상장 의미없는 수준\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -101,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -117,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "물 탈 돈 없어 하락일 매수 60% 줄고 … 또 떨어질라 상승일 매도 4.6배 늘어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -133,23 +149,87 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "30대도 희망퇴직 칼바람 … 부실징후 기업만 308곳",
+      "id": 10,
+      "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-22 02:42",
-      "summary1": "30대도 희망퇴직 칼바람 … 부실징후 기업만 308곳",
-      "summary2": "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다. 인공지능(AI)·반도..",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-21 21:00",
+      "summary1": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+      "summary2": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12239572",
+      "source_url": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
+      "title": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "조선일보",
+      "date": "2026-12-21 20:47",
+      "summary1": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
+      "summary2": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 조선일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2F3bXNTMVNrSFNuX2RFaGpIVGc0ck9BLWlyT2p1MlFicTZQczVOTmROUkwzaXRMNTBFZ2Zsbk50a0xiWFg0d1R0dXdiLUkxMmFRRWJwX1UtNlVKTm1GWFVmaHZidmxJakZhajRRNDBwSFZCa0x0TUFjWXpjM2hFWE5KX0VVSXpwNGhFMEFn?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-21 20:21",
+      "summary1": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "summary2": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-21 20:15",
+      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-21 20:08",
+      "summary1": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+      "summary2": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -165,7 +245,23 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 16,
+      "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-21 19:42",
+      "summary1": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122138077",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -197,7 +293,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -213,71 +309,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-21 19:15",
-      "summary1": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "summary2": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-21 19:03",
-      "summary1": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-      "summary2": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-21 19:00",
-      "summary1": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-      "summary2": "From lower volatility to cash off the sidelines, a number of factors may assist the markets seasonal cheer",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-21 18:58",
-      "summary1": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-      "summary2": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 20,
       "title": "IRS 금리 소폭 하락…연말 한산한 분위기 속 소극적 움직임",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -293,7 +325,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "[채권-마감] 중단기 금리 강보합…위험선호보다 강한 크레디트물 매수세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -309,7 +341,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "눈 맞으며 거리로 나선 한은 직원들…\"응급실이 환자 떠나면 안 돼\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -325,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "회계학회, 'KAA-한경 언론상'에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -341,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "상장기업 영구채 발행 40% 급증…'숨겨진 빚' 주의보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -357,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "장기투자 배당소득 분리과세 확대하나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -373,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "이찬진 금감원장 \"주식 장기투자 稅혜택 F4서 검토\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -389,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "日 '평화헌법 수호' 히구치 도쿄대 교수 별세",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "'장기투자 세제' 띄운 금융당국…배당소득 분리과세 확대할까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -421,7 +453,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -437,7 +469,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "美 고금리 충격파…제록스도 자금난에 '휘청' - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -453,7 +485,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "美 고금리 충격파…제록스도 자금난에 '휘청'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -469,7 +501,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "'듄3' 시사회 취소한 중국…\"달라이 라마 의상서 영감\" 문제 됐나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -485,7 +517,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "美 의회 65년 관행 깨졌다…국방수권법 연내 처리 불발",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -501,39 +533,23 @@
       "scraped": false
     },
     {
-      "id": 32,
-      "title": "[포토] 칠레 독성물질 유출 '위생 경보'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-21 17:56",
-      "summary1": "[포토] 칠레 독성물질 유출 '위생 경보'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122136311",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
+      "id": 34,
+      "title": "해외 자금 아시아 유입 가능성, 인도네시아 주식도 주목 - IDNFinancials",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "글로벌",
-      "media": "조선일보",
-      "date": "2026-12-21 17:45",
-      "summary1": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
-      "summary2": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 조선일보",
+      "media": "IDNFinancials",
+      "date": "2026-12-21 17:50",
+      "summary1": "해외 자금 아시아 유입 가능성, 인도네시아 주식도 주목 - IDNFinancials",
+      "summary2": "해외 자금 아시아 유입 가능성, 인도네시아 주식도 주목 IDNFinancials",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2F3bXNTMVNrSFNuX2RFaGpIVGc0ck9BLWlyT2p1MlFicTZQczVOTmROUkwzaXRMNTBFZ2Zsbk50a0xiWFg0d1R0dXdiLUkxMmFRRWJwX1UtNlVKTm1GWFVmaHZidmxJakZhajRRNDBwSFZCa0x0TUFjWXpjM2hFWE5KX0VVSXpwNGhFMEFn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOWk1MSktQcHY1S1ZnbUNSYjVseFVhSHBWSmRNV1FYS1J0SXU0T3AwbGNhRDU5c1pHRkZ5YU5Qbk1GYWd4RlljVmxtSDRBRjBaWEUwUUtWamwwQmxxaEZrT1RHbm1FbnhqQzZuOElZUFlTWmN4UklYYXZHSE1oT195NmNObXVhNnY2bnpzZE52ZGc1MldQQmY0TFRYREN6NkpqZGtzNHpYMkhuMFVIWF9CX013TXllUXBzaUZONm9LNFp5ODBzSXNRUzNCeUJjS0hPRGdycmQtOHl5ajVjQmZxTjJWaEVpaXJoT1M1aTVXeDJfLTJXRV9VVUwzU1Fsbk1SQkxNRmp2Y29LT05CNGhZYlVVSV9tTzlBUWNTbzQxSE4zTlQtYjhkaXh6MjJlaGxNbG1nTjhvZllqX0REM0J2LUZiYWcyV3JQMzlyaXdVN3hrV3RxeWFBdnlwZkJBekZ4SmxNVDk1aDg?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -549,7 +565,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "[채권마감] 3년금리 사흘만 하락, 커브 바벨…원화 강세 - 이투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -561,22 +577,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pSmFSZlp1a3lNSHRFOHJpZEIwbDkyTWdhaHhVWEhBLTFhREMzbk5sSnVZYUxmYVRoZXlldXVnSFdZSVVuc05udGVJNWdqT0RGeS0tbw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합) - 매일경제 마켓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "매일경제 마켓",
-      "date": "2026-12-21 17:02",
-      "summary1": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합) - 매일경제 마켓",
-      "summary2": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합) 매일경제 마켓",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZLXlmeGtFNjFxUklCZ2ZZNEZTWW8xOWlTLVJlVEktUWJ0N1RiQjlpSTkyUVAtTU0wREJBM1RBMVNJUkJlYnlSZThRb3BEa1Bhamc?oc=5",
       "related_tickers": [],
       "scraped": false
     }
