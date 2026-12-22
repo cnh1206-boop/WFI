@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-22 14:01 KST",
+  "updated_at": "2026-12-22 15:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "POSCO홀딩스",
+      "ticker": "005490",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000291",
+      "receipt_no": "20261222000291"
+    },
+    {
+      "company": "POSCO홀딩스",
+      "ticker": "005490",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000275",
+      "receipt_no": "20261222000275"
+    },
     {
       "company": "POSCO홀딩스",
       "ticker": "005490",
@@ -385,22 +401,6 @@
       "date": "20261209",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
       "receipt_no": "20261209800009"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "공정거래자율준수프로그램운영현황(안내공시)              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458",
-      "receipt_no": "20261209800458"
-    },
-    {
-      "company": "한화에어로스페이스",
-      "ticker": "012450",
-      "title": "풍문또는보도에대한해명(미확정)              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800548",
-      "receipt_no": "20261209800548"
     }
   ]
 }
