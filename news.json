@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:00 KST",
+  "updated_at": "2026-12-23 05:01 KST",
   "articles": [
     {
       "id": 1,
@@ -35,6 +35,136 @@
     },
     {
       "id": 3,
+      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 04:59",
+      "summary1": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "summary2": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 04:55",
+      "summary1": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "summary2": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 04:53",
+      "summary1": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "summary2": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "[뉴욕 금가격] 유가 급등발 긴축 우려에 사흘째 하락…0.9%↓",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 04:50",
+      "summary1": "[뉴욕 금가격] 유가 급등발 긴축 우려에 사흘째 하락…0.9%↓",
+      "summary2": "국제 금 가격은 국제유가 급등이 통화정책 긴축 우려를 자극한 가운데 3거래일째 하락세를 이어갔다.22일(미국 동부시간) 오후 12시 39분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 내년 2월 인도분 금 선물(GCG7)은 전장 결제가 3,635.90달러 대비 32.00달러(0.88%) 낮은 트로이온스(1ozt=31.10g)당 3,603.90달러에 거래됐다.금 선물은 오전 일찍 한때 3,583.90달러까지 밀려 지난달 27일 이후 최저치를 기록했다.내년 3월 인도분 은(銀) 선물(SIH7) 가격은",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450906",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 04:49",
+      "summary1": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+      "summary2": "On Monday, the S&P 500 extended its largest four-day gain since April 2025.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 04:45",
+      "summary1": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "summary2": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 04:37",
+      "summary1": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+      "summary2": "국제 신용평가사 스탠더드앤드푸어스(S&P)는 22일(현지시간) 엔비디아의 신용등급을 종전 'AA'에서 'AA-'로 한 단계 하향한다고 밝혔다.신용등급 전망은 '부정적'(Negative)을 부여해 추가 강등 가능성을 열어뒀다.S&P는 보도자료에서 공시된 내부 통제의 중대한 취약점과 임원 감독의 결함, 진행 중인 조사들을 포함한 최근의 전개는 엔비디아의 경영 및 지배구조(M&G) 체계에 대한 자사의 부정적 평가를 입증했다면서 이같이 결정했다고 설명했다.S&P는 특히, 엔비디아의 경영 및 지배구조 평가를 기존 '중립적'(Neutral)",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 04:32",
+      "summary1": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "summary2": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,39 +180,41 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 03:59",
-      "summary1": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-      "summary2": "Big Blue has been rallying on growing optimism around its quantum business.",
+      "id": 12,
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(상보)",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 04:19",
+      "summary1": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(상보)",
+      "summary2": "국제 신용평가사 스탠더드앤드푸어스(S&P)는 22일(현지시간) 엔비디아의 신용등급을 종전 'AA'에서 'AA-'로 한 단계 하향한다고 밝혔다.신용등급 전망은 '부정적'(Negative)을 부여해 추가 강등 가능성을 열어뒀다.S&P는 보도자료에서 공시된 내부 통제의 중대한 취약점과 임원 감독의 결함, 진행 중인 조사들을 포함한 최근의 전개는 엔비디아의 경영 및 지배구조(M&G) 체계에 대한 자사의 부정적 평가를 입증했다면서 이같이 결정했다고 설명했다.아울러 \"엔비디아의 사업 및 재무 펀더멘털은 여전히 강하지만, 잠재적인 수출통제 위",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450904",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 04:13",
+      "summary1": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
+      "summary2": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 03:51",
-      "summary1": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
-      "summary2": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
+      "id": 14,
       "title": "젠슨 황 \"내가 버스에 치인다면\"…엔비디아, CEO 공백 대비 임시 경영팀 구상",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -100,39 +232,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 03:49",
-      "summary1": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "summary2": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 03:44",
-      "summary1": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "summary2": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
+      "id": 15,
       "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,23 +248,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 03:40",
-      "summary1": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "summary2": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 16,
       "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 17,
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -196,7 +280,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "What ‘Trump accounts’ can teach children about investing",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +296,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "젠슨 황 \"경영 일선에 완전히 복귀\"…CEO 공백 대비책 마련",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -230,7 +314,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -246,7 +330,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "[포토] 2026년을 빛낸 금융인들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -262,7 +346,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "\"내년엔 적자 탈출\" 롯데케미칼 7% 쑥",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -278,7 +362,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "두배 늘어나는 모험자본 공급 … 종투사들도 대비 분주",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -294,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "나스닥100 입성한 날, 앤트로픽 출렁",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -310,7 +394,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "\"소비·고용 늘어날 것\"… 성장률 전망치 높였다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -326,23 +410,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 02:29",
-      "summary1": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-      "summary2": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 26,
       "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -358,23 +426,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 02:12",
-      "summary1": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-      "summary2": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 27,
       "title": "日 1인당 GDP, 3년만에 韓추월",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -390,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "인텔, 中 빅테크서 AI 반도체 200만 개 이상 구매 의향 확보…엔비디아 공백 공략 - 우리경제신문",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -408,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\" - 뉴시스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -426,23 +478,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "IRGC \"호르무즈 해협서 유조선 4척 폭발\"…유가 3%대↑",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 00:29",
-      "summary1": "IRGC \"호르무즈 해협서 유조선 4척 폭발\"…유가 3%대↑",
-      "summary2": "이란혁명수비대(IRGC) 해군은 이날 호르무즈 해협에서 유조선 총 4척이 폭발했다고 밝혔다.22일(현지시간) 이란 반관영 매체 파르스 통신은 IRGC 해군 공보실을 인용해 \"이날 오전부터 호르무즈 해협 동쪽과 서쪽에서 유조선 4척이 폭발해 화재가 발생했다\"고 보도했다.이 중 두 척은 호르무즈 해협 동부에서 선박 간 불법 원유 이송을 하던 중 폭발해 화재가 발생했고, 또 다른 두 척은 최근 며칠간 호르무즈 해협 서쪽에서 원유 밀수에 연루됐던 유조선으로 기뢰에 피격됐다고 매체는 설명했다.한편 최근 호르무즈 해협에서의 유조선 피격이 늘",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450901",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 30,
       "title": "Christmas tree indicator points to cautious consumer spending",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -454,38 +490,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 00:07",
-      "summary1": "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\"",
-      "summary2": "모흐센 레자이 이란 최고국가안보회의(SNSC) 사무총장이 최근 잇따른 이란 군 관계자와 과학자 피살 사건과 관련해 보복을 경고했다.레자이 사무총장은 22일(현지시간) 엑스(X·옛 트위터)에서 \"전장에서 참패하고 경제 봉쇄가 성공할 것이라는 희망마저 잃은 이란의 적들이 성급한 암살에 의존하고 있다\"고 비판했다.그러면서 \"고통스러운 보복이 그들을 기다리고 있다\"고 강조했다.레자이 사무총장의 발언은 최근 이란 관련 인사들의 피살 소식이 잇따르는 가운데 나왔다.앞서 21일 이라크 남부에서는 공습으로 이란 이슬람혁명수비대(IRGC) 쿠드스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450900",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 00:01",
-      "summary1": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
-      "summary2": "뉴욕증시의 3대 주가지수는 미국의 반도체 수출 통제법 의회 통과를 소화하며 혼조세로 출발했다.22일(현지시간) 오전 9시 50분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 17.41포인트(0.03%) 상승한 49,817.24를 기록했다. 스탠더드앤드푸어스(S&P) 500지수는 전장 대비 45.84포인트(0.62%) 내린 7,303.32, 나스닥 종합지수는 전장보다 332.65포인트(1.33%) 하락한 24,684.63을 가리켰다.미국 의회가 반도체 수출 통제법을 통과시키면서 AI 관련주를 중심으로 투자심리가 빠르게",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450899",
       "related_tickers": [],
       "scraped": false
     },
@@ -541,22 +545,6 @@
     },
     {
       "id": 34,
-      "title": "S&P500 2027년 8700 전망, 골드만삭스도 제시 - 토큰포스트",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "토큰포스트",
-      "date": "2026-12-22 22:44",
-      "summary1": "S&P500 2027년 8700 전망, 골드만삭스도 제시 - 토큰포스트",
-      "summary2": "S&P500 2027년 8700 전망, 골드만삭스도 제시 토큰포스트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMHdhSnhQNHg1VXk2RHR0YS0zblJwX0wwWVoyMkpYRFdLc0NpUUoyMmhzdVlxMkdSVU5hdEtJN3hLUkd1RllvWXNDbjFocmVqLTIyTldn0gFbQVVfeXFMTmNiT2hjZ2trWllvMm5SbW5NMjBhMXJhTS10LU9KRHZpVzQzMno1bmVDSklOd0FCS0dWNENZWGdVYjhYQU93N0lmTW53Ny1nODZjVi13TW9vbzFhWQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
       "title": "한 해 교사 197명이 성비위로 면직…日 교단의 충격적 실태",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -572,7 +560,7 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 35,
       "title": "\"가장 뛰어난 예술품\"…2400년 전 초대형 모자이크 나왔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -585,6 +573,24 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122263917",
       "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 - 뉴스인사이드",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "뉴스인사이드",
+      "date": "2026-12-22 21:11",
+      "summary1": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 - 뉴스인사이드",
+      "summary2": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 뉴스인사이드",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zRUxRX1VrZklYSzM1eFU5RTljd3dGN09lNFVJeUtURDJWM084d0RvQ2FUMWFUb0pQS0h2Y1pQQlNoYkVJUHVMSV92UVBTUTU2c3hqbk1tWUFUVGZrVHNNTGdwOFM2N3BOQzExZVh3?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     }
   ]
