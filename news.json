@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 21:01 KST",
+  "updated_at": "2026-12-22 22:01 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,150 @@
     },
     {
       "id": 11,
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-22 22:02",
+      "summary1": "Christmas tree indicator points to cautious consumer spending",
+      "summary2": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "3 reasons why this is a great time to buy stocks — and 3 stocks that insiders love",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-22 22:01",
+      "summary1": "3 reasons why this is a great time to buy stocks — and 3 stocks that insiders love",
+      "summary2": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-22 21:54",
+      "summary1": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "summary2": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Four investing themes emerging on Wall Street for 2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-22 21:41",
+      "summary1": "Four investing themes emerging on Wall Street for 2027",
+      "summary2": "Mike Santoli breaks down 'Own the AI adopters' and the other major investing themes that appear to be the consensus views on Wall Street.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-22 21:37",
+      "summary1": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "summary2": "Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-22 21:36",
+      "summary1": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "summary2": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-22 21:31",
+      "summary1": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "summary2": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-22 21:29",
+      "summary1": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "summary2": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-22 21:10",
+      "summary1": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+      "summary2": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +322,23 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 21,
+      "title": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-22 20:38",
+      "summary1": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122264287",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
       "title": "IONQ, 기존 주주 보유 주식 345만179주 재매각 위한 투자설명서 보충서류 제출 - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -196,39 +356,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-22 20:09",
-      "summary1": "Chip stocks fall after House passes bill tightening AI export controls",
-      "summary2": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-22 19:57",
-      "summary1": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "summary2": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 23,
       "title": "75일 만에 탈출…태국 무인도서 240명 인신매매 피해자 발견",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -244,23 +372,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-22 19:39",
-      "summary1": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-      "summary2": "Successful completion of Starship's flight would mark the first time that the entire assembly of an orbital-class spacecraft was recovered in a single mission.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 24,
       "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -278,7 +390,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 25,
       "title": "SK이노·SKIET 합병안 이사회 통과…내년 2월1일 합병 예정",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -294,23 +406,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-22 19:18",
-      "summary1": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
-      "summary2": "In a year of surprises, Goldman Sachs economists was good at predicting how the economy would evolve — with one notable miss.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 26,
       "title": "아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와 엔비디아 협업 - Mitrade",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -329,39 +425,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-22 19:15",
-      "summary1": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
-      "summary2": "“We’re both married, and over the decades we’ve raised children.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-22 19:13",
-      "summary1": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-      "summary2": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 27,
       "title": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방 - 조선일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -377,7 +441,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "IRS 금리 전반적 하락…선물 연동한 단기 구간 위주 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -393,7 +457,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 29,
       "title": "[채권-마감] 정부 성장률 전망·코스피 하락에 강세…3년물 3.475%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -409,7 +473,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 30,
       "title": "[외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -425,23 +489,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-22 18:23",
-      "summary1": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-      "summary2": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 31,
       "title": "SK하이닉스, 美 실리콘밸리에 700억원대 AI 메모리 실증 센터 구축 - 한국신용신문",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -459,7 +507,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "디스코장서 춤 안 췄다고?…직원들 인사이동 시킨 日 시장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -475,7 +523,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "2030 잡아 실적 뛴 '오설록' [한경 프리미엄9 TODAY] - 한국경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -491,7 +539,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "2030 잡아 실적 뛴 '오설록' [한경 프리미엄9 TODAY]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -507,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "달력이 100만원 훌쩍?…어른들 홀린 크리스마스 선물 정체",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -523,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "개미들 눈치싸움 시작됐다…내년 주도주 가를 '1월 성적표'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -535,58 +583,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122261201",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "AI투자 둔화 우려 직격탄…구리값 고점대비 20% 뚝",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-22 17:49",
-      "summary1": "AI투자 둔화 우려 직격탄…구리값 고점대비 20% 뚝",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122261171",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "BBB급 셋 쓰러뜨린 ‘단기 빚’…동화·SK디앤디·두산퓨얼셀도 현금 바닥 - 마켓인",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "마켓인",
-      "date": "2026-12-22 17:49",
-      "summary1": "BBB급 셋 쓰러뜨린 ‘단기 빚’…동화·SK디앤디·두산퓨얼셀도 현금 바닥 - 마켓인",
-      "summary2": "BBB급 셋 쓰러뜨린 ‘단기 빚’…동화·SK디앤디·두산퓨얼셀도 현금 바닥 마켓인",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LNC1OdExTMThudVM1aGVHVmFvT0xVTmZOenBLQ3hNSXY3Y1FnREdld2kxSVMwLTJ1WnBod2x0Y0MwMXlyeGtReU0yVGNEa3htVE5mWC1Ydk9RMDQ0c0RfM3d6X3FDbmJZUTVZUzYwVHlmdw?oc=5",
-      "related_tickers": [
-        "009900",
-        "067370",
-        "336260"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "흔들리는 명품 제국 케링…구찌·발렌티노까지 줄줄이 부진",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-22 17:45",
-      "summary1": "흔들리는 명품 제국 케링…구찌·발렌티노까지 줄줄이 부진",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122261951",
       "related_tickers": [],
       "scraped": false
     }
