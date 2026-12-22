@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 03:00 KST",
+  "updated_at": "2026-12-23 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,6 +51,88 @@
     },
     {
       "id": 4,
+      "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 03:59",
+      "summary1": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+      "summary2": "Big Blue has been rallying on growing optimism around its quantum business.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 03:51",
+      "summary1": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+      "summary2": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "젠슨 황 \"내가 버스에 치인다면\"…엔비디아, CEO 공백 대비 임시 경영팀 구상",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-23 03:51",
+      "summary1": "젠슨 황 \"내가 버스에 치인다면\"…엔비디아, CEO 공백 대비 임시 경영팀 구상",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612236546i",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 03:49",
+      "summary1": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "summary2": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 03:44",
+      "summary1": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "summary2": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,39 +148,71 @@
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "id": 10,
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-23 03:02",
-      "summary1": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "summary2": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "date": "2026-12-23 03:40",
+      "summary1": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "summary2": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source_url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 6,
-      "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+      "id": 11,
+      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 03:21",
+      "summary1": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "summary2": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 02:58",
-      "summary1": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-      "summary2": "On Monday, the S&P 500 extended its largest four-day gain since April 2025.",
+      "media": "MarketWatch",
+      "date": "2026-12-23 03:10",
+      "summary1": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "summary2": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 13,
+      "title": "What ‘Trump accounts’ can teach children about investing",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 03:05",
+      "summary1": "What ‘Trump accounts’ can teach children about investing",
+      "summary2": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "젠슨 황 \"경영 일선에 완전히 복귀\"…CEO 공백 대비책 마련",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -116,39 +230,7 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 02:55",
-      "summary1": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "summary2": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "Stocks making the biggest moves midday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 02:54",
-      "summary1": "Stocks making the biggest moves midday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 15,
       "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +246,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 16,
       "title": "[포토] 2026년을 빛낸 금융인들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,23 +262,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 02:45",
-      "summary1": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-      "summary2": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
+      "id": 17,
       "title": "\"내년엔 적자 탈출\" 롯데케미칼 7% 쑥",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +278,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 18,
       "title": "두배 늘어나는 모험자본 공급 … 종투사들도 대비 분주",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +294,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 19,
       "title": "나스닥100 입성한 날, 앤트로픽 출렁",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,7 +310,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "\"소비·고용 늘어날 것\"… 성장률 전망치 높였다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -260,23 +326,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 02:30",
-      "summary1": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "summary2": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 21,
       "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,23 +374,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 02:02",
-      "summary1": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-      "summary2": "Protect yourself — and your family members — and limit any damage.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 24,
       "title": "日 1인당 GDP, 3년만에 韓추월",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,23 +390,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 01:40",
-      "summary1": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-      "summary2": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 25,
       "title": "인텔, 中 빅테크서 AI 반도체 200만 개 이상 구매 의향 확보…엔비디아 공백 공략 - 우리경제신문",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -390,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\" - 뉴시스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -408,7 +426,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "IRGC \"호르무즈 해협서 유조선 4척 폭발\"…유가 3%대↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -424,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "Christmas tree indicator points to cautious consumer spending",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -440,7 +458,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -456,7 +474,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -472,7 +490,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "해빙 타고 떠내려온 북극곰 2마리…아이슬란드서 발견돼 '사살'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -488,7 +506,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "IonQ and Rigetti Soar 28% in a Week as Quantum Stocks Rally With Tech. Take Profits, or Buy More? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -506,7 +524,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "왜 글로벌 빅테크 기업들은 원전 전력 확보에 사활을 거는가… AI 시대, 원자력이 산업 경쟁력이다 - 독립신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -522,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "S&P500 2027년 8700 전망, 골드만삭스도 제시 - 토큰포스트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -538,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "한 해 교사 197명이 성비위로 면직…日 교단의 충격적 실태",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -554,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "\"가장 뛰어난 예술품\"…2400년 전 초대형 모자이크 나왔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -566,22 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122263917",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "아내 약물 먹인 뒤 '초대남' 불러 성폭행…英 남편 종신형",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-22 21:35",
-      "summary1": "아내 약물 먹인 뒤 '초대남' 불러 성폭행…英 남편 종신형",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122264377",
       "related_tickers": [],
       "scraped": false
     }
