@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:00 KST",
+  "updated_at": "2026-12-22 16:00 KST",
   "configured": true,
   "items": [
     {
@@ -25,6 +25,102 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228",
       "receipt_no": "20261222000228"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "특수관계인에대한부동산임대",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
+      "receipt_no": "20261222000509"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
+      "receipt_no": "20261222000498"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
+      "receipt_no": "20261222000481"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475",
+      "receipt_no": "20261222000475"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469",
+      "receipt_no": "20261222000469"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461",
+      "receipt_no": "20261222000461"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456",
+      "receipt_no": "20261222000456"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452",
+      "receipt_no": "20261222000452"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
+      "receipt_no": "20261222000445"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
+      "receipt_no": "20261222000434"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
+      "receipt_no": "20261222000415"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
+      "receipt_no": "20261222000403"
     },
     {
       "company": "두산퓨얼셀",
@@ -305,102 +401,6 @@
       "date": "20261211",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800322",
       "receipt_no": "20261211800322"
-    },
-    {
-      "company": "현대차",
-      "ticker": "005380",
-      "title": "특수관계인으로부터기타유가증권매수",
-      "date": "20261211",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
-      "receipt_no": "20261211000544"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "특수관계인과의내부거래",
-      "date": "20261211",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388",
-      "receipt_no": "20261211000388"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "주요사항보고서(자기주식처분결정)",
-      "date": "20261210",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
-      "receipt_no": "20261210000762"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "주요사항보고서(자기주식처분결정)",
-      "date": "20261210",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000443",
-      "receipt_no": "20261210000443"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "주식소각결정              ",
-      "date": "20261210",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800504",
-      "receipt_no": "20261210800504"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
-      "receipt_no": "20261209000475"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
-      "receipt_no": "20261209000448"
-    },
-    {
-      "company": "선바이오",
-      "ticker": "067370",
-      "title": "주주명부폐쇄기간또는기준일설정              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900105",
-      "receipt_no": "20261209900105"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "최대주주등소유주식변동신고서              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
-      "receipt_no": "20261209800598"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "타법인주식및출자증권취득결정              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
-      "receipt_no": "20261209800008"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "유상증자결정(종속회사의주요경영사항)              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
-      "receipt_no": "20261209800011"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
-      "date": "20261209",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
-      "receipt_no": "20261209800009"
     }
   ]
 }
