@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-23 07:00 KST",
+  "updated_at": "2026-12-23 08:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "신용등급 하락한 엔비디아 ... 젠슨황의 복안은 ‘이것’",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-23 16:45",
+      "summary1": "신용등급 하락한 엔비디아 ... 젠슨황의 복안은 ‘이것’",
+      "summary2": "불앤베어 플러스엔비디아에 악재가 한꺼번에 쏟아졌습니다. 국제 신용평가사 S&P는 엔비디아의 장기 신용등급을 AA에서 AA-로 한 단계 내리고 등급 전망도 부정적으로 제시했습니다. ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/business/12240910",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“LG, 배당·상표권 확대에 현금창출력 개선”…유안타, 목표가 12만6000원",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-23 16:40",
+      "summary1": "“LG, 배당·상표권 확대에 현금창출력 개선”…유안타, 목표가 12만6000원",
+      "summary2": "유안타증권이 LG의 자회사 배당금과 상표권 사용료 증가를 근거로 지주회사 자체 이익 개선과 추가 주주환원 여력을 높게 평가했다. 연결 실적 성장뿐 아니라 별도 기준 현금창출력이 강..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12240909",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "“합병 효과 내년부터 본격화”…하나증권, 대한항공 목표가 4만1000→4만5000원",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-23 16:24",
+      "summary1": "“합병 효과 내년부터 본격화”…하나증권, 대한항공 목표가 4만1000→4만5000원",
+      "summary2": "하나증권은 대한항공이 아시아나항공과의 합병 효과와 유가 하락에 힘입어 내년 큰 폭의 실적 개선을 이룰 것으로 전망했다. 목표주가는 기존 4만1000원에서 4만5000원으로 상향하고..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12240899",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "“로또 1등 됐는데 은행 가기 무섭네요”…이제 온라인 수령도 가능해진다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "“세금, 안 내고 버티면 되는 건가요?”…1만명 넘는 체납자, 7.2조 밀렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "“1억 이상 버는 친구, 열 명 중 한 명”…중장년 절반은 3천만원 못 번다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -85,7 +135,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
       "title": "“내년엔 지주사·증권株 주목 … 로봇·2차전지는 옥석 가려야”",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -104,23 +154,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-23 14:00",
-      "summary1": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
-      "summary2": "워런 버핏의 마지막 투자(2) 한국식 적용법투자계의 큰 어른 워런 버핏이 후세에 값진 교훈을 남기고 12월 1일(현지시간) 떠났다. 버핏 본인이 검소하게 생활하면서 평생 벌어들인 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12240488",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
+      "id": 10,
       "title": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -136,23 +170,185 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "[뉴욕유가] 중동 무력 충돌 격화에 급등…WTI 3.27%↑",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
+      "id": 11,
+      "title": "AI 고용 둔화 우려 속 '선방'…페이첵스, 실적 호조에 주가 상승",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2026-12-23 06:57",
-      "summary1": "[뉴욕유가] 중동 무력 충돌 격화에 급등…WTI 3.27%↑",
-      "summary2": "뉴욕 유가는 중동 지역의 무력 충돌이 격화 양상을 보이는 가운데 급등했다.22일(미국 동부시간) 뉴욕상업거래소에서 2월 인도분 서부텍사스산원유(WTI)는 전장 대비 2.67달러(3.27%) 상승한 배럴당 84.34달러에 거래를 마쳤다. 최근월물 종가 기준 지난 3일(84.36달러) 이후 최고치다.글로벌 벤치마크인 브렌트유 2월물은 전장 대비 3.29달러(3.63%) 높은 배럴당 93.90달러에 장을 끝냈다. 브렌트유는 5거래일 연속 오른 끝에 지난 2일(95.33달러) 이후 최고 종가를 기록했다.완만한 오름세를 보이던 유가는 뉴욕",
+      "date": "2026-12-23 07:52",
+      "summary1": "AI 고용 둔화 우려 속 '선방'…페이첵스, 실적 호조에 주가 상승",
+      "summary2": "급여 관리 서비스 업체 페이첵스(NAS:PAYX)가 시장 예상을 웃도는 2분기(9~11월) 실적과 상향 조정된 연간 이익 성장 가이던스를 내놓으면서 강세를 보였다.22일(미국 현지 시각) CNBC에 따르면 페이첵스는 정규장에서 2.04 달러(1.90%) 오른 109.50달러에 마감했고, 시간외거래에서도 109.60달러로 추가 상승했다.페이첵스 주가는 장 중 한때 3% 안팎 오르기도 했다.페이첵스의 2026 회계연도 2분기 조정 주당순이익(EPS)은 1.30달러를 기록해 팩트셋 집계 컨센서스인 1.28달러를 상회했다.매출은 16억3",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450912",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450927",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
+      "title": "\"먼저 말해야 산다\"…국고채에 크게 데인 증권가, 자진신고 경쟁",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 07:50",
+      "summary1": "\"먼저 말해야 산다\"…국고채에 크게 데인 증권가, 자진신고 경쟁",
+      "summary2": "퇴직연금 금리 담합 의혹으로 공정거래위원회 조사를 받는 대형 증권사들 사이에 '자진신고' 경쟁이 붙었다.지난달 국고채 입찰 담합 사건에서 가장 먼저 손든 증권사가 1천억원대 과징금과 형사 고발을 모두 면한 데 따른 '학습효과'다.22일 금융투자 업계에 따르면 복수의 대형 증권사가 공정위의 퇴직연금 금리 담합 의혹 관련 사흘간의 현장조사 착수 직후 '리니언시'(자진신고자 감면제도) 신청을 타진했던 것으로 파악됐다. 이 가운데 일부 회사는 현장 조사관들이 철수하기도 전에 자진신고에 나선 것으로 전해졌다.앞서 지난 9~11일 공정위는",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450926",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "케이던스, 美 의회 '수출통제 현대화법' 통과에 급락…중국 매출 16%",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 07:46",
+      "summary1": "케이던스, 美 의회 '수출통제 현대화법' 통과에 급락…중국 매출 16%",
+      "summary2": "인공지능(AI) 칩 설계 소프트웨어 업체 케이던스 디자인 시스템즈(NAS:CDNS)가 미 의회의 대중국 반도체 수출통제 강화 법안 통과 여파로 급락했다.22일(미국 현지 시각) CNBC에 따르면 케이던스는 44.70 달러(13.86%) 하락한 277.71 달러에 거래를 마쳤다.이는 코로나19 봉쇄가 본격화하던 2020년 3월 16일 장중 낙폭(13.4%)보다 더 하락한 것으로 약 6년 9개월 만의 최악의 하루다.투매의 직접적인 방아쇠는 미 의회가 전날 '2026년 수출통제 현대화법'을 통과시켰기 때문이다.이 법안은 AI 감시법·칩",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450925",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 07:45",
+      "summary1": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "summary2": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "[뉴욕채권] 국채가 보합권 혼조…증시 5일만에 하락 vs 유가 급등",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 07:43",
+      "summary1": "[뉴욕채권] 국채가 보합권 혼조…증시 5일만에 하락 vs 유가 급등",
+      "summary2": "미국 국채가격은 보합권 혼조세를 나타냈다. 단기물은 소폭 강세를 보인 가운데 수익률곡선은 약간 가팔라졌다.(커브 스티프닝)뉴욕증시 3대 지수의 동반 상승세가 5거래일 만에 중단됐지만, 국제유가가 중동 불안감에 크게 오르면서 영향력을 상쇄시켰다. 글로벌 벤치마크인 10년물 금리는 5.0% 선을 근소하게 웃도는 흐름을 이어갔다.연합인포맥스의 해외금리 일중 화면(화면번호 6532)에 따르면 22일(미국 동부시간) 오후 3시 현재 뉴욕 채권시장에서 10년물 국채금리는 전 거래일 오후 3시 기준가 대비 0.20bp 오른 5.0110%에 거",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450924",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 07:38",
+      "summary1": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary2": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "안현 미주 총괄·빅테크 전담팀 이어 산호세 테스트베드…SK하이닉스 메모리 승부수 - 파이낸셜포스트",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "파이낸셜포스트",
+      "date": "2026-12-23 07:31",
+      "summary1": "안현 미주 총괄·빅테크 전담팀 이어 산호세 테스트베드…SK하이닉스 메모리 승부수 - 파이낸셜포스트",
+      "summary2": "안현 미주 총괄·빅테크 전담팀 이어 산호세 테스트베드…SK하이닉스 메모리 승부수 파이낸셜포스트",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53bVFKOFBPcWVGNS1MRTNHTW1wdk1iNlROVTFaMkw2VV9WMTM0STZIR0NBRmVjRVBLSExCemFGZHp6WXZ5WlRCaldPOFFnQkpXTXBrdEZVeGpjTFp6eGZzak1lQTZaWm5DN1FodzlGa0VpeU1m?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "[시사금융용어] 주가 누르기 방지법",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 07:30",
+      "summary1": "[시사금융용어] 주가 누르기 방지법",
+      "summary2": "◆'주가 누르기 방지법'은 대주주가 상속·증여세 부담을 줄이려 상장사 주가를 의도적으로 낮게 유지하는 행위를 막기 위해 추진된 상속세 및 증여세법(상증세법) 개정안을 뜻한다.현행법상 상장주식 가치는 평가기준일 전후 각 2개월, 총 4개월간 평균 종가(시가)로 산정한다. 이 때문에 오너 일가가 승계를 앞두고 배당 축소, 자사주 매입·소각 기피, 물적분할 등 주가 상승을 억누르는 의사결정을 내릴 유인이 크다는 지적이 이어져 왔다.개정안의 핵심은 주가순자산비율(PBR)이 0.8배 미만이면 주가 누르기가 있었던 것으로 추정해 시가가 아닌",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450923",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고 소폭 하락 - 뉴스핌",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "뉴스핌",
+      "date": "2026-12-23 07:27",
+      "summary1": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고 소폭 하락 - 뉴스핌",
+      "summary2": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고 소폭 하락 뉴스핌",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TVXRuTzlRb2NPRmNzOFlRZkh5Nk9hZXlXSTk1ME9BOFBGVU54WjFRSmJkbHM2NnByNko1YmlKb0duTGtWS1Q3bm1aa2EzOXR0SjEtQWx3Z3Fjd09H?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 07:23",
+      "summary1": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "[밤사이 세계는] \"2027년 반도체 HBM은 이미 완판\" 外 - 파이낸셜포스트",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "파이낸셜포스트",
+      "date": "2026-12-23 07:02",
+      "summary1": "[밤사이 세계는] \"2027년 반도체 HBM은 이미 완판\" 外 - 파이낸셜포스트",
+      "summary2": "[밤사이 세계는] \"2027년 반도체 HBM은 이미 완판\" 外 파이낸셜포스트",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpS3lkOWtZNDZYdlFzcGdjaFJOS1N1MGhYbHNhU004dERfZUIwX3gtRWNiSnI5M1h1cUgyMU5lTGJFS1FUdkp3RHBwYVpIMUdwYTRBazRCcDRtdXJvZGxuYnBvSzhpdUtzaHVmcG1pTW03TVl0?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
       "title": "US CDC sets out plan to regain measles elimination status",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 23,
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -184,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 24,
       "title": "국채선물, 美 국채 혼조 속 10년물 1틱↓ - KB Think",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -200,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 25,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -216,23 +412,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 06:23",
-      "summary1": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 26,
       "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,25 +428,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 06:22",
-      "summary1": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-      "summary2": "뉴욕증시의 3대 주가지수가 동반 하락했다.미국 연방 의회가 대중국 반도체 수출 규제를 강화하는 법안을 통과시킨 가운데 엔비디아의 신용등급마저 강등되자 반도체주를 중심으로 매도세가 거세졌다.22일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우지수는 전장보다 18.60포인트(0.04%) 하락한 49,781.23에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 31.09포인트(0.42%) 내린 7,318.07, 나스닥 지수는 271.30포인트(1.08%) 떨어진 24,745.98에 장을 마쳤다.필라델피아 반도체 지수는 4.57%",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450911",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 27,
       "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -282,23 +444,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 06:20",
-      "summary1": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "summary2": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 28,
       "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -314,57 +460,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "美 10~20년물 국채 60억달러 바이백…최대 한도 채워",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 06:15",
-      "summary1": "美 10~20년물 국채 60억달러 바이백…최대 한도 채워",
-      "summary2": "미국 재무부가 장기물 국채 바이백에서 최대 한도를 채웠다.22일(현지시간) 재무부에 따르면, 이날 오후 실시된 잔존만기 10~20년 국채 유동성 지원 바이백 입찰에는 741억300만달러어치의 매도 주문이 답지했다.재무부가 앞서 공고한 최대 한도 60억달러어치를 매수함에 따라 응찰률은 12.35배를 기록했다.재무부는 지난 8일 치러진 잔존만기 20~30년 바이백 때는 한도를 크게 밑도는 물량만을 사들인 바 있다.(한국시간으로 9일 오전 4시 21분 송고된 '美 20~30년물 국채 9.1억달러 바이백…최대 한도 대폭 미달(상보)' 기",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450910",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "[뉴욕증시-1보] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 06:07",
-      "summary1": "[뉴욕증시-1보] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-      "summary2": "뉴욕증시의 3대 주가지수는 동반 하락했다.미국 연방 의회가 대중국 반도체 수출 규제를 강화하는 법안을 통과시킨 가운데 엔비디아의 신용등급마저 강등되면서 반도체주를 중심으로 매도세가 거세졌다.22일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우지수는 전장보다 18.60포인트(0.04%) 하락한 49,781.23에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 31.09포인트(0.42%) 내린 7,318.07, 나스닥 지수는 271.30포인트(1.08%) 떨어진 24,745.98에 장을 마쳤다.필라델피아 반도체 지수는 4.57%",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450909",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "국토부, 노후 산단 재생사업 신규 대상지 선정…경주·대전·창원",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 06:00",
-      "summary1": "국토부, 노후 산단 재생사업 신규 대상지 선정…경주·대전·창원",
-      "summary2": "국토교통부는 '2026년 노후 산업단지 재생사업 공모' 결과 경주 외동2 일반산업단지, 대전 대덕 국가산업단지, 창원 마천 일반산업단지 등 3곳을 최종 선정했다고 23일 밝혔다.노후 산업단지 재생사업은 착공 후 20년 이상 지난 산단의 근로·생산 환경을 개선하기 위해 도로·주차장·공원 등 노후 기반시설 정비·확충 비용의 50%, 최대 500억원의 국비를 지원하는 사업이다.또 인공지능(AI) 전환, 녹색전환 등 산업 패러다임 변화와 지역 전략산업 육성 방향을 반영하기 위해 산단 내 업종 재배치를 추진하고 기업 수요에 부합하도록 토지",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450908",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 29,
       "title": "[2027 전자·전기 전망] AI가 가른 명암…반도체 독주, 세트·부품 돌파구는 - 파이낸셜포스트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -380,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 30,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -396,23 +492,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 06:00",
-      "summary1": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "summary2": "“We’re both married, and over the decades we’ve raised children.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 31,
       "title": "BBB급 셋 쓰러뜨린 ‘단기 빚’…동화·SK디앤디·두산퓨얼셀도 현금 바닥 - 이데일리",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -432,7 +512,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 32,
       "title": "美 국채수익률 혼조…PCE 물가 발표 앞두고 10년물 5% 상회 - 뉴스1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -448,23 +528,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "“4년 만에 드디어 찾아올까”…데이터로 따져본 산타랠리의 비밀 [데이터로 읽는 자산시장]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-23 05:15",
-      "summary1": "“4년 만에 드디어 찾아올까”…데이터로 따져본 산타랠리의 비밀 [데이터로 읽는 자산시장]",
-      "summary2": "크리스마스가 다가오면 아이들만큼이나 산타클로스를 기다리는 사람들이 있다. 바로 주식시장에 참여하는 투자자들이다. 그런데 최근 3년간 미국 주식시장에는 산타클로스가 찾아오지 않았다...",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12240703",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 33,
       "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips” - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -482,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 34,
       "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -500,55 +564,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "젠슨 황 \"내가 버스에 치인다면\"…복귀 후 꺼낸 승계 구상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-23 03:51",
-      "summary1": "젠슨 황 \"내가 버스에 치인다면\"…복귀 후 꺼낸 승계 구상",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612236546i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-23 03:43",
-      "summary1": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
-      "summary2": "상상인이 보유 중인 자기주식 전량을 소각한다. 소각 규모는 발행주식 총수의 약 7.3%에 해당한다. 상상인은 22일 이사회를 열고 자기주식 401만 8938주를 소각하기로 의결했다..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12240669",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "日 1인당 GDP, 3년만에 韓추월",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-23 01:49",
-      "summary1": "日 1인당 GDP, 3년만에 韓추월",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122365241",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 35,
       "title": "인텔, 中 빅테크서 AI 반도체 200만 개 이상 구매 의향 확보…엔비디아 공백 공략 - 우리경제신문",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -560,24 +576,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNjgyb2tuTjFWWEhoZklFYUh4ZE1CcTVuVlJpalFJVEFRY0hneTJzZEtwclFMQmk5ajNQN3JXSjFWT1NyZjhMSnFneDVJZk9CVUtpVkdidDc?oc=5",
-      "related_tickers": [
-        "NVDA"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\" - 뉴시스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "뉴시스",
-      "date": "2026-12-23 00:34",
-      "summary1": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\" - 뉴시스",
-      "summary2": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\" 뉴시스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXMXRpV0ZaLXNjUDQtODJsbFhaWGNYQURZMUhxS09tcnVLYUtsNVBJVmhidWNXS3gzSW53UFB1aDFDd2JnZWhQNnBXZzBhbngyczkxWW1OY2ZLWnJRTDFrUWJTZkhUNWZIX2tXY0lBT19wb1RFbDFhdtIBeEFVX3lxTFBXMXRpV0ZaLXNjUDQtODJsbFhaWGNYQURZMUhxS09tcnVLYUtsNVBJVmhidWNXS3gzSW53UFB1aDFDd2JnZWhQNnBXZzBhbngyczkxWW1OY2ZLWnJRTDFrUWJTZkhUNWZIX2tXY0lBT19wb1RFbDFhdg?oc=5",
       "related_tickers": [
         "NVDA"
       ],
