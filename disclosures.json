@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-22 13:01 KST",
+  "updated_at": "2026-12-22 14:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "POSCO홀딩스",
+      "ticker": "005490",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228",
+      "receipt_no": "20261222000228"
+    },
     {
       "company": "두산퓨얼셀",
       "ticker": "336260",
@@ -393,14 +401,6 @@
       "date": "20261209",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800548",
       "receipt_no": "20261209800548"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
-      "date": "20261208",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
-      "receipt_no": "20261208800566"
     }
   ]
 }
