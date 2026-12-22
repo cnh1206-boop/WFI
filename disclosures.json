@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:00 KST",
+  "updated_at": "2026-12-22 17:00 KST",
   "configured": true,
   "items": [
     {
@@ -25,6 +25,22 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228",
       "receipt_no": "20261222000228"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "특수관계인에대한증여",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
+      "receipt_no": "20261222000515"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "특수관계인에대한부동산임대",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
+      "receipt_no": "20261222000511"
     },
     {
       "company": "SK하이닉스",
@@ -385,22 +401,6 @@
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456",
       "receipt_no": "20261215801456"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "단일판매ㆍ공급계약체결              ",
-      "date": "20261214",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800107",
-      "receipt_no": "20261214800107"
-    },
-    {
-      "company": "POSCO홀딩스",
-      "ticker": "005490",
-      "title": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
-      "date": "20261211",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800322",
-      "receipt_no": "20261211800322"
     }
   ]
 }
