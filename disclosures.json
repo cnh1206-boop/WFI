@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-22 08:01 KST",
+  "updated_at": "2026-12-22 09:01 KST",
   "configured": true,
   "items": [
+    {
+      "company": "두산퓨얼셀",
+      "ticker": "336260",
+      "title": "단일판매ㆍ공급계약체결              ",
+      "date": "20261222",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800055",
+      "receipt_no": "20261222800055"
+    },
     {
       "company": "한화에어로스페이스",
       "ticker": "012450",
@@ -393,14 +401,6 @@
       "date": "20261208",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000165",
       "receipt_no": "20261208000165"
-    },
-    {
-      "company": "알테오젠",
-      "ticker": "196170",
-      "title": "[첨부정정]증권신고서(합병)",
-      "date": "20261208",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
-      "receipt_no": "20261208000014"
     }
   ]
 }
