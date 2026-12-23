@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-24 04:01 KST",
+  "updated_at": "2026-12-24 05:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-24 13:50",
+      "summary1": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다",
+      "summary2": "올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12241251",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +37,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,23 +117,119 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 04:00",
-      "summary1": "Why the S&P 500 and Nvidia could be headed for new lows",
-      "summary2": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon.",
+      "id": 8,
+      "title": "[뉴욕 금가격] 유가 급락 속 0.3%↑…한때 1개월來 최저",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 04:51",
+      "summary1": "[뉴욕 금가격] 유가 급락 속 0.3%↑…한때 1개월來 최저",
+      "summary2": "국제 금 가격은 미국 연방준비제도(연준ㆍFed)의 통화정책 긴축에 대한 우려가 지속되는 가운데 소폭 상승했다.23일(미국 동부시간) 오후 12시 39분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 내년 2월 인도분 금 선물(GCG7)은 전장 결제가 3,607.30달러 대비 11.00달러(0.30%) 높은 트로이온스(1ozt=31.10g)당 3,618.30달러에 거래됐다.금 선물은 오전 한때 3,581.60달러까지 밀려 지난달 27일 이후 약 1개월 만의 최저치를 기록한 뒤 반등했다.내년 3월 인도분",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451114",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
+      "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 04:51",
+      "summary1": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+      "summary2": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 04:49",
+      "summary1": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "summary2": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 04:48",
+      "summary1": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
+      "summary2": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 04:45",
+      "summary1": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+      "summary2": "The S&P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 04:16",
+      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 04:04",
+      "summary1": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+      "summary2": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 16,
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 17,
       "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 18,
       "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,103 +293,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "U.S. new home sales drop to more than four-year low in November",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 03:42",
-      "summary1": "U.S. new home sales drop to more than four-year low in November",
-      "summary2": "Sales of new U.S. single-family homes fell to their lowest level in more than four years in November as higher mortgage rates dampened demand.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 03:30",
-      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 03:21",
-      "summary1": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 03:16",
-      "summary1": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "summary2": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 03:14",
-      "summary1": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "summary2": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-24 02:55",
-      "summary1": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
-      "summary2": "인공지능(AI) 기술이 사이버 보안 시장의 판도를 바꾸기 시작하면서 관련 기업 주가도 가파른 상승세를 나타내고 있다. 생성형 AI와 AI 에이전트 확산으로 사이버 공격이 자동화되자..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12241538",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 19,
       "title": "미래대응기금 투입에 반도체 악재도 버텨내",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -290,7 +309,23 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
+      "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-24 02:55",
+      "summary1": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
+      "summary2": "인공지능(AI) 기술이 사이버 보안 시장의 판도를 바꾸기 시작하면서 관련 기업 주가도 가파른 상승세를 나타내고 있다. 생성형 AI와 AI 에이전트 확산으로 사이버 공격이 자동화되자..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12241538",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "또 치고받는 美·中 … 희토류株 치솟아",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,23 +341,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "운용사 몰리는 전주 … IMM도 둥지 튼다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-24 02:55",
-      "summary1": "운용사 몰리는 전주 … IMM도 둥지 튼다",
-      "summary2": "토종 대표 사모펀드(PEF)인 IMM홀딩스가 내년 초 전북 전주에 사무소를 연다. 국민연금에 이어 사모펀드 업계의 자금 파트너인 연기금·공제회까지 추가로 전주로 옮기라는 정부 방침..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12241535",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 22,
       "title": "[포토] 대학생들 '曺 탄핵 규탄'…한강다리 넘어 국회로",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "현물 금 4,000달러 하회: 미-이란 갈등 격화, 미 국채 금리 급등이 금 가격 강타 - TradingKey",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -354,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "美 11월 신규주택판매 전월비 11.1% 급감…예상치 대폭 하회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -370,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "美 주간 신규 실업보험 청구 18만1천건…시장 전망치 하회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -386,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨 - 연합뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -402,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "美 11월 근원 PCE, 전년비 3.4%↑…'슈퍼코어' 오름폭 확대(종합)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -430,22 +449,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451110",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "美 11월 내구재 수주 전월비 1.6%↓…예상치 하회",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 01:04",
-      "summary1": "美 11월 내구재 수주 전월비 1.6%↓…예상치 하회",
-      "summary2": "지난 11월 미국 내구재 제조업체의 신규 수주가 전월 대비 감소한 것으로 조사됐다.23일(현지시간) 미국 상무부에 따르면 11월 내구재 수주는 계절 조정 기준 3천406억달러로 집계됐다. 전월 대비 57억달러(1.6%) 감소한 수치다.연합인포맥스의 시장 예상치(화면번호 8808)는 0.6% 감소였다.지난 10월에는 0.1% 증가했었다.운송 장비를 제외한 11월의 내구재 제조업체 신규 주문은 0.2% 감소했고, 국방 부문을 제외한 신규 주문은 2.1% 줄었다.기업의 투자 지표로 여겨지는 항공기를 제외한 비(非)국방 자본재 수주는 8",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451109",
       "related_tickers": [],
       "scraped": false
     },
