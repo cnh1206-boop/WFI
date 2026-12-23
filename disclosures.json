@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-23 16:00 KST",
+  "updated_at": "2026-12-23 17:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "date": "20261223",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800731",
+      "receipt_no": "20261223800731"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "타인에대한채무보증결정              ",
+      "date": "20261223",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800658",
+      "receipt_no": "20261223800658"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "date": "20261223",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000583",
+      "receipt_no": "20261223000583"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+      "date": "20261223",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000564",
+      "receipt_no": "20261223000564"
+    },
     {
       "company": "한화에어로스페이스",
       "ticker": "012450",
@@ -369,38 +401,6 @@
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
       "receipt_no": "20261215801234"
-    },
-    {
-      "company": "현대차",
-      "ticker": "005380",
-      "title": "주주명부폐쇄기간또는기준일설정              ",
-      "date": "20261215",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
-      "receipt_no": "20261215801156"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "[기재정정]주식매수선택권부여에관한신고",
-      "date": "20261215",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380",
-      "receipt_no": "20261215000380"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "[기재정정]주식매수선택권부여에관한신고",
-      "date": "20261215",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377",
-      "receipt_no": "20261215000377"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "[기재정정]주식매수선택권부여에관한신고",
-      "date": "20261215",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372",
-      "receipt_no": "20261215000372"
     }
   ]
 }
