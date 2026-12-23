@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-23 20:00 KST",
+  "updated_at": "2026-12-23 21:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-24 05:17",
+      "summary1": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
+      "summary2": "국제 신용평가사 피치(Fitch)는 한국의 국가신용등급(장기 외화표시 발행자등급·IDR)을 ‘AA-’로, 등급 전망을 ‘안정적’(Stable)으로 유지한다고 23일 밝혔다. 피치의..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12241696",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-24 05:15",
+      "summary1": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
+      "summary2": "금감원·산은은 서울에 두고 한은·금융위는 세종으로 “노무현 정부 때도 실패…같은 방식이면 결과도 같을 것” “금융기관 한곳에 모여야”…공공기관 이전 원점 재검토 촉구정부가 한국은행..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12241694",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "NH농협금융 차기 회장에 이세훈 금감원 수석부원장",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-24 05:09",
+      "summary1": "NH농협금융 차기 회장에 이세훈 금감원 수석부원장",
+      "summary2": "이세훈 금융감독원 수석부원장(사진)이 NH농협금융지주의 차기 회장으로 내정됐다. 23일 금융권과 금융당국에 따르면 농협금융 임원후보추천위원회는 이날 후보 면접을 거쳐 이 수석부원장..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12241685",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "금감원 현직 2인자의 농협금융行?…이해충돌 논란 피할까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,14 +66,14 @@
       "scraped": false
     },
     {
-      "id": 2,
-      "title": "[뉴스&분석] 한은 세종, 산은 서울 … 지방 이전 고무줄 잣대",
+      "id": 5,
+      "title": "[뉴스&분석] 한은 세종, 산은 서울 … '지방이전 기준' 논란",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 경제",
       "date": "2026-12-24 02:56",
-      "summary1": "[뉴스&분석] 한은 세종, 산은 서울 … 지방 이전 고무줄 잣대",
+      "summary1": "[뉴스&분석] 한은 세종, 산은 서울 … '지방이전 기준' 논란",
       "summary2": "부산 이전이 추진됐던 한국산업은행과 지방행이 거론됐던 금융감독원은 서울에 남고 막판에 이전 대상으로 거론됐던 한국은행은 결국 세종으로 간다. 해양 정책 컨트롤타워인 해양수산부는 지..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -34,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "미래대응기금 투입에 반도체 악재도 버텨내",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "또 치고받는 美·中 … 희토류株 치솟아",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 9,
       "title": "운용사 몰리는 전주 … IMM도 둥지 튼다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 10,
       "title": "'사팔사팔' 하지 말라더니, 맞네…매매 잦을수록 수익률 안좋았다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,55 +162,135 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "공공기관도 아닌데 … 새마을금고·신복위 지방行 불똥",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-24 02:44",
-      "summary1": "공공기관도 아닌데 … 새마을금고·신복위 지방行 불똥",
-      "summary2": "정부가 23일 수도권 174개 기관을 지방으로 옮기는 '2차 공공기관 지방 이전 계획'을 발표했지만 선정 기준과 절차를 두고 논란이 커지고 있다. 기관 독립성을 침해하거나 성격이 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12241523",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "예보 \"금융안전망 최후 보루 흔들어\" … KIC \"지방이전땐 직원 87% 떠날 것\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-24 02:44",
-      "summary1": "예보 \"금융안전망 최후 보루 흔들어\" … KIC \"지방이전땐 직원 87% 떠날 것\"",
-      "summary2": "정부가 23일 지방으로 이전할 공공기관 174곳의 명단을 공개하자 해당 기관 직원들이 거세게 반발했다. 한국은행 노동조합은 이날 한은 세종 이전 계획에 반발하며 \"정부와의 전면전을..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12241522",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
-      "title": "전북 글로벌 자산운용 허브로 … 대전은 '과학기술 수도' 육성",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-24 02:41",
-      "summary1": "전북 글로벌 자산운용 허브로 … 대전은 '과학기술 수도' 육성",
-      "summary2": "정부가 2차 공공기관 지방 이전에서 지역별 특화 산업과의 연계성에 무게를 뒀다. 세종은 금융·행정 중심지로, 대전은 과학기술·연구개발의 핵심 축으로, 전북은 농업·자산운용의 거점으..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12241511",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 11,
+      "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 20:52",
+      "summary1": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+      "summary2": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 20:40",
+      "summary1": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "summary2": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "피치, 韓 국가신용등급 'AA-' 유지…전망 '안정적'(상보)",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 20:28",
+      "summary1": "피치, 韓 국가신용등급 'AA-' 유지…전망 '안정적'(상보)",
+      "summary2": "국제신용평가사 피치가 한국의 국가신용등급을 기존 'AA-'로 유지했다. 등급 전망도 '안정적'으로 제시했다.23일 피치에 따르면 한국의 장기 외화표시 발행자등급(IDR)은 'AA-'로 확정됐다. 피치는 한국의 인공지능(AI) 산업 성장과 역동적인 수출 부문, 견조한 대외건전성을 긍정적인 요인으로 평가했다.피치는 \"글로벌 AI 붐에 따른 이례적으로 강한 반도체 수출 수요가 한국의 경제성장을 끌어올리고 일부 구조적 지표를 개선했다\"고 진단했다.◇ AI 반도체 수출 호황에 성장률 3%대 전망한국의 경제성장률은 올해 3.8%, 2027년",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451102",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 20:19",
+      "summary1": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 20:16",
+      "summary1": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "summary2": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-23 20:15",
+      "summary1": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary2": "“Her employer does not offer any retirement plan.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "하나금융, 3인 부회장 체제 유지…미래·생산적금융·시너지 '초점'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-23 20:00",
+      "summary1": "하나금융, 3인 부회장 체제 유지…미래·생산적금융·시너지 '초점'",
+      "summary2": "하나금융그룹이 미래사업과 생산적금융, 시너지에 초점을 맞춘 조직 개편을 단행했다.기존과 동일한 '3인 부회장 체제'를 유지하되, 부회장들에게 새로운 총괄 조직을 맡겨 사업 영역별 전문성과 책임경영을 강화하기로 했다.하나금융은 이 같은 내용의 '2027년 조직개편 및 임원인사'를 단행했다고 23일 밝혔다.기존 이승열·강성묵·이은형 부회장 체제에서 이승열 부회장이 물러나고, 이호성 하나은행장이 지주 부회장으로 승진하며 '3인 부회장 체제'가 이어지게 됐다.◇미래·생산적금융·시너지 '3총괄' 조직 체계 도입하나금융은 그룹의 핵심 전략을",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451100",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-23 19:59",
+      "summary1": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+      "summary2": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "하나증권, AI디지털그룹 신설…리서치·IB 수장 교체",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 20,
       "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,23 +338,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 19:53",
-      "summary1": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 22,
       "title": "[포토] 바닥에 명패 깔아놓고…한은 직원 \"지방 못간다\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 23,
       "title": "[인사] 하나금융그룹",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 24,
       "title": "[亞증시-종합] 美 반도체 규제 우려에 혼조…臺 급락·港 상승",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,39 +386,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "NH농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 19:21",
-      "summary1": "NH농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
-      "summary2": "NH농협금융지주 차기 회장에 이세훈 금융감독원 수석부원장이 내정됐다.23일 금융권에 따르면 NH농협금융 임원후보추천위원회(임추위)는 이날 이찬우 현 회장과 이세훈 수석부원장, 최준우 전 한국주택금융공사 사장 등 차기 후보군 3명을 대상으로 최종 면접을 진행한 결과, 이 수석부원장을 차기 회장 후보로 추천하기로 했다.조만간 이사회와 주주총회 등을 거쳐 최종 후보를 공식화할 예정이다.1970년생인 이 수석부원장은 서울대 법학과를 졸업하고 행정고시 36회로 공직에 입문한 인물이다.금융위원회 금융정책국장과 증권선물위원회 상임위원, 사무처",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451096",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 19:15",
-      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 25,
       "title": "Treasury yields are little changed ahead of PCE inflation data",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,23 +402,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "中, 희토류 위법행위 처벌 기준 구체화…국내 단속 강화",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-23 19:06",
-      "summary1": "中, 희토류 위법행위 처벌 기준 구체화…국내 단속 강화",
-      "summary2": "중국 정부가 희토류 관련 위법행위에 대한 행정처분 기준을 구체화하고 국내 단속을 강화했다. 미국의 대중국 반도체 수출통제 강화 움직임에 맞서 전략광물 관리 체계를 정비하는 모습이다.23일 중국 공업정보화부는 '희토류 관리 조례가 설정한 행정처분 사항 재량권 기준표'를 공개했다. 지난달 6일부터 시행된 이 기준표는 중국 내 희토류 관련 위법행위를 유형별로 구분하고 구체적인 처벌 기준을 명시했다.기준표에 따르면 당국은 불법으로 매입·가공·판매한 희토류 제품과 불법 소득, 위법 행위에 사용된 도구 및 설비 등을 몰수할 수 있다. 불법",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451095",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 26,
       "title": "'월 72만원' 줘도 떠난다…청년 사라진 관광 명소의 '눈물'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,39 +418,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 18:59",
-      "summary1": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-      "summary2": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
-      "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-23 18:59",
-      "summary1": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-      "summary2": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 27,
       "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -402,7 +434,23 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
+      "title": "“칩 못 구하면 AI전쟁서 필패”…빅테크, 10년 뒤 물량까지 ‘찜’ - 서울경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "서울경제",
+      "date": "2026-12-23 18:09",
+      "summary1": "“칩 못 구하면 AI전쟁서 필패”…빅테크, 10년 뒤 물량까지 ‘찜’ - 서울경제",
+      "summary2": "“칩 못 구하면 AI전쟁서 필패”…빅테크, 10년 뒤 물량까지 ‘찜’ 서울경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FZmFLaW44TFBCb2JkTlJhUEJHV2JpUUxEYktEZjhRSjctRDVNcEJjQ3BYS1RmaTlpek1HZXIxVnc1LW1qNGtrZklVa01LckNiV3fSAVNBVV95cUxPdUo2aUlmZVZsYkZ6NHpUdXk4X1ZraDZCY0VSQzNCMm5lTE9WU1h1N1ZHdXVZR2xwZy13M1JnRWhUSmlUNmxzQ1BDVWpnZnh4TmQwUQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 29,
       "title": "신한투자증권, 미래사업지원실 신설…은행과 협업 강화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -418,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "대출 부실·해킹 이중고…美 지역은행 줄파산",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -434,7 +482,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "[포토] 트럼프·아이젠코트 첫 회담",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -450,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "미 연준 금리 인상, 골드만삭스는 내년 1월·모건스탠리는 4월 종료 전망 - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -466,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "스페이스X 새역사, 로켓 2개 동시 캐치",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -482,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "트럼프, 백악관 옆 국유지 '헐값 매입' 논란",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -498,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "엔비디아 신용등급 강등…\"경영진 감독체계에 결함\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -516,7 +564,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "주가 반의 반토막 났는데…\"지금이 기회\" 쇼핑 나선 큰손들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -529,58 +577,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122387821",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "BGF리테일 들썩…유통주 부진 속 '나홀로 강세'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-23 17:53",
-      "summary1": "BGF리테일 들썩…유통주 부진 속 '나홀로 강세'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122387811",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-23 17:46",
-      "summary1": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "summary2": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "심기봉 대표이사, 덴티스 주식 1856주 ↑…지분율 27.65% - 데이터투자",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "데이터투자",
-      "date": "2026-12-23 17:42",
-      "summary1": "심기봉 대표이사, 덴티스 주식 1856주 ↑…지분율 27.65% - 데이터투자",
-      "summary2": "심기봉 대표이사, 덴티스 주식 1856주 ↑…지분율 27.65% 데이터투자",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lSUhMaTF4aEdlb01mQTZ5VF9vTDdURlRCMHlkdkNybm9CcXFEa095SWNPY2hjQmRVUW5reklEdHFwaG8yOUdsaERiWEotamlya290dFNjbDE3QTZQUjdGRkdodklfZWZGNUZRenRreFY4cUE?oc=5",
-      "related_tickers": [
-        "009900",
-        "067370",
-        "336260"
-      ],
       "scraped": false
     }
   ]
