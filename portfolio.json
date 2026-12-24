@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:00 KST",
+  "updated_at": "2026-12-25 06:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -34,8 +34,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 6069914000,
-        "volume_ratio_20d": 66.0
+        "latest_volume": 6125304000,
+        "volume_ratio_20d": 66.6
       },
       "short_selling": null,
       "credit_balance": null,

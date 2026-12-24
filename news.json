@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-25 05:00 KST",
+  "updated_at": "2026-12-25 06:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 14:00",
+      "summary1": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+      "summary2": "미 골드러시 사례가 주는 AI투자 인사이트선금을 쥐여줘도 못 구하던 AI(인공지능) 반도체의 제왕 엔비디아가 최근 기묘한 행보를 보이고 있습니다. 클라우드 고객사들에 최대 1년 가..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242401",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +36,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +52,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +68,71 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
+      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 06:00",
+      "summary1": "Is the stock market open on Christmas? Will the post office deliver mail?",
+      "summary2": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 05:30",
+      "summary1": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary2": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 05:08",
+      "summary1": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
+      "summary2": "국제 금 가격은 국제유가가 하락세를 이어간 가운데 이틀째 상승했다.24일(미국 동부시간) 오후 12시 56분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 내년 2월 인도분 금 선물(GCG7)은 전장 결제가 3,618.60달러 대비 24.50달러(0.68%) 높은 트로이온스(1ozt=31.10g)당 3,643.10달러에 거래됐다.내년 3월 인도분 은(銀) 선물(SIH7) 가격은 1.9% 남짓 뛰어오른 온스당 42달러 중반대에서 움직였다.크리스마스 연휴를 앞두고 별다른 재료가 없는 가운데 유가 하락이",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451305",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 05:00",
+      "summary1": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "골드만삭스 \"AI 인프라 투자 둔화 가능성, 내년 최대 위험 중 하나\" - 이코노미블록",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 10,
       "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +164,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 11,
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +180,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 12,
       "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 13,
       "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 14,
       "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,23 +228,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 04:00",
-      "summary1": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "summary2": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 15,
       "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +244,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 17,
       "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,39 +276,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 03:33",
-      "summary1": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "summary2": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 03:24",
-      "summary1": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-      "summary2": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 18,
       "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,7 +292,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,7 +308,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -290,23 +324,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "'석유 최고가격제' 정유사에 1조 손실보상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 03:01",
-      "summary1": "'석유 최고가격제' 정유사에 1조 손실보상",
-      "summary2": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 올해 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242576",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 21,
       "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,23 +340,23 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
+      "id": 22,
+      "title": "'석유 최고가격제' 정유사에 1조 손실보상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 경제",
-      "date": "2026-12-25 02:49",
-      "summary1": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "date": "2026-12-25 03:01",
+      "summary1": "'석유 최고가격제' 정유사에 1조 손실보상",
+      "summary2": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 올해 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 ..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242573",
+      "source_url": "https://www.mk.co.kr/news/economy/12242576",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -351,24 +369,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
-      "title": "'빅쇼트' 버리, 브로드컴 매수… \"매출 초고속 성장 시기 올 것\"",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-25 02:39",
-      "summary1": "'빅쇼트' 버리, 브로드컴 매수… \"매출 초고속 성장 시기 올 것\"",
-      "summary2": "영화 '빅쇼트'의 실제 모델인 헤지펀드 매니저 마이클 버리가 브로드컴(NAS:AVGO)에 대해 매출이 초고속 성장하는 시기가 올 것으로 내다보고 매수를 시작했다.24일(현지시간) CNBC에 따르면 버리는 엔비디아의 지배력이 젠슨 황 최고경영자(CEO)의 스캔들 여파로 약화하면서 브로드컴 매출이 증가할 시기가 올 것으로 내다봤다.버리는 지난 23일 자신의 블로그를 통해 \"엔비디아의 지배 시대가 저물고 AI가 더욱 로컬화된 소형 언어 제품으로 변해감에 따라 브로드컴은 자연스러운 승자가 될 것\"이라고 평가했다.그는 AI라는 이 모든 현",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451300",
-      "related_tickers": [
-        "NVDA"
-      ],
       "scraped": false
     },
     {
@@ -485,6 +485,25 @@
     },
     {
       "id": 31,
+      "title": "엔비디아 주가 전망: 매수세와 긍정적인 모멘텀이 추가 상승 가능성을 시사 - Traders Union",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Traders Union",
+      "date": "2026-12-25 00:10",
+      "summary1": "엔비디아 주가 전망: 매수세와 긍정적인 모멘텀이 추가 상승 가능성을 시사 - Traders Union",
+      "summary2": "엔비디아 주가 전망: 매수세와 긍정적인 모멘텀이 추가 상승 가능성을 시사 Traders Union",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEFtYnM3dkd5UHh3VWRsVXRIWnlseWpacjhMbWJfZVZYRDJoZnk1eExVMUtfTWpFTEpuRFVqbEFSbGhDN3hCU3JiYmtjamQtbEdBMlhtTUlkVmE4cTY1TzFnZnZPckY1dXBuZUJHU3RrOU9ISVNKTXJtZDNJbzlIbTJ3SEo5V3NVRVRwbnNUa1ZNMFBiWmc?oc=5",
+      "related_tickers": [
+        "000660",
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 32,
       "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -502,7 +521,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -518,7 +537,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -536,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -554,7 +573,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 - 엠에스투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -566,22 +585,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1feFFQdHlMbUY1cGlhOFhQeDZlUlRzM1BFLUhoVFhvT21xakhzU2xzeGtUcmNYNGZyVjVxQkRPYXZNS0hhRzZ2WWVQbTJKWVFUUWMxYmY0YWoxUHN5WEhGSkozd0VJU1d0Z2lzcNIBcEFVX3lxTE5TQXh6MmZHSmljYnBLbERLeFFIMlNxMWRkQzc1amVHVnZPRkR1Sm5qSG56bVR6b3FjOXotLURXd2h0VGotcm1LZTVQNTlkMENPVjRMRVdQZ0c3NHlJVHdzZzZ5U3l2NEtLdGlzTTUxS3E?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 22:37",
-      "summary1": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122416391",
       "related_tickers": [],
       "scraped": false
     }
