@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:01 KST",
+  "updated_at": "2026-12-24 21:01 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,118 @@
     },
     {
       "id": 11,
+      "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 21:00",
+      "summary1": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+      "summary2": "Investors have piled into these complex products in search of alternative sources of income.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 20:42",
+      "summary1": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+      "summary2": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 20:39",
+      "summary1": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary2": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 20:30",
+      "summary1": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "summary2": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 20:30",
+      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "3개월 쌍둥이 창밖으로 던진 남성…주민들이 집단폭행 '중상'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-24 20:15",
+      "summary1": "3개월 쌍둥이 창밖으로 던진 남성…주민들이 집단폭행 '중상'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122415577",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-24 20:15",
+      "summary1": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 19,
       "title": "SK Hynix Finished Its 20 Trillion Won Buyback Six Weeks Early. Who Buys the Stock Now? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -196,23 +308,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 19:37",
-      "summary1": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-      "summary2": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 20,
       "title": "[亞증시-종합] 산타랠리 살아있네…미·중 무역갈등 완화에 ↑",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -228,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 21,
       "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -246,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 22,
       "title": "JP모건 리서치 리포트: 테슬라 4분기 인도량 및 EPS 전망 상향 조정, '중립' 평가 유지, 목표가 385달러로 미세 조정 - 深潮TechFlow",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -264,7 +360,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 23,
       "title": "한은, 내년 1월 통안채 최대 7.4조 발행…중도환매 1조",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -280,7 +376,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 24,
       "title": "내년 1월 국고채 경쟁입찰 15.5조 발행…30년 3.1조",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -296,39 +392,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 19:01",
-      "summary1": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-      "summary2": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 18:59",
-      "summary1": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-      "summary2": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 25,
       "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -344,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 26,
       "title": "[채권-마감] 연휴 전 미래대응기금·외국인 수급 영향…국고 3년 0.7bp↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -360,7 +424,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "[인사] KB국민카드·KB신용정보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -376,7 +440,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "\"전국민에 40만원씩 보너스 쏜다\"…잔치 벌어진 '이 나라'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -392,7 +456,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 29,
       "title": "혁신 제품인 줄 알았는데…'몰카 논란' 휩싸인 스마트 안경",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -408,7 +472,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 30,
       "title": "\"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -424,7 +488,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 31,
       "title": "사이버 공격 공포에…加, ATM 현금 동나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -440,23 +504,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "[포토] UN 첫 女수장…강대국 갈등에 '임시직'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-24 18:05",
-      "summary1": "[포토] UN 첫 女수장…강대국 갈등에 '임시직'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122413581",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 32,
       "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -472,7 +520,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -488,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -506,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -522,23 +570,7 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 17:03",
-      "summary1": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "summary2": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 36,
       "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합) - 연합뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -551,42 +583,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5dDZ2SXpweEdjbC0zWWRKeXhGSkZkOHVydGpxT2JPU1JYV2JyWlJxM243bU8tSUE3RjhiRld2d1U2WlpfRFRucnFyM0g0SmlrWW9UUGVkRFk3dVk?oc=5",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 17:00",
-      "summary1": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612241062i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "두산퓨얼셀, 1우선주·2우선주 주식소각으로 변경상장 - 톱스타뉴스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "톱스타뉴스",
-      "date": "2026-12-24 16:44",
-      "summary1": "두산퓨얼셀, 1우선주·2우선주 주식소각으로 변경상장 - 톱스타뉴스",
-      "summary2": "두산퓨얼셀, 1우선주·2우선주 주식소각으로 변경상장 톱스타뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hVk9vdUJ2QzZvdVJDYlpCT3VxQk1JOEdQaEpHZXNkWTNRTkx5azFzWU1BTlJxRFc2c3VJcDZ2MEpGWUtRWndBWnJzSHZSX2FLdFctaWRuczVGb3RqcTJqUktMSFBQN2UzZUZaSmdDZ1FZQQ?oc=5",
-      "related_tickers": [
-        "009900",
-        "067370",
-        "336260"
-      ],
       "scraped": false
     }
   ]
