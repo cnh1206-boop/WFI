@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:00 KST",
+  "updated_at": "2026-12-25 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,14 +51,30 @@
     },
     {
       "id": 4,
-      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates",
+      "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 03:43",
+      "summary1": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
+      "summary2": "뉴욕증시의 3대 주가지수는 2거래일 연속 동반 상승했다.미국과 중국의 무역 휴전 연장으로 투자심리가 개선된 가운데 빅테크를 중심으로 매수세가 유입되면서 뉴욕증시는 산타 랠리 기간의 첫 거래일을 강세로 장식했다.다만 도널드 트럼프 미국 대통령이 대중국 반도체 수출 규제 강화 법안에 서명하겠다고 밝히면서 반도체주는 랠리에서 소외됐다.24일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 432.69포인트(0.86%) 오른 50,539.15에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 52.49포인트",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451303",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-25 03:01",
-      "summary1": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates",
-      "summary2": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+      "date": "2026-12-25 03:39",
+      "summary1": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+      "summary2": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
@@ -66,7 +82,119 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-25 03:38",
+      "summary1": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+      "summary2": "Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing ​concerns over further disruptions ​to Middle East supply",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 03:33",
+      "summary1": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "summary2": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 03:24",
+      "summary1": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "summary2": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 03:20",
+      "summary1": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612251685i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 03:18",
+      "summary1": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
+      "summary2": "도널드 트럼프 미국 대통령이 24일(현지시간) 경제적 파급효과에 대한 우려에도 대중국 반도체 수출 규제를 대폭 강화하는 법안에 서명하겠다는 입장을 밝혔다.트럼프 대통령은 이날 미 방송사 NBC와 전화 인터뷰에서 \"많은 문제를 일으킬 수 있는 법안이라고 생각하지만 서명할 것\"이라며 \"거부권을 행사하지 않을 것\"이라고 말했다.트럼프 대통령은 재차 \"이 법안이 필요하다고 생각하지는 않지만, 거부권을 행사하지 않을 것\"이라며 \"우리는 이를 감내할 수 있다\"고 강조했다.그러면서 법안이 자신에게 송부되는 대로 \"곧\" 서명할 것이라고 부연했다",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451302",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 03:08",
+      "summary1": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
+      "summary2": "뉴욕증시의 3대 주가지수는 동반 상승했다.미국과 중국의 무역 휴전 연장으로 투자심리가 개선된 가운데 빅테크를 중심으로 매수세가 유입되면서 뉴욕증시는 산타 랠리 기간의 첫 거래일을 강세로 장식했다.다만 도널드 트럼프 미국 대통령이 대중국 반도체 수출 규제 강화 법안에 서명하겠다고 밝히면서 반도체주는 랠리에서 소외됐다.24일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 432.69포인트(0.86%) 오른 50,539.15에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 52.49포인트(0.71%)",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451301",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 03:08",
+      "summary1": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "summary2": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 14,
       "title": "'석유 최고가격제' 정유사에 1조 손실보상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 15,
       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 16,
       "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,23 +258,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 02:53",
-      "summary1": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-      "summary2": "Rates have been stuck in a narrow range and above 7% for several months.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 17,
       "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 18,
       "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 19,
       "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 20,
       "title": "'빅쇼트' 버리, 브로드컴 매수… \"매출 초고속 성장 시기 올 것\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -212,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 21,
       "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 22,
       "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,39 +356,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 01:46",
-      "summary1": "Is it fair to ask a family member for a loan right before Christmas?",
-      "summary2": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Cyberattacks are driving the next big AI trade",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 01:45",
-      "summary1": "Cyberattacks are driving the next big AI trade",
-      "summary2": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 23,
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "월가가 주목한 27년간 단 두 번의 신호[박신영의 개장전 요것만]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 26,
       "title": "뉴욕｜고점서 29% 식은 골드만삭스…2027년 불씨는 '이익 지속력' - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -340,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 27,
       "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,23 +436,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "Business is booming in the year-round Christmas town",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-25 01:08",
-      "summary1": "Business is booming in the year-round Christmas town",
-      "summary2": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 28,
       "title": "미 국채가 보합권 혼조…크리스마스 앞두고 제한적 움직임",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -388,23 +452,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-25 00:17",
-      "summary1": "미 달러화 약세…美中 무역휴전 연장에 위험 선호",
-      "summary2": "미국 달러화 가치는 하락했다.미국과 중국의 무역 휴전 연장 소식에 위험회피 심리가 완화하면서 달러에 약세 압력이 가해지는 모습이다.연합인포맥스(화면번호 6411)에 따르면 24일 오전 8시 6분 현재(이하 미 동부시간) 뉴욕 외환시장에서 달러인덱스는 106.207로 전장 마감 가격(106.348)보다 0.141포인트(0.133%) 떨어졌다.스콧 베선트 미국 재무부 장관과 제이미슨 그리어 미국 무역대표부(USTR) 대표는 전날 공동성명을 통해 미·중 양국이 지난 부산 정상회담에서 도출한 무역 합의를 내년 7월 10일까지 6개월 연장",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451298",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 29,
       "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -422,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -438,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -456,7 +504,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -474,39 +522,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 23:44",
-      "summary1": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
-      "summary2": "뉴욕증시의 3대 주가지수는 미국과 중국 간의 무역 휴전이 연장되면서 상승 출발했다.24일(현지시간) 오전 9시 35분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 140.91포인트(0.28%) 상승한 50,247.37을 기록했다. 스탠더드앤드푸어스(S&P) 500지수는 전장 대비 25.75포인트(0.35%) 오른 7,404.19, 나스닥 종합지수는 전장보다 127.49포인트(0.51%) 상승한 25,156.45를 가리켰다.미국과 중국이 무역 전쟁 휴전을 6개월 연장하기로 한 점이 투자심리를 북돋웠다.전날 도널드 트럼프",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451297",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "달러-원, 뉴욕장서 1,330원 중반대 거래",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 23:17",
-      "summary1": "달러-원, 뉴욕장서 1,330원 중반대 거래",
-      "summary2": "달러-원 환율이 뉴욕장에서 1,330원 중반대에 거래됐다.24일 외환시장에서 달러-원 환율은 오후 9시 13분 현재 전장 대비 4.20원 내린 1,334.70원으로 나타났다.이날 달러-원 환율은 오후 3시 30분경 전장 대비 3.50원 내린 1,335.40원에 정규장 거래를 마쳤다.연말을 맞아 장이 얇아진 가운데 꾸준히 출회되는 수출업체 네고 물량과 이날의 증시 상승세가 달러-원 환율에 하방 압력을 가했다.외국인이 유가증권시장에서 국내 주식 4천억원어치를 순매도한 점은 환율 하단을 제한했다.런던장에서는 달러-원 환율이 1,330원",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451296",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 33,
       "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 - 엠에스투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -522,7 +538,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -538,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -554,7 +570,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "세 살 아이 갖고 노는 장난감인데…입 열리자 '경악'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -566,22 +582,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122416387",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "\"AI 대박 났네\"…대만 국민 1인당 40만원씩 받는다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-24 21:56",
-      "summary1": "\"AI 대박 났네\"…대만 국민 1인당 40만원씩 받는다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122416197",
       "related_tickers": [],
       "scraped": false
     }

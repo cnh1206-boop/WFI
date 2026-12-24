@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:00 KST",
+  "updated_at": "2026-12-25 04:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -7,15 +7,15 @@
       "region": "미국",
       "ticker": "^GSPC",
       "market": "INDEX",
-      "price": 7430.96,
-      "change": 52.52,
-      "change_percent": 0.7118,
+      "price": 7430.9302,
+      "change": 52.4902,
+      "change_percent": 0.7114,
       "currency": "POINTS",
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 1065716000,
-        "volume_ratio_20d": 20.1
+        "latest_volume": 1107468000,
+        "volume_ratio_20d": 20.9
       },
       "short_selling": null,
       "credit_balance": null,
@@ -34,8 +34,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 5671786000,
-        "volume_ratio_20d": 61.8
+        "latest_volume": 5924314000,
+        "volume_ratio_20d": 64.5
       },
       "short_selling": null,
       "credit_balance": null,
@@ -87,15 +87,15 @@
       "region": "미국",
       "ticker": "^DJI",
       "market": "INDEX",
-      "price": 50539.4805,
-      "change": 433.0195,
-      "change_percent": 0.8642,
+      "price": 50539.1484,
+      "change": 432.6875,
+      "change_percent": 0.8635,
       "currency": "POINTS",
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 216002500,
-        "volume_ratio_20d": 35.5
+        "latest_volume": 233653745,
+        "volume_ratio_20d": 38.3
       },
       "short_selling": null,
       "credit_balance": null,
@@ -280,15 +280,15 @@
       "ticker": "IONQ",
       "symbol": "IONQ",
       "market": "US",
-      "price": 31.04,
-      "change": -0.17,
-      "change_percent": -0.5447,
+      "price": 31.02,
+      "change": -0.19,
+      "change_percent": -0.6088,
       "currency": "USD",
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 10930360,
-        "volume_ratio_20d": 35.0,
+        "latest_volume": 10889024,
+        "volume_ratio_20d": 34.9,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -674,8 +674,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 110368153,
-        "volume_ratio_20d": 42.0,
+        "latest_volume": 115038005,
+        "volume_ratio_20d": 43.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -695,8 +695,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 12991997,
-        "volume_ratio_20d": 38.5,
+        "latest_volume": 13664500,
+        "volume_ratio_20d": 40.5,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -716,8 +716,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 11663053,
-        "volume_ratio_20d": 27.1,
+        "latest_volume": 12884293,
+        "volume_ratio_20d": 29.9,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -737,8 +737,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 6429536,
-        "volume_ratio_20d": 23.8,
+        "latest_volume": 7223103,
+        "volume_ratio_20d": 26.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -758,8 +758,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 6059408,
-        "volume_ratio_20d": 31.9,
+        "latest_volume": 7306148,
+        "volume_ratio_20d": 38.3,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -779,8 +779,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 16812608,
-        "volume_ratio_20d": 38.1,
+        "latest_volume": 18104718,
+        "volume_ratio_20d": 41.0,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -793,14 +793,14 @@
       "ticker": "SCHD",
       "symbol": "SCHD",
       "market": "US",
-      "price": 34.8204,
-      "change": 0.3104,
-      "change_percent": 0.8995,
+      "price": 34.82,
+      "change": 0.31,
+      "change_percent": 0.8983,
       "currency": "USD",
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 15043712,
+        "latest_volume": 15043554,
         "volume_ratio_20d": 53.4,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
