@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:00 KST",
+  "updated_at": "2026-12-24 23:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -48,10 +48,10 @@
       "currency": "PERCENT",
       "ticker": "^TNX",
       "market": "INDEX",
-      "price": 5.028,
-      "change": 0.017,
-      "change_percent": 0.3392,
-      "as_of": "2026-12-23",
+      "price": 5.024,
+      "change": -0.004,
+      "change_percent": -0.0795,
+      "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
         "latest_volume": 0,
