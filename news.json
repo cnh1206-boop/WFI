@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-25 06:00 KST",
+  "updated_at": "2026-12-25 07:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "[단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 15:53",
+      "summary1": "[단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다",
+      "summary2": "4대 은행 비상금대출 8종 분석 한도 소진율 3년 반 새 10%P 상승 전체 가계 마통보다 17%P 높아 실제 사용액은 3.6배로 급증갑작스러운 목돈 지출이나 생활비 부족에 대비해..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242696",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 15:20",
+      "summary1": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
+      "summary2": "“전례 없는일…지방이전 영향”‘신의 직장’으로 불리던 예금보험공사에서 황당한 일이 벌어졌다. 대졸 신입사원 공채에 합격한 인재들이 출근을 불과 며칠 앞두고 줄줄이 입사를 포기한 것..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242691",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -20,7 +52,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -36,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -52,7 +84,71 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
+      "title": "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 06:50",
+      "summary1": "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임",
+      "summary2": "미국 국채가격은 보합권 혼조세를 나타냈다. 단기물은 소폭 강세를 보인 가운데 수익률곡선은 약간 가팔라졌다.(커브 스티프닝)크리스마스 연휴를 앞두고 별다른 재료가 등장하지 않은 가운데 제한적인 움직임이 이어졌다. 뉴욕증시 3대 지수가 이틀째 오르면서 '산타 랠리' 기대감이 높아졌지만 국채가격은 강하게 반응하지 않았다.연합인포맥스의 해외금리 일중 화면(화면번호 6532)에 따르면 24일(미국 동부시간) 오후 2시 현재 뉴욕 채권시장에서 10년물 국채금리는 전 거래일 오후 3시 기준가 대비 0.20bp 상승한 5.0300%에 거래됐다.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451306",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 - 뉴시스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "뉴시스",
+      "date": "2026-12-25 06:30",
+      "summary1": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 - 뉴시스",
+      "summary2": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 뉴시스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LTRlNGJHcWNxVk1BSS1XNlMtQ1kxVnYtN1M1Wk8tNlRlRE9RSHYyUnpRbzFyVTJfaF9QQkQ0MXpsMVhtbVdpVXhjMXpJb040aE84d2taR3NMWXhxUFA4M9IBeEFVX3lxTE1JalBOYS0yaERNb3N5YTktNE43QUtFeFJYaHlfN1p3OUdFRTJIbWJySTh5V1pIT21VM0lpWXlGbThmdWxHRmxRRE5zYXh3dFRkaVM5VGVVclU3NzVHLXQ3dzNaUGFfcFlEUTAwdi14NHpSUHh2OU1NdQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-25 06:23",
+      "summary1": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "summary2": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 06:15",
+      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -68,7 +164,23 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 11,
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 06:03",
+      "summary1": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "summary2": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -84,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 13,
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -100,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 14,
       "title": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -116,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 15,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +244,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 16,
       "title": "골드만삭스 \"AI 인프라 투자 둔화 가능성, 내년 최대 위험 중 하나\" - 이코노미블록",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -148,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 17,
       "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,23 +276,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 04:30",
-      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 18,
       "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -196,23 +292,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 04:08",
-      "summary1": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "summary2": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 19,
       "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +308,23 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
+      "title": "월가 IB, 아시아 프라임 브로커리지 매출 25조 원 전망 - Dosya Haber",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "Dosya Haber",
+      "date": "2026-12-25 04:03",
+      "summary1": "월가 IB, 아시아 프라임 브로커리지 매출 25조 원 전망 - Dosya Haber",
+      "summary2": "월가 IB, 아시아 프라임 브로커리지 매출 25조 원 전망 Dosya Haber",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lT0s3akk5QXVrMnRwNFZ1dzFIOXFKaFBTTmMxVzZuYjlLQ1ZiNjZYQzh2RzF3ci1JekkzdWVNdFRXaFBZODBLS1Jsc2hLdGhackFkSWV3U2wyZ0xHT1J6aEpaN1RKZVNp?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 22,
       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +356,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 23,
       "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -276,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 24,
       "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 25,
       "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,55 +404,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-25 03:08",
-      "summary1": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
-      "summary2": "뉴욕증시의 3대 주가지수는 동반 상승했다.미국과 중국의 무역 휴전 연장으로 투자심리가 개선된 가운데 빅테크를 중심으로 매수세가 유입되면서 뉴욕증시는 산타 랠리 기간의 첫 거래일을 강세로 장식했다.다만 도널드 트럼프 미국 대통령이 대중국 반도체 수출 규제 강화 법안에 서명하겠다고 밝히면서 반도체주는 랠리에서 소외됐다.24일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 432.69포인트(0.86%) 오른 50,539.15에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 52.49포인트(0.71%)",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451301",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 03:01",
-      "summary1": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-      "summary2": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242472",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "'석유 최고가격제' 정유사에 1조 손실보상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 03:01",
-      "summary1": "'석유 최고가격제' 정유사에 1조 손실보상",
-      "summary2": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 올해 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242576",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 26,
       "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -372,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -388,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +452,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -420,12 +468,12 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
+      "media": "CNBC Finance",
       "date": "2026-12-25 01:34",
       "summary1": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "summary2": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
@@ -436,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "월가가 주목한 27년간 단 두 번의 신호[박신영의 개장전 요것만]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +500,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "뉴욕｜고점서 29% 식은 골드만삭스…2027년 불씨는 '이익 지속력' - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,7 +516,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +532,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "엔비디아 주가 전망: 매수세와 긍정적인 모멘텀이 추가 상승 가능성을 시사 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -503,7 +551,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -521,7 +569,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -533,58 +581,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612251663i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "TIKR.com",
-      "date": "2026-12-25 00:00",
-      "summary1": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
-      "summary2": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkNfWDlQeEgzV05pdVpaaHc0SXhRaVI0TVlqSXVGWjhqcjhNUm9DQ0ctT3l6SjRuNjV0Y19ZNWl2N2dLS0xRdGZmb2hUY212a3JFdzRWWmY1bG5CbFZ5NVlRYWthYVhDZHNnUi0tYU5wclJuaW9SUGI1Q1ZadFF0anRQMzJ0Nk9qdGNLdEpvVkpVcExnSlFyd0MtdWU4WjgybEdmXzdHWF9WTHc0UDhFOE1VejgwVEU2QThJQ0hMUnplVEVreUJlcw?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Investing.com 한국어",
-      "date": "2026-12-24 23:57",
-      "summary1": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
-      "summary2": "샌디스크 주가, 오늘 반등한 이유는? Investing.com 한국어",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50dTYzTy05eV9hYWdtdFphdFFYU1YyRi0yWmZ0ZUtrMElyM1JwVXQ4TDBMT0xWYWtXdUIwZXN5Q29TanN3dlZTZnc5eW50OFNRalc1X2pZUXV0dTEtSGZOMjVGbWZLaUFhVV9NSURUV2hmRFdTcEdB?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 - 엠에스투데이",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "엠에스투데이",
-      "date": "2026-12-24 23:06",
-      "summary1": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 - 엠에스투데이",
-      "summary2": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 엠에스투데이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1feFFQdHlMbUY1cGlhOFhQeDZlUlRzM1BFLUhoVFhvT21xakhzU2xzeGtUcmNYNGZyVjVxQkRPYXZNS0hhRzZ2WWVQbTJKWVFUUWMxYmY0YWoxUHN5WEhGSkozd0VJU1d0Z2lzcNIBcEFVX3lxTE5TQXh6MmZHSmljYnBLbERLeFFIMlNxMWRkQzc1amVHVnZPRkR1Sm5qSG56bVR6b3FjOXotLURXd2h0VGotcm1LZTVQNTlkMENPVjRMRVdQZ0c3NHlJVHdzZzZ5U3l2NEtLdGlzTTUxS3E?oc=5",
       "related_tickers": [],
       "scraped": false
     }

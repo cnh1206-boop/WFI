@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 06:00 KST",
+  "updated_at": "2026-12-25 07:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -34,8 +34,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 6125304000,
-        "volume_ratio_20d": 66.6
+        "latest_volume": 6177668000,
+        "volume_ratio_20d": 67.2
       },
       "short_selling": null,
       "credit_balance": null,
@@ -215,8 +215,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 159938,
-        "volume_ratio_20d": 70.3,
+        "latest_volume": 152711,
+        "volume_ratio_20d": 67.3,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -241,8 +241,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 1938128,
-        "volume_ratio_20d": 57.8,
+        "latest_volume": 1819439,
+        "volume_ratio_20d": 54.4,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -287,8 +287,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 10889024,
-        "volume_ratio_20d": 34.9,
+        "latest_volume": 11087246,
+        "volume_ratio_20d": 35.5,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
@@ -368,8 +368,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 231333,
-        "volume_ratio_20d": 55.6,
+        "latest_volume": 223446,
+        "volume_ratio_20d": 53.7,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -420,8 +420,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 199210,
-        "volume_ratio_20d": 33.3,
+        "latest_volume": 190969,
+        "volume_ratio_20d": 31.9,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -466,8 +466,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 13599728,
-        "volume_ratio_20d": 78.1,
+        "latest_volume": 12222643,
+        "volume_ratio_20d": 70.5,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -492,8 +492,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 1327648,
-        "volume_ratio_20d": 188.0,
+        "latest_volume": 1284936,
+        "volume_ratio_20d": 182.5,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -518,8 +518,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 597430,
-        "volume_ratio_20d": 85.8,
+        "latest_volume": 563532,
+        "volume_ratio_20d": 81.1,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -544,8 +544,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "KR",
-        "latest_volume": 75321,
-        "volume_ratio_20d": 52.8,
+        "latest_volume": 69895,
+        "volume_ratio_20d": 49.1,
         "source": "Naver Finance",
         "as_of": "2026.12.24",
         "days_count": 5,
@@ -800,8 +800,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "US",
-        "latest_volume": 15043554,
-        "volume_ratio_20d": 53.4,
+        "latest_volume": 15114706,
+        "volume_ratio_20d": 53.7,
         "source": "Yahoo Finance",
         "institutional_held_pct": null
       },
