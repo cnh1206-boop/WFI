@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-24 10:00 KST",
+  "updated_at": "2026-12-24 11:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-24 19:23",
+      "summary1": "“주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일?",
+      "summary2": "해약환급금준비금 완화 우려↑보험회사들이 주주에게 줄 배당금을 늘리기 위해 고객에게 돌려줘야 할 돈을 헐어 쓰는 것 아니냐는 우려가 커지고 있다. 금융당국이 보험사의 ‘해약환급금준비..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12241994",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -21,7 +37,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "[MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -37,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "[MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -53,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "“어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -69,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "1.6조 부담에도 램프 판다…현대모비스 ‘비싼 결단’에 주주들 웃는 이유 [오늘 나온 보고서]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -85,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -101,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "“이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -117,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -133,7 +149,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +165,174 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
+      "title": "한국은행 세종 이전 현실화에 외환시장도 우려…\"신뢰 훼손\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 10:56",
+      "summary1": "한국은행 세종 이전 현실화에 외환시장도 우려…\"신뢰 훼손\"",
+      "summary2": "정부가 한국은행의 세종 이전을 추진하면서 외환시장에서도 비판의 목소리가 커지고 있다.'경제수도 서울' 육성을 이유로 주요 국책은행은 서울에 남겨두면서, 정작 금융시장과 가장 가까이 있어야 할 중앙은행을 서울 밖으로 옮기는 것은 논리가 맞지 않는다는 지적이다.외환당국이 공들여 온 원화 국제화에 차질을 빚는 것은 물론 중앙은행의 신뢰까지 훼손될 수 있다는 우려가 나온다.24일 정부의 '제2차 공공기관 지방이전 계획'에 따르면 한은 본점은 세종 이전 대상에 포함됐다. 재정경제부와 금융위원회 등 경제 부처와 가까이 배치해 정책 공조와 위",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451200",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 10:52",
+      "summary1": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\"",
+      "summary2": "도널드 트럼프 미국 대통령이 미국의 가장 큰 문제는 중국이 아니라 연방준비제도(Fed·연준)라며 연준의 금리 인상 정책을 강하게 비판했다.트럼프 대통령은 23일(현지시간) 자신의 소셜미디어 트루스소셜에 \"우리가 직면한 가장 큰 문제는 중국이 아니라 연준과 그들의 터무니없는 금리 인상\"이라고 밝혔다.그는 \"미국은 전 세계 어느 나라보다도 금리가 낮아야 한다\"며 \"그렇게 된다면 부채와 비용을 빠르게 줄일 수 있을 것\"이라고 주장했다.트럼프 대통령은 그간 연준의 고금리 정책이 미국 경제에 부담을 주고 있다며 금리 인하를 지속적으로 요구",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451198",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "배현진, '당원권 정지 1년' 징계무효 소송 1심 승소",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 10:52",
+      "summary1": "배현진, '당원권 정지 1년' 징계무효 소송 1심 승소",
+      "summary2": "국민의힘이 자당 소속 배현진 의원에게 내린 당원권 정지 1년의 징계는 무효라는 법원의 1심 판단이 나왔다.서울남부지법 민사합의15부(윤찬영 부장판사)는 24일 배 의원이 국민의힘을 상대로 제기한 징계무효확인 소송에서 \"지난 2월 13일 내려진 징계가 무효임을 확인한다\"며 원고 승소로 판결했다. 소송 비용은 국민의힘이 부담하도록 했다.앞서 서울시당위원장이던 배 의원은 지난 1월 누리꾼과 온라인에서 설전을 벌이던 중 누리꾼의 가족으로 추정되는 아동 사진을 모자이크 없이 사회관계망서비스(SNS)에 게시해 논란이 일었다.국민의힘 중앙윤리",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451199",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "비트코인 '4년 주기설' 내년 시험대…금리 인상·양자컴퓨터 우려에 수요 관건",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 10:51",
+      "summary1": "비트코인 '4년 주기설' 내년 시험대…금리 인상·양자컴퓨터 우려에 수요 관건",
+      "summary2": "비트코인이 사상 처음으로 2년 연속 하락세를 기록할 것으로 예상되면서, 전통적인 비트코인 가격의 '4년 주기설'이 내년 시험대에 오를 것이라는 분석이 나왔다.23일(현지시간) CNBC에 따르면 투자자들은 내년을 비트코인 가격 회복의 해로 기대하고 있으나, 금리 인상과 양자컴퓨터에 따른 보안 우려 속에서 기관투자자들의 수요가 강세장을 뒷받침할 수 있을지는 불투명하다.비트코인은 역사적으로 3년 연속 상승한 뒤 1년간 하락하는 주기를 보여왔다.하지만 이번 주기에는 비트코인이 지난해 6%가량 하락하면서 기존 패턴에서 벗어났다.지난 202",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451197",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "IBK기업은행, 포용금융 최고책임자에 유일광 전무 지정",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 10:46",
+      "summary1": "IBK기업은행, 포용금융 최고책임자에 유일광 전무 지정",
+      "summary2": "IBK기업은행이 포용금융의 체계적이고 지속적인 추진을 위해 유일광 전무이사를 포용금융 최고책임자(CIFO)로 지정했다고 24일 밝혔다.CIFO는 포용금융 추진전략을 수립하고 주요 사업 추진 및 성과관리 등을 총괄하며, 은행의 경영활동 전반에 포용금융을 내재화하고 실행력을 높이는 역할을 담당한다.기업은행은 지난 7월 생산적·포용금융 전담 부서를 신설하고 8월에 IBK형 생산적·포용금융 추진단을 출범한 데 이어, 이번에 CIFO를 지정하며 경영진의 책임 아래 포용금융을 더욱 적극적으로 추진할 수 있는 기반을 마련했다.기업은행 관계자는",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451196",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "‘AI 거품론’에도 돈 몰리는 데이터센터…빅테크 계약이 ‘신용’ 됐다 - 헤럴드경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "헤럴드경제",
+      "date": "2026-12-24 10:45",
+      "summary1": "‘AI 거품론’에도 돈 몰리는 데이터센터…빅테크 계약이 ‘신용’ 됐다 - 헤럴드경제",
+      "summary2": "‘AI 거품론’에도 돈 몰리는 데이터센터…빅테크 계약이 ‘신용’ 됐다 헤럴드경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubG1HSmdxaEpOWExub2RWWGxzamZhd0VhNXdRQzgwY2FzYTlhN0VTdjg2akhsblM1S2ZSLXRuWHhqSDdyTzFHOWVyWmJQZWNsV3A2WHNB?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 10:32",
+      "summary1": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "summary2": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "“새해 AI 인프라 수주株 강세”…GS건설·삼성E&A 등 건설업 주목",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-24 10:28",
+      "summary1": "“새해 AI 인프라 수주株 강세”…GS건설·삼성E&A 등 건설업 주목",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612240157i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "백화점 주식 반토막 날 때 나홀로 '껑충'…불황에 빛났다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-24 10:07",
+      "summary1": "백화점 주식 반토막 날 때 나홀로 '껑충'…불황에 빛났다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612238121i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "이종철 부사장, 에코프로머티 주식 2800주 ↓…지분율 0.03% - 데이터투자",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "데이터투자",
+      "date": "2026-12-24 10:04",
+      "summary1": "이종철 부사장, 에코프로머티 주식 2800주 ↓…지분율 0.03% - 데이터투자",
+      "summary2": "이종철 부사장, 에코프로머티 주식 2800주 ↓…지분율 0.03% 데이터투자",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lOVYtNHhSODVtMVlsYndNWGZUazJuOVczUHc4NWhmVmxTbFlCdkdudVdWVm1xREJEVERJb0tobS03aXViR2hMcmpmZFRQYWNLY1laY1NUV3JzUnJNSHZMY21EZGVJYXI2MjlkaXZIU2Fxdw?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260",
+        "086520"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -165,87 +348,23 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "한병도 \"한은법 개정 착수…국힘, 법안 처리에 협력하길\"",
+      "id": 22,
+      "title": "너도나도 `1만피` 외치더니…내년 4300~9000 전망에 개미들 `부글` - 매일신문",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 09:56",
-      "summary1": "한병도 \"한은법 개정 착수…국힘, 법안 처리에 협력하길\"",
-      "summary2": "더불어민주당 한병도 원내대표는 24일 정부의 제2차 공공기관 지방 이전 계획과 관련해 \"한국은행과 농협중앙회 등 15개 기관의 소재지 등을 규정한 관련 법률 개정에 착수하겠다\"고 밝혔다. 한 원내대표는 이날 국회에서 열린 정책조정회의에서 \"민주당은 정부와 함께 좋은 일자리가 청년을 찾아 지방으로 가는 새 시대를 열겠다\"며 이같이 말했다.그는 \"공공기관 지방 이전의 효과는 단순히 하나의 기관이 옮겨가는 데 그치지 않는다\"며 \"관련 기업과 연구기관이 모여들고, 투자와 고용의 확대가 소비와 지방 세수로 증가로 이어지는 지역 경제 전반의",
+      "region": "글로벌",
+      "media": "매일신문",
+      "date": "2026-12-24 09:59",
+      "summary1": "너도나도 `1만피` 외치더니…내년 4300~9000 전망에 개미들 `부글` - 매일신문",
+      "summary2": "너도나도 `1만피` 외치더니…내년 4300~9000 전망에 개미들 `부글` 매일신문",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451182",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42T3psQllRY0lyNHRnVm5RMDh0NkNWLVhicWoyam5XcXc4dUxvY0VfbmgtOEN4Nnp4bFBJMkZlMm5ZNlR5eWJ5Zm9TZVExREw5ZFBCU1JqNWJIRkRnallUaC13?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "드디어 움직인 증안펀드와 함께 어게인 2025년 재현될까",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 09:55",
-      "summary1": "드디어 움직인 증안펀드와 함께 어게인 2025년 재현될까",
-      "summary2": "드디어 움직인 증안펀드와 함께 어게인 2025년 재현될까",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451181",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "갈수록 커지는 순환매 확산 기대감 보안주 다음 '이 업종' 유망하다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 09:55",
-      "summary1": "갈수록 커지는 순환매 확산 기대감 보안주 다음 '이 업종' 유망하다",
-      "summary2": "갈수록 커지는 순환매 확산 기대감 보안주 다음 '이 업종' 유망하다",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451179",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "이런 악재 가득한 상황에서 1월 효과 기대해 볼 수 있을까",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 09:54",
-      "summary1": "이런 악재 가득한 상황에서 1월 효과 기대해 볼 수 있을까",
-      "summary2": "이런 악재 가득한 상황에서 1월 효과 기대해 볼 수 있을까",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451178",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "[노현우의 채권분석] '몸통'의 위엄과 적나라한 심리지표",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 09:54",
-      "summary1": "[노현우의 채권분석] '몸통'의 위엄과 적나라한 심리지표",
-      "summary2": "24일 서울 채권시장은 국고채 현물의 상대적 강세 분위기가 이어질 것으로 보인다.장중 시장에 크게 영향을 줄 재료는 없어 보인다. 장 마감 후에는 다음 달 국고채 발행계획이 공개된다. 시장 관심은 30년물 규모에 집중돼 있다. 내년 1월 국고채 발행 계획이 공개되면 수급 요인의 시장 영향력도 점차 커질 수 있다.◇ 꼬리(선물)가 몸통(현물) 흔들던 채권시장…이젠 몸통이 주도글로벌 금융시장 결로 보면 위험선호가 커지면서 채권시장 약세 압력을 가할 수 있다. 다만 미래대응기금 위탁 운용 등 수급 영향에 현물은 비교적 강한 모습을 지속",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451180",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 23,
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 24,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,14 +396,14 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "루닛, 경영진 자사주 매도 계획에 급락…\"채무 상환 때문\" [종목+]",
+      "id": 25,
+      "title": "빚내서 회사 주식 샀다가…루닛 경영진 '312억 매도' 예고 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-24 09:44",
-      "summary1": "루닛, 경영진 자사주 매도 계획에 급락…\"채무 상환 때문\" [종목+]",
+      "summary1": "빚내서 회사 주식 샀다가…루닛 경영진 '312억 매도' 예고 [종목+]",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -293,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 26,
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -309,14 +428,14 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "'나스닥 ETF' 美에 역수출한 타임폴리오...\"제일 큰 판에서 붙어볼 것\"",
+      "id": 27,
+      "title": "'나스닥 ETF' 美에 역수출한 타임폴리오…\"제일 큰 판에서 붙어볼 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-24 09:39",
-      "summary1": "'나스닥 ETF' 美에 역수출한 타임폴리오...\"제일 큰 판에서 붙어볼 것\"",
+      "summary1": "'나스닥 ETF' 美에 역수출한 타임폴리오…\"제일 큰 판에서 붙어볼 것\"",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -325,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 28,
       "title": "KSD나눔재단, 특성화고에 장학금 등 2억8000만원 전달",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -341,39 +460,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "하나증권, 각자대표 맞춰 조직개편…정보보안실 신설",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 09:34",
-      "summary1": "하나증권, 각자대표 맞춰 조직개편…정보보안실 신설",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122498766",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
-      "title": "HK1789X2-AB-003354-46839364",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 09:33",
-      "summary1": "HK1789X2-AB-003354-46839364",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612249914i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 29,
       "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -389,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 30,
       "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 31,
       "title": "성능 논란에도…NYT가 한국 '모두의 AI'에 주목한 까닭",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -421,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 32,
       "title": "오픈AI 반도체 독자 설계 성공…국내 팹리스 경쟁 비상 - 스페셜경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -437,7 +524,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 33,
       "title": "中 눈치보는 트럼프…\"반도체 수출통제법이 美농업 위협\" 주장 [이상은의 워싱턴나우]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -453,23 +540,7 @@
       "scraped": false
     },
     {
-      "id": 29,
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 08:58",
-      "summary1": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "summary2": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
+      "id": 34,
       "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -485,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 35,
       "title": "中 눈치보는 트럼프 \"블랙웰 빼고 나머진 中에 팔아야\" 주장 [워싱턴나우+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -501,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 36,
       "title": "“중동 전쟁 끝나면 원유 쏟아진다”…월가, 내년 국제유가 75달러 전망",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -513,70 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612249639i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고? - 이데일리",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "이데일리",
-      "date": "2026-12-24 08:41",
-      "summary1": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고? - 이데일리",
-      "summary2": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고? 이데일리",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2FiSzdBTXdwd1FDbnpOMHM0anJydjJFMTJMWnNvSXJjU2dFN08tdTVxSUp5NkhnRk1iRjZQa3BSMDNKRzhNQ3RzcXM0aG5LWWdtb1Z2YmtBUXV6WWRpMTRZeXloMGVVVzJzRXN2Z0xWcGVzWlNMQUhXaXdyU29HZw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-24 08:07",
-      "summary1": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
-      "summary2": "국제 신용평가사 피치가 반도체 호황에도 한국의 국가신용등급과 등급 전망을 높이지 않았다. 23일 피치는 한국의 국가신용등급을 'AA-'로, 등급 전망을 '안정적'으로 유지한다고 발..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12241777",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 07:13",
-      "summary1": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "summary2": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-24 07:03",
-      "summary1": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "summary2": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
