@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:00 KST",
+  "updated_at": "2026-12-24 12:00 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,14 @@
       "date": "20261224",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
       "receipt_no": "20261224800001"
+    },
+    {
+      "company": "에코프로",
+      "ticker": "086520",
+      "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+      "date": "20261224",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000135",
+      "receipt_no": "20261224000135"
     },
     {
       "company": "한화에어로스페이스",
@@ -393,14 +401,6 @@
       "date": "20261215",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800621",
       "receipt_no": "20261215800621"
-    },
-    {
-      "company": "삼성전자",
-      "ticker": "005930",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261215",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
-      "receipt_no": "20261215000185"
     }
   ]
 }
