@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-24 23:00 KST",
+  "updated_at": "2026-12-25 00:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-25 07:59",
+      "summary1": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+      "summary2": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12242674",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "'석유 최고가격제' 정유사에 1조 손실보상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,31 +162,15 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-24 23:51",
-      "summary1": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
-      "summary2": "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다. 해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12242258",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 11,
-      "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
+      "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-24 23:01",
-      "summary1": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-      "summary2": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
+      "date": "2026-12-25 00:01",
+      "summary1": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+      "summary2": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
@@ -179,70 +179,188 @@
     },
     {
       "id": 12,
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 22:43",
-      "summary1": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "summary2": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "title": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "Investing.com 한국어",
+      "date": "2026-12-24 23:57",
+      "summary1": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
+      "summary2": "샌디스크 주가, 오늘 반등한 이유는? Investing.com 한국어",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50dTYzTy05eV9hYWdtdFphdFFYU1YyRi0yWmZ0ZUtrMElyM1JwVXQ4TDBMT0xWYWtXdUIwZXN5Q29TanN3dlZTZnc5eW50OFNRalc1X2pZUXV0dTEtSGZOMjVGbWZLaUFhVV9NSURUV2hmRFdTcEdB?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     },
     {
       "id": 13,
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+      "category": "보유종목",
+      "keyword": "보유종목",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-24 22:37",
-      "summary1": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "summary2": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "date": "2026-12-24 23:55",
+      "summary1": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     },
     {
       "id": 14,
-      "title": "성적인 주제·화학무기 제조법 알려줘…3세용 AI 장난감 '판매 중단'",
+      "title": "Business is booming in the year-round Christmas town",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-24 22:31",
-      "summary1": "성적인 주제·화학무기 제조법 알려줘…3세용 AI 장난감 '판매 중단'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 23:45",
+      "summary1": "Business is booming in the year-round Christmas town",
+      "summary2": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122416387",
+      "source_url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 15,
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 22:15",
-      "summary1": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "summary2": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+      "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 23:44",
+      "summary1": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+      "summary2": "뉴욕증시의 3대 주가지수는 미국과 중국 간의 무역 휴전이 연장되면서 상승 출발했다.24일(현지시간) 오전 9시 35분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 140.91포인트(0.28%) 상승한 50,247.37을 기록했다. 스탠더드앤드푸어스(S&P) 500지수는 전장 대비 25.75포인트(0.35%) 오른 7,404.19, 나스닥 종합지수는 전장보다 127.49포인트(0.51%) 상승한 25,156.45를 가리켰다.미국과 중국이 무역 전쟁 휴전을 6개월 연장하기로 한 점이 투자심리를 북돋웠다.전날 도널드 트럼프",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451297",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 16,
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 23:42",
+      "summary1": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+      "summary2": "Oil prices held above $90 on Thursday after U.S. President Donald Trump ruled out ​immediate military action against Iran.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-24 23:37",
+      "summary1": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
+      "summary2": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0c2YkhRVUlnVXp2RWpvTnpLT0V0eHM4eThxbmxKbXhqbjFTRm5lTmZyLU83bi1xc1hQLUdxQ2V0em5aMkVGb05SU2VSRFFfaGNEZUVBMTZBaE44eWpQMURrdXdVS1Zub1RRUHc2TmVKUDhoRG55dkNUQ2s0QS1FMWIzS0NpUnY5WFJOMnVSUVRwQmxRTjFnMnZtMThsT2pQZUhhTGdmWm1IS2FyR3VJak5uWnAyQUR5RVl5MVE2Zkp2Q3E1WHVPSzRn?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-24 23:33",
+      "summary1": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "summary2": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "달러-원, 뉴욕장서 1,330원 중반대 거래",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-24 23:17",
+      "summary1": "달러-원, 뉴욕장서 1,330원 중반대 거래",
+      "summary2": "달러-원 환율이 뉴욕장에서 1,330원 중반대에 거래됐다.24일 외환시장에서 달러-원 환율은 오후 9시 13분 현재 전장 대비 4.20원 내린 1,334.70원으로 나타났다.이날 달러-원 환율은 오후 3시 30분경 전장 대비 3.50원 내린 1,335.40원에 정규장 거래를 마쳤다.연말을 맞아 장이 얇아진 가운데 꾸준히 출회되는 수출업체 네고 물량과 이날의 증시 상승세가 달러-원 환율에 하방 압력을 가했다.외국인이 유가증권시장에서 국내 주식 4천억원어치를 순매도한 점은 환율 하단을 제한했다.런던장에서는 달러-원 환율이 1,330원",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451296",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-24 22:37",
+      "summary1": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122416391",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "국민연금, 국내주식 한도 낮춘다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-24 22:36",
+      "summary1": "국민연금, 국내주식 한도 낮춘다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122416421",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
+      "title": "세 살 아이 갖고 노는 장난감인데…입 열리자 '경악'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-24 22:31",
+      "summary1": "세 살 아이 갖고 노는 장난감인데…입 열리자 '경악'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122416387",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 23,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,7 +376,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 24,
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,14 +392,14 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
+      "id": 25,
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "MarketWatch",
       "date": "2026-12-24 22:15",
-      "summary1": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
+      "summary1": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "summary2": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -290,23 +408,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-24 22:10",
-      "summary1": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "summary2": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 26,
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,7 +424,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 27,
       "title": "\"AI 대박 났네\"…대만 국민 1인당 40만원씩 받는다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +440,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 28,
       "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -354,7 +456,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 29,
       "title": "[인사] 우리금융그룹",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -370,7 +472,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 30,
       "title": "中 AI칩 조달난에 낸드 현물가 47% 하락… D램 낙폭의 4배 - S저널",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -386,7 +488,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 31,
       "title": "3개월 쌍둥이 창밖으로 던진 남성…주민들이 집단폭행 '중상'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -402,7 +504,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 32,
       "title": "SK Hynix Finished Its 20 Trillion Won Buyback Six Weeks Early. Who Buys the Stock Now? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -420,7 +522,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 33,
       "title": "[亞증시-종합] 산타랠리 살아있네…미·중 무역갈등 완화에 ↑",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -436,7 +538,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 34,
       "title": "JP모건 리서치 리포트: 테슬라 4분기 인도량 및 EPS 전망 상향 조정, '중립' 평가 유지, 목표가 385달러로 미세 조정 - 深潮TechFlow",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -454,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 35,
       "title": "한은, 내년 1월 통안채 최대 7.4조 발행…중도환매 1조",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -470,39 +572,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "내년 1월 국고채 경쟁입찰 15.5조 발행…30년 3.1조",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 19:05",
-      "summary1": "내년 1월 국고채 경쟁입찰 15.5조 발행…30년 3.1조",
-      "summary2": "재정경제부는 내년 1월 15조5천억원 규모의 국고채를 경쟁입찰 방식으로 발행한다고 24일 밝혔다.만기별로는 2년물 2조5천억원, 3년물 3조원, 5년물 2조5천억원, 10년물 3조2천억원, 20년물 6천억원, 30년물 3조1천억원, 50년물 6천억원 규모다.교환은 20년물, 30년물 경과 종목과 30년물 지표 종목 간 7천억원, 물가채 경과 종목과 10년물 명목채 지표 종목간 1천억원 규모로 실시할 예정이다.원화 표시 외국환평형기금채권(외평채)은 1년물로 1조3천억원 발행된다.재정증권은 발행되지 않는다. 23일 기준으로 재정증권",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451293",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "[채권-마감] 연휴 전 미래대응기금·외국인 수급 영향…국고 3년 0.7bp↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-24 18:37",
-      "summary1": "[채권-마감] 연휴 전 미래대응기금·외국인 수급 영향…국고 3년 0.7bp↓",
-      "summary2": "국고채 금리가 24일 하락했다.성탄절 연휴와 연말을 맞아 한산한 장세 속에 수급에 영향받는 모습이다. 미래대응기금 수급 기대감 등이 시장을 지지하는 가운데 외국인의 국채선물 매매 동향에 따라 등락했다.채권시장에 따르면 국고채 3년물 최종호가 수익률은 전장 대비 0.7bp 내린 3.456%였다. 3거래일 연속 3.5%선을 하회했다.10년물은 1.8bp 하락한 3.642%를 나타냈다.3년 국채선물은 2틱 오른 104.17을 나타냈다. 외국인이 1천50계약 순매도했고 은행은 2천798계약 순매수했다.10년 국채선물은 27틱 상승한 11",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451291",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 36,
       "title": "\"전국민에 40만원씩 보너스 쏜다\"…잔치 벌어진 '이 나라'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -515,72 +585,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122413591",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "혁신 제품인 줄 알았는데…'몰카 논란' 휩싸인 스마트 안경",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-24 18:07",
-      "summary1": "혁신 제품인 줄 알았는데…'몰카 논란' 휩싸인 스마트 안경",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122413671",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 17:57",
-      "summary1": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122413461",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 17:37",
-      "summary1": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122413121",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 17:36",
-      "summary1": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122413131",
-      "related_tickers": [
-        "005930"
-      ],
       "scraped": false
     }
   ]
