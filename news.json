@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-25 04:00 KST",
+  "updated_at": "2026-12-25 05:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 13:30",
+      "summary1": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+      "summary2": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242412",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,23 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "골드만삭스 \"AI 인프라 투자 둔화 가능성, 내년 최대 위험 중 하나\" - 이코노미블록",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "이코노미블록",
+      "date": "2026-12-25 04:55",
+      "summary1": "골드만삭스 \"AI 인프라 투자 둔화 가능성, 내년 최대 위험 중 하나\" - 이코노미블록",
+      "summary2": "골드만삭스 \"AI 인프라 투자 둔화 가능성, 내년 최대 위험 중 하나\" 이코노미블록",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jbVpBWlB2VXhWQ214QU9RcHpWVTNPaG1udnRiajMtYjBRQVF2RFNsMGVITXRlTnJNUmZpaHFOaTlNdHVCekVjSEs0Rjk?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +82,87 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 04:30",
+      "summary1": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary2": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "블록미디어",
+      "date": "2026-12-25 04:09",
+      "summary1": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
+      "summary2": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 블록미디어",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 04:08",
+      "summary1": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "summary2": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 04:04",
+      "summary1": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
+      "summary2": "뉴욕 유가는 도널드 트럼프 미국 대통령의 이란 관련 발언 영향을 소화하는 가운데 혼조세를 나타냈다.24일(미국 동부시간) 뉴욕상업거래소에서 2월 인도분 서부텍사스산원유(WTI)는 전장 대비 0.36달러(0.44%) 내린 배럴당 80.93달러에 거래를 마쳤다. 최근월물 종가 기준 지난 16일(78.34달러) 이후 최저치다.글로벌 벤치마크인 브렌트유 2월물은 전장 대비 0.15달러(0.17%) 높은 배럴당 90.80달러에 장을 끝냈다.트럼프 대통령이 이틀 전 가디 아이젠코트 이스라엘 신임 총리와 첫 정상회담에서 이란을 당장 공격할 계",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 04:00",
+      "summary1": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary2": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 12,
       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 13,
       "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 14,
       "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 15,
       "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 16,
       "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 17,
       "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 18,
       "title": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,39 +290,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 03:08",
-      "summary1": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-      "summary2": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 03:01",
-      "summary1": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-      "summary2": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242472",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 19,
       "title": "'석유 최고가격제' 정유사에 1조 손실보상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,39 +306,23 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 03:00",
-      "summary1": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "summary2": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "id": 20,
+      "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 03:01",
+      "summary1": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+      "summary2": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242472",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 02:59",
-      "summary1": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-      "summary2": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 21,
       "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,23 +338,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 02:49",
-      "summary1": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
-      "summary2": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다. 24일 금융권에 따르면 농협금융지주 임원후보추천위원회는 전날 NH농협생명 차기 대표이사로 백남성 농협중..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242572",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 22,
       "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "'빅쇼트' 버리, 브로드컴 매수… \"매출 초고속 성장 시기 올 것\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -324,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -340,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -356,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -372,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -388,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "월가가 주목한 27년간 단 두 번의 신호[박신영의 개장전 요것만]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -404,7 +452,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "뉴욕｜고점서 29% 식은 골드만삭스…2027년 불씨는 '이익 지속력' - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,23 +484,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "미 국채가 보합권 혼조…크리스마스 앞두고 제한적 움직임",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-25 00:35",
-      "summary1": "미 국채가 보합권 혼조…크리스마스 앞두고 제한적 움직임",
-      "summary2": "미국 국채 가격이 보합권 혼조세를 나타내고 있다.미·중 무역 휴전 연장에 따른 위험회피 심리 완화에도 크리스마스 연휴를 앞두고 국채 시장의 움직임은 제한적이다. 단기물과 중장기물이 약보합세를 보인 가운데 초장기물은 소폭 강세를 나타냈다.연합인포맥스의 해외금리 일중 화면(화면번호 6532)에 따르면 24일(미국 동부시간) 오전 8시 22분 현재 뉴욕 채권시장에서 10년물 국채금리는 직전 거래일 오후 3시 기준가보다 0.10bp 오른 5.0290%를 가리켰다.통화정책에 민감한 2년물 금리는 같은 기간 0.10bp 높아진 4.8660%",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451299",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 31,
       "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -470,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -486,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -504,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "샌디스크 주가, 오늘 반등한 이유는? - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -522,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리 - 엠에스투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -538,7 +570,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -550,38 +582,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122416391",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-24 22:36",
-      "summary1": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122416421",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "세 살 아이 갖고 노는 장난감인데…입 열리자 '경악'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-24 22:31",
-      "summary1": "세 살 아이 갖고 노는 장난감인데…입 열리자 '경악'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122416387",
       "related_tickers": [],
       "scraped": false
     }
