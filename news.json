@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 23:01 KST",
+  "updated_at": "2026-12-26 00:00 KST",
   "articles": [
     {
       "id": 1,
@@ -166,6 +166,38 @@
     },
     {
       "id": 11,
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-25 23:30",
+      "summary1": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary2": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-25 23:26",
+      "summary1": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
+      "summary2": "달러-원 환율이 성탄절을 맞아 거래가 뜸한 가운데 1,330원 후반대에 머물렀다.25일 외환시장에서 달러-원 환율은 오후 9시 21분 현재 전장 대비 1.60원 오른 1,337.00원을 기록했다.이날 달러-원은 서울장 시간대에 호가만 제시됐을 뿐 거래는 체결되지 않았다.주요국 금융 시장 대다수가 휴장한 데 따라 서울 외환시장도 활력을 잃은 모습이다.서울장 종가는 이날 오전 7시 기준 종가인 1,334.10원으로 대체됐다.첫 거래는 오후 4시 20분경 체결됐다. 전날 대비 1.60원 높은 1,337.00원에 거래됐다.이후에도 1,3",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451335",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -181,7 +213,23 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
+      "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 22:04",
+      "summary1": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122526117",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +245,23 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
+      "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 21:09",
+      "summary1": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122522327",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -213,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 18,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -229,7 +293,55 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 19,
+      "title": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 20:05",
+      "summary1": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122525087",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 19:44",
+      "summary1": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122524907",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 19:41",
+      "summary1": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122525187",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -245,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 23,
       "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -261,7 +373,39 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 24,
+      "title": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 18:08",
+      "summary1": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122523571",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 25,
+      "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 18:01",
+      "summary1": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122523431",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 26,
       "title": "[외환-마감] 성탄절 환시는 개점휴업…거래 '제로'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 27,
       "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -293,23 +437,59 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] - 블루밍비트",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "블루밍비트",
-      "date": "2026-12-25 16:59",
-      "summary1": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] - 블루밍비트",
-      "summary2": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] 블루밍비트",
+      "id": 28,
+      "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 17:33",
+      "summary1": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50ZzFlSkdzdFFHRlc0eVc5cGRfdG55N1lmMDR5b09EdFJ6a3BrUzl3ZGFhLTBhWkVEcG54bW1rU2FwTGt1LVIxNmF1bktJTjBI?oc=5",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122523481",
+      "related_tickers": [
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 29,
+      "title": "기승전결 모두 반도체…조·방·원은 내려왔다",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 17:31",
+      "summary1": "기승전결 모두 반도체…조·방·원은 내려왔다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122523741",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 30,
+      "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-25 17:00",
+      "summary1": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612241063i",
+      "related_tickers": [
+        "005380"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 31,
       "title": "세상을 지배하는 미국 국채 금리 - https://www.pado.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -325,7 +505,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 32,
       "title": "중국 증시 살리기에 핵심 책임자 회동, IB들은 “내년 최소 15% 반등” - 이데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -341,7 +521,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 33,
       "title": "대마불사 반도체 전망(삼성전자/SK하이닉스) - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -360,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 34,
       "title": "골드만삭스, 스페이스X 매수 등급 유지 및 245달러 목표주가 재확인 - 深潮TechFlow",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -376,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 35,
       "title": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -392,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 36,
       "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,190 +585,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-25 14:23",
-      "summary1": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-      "summary2": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치 - https://www.theconnectmoney.com/",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "https://www.theconnectmoney.com/",
-      "date": "2026-12-25 14:16",
-      "summary1": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치 - https://www.theconnectmoney.com/",
-      "summary2": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치 https://www.theconnectmoney.com/",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "SK하이닉스(KOSE:A000660) 주가, 9배 상승세가 이어지며 여전히 저평가된 것으로 보인다 - Simply Wall St",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Simply Wall St",
-      "date": "2026-12-25 14:12",
-      "summary1": "SK하이닉스(KOSE:A000660) 주가, 9배 상승세가 이어지며 여전히 저평가된 것으로 보인다 - Simply Wall St",
-      "summary2": "SK하이닉스(KOSE:A000660) 주가, 9배 상승세가 이어지며 여전히 저평가된 것으로 보인다 Simply Wall St",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDJxYVJZLU1CdGZSWUliR2NkQ3dHLTUwZHpFdXlCVGJEZWl2MFJ1bjlaYmQ2b2pKNGxMNmVmUHdxOUFpZHo0WEZpMnd1dHZ5Z0tVWVpJdzFMUWIwaDZsSVZhakxTY3lGUlQ0XzM3ZXRpdXNhc0tOWkdXR0NBQXcwazRfX2VfaEJSanhmc2lSTF9TbnlneWZyUy1TRjFwNGJHd3fSAacBQVVfeXFMUEhlNnItcHFFWDRCTEZqSkY4TndHRXZDOEkwdU5SWDlsdUhmZ3o1QUZkSFNPMVZYRnl2N0Q5ZThmRVVqZi1IZDFsQm00Zk5YRURQbFZxRlNJNURxNlMtd3pMZm9tM1BIWmVSZloycndRUTNaYnBUalNFejlOVGdEWl83QzZmME9RUUdlTk9yYnFUT3Bmc1JKWW9saEprVWJ0cEFxcEhQR28?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-25 12:59",
-      "summary1": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
-      "summary2": "국민연금공단이 내년 국내주식 투자 한도를 축소 조정한다.25일 국민연금 기금운용위원회는 전일 2026년 9차 기금운용위원회 회의를 열고 내년부터 한시적인 전략적자산배분(SAA) 확대 조치를 종료한다고 밝혔다.지난 5월 기금위는 국내 주식시장 급등세에 따른 기계적인 매도 압력을 피하기 위해 SAA 허용 범위를 ±3%P(포인트)에서 ±6%P로 확대한 바 있다. 이를 종료하고, 자산군별로 SAA 한도를 재조정했다. 국내주식은 ±4%P로 변경했다.이로써 연금의 내년도 국내주식 투자 상한은 기존 28.8%에서 26.8%로, 2%포인트 낮아",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451329",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’ - 데일리25",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "데일리25",
-      "date": "2026-12-25 12:40",
-      "summary1": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’ - 데일리25",
-      "summary2": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’ 데일리25",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CemdlTHpDY29pdWdOeUJ1bEpyN1NEdzJKa25JZkE1aDZCMDA5Nl9uZ1Ywc215WXdua2hPeG1iNlM5Z21GMk9LYW9qeFd5NkpqVFpkdjJqMjBsY3Q1OHVNLXlkVWNVMHhTbVh4a1ln?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 - Simply Wall St",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "Simply Wall St",
-      "date": "2026-12-25 12:11",
-      "summary1": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 - Simply Wall St",
-      "summary2": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 Simply Wall St",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkk1VlI5Nm1nR0hiYzlXNE1DNmo2aTllTXhLRlBlWWNFODdVN0YwWTZBRmIzSW90VFBxeTUzRS1RTkJfbzg1cGNRdGlFYmx2TzJNRS1KZURIbnVRQ1VobVAzWFhlNC1LUVN4RENobzdkVklNcHNNTnlneVN6N1Vrek9ZbTRIb013YjNIYVFIRURzYVYyRUs2b9IBngFBVV95cUxNM3BGUXFFTkJxcE1ubE5maTFmQlRfcjRnd2xYYTJZQks5UzNlRV9fMEpRQ21qY3ZNRDE4dDE4Zi13QW00Z0lxLWxVcmFIWUpPV2JLYTBpQTFvZW5oTDMzM01vX09DZWhZaW9LM0l2LVFrWXlsWE1uLVRuWmVobnhMb09DUkw5ODdsNnJJamdvUm9jWDM0NE94YUVUSHVadw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-25 11:26",
-      "summary1": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "summary2": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer - TIKR.com",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "TIKR.com",
-      "date": "2026-12-25 09:22",
-      "summary1": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer - TIKR.com",
-      "summary2": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer TIKR.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclVQYTc3Q3lWbU1CVWVVWGgxLWk1UkdrYmJEd2lRQl9QVDRsaXpYZVZrM2NfYVl4YU4xYTMydkVXb01jeEluS0pEZmtBZk9RaG5qay01MU12MHN0cHFQMUtRVm80OHlVa3dCVDJ2YnhzeDFsTXN0dGZTM3kzYmp3V3lXYlFRbGJ1bjcyd29aUFRyUlZEZFQxbHJuZ1Q3UnlkSmN5REJPdWExY1NvNVVkS3o1c2dWX2NxdlhYcWpmeEliLUtYNXFaM1FyRTIyaktEVC1Fd2FR?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-25 09:22",
-      "summary1": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary2": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "미·중 무역 휴전 연장에 신흥국 증시 상승 - IDNFinancials",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "IDNFinancials",
-      "date": "2026-12-25 09:00",
-      "summary1": "미·중 무역 휴전 연장에 신흥국 증시 상승 - IDNFinancials",
-      "summary2": "미·중 무역 휴전 연장에 신흥국 증시 상승 IDNFinancials",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQVkRlX0dUTXBJc0EtZkJ0UkR1U1hLaWl2ckVZVEFUY2xNZUNrdUowc0k2VzFVdFFRbkkyOW1nTUN3QnZsNGNVMGZXVnF5a2dFR0FvNGx0T0xGS2N5WjVNTnNXbF9XYXdHRnplMWJ2QmozSkJnbGNyMlc1SlVBWU0tUld2WUpDVUdma3VxWldvNzd4ZlJfMXJwZlZhUW5pNjZTdDJEa1JEQ0lXX0NnWmNwWkVhd3JlNTVUZWl3MUVidVVWZ0dHUDFqckYyaE91WjR0THRnOTBfSU1NMkF5NDRIUDFnTTZBNDBMYzhmS0NIQ3VLYlZyUFRaeG05cmlUcnRRWm5OUEdtM2VXeGQwS1I3MG5TNk1qc1FBZXhaN3BxVQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "아이온큐 주가 31.02달러 마감…양자컴퓨터 성장 기대에도 나흘째 하락 - 제민일보",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "제민일보",
-      "date": "2026-12-25 08:34",
-      "summary1": "아이온큐 주가 31.02달러 마감…양자컴퓨터 성장 기대에도 나흘째 하락 - 제민일보",
-      "summary2": "아이온큐 주가 31.02달러 마감…양자컴퓨터 성장 기대에도 나흘째 하락 제민일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BX1gxZlAxcFN3em0yQjJyeFdQZUY3WmYtUkxvWlZyaHNXODdZNVAyelNPbTEzeWRFckZnS1dzZXlOWVZKbzVFZDlmWkRKaDZLNW96NV9KZkxwbngtX1M5S0xVMjFqSjA?oc=5",
-      "related_tickers": [
-        "IONQ"
-      ],
       "scraped": false
     }
   ]
