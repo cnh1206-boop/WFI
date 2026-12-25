@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:00 KST",
+  "updated_at": "2026-12-25 14:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -14,8 +14,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 1107468000,
-        "volume_ratio_20d": 20.9
+        "latest_volume": 2065920000,
+        "volume_ratio_20d": 38.7
       },
       "short_selling": null,
       "credit_balance": null,
@@ -34,8 +34,8 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 6177668000,
-        "volume_ratio_20d": 67.2
+        "latest_volume": 6351610000,
+        "volume_ratio_20d": 69.0
       },
       "short_selling": null,
       "credit_balance": null,
@@ -67,8 +67,8 @@
       "region": "미국",
       "ticker": "^SOX",
       "market": "INDEX",
-      "price": 9743.2529,
-      "change": -88.0166,
+      "price": 9743.25,
+      "change": -88.0195,
       "change_percent": -0.8953,
       "currency": "POINTS",
       "as_of": "2026-12-24",
@@ -94,7 +94,7 @@
       "as_of": "2026-12-24",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 233653745,
+        "latest_volume": 233650000,
         "volume_ratio_20d": 38.3
       },
       "short_selling": null,
@@ -147,9 +147,9 @@
       "region": "일본",
       "ticker": "^N225",
       "market": "INDEX",
-      "price": 60232.1797,
-      "change": -383.2109,
-      "change_percent": -0.6322,
+      "price": 60300.9883,
+      "change": -314.4023,
+      "change_percent": -0.5187,
       "currency": "POINTS",
       "as_of": "2026-12-25",
       "flow": {

@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-25 13:00 KST",
+  "updated_at": "2026-12-25 14:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-25 22:26",
+      "summary1": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+      "summary2": "이번주 4거래일 연속 상승 ‘아틀라스’ 영상 공개로 미래산업 기대감 높아져로봇과 자율주행과 같은 미래 사업에 대한 기대감에 현대차 주가가 치솟고 있다. 정의선 현대자동차그룹 회장이..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12242782",
+      "related_tickers": [
+        "005380"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“새해 실손보험료 또 9.2% 오른다”…해약 고민된다면 오늘부터 ‘이것’ 주목",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-25 22:25",
+      "summary1": "“새해 실손보험료 또 9.2% 오른다”…해약 고민된다면 오늘부터 ‘이것’ 주목",
+      "summary2": "병원을 거의 찾지 않는 가입자도 내년에는 실손의료보험료(실손보험료)를 평균 9.2% 더 내야 한다. 월 보험료가 17만원을 웃도는 가입자까지 나오면서 “차라리 깨는 게 낫지 않느냐..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12242780",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +52,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -34,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "“다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "[단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -100,23 +134,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-25 13:30",
-      "summary1": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
-      "summary2": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12242412",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
+      "id": 9,
       "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +150,23 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
+      "title": "트럼프 '방위비 청구서' 절반 깎았다…日 주둔비 13조 합의",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-25 12:42",
+      "summary1": "트럼프 '방위비 청구서' 절반 깎았다…日 주둔비 13조 합의",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122520577",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "위안화 005% 절상 고시…6.7004위안",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,7 +182,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "해수부 장관, 진도 선박 충돌에 \"최대한 빨리 가용자원 동원해 방제에 최선\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -164,7 +198,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "일본 12월 근원 도쿄 CPI 전년비 3.1%↑…예상치 3.2%↑ 하회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +214,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "日 11월 실업률 2.5%…예상치 2.4% 상회",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "외국계 IB, 내년 코스피 목표 7000~7500선으로 하향 - 블루밍비트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +246,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "\"주식계좌도 안전지대 아니다\"…개인정보 유출에 불안감 확산",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +262,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -244,7 +278,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "월가가 전망한 2027년 미국 증시, 내년엔 좀 무난할까? - 머니네버슬립",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -260,7 +294,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "\"서명은 하겠지만…\" 트럼프, 칩통제법 규제 여지 남겼다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,7 +310,23 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
+      "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망 - 매일경제 마켓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "매일경제 마켓",
+      "date": "2026-12-25 10:47",
+      "summary1": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망 - 매일경제 마켓",
+      "summary2": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망 매일경제 마켓",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hTE1YbUhNNzlOTjlQblhEN1hyZUphTzFWbHp5Rjc0TVZUa3QtaEI2b2JhcVluOTlPVmJpekZxRVNsNTllaHhERWNMZExxWkd0VUE?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
       "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -326,7 +376,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -342,7 +392,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -358,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -374,23 +424,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "\"통장에 40만원 꽂힌다\"…AI 호황에 전국민 '보너스' 쏜다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-25 09:05",
-      "summary1": "\"통장에 40만원 꽂힌다\"…AI 호황에 전국민 '보너스' 쏜다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122518547",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 27,
       "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -409,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -425,7 +459,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -443,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "미·중 무역 휴전 연장에 신흥국 증시 상승 - IDNFinancials",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -461,7 +495,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "아이온큐 주가 31.02달러 마감…양자컴퓨터 성장 기대에도 나흘째 하락 - 제민일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -479,7 +513,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -495,7 +529,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주 - FETV",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -511,7 +545,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -527,7 +561,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "Business is booming in the year-round Christmas town",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -543,7 +577,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -555,38 +589,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 - 뉴시스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "뉴시스",
-      "date": "2026-12-25 06:30",
-      "summary1": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 - 뉴시스",
-      "summary2": "[뉴시스 선정 국내 10대 뉴스]반도체 초호황…한국 수출 1조弗 시대 개막 뉴시스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LTRlNGJHcWNxVk1BSS1XNlMtQ1kxVnYtN1M1Wk8tNlRlRE9RSHYyUnpRbzFyVTJfaF9QQkQ0MXpsMVhtbVdpVXhjMXpJb040aE84d2taR3NMWXhxUFA4M9IBeEFVX3lxTE1JalBOYS0yaERNb3N5YTktNE43QUtFeFJYaHlfN1p3OUdFRTJIbWJySTh5V1pIT21VM0lpWXlGbThmdWxHRmxRRE5zYXh3dFRkaVM5VGVVclU3NzVHLXQ3dzNaUGFfcFlEUTAwdi14NHpSUHh2OU1NdQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 06:15",
-      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
