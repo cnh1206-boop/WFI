@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:00 KST",
+  "updated_at": "2026-12-25 11:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -147,9 +147,9 @@
       "region": "일본",
       "ticker": "^N225",
       "market": "INDEX",
-      "price": 60491.6719,
-      "change": 295.043,
-      "change_percent": 0.4901,
+      "price": 60467.1016,
+      "change": 270.4727,
+      "change_percent": 0.4493,
       "currency": "POINTS",
       "as_of": "2026-12-25",
       "flow": {
@@ -651,12 +651,12 @@
         "latest_volume": 977393,
         "volume_ratio_20d": 68.2,
         "source": "Naver Finance",
-        "as_of": "2026.12.24",
+        "as_of": "2041.10.00",
         "days_count": 5,
         "foreign_net_latest": -100044,
         "institution_net_latest": 194846,
-        "foreign_net_5d": -512513,
-        "institution_net_5d": 826586
+        "foreign_net_5d": -502625,
+        "institution_net_5d": 779551
       },
       "short_selling": null,
       "credit_balance": null,
