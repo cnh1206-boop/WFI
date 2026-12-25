@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:00 KST",
+  "updated_at": "2026-12-26 06:00 KST",
   "articles": [
     {
       "id": 1,
@@ -35,22 +35,38 @@
     },
     {
       "id": 3,
-      "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "에너지경제신문",
-      "date": "2026-12-26 05:00",
-      "summary1": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
-      "summary2": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] 에너지경제신문",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-26 05:30",
+      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary2": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xX0E0WGZnQ3k0c0EwUUVSMUF1T29xekN5UG5aZG04czZfUjUxRWM3TVR2dFg0alBrNmtaUUVUcmxqa2psenFsQjdvQjlWcmJocGNPME0zbzdIY2Q5bmtvQk5Sdw?oc=5",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 4,
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-26 05:12",
+      "summary1": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary2": "“Her employer does not offer any retirement plan.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -101,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -117,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "올 경제 3.8% 성장해도 고용창출 뚝",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -133,7 +149,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +165,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -165,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "앤트로픽, 스페이스X 시총 턱밑 추격",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -181,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +213,23 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
+      "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "강릉뉴스",
+      "date": "2026-12-26 01:56",
+      "summary1": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
+      "summary2": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? 강릉뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXFCcw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -213,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -229,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "2027년 美 증시 전망 극과 극…S&P500 월가 엇갈린 시선 - 더페어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -245,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +293,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,7 +309,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -293,7 +325,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -309,7 +341,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -325,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -341,23 +373,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 20:30",
-      "summary1": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
+      "id": 24,
       "title": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -373,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -389,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -401,22 +417,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026122525187",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 19:05",
-      "summary1": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-      "summary2": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
