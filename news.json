@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:00 KST",
+  "updated_at": "2026-12-26 05:00 KST",
   "articles": [
     {
       "id": 1,
@@ -35,6 +35,38 @@
     },
     {
       "id": 3,
+      "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "에너지경제신문",
+      "date": "2026-12-26 05:00",
+      "summary1": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
+      "summary2": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] 에너지경제신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xX0E0WGZnQ3k0c0EwUUVSMUF1T29xekN5UG5aZG04czZfUjUxRWM3TVR2dFg0alBrNmtaUUVUcmxqa2psenFsQjdvQjlWcmJocGNPME0zbzdIY2Q5bmtvQk5Sdw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-26 04:15",
+      "summary1": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary2": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -69,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -85,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "올 경제 3.8% 성장해도 고용창출 뚝",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -101,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -117,7 +149,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -133,7 +165,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "앤트로픽, 스페이스X 시총 턱밑 추격",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -165,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +229,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "2027년 美 증시 전망 극과 극…S&P500 월가 엇갈린 시선 - 더페어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -213,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -229,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -245,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +293,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,23 +309,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-25 21:30",
-      "summary1": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "summary2": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 20,
       "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -309,7 +325,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -325,7 +341,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -341,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -357,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -373,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -389,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -421,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "세종 이전 공식화에도 한은법 개정 난항",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -437,7 +453,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -453,7 +469,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "[외환-마감] 성탄절 환시는 개점휴업…거래 '제로'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -469,7 +485,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -485,7 +501,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -503,7 +519,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "기승전결 모두 반도체…조·방·원은 내려왔다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -519,7 +535,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -537,7 +553,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "세상을 지배하는 미국 국채 금리 - https://www.pado.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -553,7 +569,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "중국 증시 살리기에 핵심 책임자 회동, IB들은 “내년 최소 15% 반등” - 이데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -566,25 +582,6 @@
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekFnYzIxZTlrSm1kN1V4aWdGV3c0YURoN2IwbllCQWpYTXAyRVlZU3RZdkFiN2JYTXRyYUE5QmtiLVhPME1Oc3d1dFZFZE45ZElQdDhVcEVxazRVSTlTMmRPRmZnanBUUkxVY01uLVFjSlNhSmQyX0VWUHVsLXpJbA?oc=5",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "대마불사 반도체 전망(삼성전자/SK하이닉스) - 네이버 프리미엄콘텐츠",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "네이버 프리미엄콘텐츠",
-      "date": "2026-12-25 16:03",
-      "summary1": "대마불사 반도체 전망(삼성전자/SK하이닉스) - 네이버 프리미엄콘텐츠",
-      "summary2": "대마불사 반도체 전망(삼성전자/SK하이닉스) 네이버 프리미엄콘텐츠",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
       "scraped": false
     }
   ]
