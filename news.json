@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:00 KST",
+  "updated_at": "2026-12-26 01:00 KST",
   "articles": [
     {
       "id": 1,
@@ -150,6 +150,22 @@
     },
     {
       "id": 10,
+      "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "더구루",
+      "date": "2026-12-26 00:00",
+      "summary1": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+      "summary2": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' 더구루",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -165,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -213,7 +229,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -229,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -245,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -277,7 +293,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -293,7 +309,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -309,7 +325,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -325,7 +341,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -341,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -357,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -373,7 +389,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -389,7 +405,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "[외환-마감] 성탄절 환시는 개점휴업…거래 '제로'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -421,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -437,7 +453,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -455,7 +471,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "기승전결 모두 반도체…조·방·원은 내려왔다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -471,7 +487,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -489,7 +505,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "세상을 지배하는 미국 국채 금리 - https://www.pado.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -505,7 +521,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "중국 증시 살리기에 핵심 책임자 회동, IB들은 “내년 최소 15% 반등” - 이데일리",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -521,7 +537,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "대마불사 반도체 전망(삼성전자/SK하이닉스) - 네이버 프리미엄콘텐츠",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -540,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "골드만삭스, 스페이스X 매수 등급 유지 및 245달러 목표주가 재확인 - 深潮TechFlow",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -556,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -568,22 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451331",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-25 14:49",
-      "summary1": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "summary2": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
       "related_tickers": [],
       "scraped": false
     }
