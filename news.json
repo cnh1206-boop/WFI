@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26 22:00 KST",
+  "updated_at": "2026-12-26 23:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-27 07:48",
+      "summary1": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
+      "summary2": "코스닥 신용거래융자 잔고 26조 372억원 최근 15거래일 연속 다시 증가세 “비반도체 업종으로 순환매가 유입”외국인들의 매도가 지속되는 가운데 반도체 이외 업종으로 순환매가 확산..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243402",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“보험 설계사 바뀌더니 신경을 안쓰네요”…수수료 바꾸면 ‘고아계약’ 줄어들까",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "李 대통령, 국힘 향해 “춘천은 되고 세종은 안되는 이유 궁금”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "현실 깨우는 청년의 말, 동화 같은 권력의 말 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -85,7 +101,23 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-26 22:52",
+      "summary1": "Buffett's children remain in control at Berkshire... for now",
+      "summary2": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
       "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -101,7 +133,23 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-26 22:01",
+      "summary1": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "summary2": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -117,7 +165,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 11,
       "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -133,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 12,
       "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -149,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -168,7 +216,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -186,7 +234,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -202,7 +250,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -218,7 +266,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "2027년 美 빅테크 AI 투자, 1조2천억 vs 1조7천억달러…월가 전망 엇갈려 - https://www.sisaworld.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -234,7 +282,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -252,7 +300,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -268,7 +316,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -284,23 +332,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-26 16:02",
-      "summary1": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-      "summary2": "코스닥 산타랠리 평균 수익률 2.5% 올해는 수급·반도체 투자 관건연말 증시에서 코스닥이 코스피보다 강한 흐름을 보일 것이라는 전망이 나왔다. 과거 20년간 연말·연초 산타랠리 기..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12243092",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 21,
       "title": "자진 상폐→주가 194% 폭등…이코노미스트가 뽑은 '올해의 CEO'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -316,7 +348,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -332,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "Ecuador landslides triggered by heavy rains kill 17",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -348,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -364,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -380,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -396,7 +428,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -412,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -428,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -444,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -460,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -478,7 +510,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "[외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -494,7 +526,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -510,7 +542,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "\"미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -526,7 +558,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "'젊은 회장' KB금융 이재근의 선택, 후계보단 성과 우선",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -542,7 +574,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -557,38 +589,6 @@
       "related_tickers": [
         "IONQ"
       ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "[12월5주 글로벌 증시 캘린더] 올해 마지막 변수는 FOMC 의사록…2027년 금리 향방에 촉각 - https://www.theconnectmoney.com/",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "https://www.theconnectmoney.com/",
-      "date": "2026-12-26 08:51",
-      "summary1": "[12월5주 글로벌 증시 캘린더] 올해 마지막 변수는 FOMC 의사록…2027년 금리 향방에 촉각 - https://www.theconnectmoney.com/",
-      "summary2": "[12월5주 글로벌 증시 캘린더] 올해 마지막 변수는 FOMC 의사록…2027년 금리 향방에 촉각 https://www.theconnectmoney.com/",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xN3ZBMllZRXdEWjk4R0RIZFBDcWFqXzVvbzczcHV4MXFCNGU0VlJFOVFKVWxZaHd6Z0dBd2ZkeGEwbjZGMEQ2eTJoMmluYUozTWduY0g5WUZaYmVJNlgzVg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "옥타브 CPO '한국 산업 AI 경쟁력의 핵심은 제조 현장 데이터' - Dosya Haber",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "Dosya Haber",
-      "date": "2026-12-26 08:22",
-      "summary1": "옥타브 CPO '한국 산업 AI 경쟁력의 핵심은 제조 현장 데이터' - Dosya Haber",
-      "summary2": "옥타브 CPO '한국 산업 AI 경쟁력의 핵심은 제조 현장 데이터' Dosya Haber",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPSThUa2xYT21rNEQ0amw0bnNpQzVRN3lUUG9ad3Iwdi01dE5OQzJiMUx5WWVlZUZteUswNGdWZzU1Y1F0bGZybGZBbnptWjRWT0JJTXg3d1ViVHlFOU5GTDRPZGFtc2dSaWc?oc=5",
-      "related_tickers": [],
       "scraped": false
     }
   ]
