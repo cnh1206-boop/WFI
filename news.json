@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 19:00 KST",
+  "updated_at": "2026-12-26 20:00 KST",
   "articles": [
     {
       "id": 1,
@@ -137,6 +137,24 @@
     },
     {
       "id": 9,
+      "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-26 19:01",
+      "summary1": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612263227i",
+      "related_tickers": [
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -152,7 +170,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -168,7 +186,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "2027년 美 빅테크 AI 투자, 1조2천억 vs 1조7천억달러…월가 전망 엇갈려 - https://www.sisaworld.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -184,14 +202,14 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "현대차 팔고 3배 뛴 종목으로…개미들 아슬아슬한 베팅 [한경우의 돈 되는 데이터]",
+      "id": 13,
+      "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-26 17:00",
-      "summary1": "현대차 팔고 3배 뛴 종목으로…개미들 아슬아슬한 베팅 [한경우의 돈 되는 데이터]",
+      "summary1": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -202,7 +220,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -218,7 +236,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -234,7 +252,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -250,7 +268,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "자진 상폐→주가 194% 폭등…이코노미스트가 뽑은 '올해의 CEO'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -266,7 +284,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -282,7 +300,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "Ecuador landslides triggered by heavy rains kill 17",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -298,7 +316,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -314,7 +332,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -330,7 +348,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -346,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -362,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -378,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -390,22 +408,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612241229i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-26 14:00",
-      "summary1": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612251926i",
       "related_tickers": [],
       "scraped": false
     },
