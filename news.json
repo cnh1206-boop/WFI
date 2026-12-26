@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26 11:01 KST",
+  "updated_at": "2026-12-26 12:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-26 20:06",
+      "summary1": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+      "summary2": "국내 증권사 8곳 7500~9000선 제시 반도체 이익 성장·밸류에이션 정상화 관건 PER 회복하면 상승…AI 투자 수익성 변수올해 상반기 코스피 1만 시대를 기대했던 증권가의 눈..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243148",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -21,7 +37,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -37,7 +53,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -53,7 +69,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -72,7 +88,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -88,7 +104,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -104,7 +120,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -120,7 +136,23 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
+      "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 - https://www.moneystorm.kr/",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "https://www.moneystorm.kr/",
+      "date": "2026-12-26 10:18",
+      "summary1": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 - https://www.moneystorm.kr/",
+      "summary2": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 https://www.moneystorm.kr/",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JOWpaWE9MSlBVWDQ2dy1rcUJveTdXNkF1ZWpvSGgyY1ByY240RzYxLUxXLURob2pmcnVCaTE2MkVXSUhxZ0UxWFlzRk9iSnRrUGJBcW00X21ZVG9pMWdOTmNpYkdfX3V4QV9B?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "[외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -136,7 +168,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -152,7 +184,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "\"미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,7 +200,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "'젊은 회장' KB금융 이재근의 선택, 후계보단 성과 우선",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -184,7 +216,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "[보험사 이모저모] 보험중개사, 거세지는 '손해보험 쏠림' 흐름",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -200,7 +232,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "[초점] 내년 S&P500 전망 엇갈려…AI 이익이 가른다 - 자본시장뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -216,7 +248,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -234,7 +266,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "옥타브 CPO '한국 산업 AI 경쟁력의 핵심은 제조 현장 데이터' - Dosya Haber",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -250,7 +282,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "아이온큐 한 달 새 38% 급등…빅테크 암호체계 개편에 양자보안 시장 주목 - 제민일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -268,7 +300,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -284,7 +316,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "세상을 지배하는 미국 국채 금리 [PADO] - 머니투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -300,7 +332,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -316,7 +348,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -332,7 +364,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -348,7 +380,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -364,7 +396,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -380,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -399,23 +431,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-26 02:09",
-      "summary1": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
-      "summary2": "가상자산 거래소 디지털엑스가 최대주주인 미래에셋컨설팅을 상대로 추진하던 305억원 규모 유상증자를 한 달 만에 취소했다. 이에 따라 미래에셋컨설팅의 디지털엑스 지분율도 97.84%..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12242962",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 27,
       "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -431,7 +447,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -443,22 +459,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "더구루",
-      "date": "2026-12-26 00:00",
-      "summary1": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
-      "summary2": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' 더구루",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
       "related_tickers": [],
       "scraped": false
     },
@@ -581,17 +581,17 @@
     },
     {
       "id": 36,
-      "title": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 - Simply Wall St",
+      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" - 지디넷코리아",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "Simply Wall St",
-      "date": "2026-12-25 12:11",
-      "summary1": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 - Simply Wall St",
-      "summary2": "투자자들이 스틸 다이내믹스(STLD)의 호조로운 실적 전망에 어떻게 반응할까 Simply Wall St",
+      "region": "글로벌",
+      "media": "지디넷코리아",
+      "date": "2026-12-25 12:24",
+      "summary1": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" - 지디넷코리아",
+      "summary2": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" 지디넷코리아",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkk1VlI5Nm1nR0hiYzlXNE1DNmo2aTllTXhLRlBlWWNFODdVN0YwWTZBRmIzSW90VFBxeTUzRS1RTkJfbzg1cGNRdGlFYmx2TzJNRS1KZURIbnVRQ1VobVAzWFhlNC1LUVN4RENobzdkVklNcHNNTnlneVN6N1Vrek9ZbTRIb013YjNIYVFIRURzYVYyRUs2b9IBngFBVV95cUxNM3BGUXFFTkJxcE1ubE5maTFmQlRfcjRnd2xYYTJZQks5UzNlRV9fMEpRQ21qY3ZNRDE4dDE4Zi13QW00Z0lxLWxVcmFIWUpPV2JLYTBpQTFvZW5oTDMzM01vX09DZWhZaW9LM0l2LVFrWXlsWE1uLVRuWmVobnhMb09DUkw5ODdsNnJJamdvUm9jWDM0NE94YUVUSHVadw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVFhSVG5hRzFXaUliODVHMERGN0Fra201WmlFSUdQRHBTWE1OZUxycUpCSngyY2JLMUtBdnhURXlaQ3pqWHh6N0h6NFBJMmo1Y2ZJOHFB?oc=5",
       "related_tickers": [],
       "scraped": false
     }

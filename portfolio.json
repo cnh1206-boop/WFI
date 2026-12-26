@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:01 KST",
+  "updated_at": "2026-12-26 12:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -147,15 +147,15 @@
       "region": "일본",
       "ticker": "^N225",
       "market": "INDEX",
-      "price": 60615.3906,
-      "change": 418.7617,
-      "change_percent": 0.6957,
+      "price": 60245.0391,
+      "change": -370.3516,
+      "change_percent": -0.611,
       "currency": "POINTS",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 0,
-        "volume_ratio_20d": 0.0
+        "latest_volume": 66700000,
+        "volume_ratio_20d": 36.7
       },
       "short_selling": null,
       "credit_balance": null,
