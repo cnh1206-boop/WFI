@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:00 KST",
+  "updated_at": "2026-12-27 02:00 KST",
   "articles": [
     {
       "id": 1,
@@ -35,6 +35,22 @@
     },
     {
       "id": 3,
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-27 02:02",
+      "summary1": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary2": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "李 대통령, 국힘 향해 “춘천은 되고 세종은 안되는 이유 궁금”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "현실 깨우는 청년의 말, 동화 같은 권력의 말 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -181,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -197,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "Buffett's children remain in control at Berkshire... for now",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -209,22 +225,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "2027년 금리 인상 막바지와 AI 옥석 가리기 - 머니터링",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "머니터링",
-      "date": "2026-12-26 22:47",
-      "summary1": "2027년 금리 인상 막바지와 AI 옥석 가리기 - 머니터링",
-      "summary2": "2027년 금리 인상 막바지와 AI 옥석 가리기 머니터링",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcl9FR2JmeTRMai1kZGVSdWIzcUdGSWdYQkpaTmNHT0RfMUlPR0xfNkdfcmdSdERrN0tVeTl0Z2FncHZDby05TU9vSXdVZw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
@@ -477,22 +477,6 @@
     },
     {
       "id": 30,
-      "title": "Ecuador landslides triggered by heavy rains kill 17",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-26 15:19",
-      "summary1": "Ecuador landslides triggered by heavy rains kill 17",
-      "summary2": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
       "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -508,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 31,
       "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -520,6 +504,22 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSlNsaHRvbTlPQ1dVWUlScGJIZG5JX2xGbnVlUTBoRV9lMEZtSHpsQVZiWmJTVGw0TUs1NjVjODNUUk5hZ2g3dmhOcGpBRVB0OW50SjYxb011andHaHZZbFo0THh4WFpacVAxQ2JR0gFyQVVfeXFMTmw5cGtZVUdCeWpGXzkwRnAzT2JUZ0FyaGE3Y2tpd1g2TEhONEhDWVVsWjI4Ry1kWWgxRFlnWnotWTQwMGJCejR1bko2dExQOHdjdWFKc3RTd01zRHFrX3pBS3BKblBvb1BjLUhST1pfbGpB?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "자본시장뉴스",
+      "date": "2026-12-26 14:30",
+      "summary1": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
+      "summary2": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 자본시장뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSFZPWHBBVVlSSjA0VHZ4cmRIanpLcXNFME1WWl9zSHFHYVJrdVdJODlTMVlBRi1SR1drNXJIblZnV202ck8zckRLdm5wYTVlWkZkUGdTRDNHRDA4bkxYbkNtMmVCTzMz?oc=5",
       "related_tickers": [],
       "scraped": false
     },
