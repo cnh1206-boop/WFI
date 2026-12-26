@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:00 KST",
+  "updated_at": "2026-12-27 01:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,6 +51,22 @@
     },
     {
       "id": 4,
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-27 00:42",
+      "summary1": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "summary2": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +82,23 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-27 00:10",
+      "summary1": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "summary2": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "현실 깨우는 청년의 말, 동화 같은 권력의 말 [논설실 Pick]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +114,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +130,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +162,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -149,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -165,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "Buffett's children remain in control at Berkshire... for now",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -181,7 +213,23 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
+      "title": "2027년 금리 인상 막바지와 AI 옥석 가리기 - 머니터링",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "머니터링",
+      "date": "2026-12-26 22:47",
+      "summary1": "2027년 금리 인상 막바지와 AI 옥석 가리기 - 머니터링",
+      "summary2": "2027년 금리 인상 막바지와 AI 옥석 가리기 머니터링",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcl9FR2JmeTRMai1kZGVSdWIzcUdGSWdYQkpaTmNHT0RfMUlPR0xfNkdfcmdSdERrN0tVeTl0Z2FncHZDby05TU9vSXdVZw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 16,
       "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -213,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -229,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -245,7 +293,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 19,
       "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -261,7 +309,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -280,7 +328,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -298,15 +346,15 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
+      "id": 22,
+      "title": "[증시 PICK] 5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "글로벌",
       "media": "데일리25",
       "date": "2026-12-26 18:30",
-      "summary1": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
-      "summary2": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 데일리25",
+      "summary1": "[증시 PICK] 5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
+      "summary2": "[증시 PICK] 5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 데일리25",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYWdpenEwZEY4RFk1djVmRXNmVkF1VXJpV0hRX1lBZHlEWVotMmd6RDFlM1k3UV82bU5iRXhlaHNUYVRtckgxZ2JIb0x6UTdhdmxjQ2NlYjNuRVJpekZvVmRhMU45ZGhSYlNReURR?oc=5",
@@ -314,7 +362,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -330,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "2027년 美 빅테크 AI 투자, 1조2천억 vs 1조7천억달러…월가 전망 엇갈려 - https://www.sisaworld.kr/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -346,7 +394,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -364,7 +412,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -380,7 +428,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -396,7 +444,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "자진 상폐→주가 194% 폭등…이코노미스트가 뽑은 '올해의 CEO'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -412,7 +460,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -428,7 +476,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "Ecuador landslides triggered by heavy rains kill 17",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -444,7 +492,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -460,7 +508,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -476,23 +524,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "자본시장뉴스",
-      "date": "2026-12-26 14:30",
-      "summary1": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
-      "summary2": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 자본시장뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSFZPWHBBVVlSSjA0VHZ4cmRIanpLcXNFME1WWl9zSHFHYVJrdVdJODlTMVlBRi1SR1drNXJIblZnV202ck8zckRLdm5wYTVlWkZkUGdTRDNHRDA4bkxYbkNtMmVCTzMz?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 33,
       "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -508,7 +540,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -524,7 +556,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -540,7 +572,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "[외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -552,38 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451350",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-26 09:57",
-      "summary1": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
-      "summary2": "뉴욕 차액결제선물환(NDF) 시장에서 달러-원 1개월물이 상승했다.해외브로커들은 26일 달러-원 1개월물이 지난밤 1,333.70원(MID)에 최종 호가됐다고 전했다.최근 1개월물 스와프포인트(-1.30원)를 고려하면 전장 서울외환시장 현물환 종가(1,334.10) 대비0.90원 오른 셈이다.매수 호가(BID)는 1,333.50원, 매도 호가(ASK)는 1,333.90원이었다.외환당국 관계자는 \"전일 오후 6시에 잡힌 호가를 기준으로 한 것으로 이후로는 거래가 없는 걸로 보인다\"면서 \"역내 거래가 거의 없어 NDF 거래도 거의 없",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451349",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "\"미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-26 09:10",
-      "summary1": "\"미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성\"",
-      "summary2": "미래대응기금의 순차적인 자금 집행에 힘입어 내년 크레디트 시장의 연초효과가 장기화할 것으로 전망됐다.오은석 한국투자증권 연구원은 26일 보고서에서 미래대응기금의 국내 채권 투자 여력이 올해 20조5천억원에서 내년 67조3천억원으로 확대될 것으로 추정했다.내년 말 미래대응기금의 여유자금 규모는 올해 전입분 39조4천억원을 포함해 총 129조2천억원에 이를 전망이다.특히 내년부터 추가 세수가 매월 기금에 전입될 예정이어서 신규 투자재원의 지속적인 유입과 이를 기대한 시장 참가자들의 선제적인 매수세가 예상된다.오 연구원은 내년 1월 부",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451348",
       "related_tickers": [],
       "scraped": false
     }
