@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-27 12:00 KST",
+  "updated_at": "2026-12-27 13:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "21살 하사 월급 얼마나 된다고…월 51만원짜리 종신보험 속여 팔았다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-27 21:01",
+      "summary1": "21살 하사 월급 얼마나 된다고…월 51만원짜리 종신보험 속여 팔았다",
+      "summary2": "금감원, 생명보험 민원사례 공개 무료컨설팅·질병 예방 캠페인 등 저축상품으로 속여 종신보험 판매 10월까지 생보민원, 작년치 상회음식점을 운영하는 A씨는 지난 7월 한 보험설계사로..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12243479",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "‘6명 입사포기’ 예보에 李 “소수 아닌가”…노조, 지방이전토론회 제안",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“병원 안가는데 보험료만 꼬박꼬박”…‘3년간 반값’ 실손가입 늘었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "李대통령 “목숨 위협받으며 된 대통령…국민들께 드린 약속 반드시 지킬 것”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -101,14 +117,94 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "“기술 독립은 사치”…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
+      "id": 8,
+      "title": "\"대한독립 응원하며 봤다\"…日 시청자도 극찬한 '100일의 거짓말'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 12:56",
+      "summary1": "\"대한독립 응원하며 봤다\"…日 시청자도 극찬한 '100일의 거짓말'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122738447",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "코인베이스, 크리스마스 자금 유출…\"피해액 1158억원 추산\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 12:09",
+      "summary1": "코인베이스, 크리스마스 자금 유출…\"피해액 1158억원 추산\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122738337",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "강남권 고가 아파트 낙폭 키웠다…4개월째 내리막",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-27 12:07",
+      "summary1": "강남권 고가 아파트 낙폭 키웠다…4개월째 내리막",
+      "summary2": "고가 대단지 아파트 가격 흐름을 보여주는 KB선도아파트 50지수가 4개월째 내리막을 걸으며 낙폭을 키웠다.서울 아파트값 오름폭이 둔화하고 강남3구(강남ㆍ서초ㆍ송파) 등 주요 핵심지가 하락세로 돌아선 가운데 시장의 집값 하락 전망도 짙어지는 모습이다.27일 KB부동산의 12월 전국 주택가격 동향에 따르면 선도아파트 50지수는 96.4로 전월 대비 1.43% 하락했다.지난달 3년 10개월 만에 가장 큰 폭으로 떨어진 데 이어 이달 들어 낙폭이 더 확대되며 4개월 연속 하락세를 이어갔다.선도아파트 50지수란 전국 시가총액 상위 50개",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451371",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-27 12:00",
+      "summary1": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다",
+      "summary2": "한국은행이 2029년 경제성장률과 물가상승률 전망치 발표 시점을 종전 11월에서 8월로 앞당긴다.한은은 26일 공개한 '2027년 통화신용정책 운영방향'에서 \"익익년도 경제전망 공표시점을 기존 11월에서 8월로 앞당길 계획이다\"고 밝혔다.올해의 경우 2028년 경제전망이 11월 공개됐지만, 바뀐 제도를 적용하면 2029년 경제전망 수치 발표 시점이 내년 8월로 당겨진다.대내외 불확실성이 한층 증대된 만큼 경제전망의 시나리오 분석을 강화하는 한편, 전망 시계를 확장해 중장기 의사결정을 지원하는 차원이다.한은은 한국은행법 제6조에 따",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451370",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "'하도급업체 기술자료 유용'…공정위, 다원시스 제재",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-27 12:00",
+      "summary1": "'하도급업체 기술자료 유용'…공정위, 다원시스 제재",
+      "summary2": "철도차량 제조업체 다원시스[068240]가 하도급업체의 철도차량 기술자료를 무단으로 사용하고 제3자에게 넘겨 공정거래위원회의 제재를 받았다.공정위는 다원시스가 하도급법을 위반했다고 보고 시정명령과 과징금 3억3천300만원을 부과하고 법인을 고발하기로 했다고 27일 밝혔다.다원시스는 'ITX-마음'의 화장실과 수유실 등 부속실 모듈을 납품하던 중소기업 A사의 2차원(2D) 도면을 동의 없이 사용해 자사 도면 9건을 작성했다. ITX-마음은 전기동력 철도차량을 말한다.이후 부속실 모듈을 제조하기 위해 해당 도면 전부를 다른 업체인 B",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451369",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "\"기술 독립은 사치\"…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "글로벌",
       "media": "한국경제 국제",
       "date": "2026-12-27 11:52",
-      "summary1": "“기술 독립은 사치”…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
+      "summary1": "\"기술 독립은 사치\"…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -117,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 14,
       "title": "\"170㎝ 되고 싶어\"…성형에 2억5000만원 쓴 여성, 이번엔 다리뼈 절단",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -133,7 +229,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 15,
       "title": "HRCap '채용·컨설팅 통합 AI 엔진', 美 특허 정식 등록",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -149,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 16,
       "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -167,7 +263,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
       "title": "한은, 부총재 중심 지방이전 TF 가동…입법 대응 집중",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -183,7 +279,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "명품 했다고 욕 먹는다고? 18세 '괴물 투수' 논란 휩싸인 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -199,23 +295,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-27 11:00",
-      "summary1": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612273665i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 19,
       "title": "반도체, 내년 1Q 수출 전망 1위…AI 서버용 메모리 수요 늘어 - 뉴시스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -231,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -249,7 +329,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "내년 AI 투자? 엇갈리는 월가 전망 - 중소기업신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -265,7 +345,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응 - 블로터",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -283,7 +363,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "LG전자 AI홈 솔루션 'LG 씽큐 프로' 내년 1월 국내 출시",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -299,41 +379,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-27 10:00",
-      "summary1": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
-      "summary2": "삼성전자[005930]가 실외기 한 대로 공기 냉방부터 바닥 난방, 급탕까지 제공하는 고효율 가정용 히트펌프 시스템 'EHS 올인원'을 국내 출시한다고 27일 밝혔다.EHS 올인원은 공기를 직접 냉방하는 방식과 물을 활용하는 바닥 난방·급탕 방식을 결합한 제품이다. 에어컨과 보일러를 각각 설치하던 것과 달리 하나의 시스템으로 사계절 냉난방과 온수를 이용할 수 있다.EHS 올인원은 난방 운전 시 전기와 외부 공기에서 얻은 열을 이용해 물을 데우고, 이를 바닥 난방과 생활 온수에 사용한다. 여름철에는 냉방 과정에서는 실내 공기로부터",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "에이피알, 미용 의료기기 시장 안착까지 산 넘어 산",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-27 10:00",
-      "summary1": "에이피알, 미용 의료기기 시장 안착까지 산 넘어 산",
-      "summary2": "에이피알[278470]이 가정용 미용기기 사업에서 쌓은 경쟁력을 앞세워 에너지 기반 미용 의료기기(EBD) 시장에 뛰어들었으나 헤쳐 나가야 할 난관이 적지 않은 것으로 진단됐다.후발주자인 에이피알이 시장에 안착하려면 경쟁 제품보다 좁은 허가 사용목적을 확대하고 병의원을 대상으로 한 영업 역량을 강화해야 할 것으로 분석됐다.◇ 연평균 17% 성장하는 국내 EBD 시장에 도전장27일 KDB미래전략연구소에 따르면 글로벌 EBD 시장 규모는 2023년 63억6천만달러에서 2030년 159억3천만달러로 연평균 14% 성장할 것으로 전망됐다",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451365",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 24,
       "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수 - 지디넷코리아",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -349,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "SK하이닉스, 고객 수요 변화에 HBM4E 8단 조기 양산 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -367,25 +413,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "SK하이닉스, 'HBM4E' 양산 개시",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-27 09:09",
-      "summary1": "SK하이닉스, 'HBM4E' 양산 개시",
-      "summary2": "SK하이닉스[000660]가 차세대 인공지능(AI)용 초고성능 D램 신제품인 'HBM4E' 개발을 완료하고 양산을 시작한다고 27일 밝혔다.이번에 양산하는 제품은 HBM4E 8단이다. 최근 고객들의 수요가 32기가비트(Gb) D램 단품 칩 8개를 적층한 HBM4E 8단 32기가바이트(GB) 제품 중심으로 재편되고 있어 이에 회사가 앞서 대응한 결과다.SK하이닉스는 지난 6월 HBM4E 12단 48GB 제품의 샘플을 고객사에 공급하며 고객 일정에 맞춘 개발을 진행하는 한편, 이 같은 시장 변화에 대비해 8단 제품도 선제적으로 준비해",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451364",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 26,
       "title": "고유가에 치이고, 모기업에 밀린 '대한항공' 이젠 뜰까?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -401,7 +429,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -417,7 +445,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은 - 이투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -433,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "하이닉스, 8단 32GB HBM4E 조기 양산 시작: 000660, ₩1,171,000 지지선 지킬까? - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -451,7 +479,26 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
+      "title": "CXMT의 4F² DRAM 기술 진전으로 경쟁 우려 고조: 삼성전자, 여전히 보유할 가치가 있을까? - TradingKey",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TradingKey",
+      "date": "2026-12-27 08:41",
+      "summary1": "CXMT의 4F² DRAM 기술 진전으로 경쟁 우려 고조: 삼성전자, 여전히 보유할 가치가 있을까? - TradingKey",
+      "summary2": "CXMT의 4F² DRAM 기술 진전으로 경쟁 우려 고조: 삼성전자, 여전히 보유할 가치가 있을까? TradingKey",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3pfZXRRbUhGdmpnWU02QzdfLTVIaDlnZ3VlTGRyV29zeFE5dUVSYmh6X3NwVmxJd3dUcThxUHJla2VoelhwUFg5RWx2bDhhM3Q5SnZTTHlCbTBiT2FMQnFGTlR2cXVfeWs1Sjc1bERzaFA5bnFvbEVHaDl6WUY2MUE2am9DLUFCdDNib0IwT0ZpTjA1endtemg3WDcxanlteHROS25qZHFqdDI4N3lTdkxub0ZQRE5WZ2c?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 31,
       "title": "지갑 닫은 韓, 카드 긁은 美…양극단 달린 올 연말 소비株",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -467,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "한은 세 차례 금리 인상 여파…2026년 채권시장 결산 - Dosya Haber",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -483,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -499,23 +546,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-27 07:42",
-      "summary1": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612273498i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 34,
       "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝) - 부산파이낸셜뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -531,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행' - 헬로티",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -549,7 +580,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -561,38 +592,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-27 05:05",
-      "summary1": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "summary2": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-27 04:58",
-      "summary1": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "summary2": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
