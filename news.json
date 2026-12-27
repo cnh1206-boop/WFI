@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-28 06:00 KST",
+  "updated_at": "2026-12-28 07:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "1000만원 넣었으면 3.7억 됐다…트럼프가 끌어올린 ETF 뭐길래",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-28 15:13",
+      "summary1": "1000만원 넣었으면 3.7억 됐다…트럼프가 끌어올린 ETF 뭐길래",
+      "summary2": "美 상장 ETF 올해 성적표 따져보니 유조선운임E BWET, 3630% 급등 에너지 원자재 및 에너지 기업 수혜올해 미국 상장지수펀드(ETF) 시장에서는 미국·이란 간 전쟁에 따른..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243822",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-28 15:13",
+      "summary1": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+      "summary2": "한국의 위대한 투자자⑩ 최광욱 더제이자산운용 대표 삼전닉스 6월고점 버블 아냐 내년엔 지주사·증권株 주목“늘 생각하라. 가치 있는 것이 무엇인지를.” 최광욱 더제이자산운용 대표(..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243821",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
+      "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-28 15:13",
+      "summary1": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+      "summary2": "2026년 ‘천당과 지옥’ 코스피 결산 9천피찍고 반토막…삼전닉스도 울상 코스피 1등은 가온전선, 코스닥 안랩 사이드카 107회 최악의 증시 변동성2026년 국내 증시는 유례없는 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243820",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-28 15:09",
+      "summary1": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
+      "summary2": "KRX 금시장 ‘최악의 성적표’ 2014년 시장개설 후 최대낙폭 美긴축에 원화강세까지 이중고올해 국내 금값이 2014년 KRX 금시장 개설 이후 최악의 성적표를 받아 들었다. 미국..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12243818",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "주가 하락 막으려 도입한 공매도 규제 ... 기업에는 이득이라고?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "이언주 “한은 이전, 바람직해도 강제할 수 없어…시기·방식은 자율 결정해야”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +114,135 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 8,
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-28 06:54",
+      "summary1": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "summary2": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 06:46",
+      "summary1": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122845357",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 06:38",
+      "summary1": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122845207",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "\"LG전자 투자해볼까\"…시장이 주목한 40조짜리 '성장엔진' [투자톡]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-28 06:30",
+      "summary1": "\"LG전자 투자해볼까\"…시장이 주목한 40조짜리 '성장엔진' [투자톡]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122496596",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "연어 24t 실은 트럭 넘어지자…500명이 몰려와 '약탈'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 06:26",
+      "summary1": "연어 24t 실은 트럭 넘어지자…500명이 몰려와 '약탈'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122845057",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "\"中, 대만 공격 불가피\"…트럼프, 美 반도체 수출통제법에 '불만'",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 06:22",
+      "summary1": "\"中, 대만 공격 불가피\"…트럼프, 美 반도체 수출통제법에 '불만'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122845027",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "베네수엘라·이란 다음은 쿠바?…공화당도 트럼프에 반기",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 06:13",
+      "summary1": "베네수엘라·이란 다음은 쿠바?…공화당도 트럼프에 반기",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122844967",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-28 05:55",
+      "summary1": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612284470i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
       "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,23 +258,7 @@
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[이상은의 워싱턴나우]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-28 04:47",
-      "summary1": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[이상은의 워싱턴나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612284449i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
+      "id": 17,
       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 18,
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,42 +290,7 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "“매수 아닌 고배당 예금 가입”…삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF [이번주 찜할 ETF]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-28 02:43",
-      "summary1": "“매수 아닌 고배당 예금 가입”…삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF [이번주 찜할 ETF]",
-      "summary2": "배당 포함 총수익률 올해 10%삼전닉스(삼성전자·SK하이닉스)가 2026년 주가 최고점 대비 반토막이 났다. 투자자들은 주가 변동성(급등·급락)의 환희 이후 좌절을 1년 만에 모두..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12243757",
-      "related_tickers": [
-        "000660",
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[워싱턴나우+]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-28 02:32",
-      "summary1": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[워싱턴나우+]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612252176i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 19,
       "title": "“300만원 벌면 82만원이 사회보험료”…20년뒤 한국서 벌어질 일",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -165,23 +306,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 … 한국도 밸류업으로 이런 종목 키워야\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-28 02:20",
-      "summary1": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 … 한국도 밸류업으로 이런 종목 키워야\"",
-      "summary2": "일본 자본시장 전문가들은 한국 주식시장이 지금 같은 저평가 상황을 탈출하기 위해서는 소수주주 보호, 시장 이미지 개선, 장기 투자 유인 제공 등에 방점을 둬야 한다고 조언했다. 간..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12243748",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 20,
       "title": "[2027 신년기획] 밸류업·稅혜택이 日증시 7배 키웠다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,55 +322,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-28 02:06",
-      "summary1": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
-      "summary2": "지난해부터 올해 12월 22일까지 국내 증시가 열린 481거래일 가운데 418거래일(86.9%) 동안 순자산총액이 50억원을 밑돈 상장지수펀드(ETF)가 있다. 하지만 한국거래소가..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12243697",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "호주는 어떻게 핵잠 받아냈나.. '인태지역 방어' 명분에 '비핵화' 약속 더했다[이상은의 워싱턴나우]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-28 02:02",
-      "summary1": "호주는 어떻게 핵잠 받아냈나.. '인태지역 방어' 명분에 '비핵화' 약속 더했다[이상은의 워싱턴나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612273998i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "[2027 신년기획] 日, 밸류업 모범국가로 꼽히지만 현지에선 \"야구로 치면 아직 5회\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-28 02:01",
-      "summary1": "[2027 신년기획] 日, 밸류업 모범국가로 꼽히지만 현지에선 \"야구로 치면 아직 5회\"",
-      "summary2": "글로벌 투자자에게 일본은 '밸류업의 교과서'라는 호평을 받는다. 그러나 정작 현지에서 만난 자본시장 전문가들은 \"아직 갈 길이 멀다\"고 입을 모았다. 제도 등 형식적 틀은 마련했으..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12243689",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 21,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -277,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "SK하이닉스, AI 메모리 선두 강화…매수할까? - BeInCrypto",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -295,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -311,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -327,23 +404,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-28 00:30",
-      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary2": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 26,
       "title": "HRCap, 자체 개발 HR AI 엔진 'CAP AI' 美 특허…글로벌 시장 공략 박차",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -359,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "마이크론, AI 메모리 공급 부족 2028년까지 전망…목표주가 1287달러 - 더페어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -375,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -391,7 +452,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 29,
       "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -407,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 30,
       "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -423,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 31,
       "title": "MBS 증권: 인프라 개발이 호황을 주도하며, 호아팟(HPG)은 2026년에 이익이 두 배로 증가할 것으로 예측됩니다. - Vietnam.vn",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -439,7 +500,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 32,
       "title": "골드만삭스, 2026년 예측 리뷰에서 인플레 상승 확인 - 데일리바이트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -455,7 +516,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 33,
       "title": "미국 10년물 국채금리 5.04%, 물가 기대만 오른 걸까요? - 네이버 프리미엄콘텐츠",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -471,7 +532,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 34,
       "title": "주식에 쏠린 자산, 이제는 채권으로…전문가 \"수십 년 만에 찾아온 기회\" - 뉴시스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -487,7 +548,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 35,
       "title": "이형일, 경제현안간담회서 양극화 대응·재정집행 관리계획 논의",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -503,7 +564,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 36,
       "title": "주요국 긴축에 국고채 금리도 상승…취약차주·중소기업 부담 - 한국공공정책신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -515,70 +576,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43NmpuOUo3aXd6WGZ4enc5NnRfMGZKbDdVMjZTdk83SEpycVRnWEpjUzhRc2pIcWQ0YVZ1NThMRFU0MlU?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-27 17:53",
-      "summary1": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612274217i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-27 17:44",
-      "summary1": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122741781",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-27 17:40",
-      "summary1": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122741141",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-27 17:38",
-      "summary1": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612274249i",
       "related_tickers": [],
       "scraped": false
     }
