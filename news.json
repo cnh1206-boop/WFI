@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 03:00 KST",
+  "updated_at": "2026-12-28 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,6 +51,22 @@
     },
     {
       "id": 4,
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-28 03:29",
+      "summary1": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "summary2": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "“매수 아닌 고배당 예금 가입”…삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF [이번주 찜할 ETF]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -69,7 +85,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[워싱턴나우+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -85,7 +101,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“300만원 벌면 82만원이 사회보험료”…20년뒤 한국서 벌어질 일",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -101,7 +117,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 … 한국도 밸류업으로 이런 종목 키워야\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -117,7 +133,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "[2027 신년기획] 밸류업·稅혜택이 日증시 7배 키웠다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -133,7 +149,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -149,7 +165,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "호주는 어떻게 핵잠 받아냈나.. '인태지역 방어' 명분에 '비핵화' 약속 더했다[이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -165,7 +181,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "[2027 신년기획] 日, 밸류업 모범국가로 꼽히지만 현지에선 \"야구로 치면 아직 5회\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -181,7 +197,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "[2027 신년기획] 세수 감소 감내한 日…'완전 비과세' 증권계좌로 평생 투자자 키워",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -197,7 +213,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -213,7 +229,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -229,7 +245,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -245,7 +261,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -261,7 +277,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -273,22 +289,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
-      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-28 00:25",
-      "summary1": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "summary2": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
