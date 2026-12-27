@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 18:01 KST",
+  "updated_at": "2026-12-27 19:00 KST",
   "articles": [
     {
       "id": 1,
@@ -38,13 +38,13 @@
     },
     {
       "id": 3,
-      "title": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 …",
+      "title": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 … 한국도 밸류업으로 이런 종목 키워야\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "한국",
       "media": "매일경제 증권",
       "date": "2026-12-28 02:20",
-      "summary1": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 …",
+      "summary1": "[2027 신년기획] \"버핏이 50년간 안 판다던 日종합상사 … 한국도 밸류업으로 이런 종목 키워야\"",
       "summary2": "일본 자본시장 전문가들은 한국 주식시장이 지금 같은 저평가 상황을 탈출하기 위해서는 소수주주 보호, 시장 이미지 개선, 장기 투자 유인 제공 등에 방점을 둬야 한다고 조언했다. 간..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -157,7 +157,7 @@
       "media": "매일경제 증권",
       "date": "2026-12-28 02:01",
       "summary1": "[2027 신년기획] 세수 감소 감내한 日…'완전 비과세' 증권계좌로 평생 투자자 키워",
-      "summary2": "지금으로부터 꼭 10년 전인 2016년 일본 주식시장 분위기는 코스피가 급락한 올해 하반기 한국 증시와 꽤나 비슷했다. '아베노믹스' 정책에 대한 기대감으로 2만선까지 올랐던 닛케..",
+      "summary2": "지금으로부터 꼭 10년 전인 2016년 일본 주식시장 분위기는 코스피가 급락한 올해 하반기 한국 증시와 꽤 비슷했다. '아베노믹스' 정책에 대한 기대감으로 2만선까지 올랐던 닛케이..",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12243688",
@@ -166,6 +166,70 @@
     },
     {
       "id": 11,
+      "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 17:53",
+      "summary1": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612274217i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 17:44",
+      "summary1": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741781",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 17:40",
+      "summary1": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741141",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 17:38",
+      "summary1": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612274249i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "SK하이닉스 8단 HBM4E 조기 양산…빅테크 공급 확대 - AMEET MEDIA",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -183,7 +247,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -199,7 +263,105 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 17,
+      "title": "트럼프냐, 레이건이냐…쪼개지는 美 공화당",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 17:33",
+      "summary1": "트럼프냐, 레이건이냐…쪼개지는 美 공화당",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741511",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "물가 때문에…글로벌 집값 4년째 내리막",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 17:33",
+      "summary1": "물가 때문에…글로벌 집값 4년째 내리막",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741521",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "[포토] 쿠바 앞바다에 정박한 美군함",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 17:33",
+      "summary1": "[포토] 쿠바 앞바다에 정박한 美군함",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741571",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
+      "title": "중국이 작정하고 찍어내더니…138년 된 기업마저 매물로",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 17:32",
+      "summary1": "중국이 작정하고 찍어내더니…138년 된 기업마저 매물로",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741561",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "노르웨이·英도 사우나 호황",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-27 17:32",
+      "summary1": "노르웨이·英도 사우나 호황",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741541",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
+      "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-27 17:22",
+      "summary1": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122741311",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 23,
       "title": "Israeli military kills Hezbollah commander, group says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -215,7 +377,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 24,
       "title": "[뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -231,7 +393,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 25,
       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -247,7 +409,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 26,
       "title": "[부고] 이영기(한국남동발전 안전기술부사장)씨 모친상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -263,7 +425,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 27,
       "title": "[뉴욕채권-주간] 반도체 중국 보복시 인플레 여파는…연말 유동성도 주목",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -279,7 +441,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 28,
       "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까 - 데일리25",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -295,7 +457,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 29,
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -311,7 +473,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 30,
       "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -327,7 +489,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 31,
       "title": "네이버클라우드 해킹에 공공기관 200여곳 영향",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -343,7 +505,23 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 32,
+      "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주 - 한국경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제",
+      "date": "2026-12-27 13:36",
+      "summary1": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주 - 한국경제",
+      "summary2": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주 한국경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYkszNHF2NE1TM3RnbFh3dV9jOTVhZm5zcl9oSVV5UlB6OXk4WmlhMlFqZE9sVUF6WHRaWVYxeTgxSGp5TjhFNTRyWDBJYXhHZlpEWUkxQmhCdw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
       "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 - 뉴시스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -359,7 +537,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 34,
       "title": "AI DC로 영역 넓히는 K-중후장대…내년 수주·사업화 시험대 - 매일일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -375,7 +553,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 35,
       "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -393,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 36,
       "title": "반도체, 내년 1Q 수출 전망 1위…AI 서버용 메모리 수요 늘어 - 뉴시스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -405,190 +583,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wbnFoQkdTODVSUDVxVG5xc08zRG1MWF9CcWxmSVo2ek5wX2xIYmNKWHI2Mk8yWWR5VmxjU3VfcjM1SjNidmRiUmxtdUthU1ZJblJnWTNrVDJpNWVEWGw2TtIBeEFVX3lxTE90eGxfRVVqeXRwTEI1QnNQdDBWZ285YjBBS2pSNTd3T3VHUl83Tm5vN2t5UXZ6UG5GbDhoMDliQWhSb1duWUZaVkxLTFJWWHc3c3RLYzZLZzNfbUk3eHlXWlJ4Y1NxcnVTcmp2U3lWUDBFU0FEMnozeg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "SK하이닉스 나스닥 예탁증서, 국내 본주보다 44.3% 높게 거래 - Traders Union",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Traders Union",
-      "date": "2026-12-27 10:11",
-      "summary1": "SK하이닉스 나스닥 예탁증서, 국내 본주보다 44.3% 높게 거래 - Traders Union",
-      "summary2": "SK하이닉스 나스닥 예탁증서, 국내 본주보다 44.3% 높게 거래 Traders Union",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWE51cnpmVGFsd1pTU2Fndl80cVJNNDZMaFBtdzl3aW5nblVtZEtDODYyOVRKSjBmS05TWGJKQ2lLR25TdzFEX2tRYVIzZjRaTUNCR1RHZnVtMVhGc254LWVtbmU3aTlFanlOU1JpVGNma1ZmV280RnFlRWdZMEVnT2dzMnlqajRYZng0?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응 - 블로터",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "블로터",
-      "date": "2026-12-27 10:07",
-      "summary1": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응 - 블로터",
-      "summary2": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응 블로터",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80eGItZmJ2SjRjRU5TLWctVndJZXB1UVZNMFFTaFpKVTJRckxkZXBaN2pKT1JiXzJSb3QzVElhZHZoZDBEVVBRUkN0V1RUcDlHdkJQc0dDVEwzMFJ5Tlo0YUxGWEJlelpS0gFsQVVfeXFMT2o5N0QwcjQweFFfdk9STXBQYzFxOHk1elpBTXNfYnhhNUFXaXZFLWV1UzF6VDNmbTlYNHZZd0lzSEV5UVBVSm9RcVI4M19Ma1lTVFBZLU53Z25QX1ExRTZKbmVLV3l3MmdtNzNh?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "[2026 산업 결산 ①] 산업계 전반 '보상 패러다임' 흔들 - 미래경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "미래경제",
-      "date": "2026-12-27 10:05",
-      "summary1": "[2026 산업 결산 ①] 산업계 전반 '보상 패러다임' 흔들 - 미래경제",
-      "summary2": "[2026 산업 결산 ①] 산업계 전반 '보상 패러다임' 흔들 미래경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcFZ5S0l0dmNLRkdwX1BVcGN0MUhmYTBlS1dvNVNYOEdXbXdxbFB2MkQza0ZHUGw3LUhkQkJoQXZGazFCRFFGQ00wa2RmMk10d21IdklBM2pBNld6QmtKT09HRDhscGg0N0QxMg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "골드만삭스 \"메모리, 올 들어 300% 급등…2028년 하락 전환\" - 블루밍비트",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "블루밍비트",
-      "date": "2026-12-27 09:56",
-      "summary1": "골드만삭스 \"메모리, 올 들어 300% 급등…2028년 하락 전환\" - 블루밍비트",
-      "summary2": "골드만삭스 \"메모리, 올 들어 300% 급등…2028년 하락 전환\" 블루밍비트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFRmkwZTJjS0ozdGNMN2ttbWJFOVBHcmtXQUk5N3ZzeXRSalMxNm9ucEYtZHRSZWhnc2VsMEJBOVZfVHZMYmZWbXY1OWJuV3Jr?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
-      "title": "SK하이닉스, 고객 수요 변화에 HBM4E 8단 조기 양산 - Traders Union",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Traders Union",
-      "date": "2026-12-27 09:23",
-      "summary1": "SK하이닉스, 고객 수요 변화에 HBM4E 8단 조기 양산 - Traders Union",
-      "summary2": "SK하이닉스, 고객 수요 변화에 HBM4E 8단 조기 양산 Traders Union",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVXFPWHhuNEZRWWxwWUxBbVlaNG54REVwb1Z1NDN4Yi1lWnBrZ0MtVS1HVGYwdkpQdExuQ2hGNWJMN2g0RmM4VnRydG14Q2VUX0NDd1I4TGVvWnFoc0pxYnBIRllId3ZNclAzQy1ZQmpDaHlzcWN2aGFPRTJ5Z3lvV2piS2M4UktJNkpWc29wWk1peGhjY2tjLVBrbVI?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "미국 증시 매도세는 끝났는가? S&P 500과 반도체주의 2027년 전망이 엇갈리며 월가 AI 버블 논쟁 - TradingKey",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "TradingKey",
-      "date": "2026-12-27 09:03",
-      "summary1": "미국 증시 매도세는 끝났는가? S&P 500과 반도체주의 2027년 전망이 엇갈리며 월가 AI 버블 논쟁 - TradingKey",
-      "summary2": "미국 증시 매도세는 끝났는가? S&P 500과 반도체주의 2027년 전망이 엇갈리며 월가 AI 버블 논쟁 TradingKey",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOWNtSUx0VTY5ZTZtQVAtamZXMHpZQ1REUVBrVHB5eXRncEZsQ01VRFdwNEQzaDhNdjczQU5zMGg4V2J6Q2QyUHAwRzV3alpFLUUtU1hfQXFfN3V1OVpsd3hJOTluZ1Z6bEpLLUZaY2VCdkdDOV9qWmphS1UxQkRPYXdmSVVOQzdmRFlWQmU4QmN4ZDJOVUJobXpEX3dnYl9EOERFYkdkZXd4Z0Y1YjZZWndrUGx3dnVhMmFTNGxDZ1lWVXRwZldlLVRYNzF4MUhlSzVlZXJiXzFwVEJlZk9JVg?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "하이닉스, 8단 32GB HBM4E 조기 양산 시작: 000660, ₩1,171,000 지지선 지킬까? - Traders Union",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "Traders Union",
-      "date": "2026-12-27 08:44",
-      "summary1": "하이닉스, 8단 32GB HBM4E 조기 양산 시작: 000660, ₩1,171,000 지지선 지킬까? - Traders Union",
-      "summary2": "하이닉스, 8단 32GB HBM4E 조기 양산 시작: 000660, ₩1,171,000 지지선 지킬까? Traders Union",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcElWaGZGbDZCc2tFWmx1R3N5cndSZzlRM3BxcXNzUjBhcy1kOGpQOFhLcEpUdHVEdWxXcjRQLU1mVVQwd3oxQ0JGVkhhenNoZXg5dkZvZ3dOa290cDI2Z25DNXZpYnJXMktMM2xzMmZUazlxZ1NiSThDRW1uM2Nnd0EtSExRZVZV?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "한은 세 차례 금리 인상 여파…2026년 채권시장 결산 - Dosya Haber",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "Dosya Haber",
-      "date": "2026-12-27 08:06",
-      "summary1": "한은 세 차례 금리 인상 여파…2026년 채권시장 결산 - Dosya Haber",
-      "summary2": "한은 세 차례 금리 인상 여파…2026년 채권시장 결산 Dosya Haber",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXSVQweUp2NzVGQjZwNkNwalJnQm5PWWJoYmRzNlpIRG9DTUZvLXJrMGhrSFoybXZWS1hxMGdBd042UW9QV01EdFVORm9zN00wdU9nU1JHREJIN0JFVm1pZXhwdlJSaEk?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝) - 파이낸셜뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "파이낸셜뉴스",
-      "date": "2026-12-27 07:03",
-      "summary1": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝) - 파이낸셜뉴스",
-      "summary2": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝) 파이낸셜뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVnJTUGxid2JLWi1kZGdMZF9EVWNfaHlVRzhvdnNjT2xnelB3U3dGWTZ4bi1Xdlg0anQxOVBnMmhNVUpxTEVhc1FSTWhMMU5MTWZVTjZUTkt0UQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-27 06:04",
-      "summary1": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary2": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-27 05:05",
-      "summary1": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "summary2": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
       "related_tickers": [],
       "scraped": false
     }
