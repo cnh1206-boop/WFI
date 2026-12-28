@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:00 KST",
+  "updated_at": "2026-12-29 04:01 KST",
   "articles": [
     {
       "id": 1,
@@ -37,6 +37,22 @@
     },
     {
       "id": 3,
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-29 04:00",
+      "summary1": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "summary2": "“He has given them until March 2027 to move out.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
       "title": "[단독] “공무원도 9천피는 못참죠”…마통 빚투 4년만에 늘었다는데",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -52,7 +68,23 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
+      "title": "[뉴욕 금가격] 위험회피 속 달러 강세에 하락…1.3%↓",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-29 03:48",
+      "summary1": "[뉴욕 금가격] 위험회피 속 달러 강세에 하락…1.3%↓",
+      "summary2": "국제 금 가격은 글로벌 달러 강세의 압박 속에 3거래일 만에 내림세를 나타냈다.28일(미국 동부시간) 오전 11시 35분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 내년 2월 인도분 금 선물(GCG7)은 전장 결제가 3,646.70달러 대비 47.00달러(1.29%) 낮은 트로이온스(1ozt=31.10g)당 3,599.70달러에 거래됐다.금 가격은 오전 한때 3,594.10달러까지 하락한 뒤 낙폭을 약간 축소했다.내년 3월 인도분 은(銀) 선물(SIH7) 가격은 2.0% 안팎 밀린 온스당 41달러",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451571",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
       "title": "[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -68,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -84,7 +116,55 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 8,
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-29 03:35",
+      "summary1": "The housing market is still struggling, but prices keep rising. Here's why",
+      "summary2": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "쿠바 대통령, 군복 입고 트럼프 회견 후 반박…\"美, 쿠바 말살하려 해\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-29 03:23",
+      "summary1": "쿠바 대통령, 군복 입고 트럼프 회견 후 반박…\"美, 쿠바 말살하려 해\"",
+      "summary2": "미겔 디아스카넬 쿠바 대통령이 군복을 입고 미국의 아바나항 군사 시설 공습을 비판했다. 다만, 건설적인 대화 의지도 내비쳤다.디아스카넬 대통령은 28일(현지시간) 군복 차림으로 쿠바 대통령실 공식 유튜브 채널(Presidencia Cuba)에 공개한 성명 영상을 통해 \"미국 정부가 쿠바를 말살(exterminar)하려 하고 있다\"고 말했다. 이 성명은 쿠바 국영TV로도 방송됐다.디아스카넬 대통령은 이번 공격이 수십 년간 이어진 대쿠바 제재 등 조치의 일환이라며 \"쿠바 국민에 대한 집단학살이자 말살이며 쿠바 혁명의 모든 흔적을 지우",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451570",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-29 03:21",
+      "summary1": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "DN솔루션즈, BNK경남은행과 협력기업 금융지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -100,7 +180,55 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 12,
+      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-29 03:13",
+      "summary1": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "summary2": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-29 03:11",
+      "summary1": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "summary2": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-29 03:09",
+      "summary1": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+      "summary2": "Investors expect that the companies most able to navigate the new regulatory landscape will be the hyperscalers.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "[속보] iM금융지주 차기 회장 후보에 황병우 현 회장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -116,39 +244,7 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-29 03:01",
-      "summary1": "Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-29 02:59",
-      "summary1": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "summary2": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 16,
       "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +260,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
       "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +276,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "[2027 신년기획] \"기업가치 높이면 ESG평가 가점\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +292,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +308,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 20,
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 21,
       "title": "공습에 샴페인 터뜨린 쿠바계 시민들, 트럼프 'FIGHT' 사진도 다시 떴다[이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -244,12 +340,12 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 22,
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "CNBC Top News",
+      "media": "CNBC Finance",
       "date": "2026-12-29 02:31",
       "summary1": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "summary2": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
@@ -260,23 +356,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-29 02:16",
-      "summary1": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "summary2": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 23,
       "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "The retirement cost families aren’t talking about",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "\"일부러 악천후 골랐다\"... 미군, 쿠바공격 상황 공개[이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 26,
       "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 '킹달러'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -340,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 27,
       "title": "트럼프 \"쿠바 측이 '올바른 답' 내놓지 않으면 끝난 것 아니야\" [이상은의 워싱턴나우]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 28,
       "title": "트럼프 \"쿠바, 올바른 답 내놓지 않으면 아직 끝난 게 아냐\"(종합)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,23 +452,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-29 00:58",
-      "summary1": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "summary2": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 29,
       "title": "트럼프, 쿠바 군사시설 기습 공격",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -404,23 +468,25 @@
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "Markets face two new threats as a wild year draws to a close",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-29 00:39",
-      "summary1": "Markets face two new threats as a wild year draws to a close",
-      "summary2": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
+      "id": 30,
+      "title": "AMD 투자자, 2027년 더 저렴한 대안 있다 - BeInCrypto",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "BeInCrypto",
+      "date": "2026-12-29 00:35",
+      "summary1": "AMD 투자자, 2027년 더 저렴한 대안 있다 - BeInCrypto",
+      "summary2": "AMD 투자자, 2027년 더 저렴한 대안 있다 BeInCrypto",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50djBzYzU0SGVxM0RIcnRDMU9icmVGLS05cjJpcHNiTHpGMmdVaWdlUE9CaHc0dGY3RTVDSHVCUnE0MUhLQTl3YTB5WFVIM0dYbllMNGJpdFhCbVA2bGJCbnpLUkh1T19Sc1R1a2VJQkRJbU5YZGpHT0dxaw?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 31,
       "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’ - 동아일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -436,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 32,
       "title": "美 쿠바 공습에 미국채 소폭 강세…반도체 규제 겹쳐 주식선물 하락",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -452,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 33,
       "title": "트럼프 \"쿠바와 잠시 대화할 의향…인내심 무한하지 않아\"(상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 34,
       "title": "SK hynix 주가, 수출 규제 강화 우려에 하락…무슨 일? - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -486,7 +552,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 35,
       "title": "[데이터센터 REPORT ⑥] 엔비디아가 바꾼 산업지도… AI 데이터센터의 새로운 생태계 - https://www.climatepol.com/",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -504,7 +570,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 36,
       "title": "SK Hynix’s $10 Billion AI Fund Equals About 15 Days of Its Operating Profit. Holders Shouldn’t Sweat the Spend - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -519,74 +585,6 @@
       "related_tickers": [
         "000660"
       ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락 - 한국경제",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "한국경제",
-      "date": "2026-12-29 00:09",
-      "summary1": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락 - 한국경제",
-      "summary2": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락 한국경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWEowZERFbE9VUEhybjRGZERHQlNFTnF5SVZsVkVyLTNaYnY4bmVGRUQ0S1luSlJROVRfRGhiWkdVWnpWOUh2VUxhTGxNSzE1UUlXcDROcmwyUQ?oc=5",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-29 00:07",
-      "summary1": "미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피",
-      "summary2": "미국 달러화 가치가 상승했다. 대중국 인공지능(AI) 반도체 수출 규제와 미국의 쿠바 공습 소식에 위험회피 심리가 고조된 영향이다.연합인포맥스(화면번호 6411)에 따르면 28일 오전 7시 51분 현재(이하 미 동부시간) 뉴욕 외환시장에서 달러인덱스는 106.381로 전장 마감 가격(106.114)보다 0.267포인트(0.252%) 올라갔다.도널드 트럼프 미국 대통령은 전날 중국의 첨단 AI 칩 접근을 제한하는 법안에 서명하지 않고 법률로 확정되도록 두겠다고 밝혔다. 이에 따라 한국을 비롯한 아시아 증시가 약세로 마감했다.이날 싱",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451566",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "IONQ 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "Investing.com 한국어",
-      "date": "2026-12-29 00:04",
-      "summary1": "IONQ 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
-      "summary2": "IONQ 주가, 오늘 하락하는 이유는? Investing.com 한국어",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BSTlOM0k2SnctRHdsUmF5RTJwUnVvWS1kTFN6ZjBHaHM3bFp4czEtMDRkTzVOWEhYY2pqT25rc3FMaWIxOVFOc2NHV2h2alNrZkQ5WE9nbnBXdklKVWZqY3hyOFY3SGJqeDh2cVZ0ZmptTkdWb21B?oc=5",
-      "related_tickers": [
-        "IONQ"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "트럼프 \"중국, 쿠바서 사라졌다…美 위협받지 않도록 할 것\" [이상은의 워싱턴나우]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-29 00:03",
-      "summary1": "트럼프 \"중국, 쿠바서 사라졌다…美 위협받지 않도록 할 것\" [이상은의 워싱턴나우]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612287021i",
-      "related_tickers": [],
       "scraped": false
     }
   ]
