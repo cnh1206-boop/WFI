@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:00 KST",
+  "updated_at": "2026-12-28 18:01 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,30 @@
       "date": "20261228",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
       "receipt_no": "20261228000181"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "date": "20261228",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800686",
+      "receipt_no": "20261228800686"
+    },
+    {
+      "company": "한화에어로스페이스",
+      "ticker": "012450",
+      "title": "중대재해발생(종속회사의주요경영사항)              ",
+      "date": "20261228",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800696",
+      "receipt_no": "20261228800696"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]회사합병결정(종속회사의주요경영사항)              ",
+      "date": "20261228",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
+      "receipt_no": "20261228900746"
     },
     {
       "company": "알테오젠",
@@ -377,30 +401,6 @@
       "date": "20261217",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
       "receipt_no": "20261217000575"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "date": "20261217",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
-      "receipt_no": "20261217800724"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261217",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000401",
-      "receipt_no": "20261217000401"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261217",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000396",
-      "receipt_no": "20261217000396"
     }
   ]
 }
