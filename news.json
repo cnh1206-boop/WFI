@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-28 22:00 KST",
+  "updated_at": "2026-12-28 23:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-29 07:03",
+      "summary1": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+      "summary2": "美中갈등에 양도세 회피 매물 코스피 반도체 대형주 동반하락 7거래일간 개인 6조 순매도에 29일 삼성전자 배당락 앞두고 기관까지 자금 이탈 우려 커져미·중 갈등이 심화될 조짐이 나..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12244588",
+      "related_tickers": [
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "iM금융지주 황병우 회장 연임",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +36,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "[단독] “공무원도 9천피는 못참죠”…마통 빚투 4년만에 늘었다는데",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +52,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +68,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "DN솔루션즈, BNK경남은행과 협력기업 금융지원",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "[속보] iM금융지주 차기 회장 후보에 황병우 현 회장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +132,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "[2027 신년기획] \"기업가치 높이면 ESG평가 가점\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,34 +164,18 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "[2027 신년기] '숨은 진주' 키우는 박옥지수 … 소외된 우량주 담고, 주가 뛰면 제외",
+      "id": 11,
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-29 02:43",
-      "summary1": "[2027 신년기] '숨은 진주' 키우는 박옥지수 … 소외된 우량주 담고, 주가 뛰면 제외",
-      "summary2": "대만의 '국민 상장지수펀드(ETF)'인 유안타 대만50(0050)이 추종하는 대만50지수는 시가총액 상위 50개 기업을 담는다. 반면 대만증권거래소(TWSE) 자회사인 대만지수회사..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12244431",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
-      "title": "U.S. closes Cuba airspace to commercial flights after attack",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-28 22:00",
-      "summary1": "U.S. closes Cuba airspace to commercial flights after attack",
-      "summary2": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "date": "2026-12-28 22:54",
+      "summary1": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary2": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "related_tickers": [],
       "scraped": false
     },
@@ -184,7 +186,7 @@
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-28 21:48",
+      "date": "2026-12-28 22:45",
       "summary1": "Trump says U.S. launched a ‘precision strike’ against Cuba",
       "summary2": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
@@ -195,29 +197,93 @@
     },
     {
       "id": 13,
-      "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-28 21:39",
-      "summary1": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
-      "summary2": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+      "media": "MarketWatch",
+      "date": "2026-12-28 22:45",
+      "summary1": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary2": "“Her employer does not offer any retirement plan.”",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+      "source_url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 14,
-      "title": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
+      "title": "美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-28 22:44",
+      "summary1": "美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612286993i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "트럼프, 쿠바 공습 관련 오전 9시30분에 기자회견 예고",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-28 22:37",
+      "summary1": "트럼프, 쿠바 공습 관련 오전 9시30분에 기자회견 예고",
+      "summary2": "도널드 트럼프 미국 대통령이 쿠바와 관련한 기자회견을 예고했다.트럼프 대통령은 28일(이하 미 동부시간) 트루스소셜에 \"오전 9시 30분 마러라고에서 쿠바에 관한 기자회견을 연다\"고 밝혔다. 한국시간으로는 이날 오후 11시 30분이다.트럼프 대통령은 앞서 트루스소셜을 통해 쿠바의 공격용 드론·미사일 프로그램을 제거하기 위해 하바나 항구의 군사 시설과 해군 조선소를 정밀 타격해 파괴했다고 발표했다. 피트 헤그세스 미 국방장관은 미 F-35 전투기가 작전에 투입됐다고 설명했다.트럼프 대통령은 주요 외신 인터뷰에서 추가 공습은 예상되지",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451562",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "What student loan borrowers should be watching in 2027",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-28 22:30",
+      "summary1": "What student loan borrowers should be watching in 2027",
+      "summary2": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-28 21:39",
-      "summary1": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
+      "date": "2026-12-28 22:29",
+      "summary1": "From AI bets to oil shocks: turbulent 2026 in six charts",
+      "summary2": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-28 22:19",
+      "summary1": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
       "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -226,23 +292,75 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+      "id": 19,
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-28 21:37",
-      "summary1": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-      "summary2": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "date": "2026-12-28 22:15",
+      "summary1": "Here's when it may make sense to reduce your 401(k) contributions",
+      "summary2": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source_url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-28 22:15",
+      "summary1": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 21,
+      "title": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company - TIKR.com",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "TIKR.com",
+      "date": "2026-12-28 22:11",
+      "summary1": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company - TIKR.com",
+      "summary2": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company TIKR.com",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlBGRWVNY1lIbUhFdDRZUHh4a01vdDFBdl9nRTJGckF3VDdpLTNtcDc2eVJoQ2E1YUtPd1BfWVRuSmdxVjJBdkpCT1ZXX1BCQXQ3ZUlYMzAtVlQyMnJBZDVKM2o1bFVNVHVHalBsVkhJdkluR3NhYVZOV2NnSE1MdFpHcE9tcmQwdTk5RTNRNnkwNmdXa2ZibWRRdWtUTnFvb1ZhU3VTVHU2XzVCNHdnWG1CdkRjVWMwdTk0SGgtcU1KWW1RQlZxVHJR?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 22,
+      "title": "SK하이닉스 주가 HBM4E 양산 개시 후 3.7% 하락 - FinanceFeeds",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "FinanceFeeds",
+      "date": "2026-12-28 21:50",
+      "summary1": "SK하이닉스 주가 HBM4E 양산 개시 후 3.7% 하락 - FinanceFeeds",
+      "summary2": "SK하이닉스 주가 HBM4E 양산 개시 후 3.7% 하락 FinanceFeeds",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15cURGejNaUnVfN0hManU0NlBwS1BOcGlCaTZzNzJ5Z0VMOU80YVhEQlBhVlcwQUs2MC1HTkxOSUdlV0ZockpMeF83WDF4RlYwbGZQS1o2NGZGQUN2RFZZcHVEN0ZtYndYTTZjYnRCOFFyaDhXQnJuZDUwRjU?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 23,
       "title": "국민銀 \"美 쿠바 공습에 배당 역송금까지…달러-원 상승 압력\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,14 +376,30 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
+      "id": 24,
+      "title": "\"심장마비 온 줄\"…복권 4000만원 당첨된 男, 돌연 응급실행",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-28 21:32",
+      "summary1": "\"심장마비 온 줄\"…복권 4000만원 당첨된 男, 돌연 응급실행",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026122869517",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 25,
+      "title": "턱걸이 5000개를 12시간 만에?…34세 여성의 놀라운 기록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "글로벌",
       "media": "한국경제 국제",
       "date": "2026-12-28 21:20",
-      "summary1": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
+      "summary1": "턱걸이 5000개를 12시간 만에?…34세 여성의 놀라운 기록",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -274,7 +408,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 26,
       "title": "쿠바 대통령 \"어떤 침략에도 강력 대응…확전 막기 위한 노력할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +424,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 27,
       "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -306,7 +440,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 28,
       "title": "Google just pulled off a surprising AI comeback. Here’s how.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,7 +456,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 29,
       "title": "Counterpoint의 2027년 HBM 전망, SK하이닉스에서 삼성으로 9포인트 이동. 마이크론의 점유율은 변동 없음 - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -340,7 +474,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 30,
       "title": "쿠바 \"美 공격 명분은 허위…공격용 무기 개발한 적 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +490,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 31,
       "title": "[속보] 쿠바 대통령 \"美 공습은 제한적 타격…1명 부상\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,23 +506,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도 - 한국경제",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제",
-      "date": "2026-12-28 20:12",
-      "summary1": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도 - 한국경제",
-      "summary2": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도 한국경제",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 32,
       "title": "쿠바, 美 타격에 \"정당화할 수 없는 침략…국제법 위반\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -404,7 +522,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 33,
       "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,23 +538,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "러시아 \"美 쿠바 공격, 정당한 이유 없는 침략 행위\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-28 19:42",
-      "summary1": "러시아 \"美 쿠바 공격, 정당한 이유 없는 침략 행위\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026122868477",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 34,
       "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -452,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 35,
       "title": "이란 외무부 \"美, 직접 대화 원한다면서 해상봉쇄 논의 거부…외교 아냐\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,39 +570,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-28 19:30",
-      "summary1": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "summary2": "“He has given them until March 2027 to move out.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
-      "title": "美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-28 19:22",
-      "summary1": "美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세",
-      "summary2": "미국이 쿠바를 공습했다는 소식에 지정학적 긴장이 고조되면서 28일 위험자산인 비트코인과 미국 지수 선물이 하락하고, 달러화는 강세를 나타냈다.연합인포맥스에 따르면 대표적인 위험자산인 비트코인은 오후 5시 12분 현재 전날보다 2.65% 밀린 47,970달러에 거래됐다.비트코인은 미국의 쿠바 공습 소식에 한때 3% 넘게 밀렸으나 낙폭을 일부 축소했다. 비트코인은 지난 30일간 20% 가까이 밀렸다.미국 주가지수 선물도 하락했다.E-미니 S&P500 지수 선물은 전장 대비 0.54% 밀린 7,453.75에 거래됐다.기술주 중심의 E-",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451557",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 36,
       "title": "양자컴퓨팅주 반등 전망…월가, 디웨이브·아이온큐·인플렉션 주목 - 더페어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -515,70 +585,6 @@
       "related_tickers": [
         "IONQ"
       ],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-28 19:04",
-      "summary1": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612286683i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "[월가 vs 예측시장] 모건스탠리 ‘금리 5%’에 시장 25%…하루 5%p↓ - 코인리더스",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "코인리더스",
-      "date": "2026-12-28 19:04",
-      "summary1": "[월가 vs 예측시장] 모건스탠리 ‘금리 5%’에 시장 25%…하루 5%p↓ - 코인리더스",
-      "summary2": "[월가 vs 예측시장] 모건스탠리 ‘금리 5%’에 시장 25%…하루 5%p↓ 코인리더스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zSzNhLUNrekRscnlWMHNWQWRiV0NZUzMwZ2RpWW9GdEZIaHVOM3lXYVYybjZ1cmdLWGdWb1lkMkVyTjZrNlc3cVdn?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-28 19:02",
-      "summary1": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-      "summary2": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-28 18:58",
-      "summary1": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "summary2": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "related_tickers": [],
       "scraped": false
     }
   ]

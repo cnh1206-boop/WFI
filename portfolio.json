@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 22:00 KST",
+  "updated_at": "2026-12-28 23:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -48,10 +48,10 @@
       "currency": "PERCENT",
       "ticker": "^TNX",
       "market": "INDEX",
-      "price": 5.028,
-      "change": 0.0,
-      "change_percent": 0.0,
-      "as_of": "2026-12-24",
+      "price": 5.021,
+      "change": -0.007,
+      "change_percent": -0.1392,
+      "as_of": "2026-12-28",
       "flow": {
         "type": "INDEX",
         "latest_volume": 0,
@@ -187,9 +187,9 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6255.23,
-      "change": 13.73,
-      "change_percent": 0.22,
+      "price": 6257.25,
+      "change": 15.75,
+      "change_percent": 0.2523,
       "currency": "POINTS",
       "as_of": "2026-12-28",
       "flow": {
