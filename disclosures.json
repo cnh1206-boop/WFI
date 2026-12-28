@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 15:01 KST",
+  "updated_at": "2026-12-28 16:00 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,22 @@
       "date": "20261228",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
       "receipt_no": "20261228000181"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "20261228",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+      "receipt_no": "20261228000356"
+    },
+    {
+      "company": "알테오젠",
+      "ticker": "196170",
+      "title": "[기재정정]증권신고서(합병)",
+      "date": "20261228",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385",
+      "receipt_no": "20261228000385"
     },
     {
       "company": "SK하이닉스",
@@ -385,22 +401,6 @@
       "date": "20261217",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000396",
       "receipt_no": "20261217000396"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261217",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000391",
-      "receipt_no": "20261217000391"
-    },
-    {
-      "company": "NAVER",
-      "ticker": "035420",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261217",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000387",
-      "receipt_no": "20261217000387"
     }
   ]
 }
