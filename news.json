@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-30 05:01 KST",
+  "updated_at": "2026-12-30 06:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“반도체 다음 유망주는 이것” … 투자 대가들이 꼽은 ‘로봇·보안·증권’",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 증권",
+      "date": "2026-12-30 14:00",
+      "summary1": "“반도체 다음 유망주는 이것” … 투자 대가들이 꼽은 ‘로봇·보안·증권’",
+      "summary2": "2027 증시 대예측 ② 투자 전략2027년 주식시장에서 투자 대가들이 주목하는 분야는 어디일까. 매경플러스가 국내 자산운용업계를 대표하는 펀드매니저 7명에게 새해 증시 대응전략을..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/stock/12245087",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "[2027 신년기획] 시총 상위 50곳 제외...‘숨은 진주’ 찾는 대만",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "[2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가 하락장 방어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -66,7 +82,103 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
+      "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 05:46",
+      "summary1": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
+      "summary2": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "[뉴욕채권] 국채가↓…지정학 불확실성 가중 속 7년물 입찰 참패 - KB Think",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "KB Think",
+      "date": "2026-12-30 05:42",
+      "summary1": "[뉴욕채권] 국채가↓…지정학 불확실성 가중 속 7년물 입찰 참패 - KB Think",
+      "summary2": "[뉴욕채권] 국채가↓…지정학 불확실성 가중 속 7년물 입찰 참패 KB Think",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ob2V0cm1ma3IwdWVBNjRtUkNEQ0RBSTc3MTJyU2hieUdRWTE4Z0JOTE02eVFBdjhScktqTER4XzZDTzRlZEpRZHJtcnljeXVTem5tZFRPUzk5VVBUNnlOM3JhelRlUVdaN0FWRDhEaGJCUQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파 - 뉴스1",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "뉴스1",
+      "date": "2026-12-30 05:37",
+      "summary1": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파 - 뉴스1",
+      "summary2": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파 뉴스1",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZNFBTOTExeFhLWmVrSnh6T2prakVTWHVhYV9KdVV5SEY4NjRZa3VzSzl2SVkySzZ5eEwxMWFiSF94TWIxUF9PNU5qRDVaNFhSSDBoRmFpNHJnWXpqeHlNazdlNmNTRFk?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "美 국채 7년물 입찰 수요 매우 부진…수익률 예상 크게 상회",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-30 05:24",
+      "summary1": "美 국채 7년물 입찰 수요 매우 부진…수익률 예상 크게 상회",
+      "summary2": "미국 국채 7년물 입찰에 매우 부진한 수요가 유입된 가운데 시장 예상보다 상당히 높게 수익률이 결정됐다.미국 재무부는 29일(현지시간) 오후 실시된 7년물 국채 440억달러 신규 발행 입찰에서 수익률이 4.985%로 결정됐다고 발표했다. 지난달 입찰 때의 4.708%에 비해 27.7bp 높은 수준이다.응찰률은 전달 2.43배에서 2.30배로 낮아졌다. 2021년 12월(2.21배) 이후 5년 만의 최저치로, 이전 6회 평균치 2.47배에도 못 미쳤다.발행 수익률은 발행 전 거래(When-Issued trading) 수익률을 1.5",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451789",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "[월가 레이더] 美 국채금리 5.056%…나스닥 0.7% 하락 - 포커스온경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "포커스온경제",
+      "date": "2026-12-30 05:21",
+      "summary1": "[월가 레이더] 美 국채금리 5.056%…나스닥 0.7% 하락 - 포커스온경제",
+      "summary2": "[월가 레이더] 美 국채금리 5.056%…나스닥 0.7% 하락 포커스온경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZd0xwbUZxNVVSZ3R4WFpudXhIRV9BRE00YW9KaWVyU01teW9LbkFHeEo0aHMxSUQ0Y2tVbWVVNUI1cUh4ZW9BTEhQcDZqQzIxSU1pQWNjMThITnRXbzZV?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "메모리 사이클 다했나?...가격 상승세 둔화 전망 外 [글로벌 비즈 브리핑] - SBS Biz",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "SBS Biz",
+      "date": "2026-12-30 04:51",
+      "summary1": "메모리 사이클 다했나?...가격 상승세 둔화 전망 外 [글로벌 비즈 브리핑] - SBS Biz",
+      "summary2": "메모리 사이클 다했나?...가격 상승세 둔화 전망 外 [글로벌 비즈 브리핑] SBS Biz",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhZk5XSmtTWXU0RE5tRVBLdi00c3FNNkZJS3NtZ1Y0aWg1M1ZPU2ZORF91MlRDV3VyLWFWR3hITWU3UDctUHBQVGN3RUJ1YnQyTlBJ0gFYQVVfeXFMTjQ1UnNGaElwQld2bTNfQ0hrVWtDazZqZUJWbTNsTWU3OWZNYUNzUlZibjlNYzJFNjM0eHZfYm5kNkhpWnlXbDBCOUZYR2xrNUN6Zm9fUUlPbA?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 13,
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 14,
       "title": "가맹점주 5명만 모여도 본사와 납품가 협상가능",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 15,
       "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,23 +242,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 04:37",
-      "summary1": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
-      "summary2": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 16,
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
       "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는? - 블록미디어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -196,7 +292,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -212,7 +308,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 20,
       "title": "해외법인 ‘징검다리’로 세금 피했나…한국오라클 1조원 조세소송",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,23 +324,7 @@
       "scraped": false
     },
     {
-      "id": 15,
-      "title": "뉴욕증시 혼조 출발…美 10년물 국채금리 5% 웃돌아 - AMEET MEDIA",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "AMEET MEDIA",
-      "date": "2026-12-30 04:06",
-      "summary1": "뉴욕증시 혼조 출발…美 10년물 국채금리 5% 웃돌아 - AMEET MEDIA",
-      "summary2": "뉴욕증시 혼조 출발…美 10년물 국채금리 5% 웃돌아 AMEET MEDIA",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96a2JFdjdfaDhWajZwaFZCTi1KTXdhR21HTnZNelNJdjdTMl9Cb2g3NFFkejFKYnRnODhXM3I4d2owUWdRUlFJdnNtWE5CblRXTm14emJWRWh2MXhGVEZxV3daWWJfb09YaXNqLW5kUEREN3c2dlVV?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 21,
       "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "Where can you borrow up to $500 fast?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,7 +356,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "스페이스X, 위성 605기 쏴 달 통신망 '루나링크' 구축 추진",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "[뉴욕 금가격] 달러 강세에 이틀째 하락…0.8%↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 26,
       "title": "미 국채금리 상승에 나스닥 약세…비트코인 4.8만달러 하회 - 블록미디어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -340,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 27,
       "title": "스텔스 증세 막는다더니 ‘찔끔 감세’...연봉 5천만원, 연 19만원 절세",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 28,
       "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -372,23 +452,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 증권",
-      "date": "2026-12-30 03:02",
-      "summary1": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주",
-      "summary2": "對드론 방어체계 사업 확대 한화시스템 13% 올라 타격·요격용 드론 생산 니어스랩도 10% 급등미국이 쿠바를 공습한 영향으로 국내 드론 관련주가 일제히 급등했다. 미국이 공격용 드..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/stock/12245375",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
+      "id": 29,
       "title": "[단독] 집은 있는데 생활비가 없는 황혼...카드 돌려막다가 수천만원 ‘빚더미’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -404,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 30,
       "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -420,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 31,
       "title": "美 10월 전국 주택가격 1.9% 상승…시카고 6.5%↑ 최고",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,23 +500,7 @@
       "scraped": false
     },
     {
-      "id": 28,
-      "title": "美 하원, 내년 2월 머스크·저커버그·아모데이 등 AI 5개사 CEO 청문회",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-30 01:28",
-      "summary1": "美 하원, 내년 2월 머스크·저커버그·아모데이 등 AI 5개사 CEO 청문회",
-      "summary2": "미국 연방 하원이 내년 2월 주요 인공지능(AI) 기업 수장들을 한자리에 불러 모아 규제 청문회를 연다.미국 하원 에너지·상업위원회 민주당 측은 29일(현지시간) 보도자료를 통해 내년 2월 9일 최첨단 AI 기업 최고경영자(CEO)들이 참석하는 청문회를 개최한다고 발표했다.이번 청문회에는 다리오 아모데이 앤트로픽(NAS:ANT) CEO, 순다르 피차이 구글 및 알파벳(NAS:GOOGL) CEO, 마크 저커버그 메타(NAS:META) CEO, 샘 올트먼 오픈AI CEO, 일론 머스크 스페이스X(NAS:SPCX) CEO 등 5명이 증",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451784",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 32,
       "title": "D-Wave Soars 7% as IonQ’s S&P MidCap Inclusion Lifts Quantum Stocks: “A Big Moment” - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -470,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "Quantum Computing Inc. Rises 4%, Rigetti Up as IonQ’s S&P MidCap 400 Addition Lifts Quantum Stocks - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -488,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "[美특징주]아이온큐, S&P미드캡400지수 편입 소식에 급등 - 이데일리",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -506,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "[뉴욕증시 개장] 3대 지수 혼조 출발…서학개미 3조9천억원 보유 아이온큐 15% 급등 - 더페어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -524,23 +572,7 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "뉴욕증시, 국채금리 상승 속 혼조 출발 - 연합뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "연합뉴스",
-      "date": "2026-12-30 00:02",
-      "summary1": "뉴욕증시, 국채금리 상승 속 혼조 출발 - 연합뉴스",
-      "summary2": "뉴욕증시, 국채금리 상승 속 혼조 출발 연합뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dUplZGRSWWxHOWtHd3NRWG91SlhzM2xhMkxDd0Itb0JlTUJ5bGlFdGZRd3pWWEVGQXZDZzdBZEJuek0tbWgzTUp4M0FfRWdvUm1QYVlrZFE3UnfSAWBBVV95cUxQemVSWlRiSVp3MnpwaDlNX3FVWWN6YUI3UDdEbGZ5ckc4YnhraGxaMk1ub3JsZVJ5MzJoTWl6d0FuMTZmTlJickdqM282RGpWWjd3Z181SzZHNXY1d3ZabWw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 36,
       "title": "\"이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기\" - 중기이코노미",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -552,38 +584,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CLUhZclEzLW85U3FOR2lrRzQ2ME9NWEkyZlk4LUlMQkRzbjdHMkM4RmJlNWFBU29nbHdnZHVnakh4ODVvVjBNRl9wRy1JbDlfQ0U4THFROTZsUC0wTEl0YXl1TTg0V1hBU1E?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Finance",
-      "date": "2026-12-29 23:51",
-      "summary1": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "summary2": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "미 국채금리 5.1% 돌파에 뉴욕증시 선물 하락 - 데일리바이트",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "데일리바이트",
-      "date": "2026-12-29 23:32",
-      "summary1": "미 국채금리 5.1% 돌파에 뉴욕증시 선물 하락 - 데일리바이트",
-      "summary2": "미 국채금리 5.1% 돌파에 뉴욕증시 선물 하락 데일리바이트",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMl9qeDRlLUt6a0xmNkdZSGhHdGIzeVlZbjFKNVYxWWd2Qm5TSnhNNGZsQXZ4VXRmVnQ1ZXpQcHBvRExjTHg2RlBGSFJpelpnVHRaT285WU9ROC00VmJfeDU2cXZ5cExyUlE5QXFtSk5xTTNnYkdsMGhqcFVhdDg5dV9WZVZNSi1HZVUyMHpSbGlpY1A3SlhXYQ?oc=5",
       "related_tickers": [],
       "scraped": false
     }
