@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 20:01 KST",
+  "updated_at": "2026-12-30 21:01 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -114,8 +114,8 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 161569,
-        "volume_ratio_20d": 74.5
+        "latest_volume": 170302,
+        "volume_ratio_20d": 78.4
       },
       "short_selling": null,
       "credit_balance": null,
@@ -134,8 +134,8 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 498812,
-        "volume_ratio_20d": 85.5
+        "latest_volume": 549575,
+        "volume_ratio_20d": 93.8
       },
       "short_selling": null,
       "credit_balance": null,
@@ -187,9 +187,9 @@
       "region": "유럽",
       "ticker": "^STOXX50E",
       "market": "INDEX",
-      "price": 6310.5098,
-      "change": 13.6299,
-      "change_percent": 0.2165,
+      "price": 6312.9302,
+      "change": 16.0503,
+      "change_percent": 0.2549,
       "currency": "POINTS",
       "as_of": "2026-12-30",
       "flow": {
@@ -215,15 +215,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 262549,
-        "volume_ratio_20d": 120.4,
+        "latest_volume": 266694,
+        "volume_ratio_20d": 122.2,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 17135,
-        "institution_net_latest": -13685,
-        "foreign_net_5d": -14207,
-        "institution_net_5d": -91138
+        "foreign_net_latest": 74528,
+        "institution_net_latest": -83083,
+        "foreign_net_5d": 143611,
+        "institution_net_5d": -231179
       },
       "short_selling": null,
       "credit_balance": null,
@@ -241,15 +241,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 1790130,
-        "volume_ratio_20d": 61.4,
+        "latest_volume": 1811962,
+        "volume_ratio_20d": 62.1,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": -157210,
-        "institution_net_latest": 452206,
-        "foreign_net_5d": 821014,
-        "institution_net_5d": -536842
+        "foreign_net_latest": -389780,
+        "institution_net_latest": 380353,
+        "foreign_net_5d": 55709,
+        "institution_net_5d": -2469
       },
       "short_selling": null,
       "credit_balance": null,
@@ -308,8 +308,8 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "ETF",
-        "latest_volume": 5154280,
-        "volume_ratio_20d": 139.5,
+        "latest_volume": 5170280,
+        "volume_ratio_20d": 139.9,
         "source": "Yahoo Finance (Volume)"
       },
       "short_selling": null,
@@ -368,15 +368,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 188700,
-        "volume_ratio_20d": 46.1,
+        "latest_volume": 215532,
+        "volume_ratio_20d": 52.4,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": -9105,
-        "institution_net_latest": -54907,
-        "foreign_net_5d": -9256,
-        "institution_net_5d": -163258
+        "foreign_net_latest": -16301,
+        "institution_net_latest": -42655,
+        "foreign_net_5d": -49925,
+        "institution_net_5d": -172465
       },
       "short_selling": null,
       "credit_balance": null,
@@ -394,15 +394,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 3000,
+        "latest_volume": 3002,
         "volume_ratio_20d": 98.7,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
         "foreign_net_latest": 0,
-        "institution_net_latest": -998,
+        "institution_net_latest": -432,
         "foreign_net_5d": 0,
-        "institution_net_5d": -2648
+        "institution_net_5d": -2628
       },
       "short_selling": null,
       "credit_balance": null,
@@ -420,15 +420,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 226782,
-        "volume_ratio_20d": 45.7,
+        "latest_volume": 238957,
+        "volume_ratio_20d": 48.1,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": -1440,
-        "institution_net_latest": -218720,
-        "foreign_net_5d": 23102,
-        "institution_net_5d": -490292
+        "foreign_net_latest": -24591,
+        "institution_net_latest": 14439,
+        "foreign_net_5d": -32219,
+        "institution_net_5d": -225469
       },
       "short_selling": null,
       "credit_balance": null,
@@ -466,15 +466,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 13028633,
-        "volume_ratio_20d": 77.4,
+        "latest_volume": 13174426,
+        "volume_ratio_20d": 78.2,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 141619,
-        "institution_net_latest": 2022634,
-        "foreign_net_5d": 7626395,
-        "institution_net_5d": -4664019
+        "foreign_net_latest": -2453812,
+        "institution_net_latest": 3921003,
+        "foreign_net_5d": 3839348,
+        "institution_net_5d": 3439946
       },
       "short_selling": null,
       "credit_balance": null,
@@ -492,15 +492,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 545732,
-        "volume_ratio_20d": 74.9,
+        "latest_volume": 550349,
+        "volume_ratio_20d": 75.6,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 50458,
-        "institution_net_latest": 24661,
-        "foreign_net_5d": 331878,
-        "institution_net_5d": -92339
+        "foreign_net_latest": 78699,
+        "institution_net_latest": -444,
+        "foreign_net_5d": 363731,
+        "institution_net_5d": -94097
       },
       "short_selling": null,
       "credit_balance": null,
@@ -518,15 +518,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 815553,
-        "volume_ratio_20d": 119.0,
+        "latest_volume": 821801,
+        "volume_ratio_20d": 119.9,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 43521,
-        "institution_net_latest": -5566,
-        "foreign_net_5d": 226141,
-        "institution_net_5d": -158987
+        "foreign_net_latest": -82164,
+        "institution_net_latest": 103277,
+        "foreign_net_5d": -63395,
+        "institution_net_5d": 131721
       },
       "short_selling": null,
       "credit_balance": null,
@@ -544,15 +544,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 90368,
-        "volume_ratio_20d": 66.0,
+        "latest_volume": 103977,
+        "volume_ratio_20d": 75.6,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 8228,
-        "institution_net_latest": -21280,
-        "foreign_net_5d": 46503,
-        "institution_net_5d": -65502
+        "foreign_net_latest": -1057,
+        "institution_net_latest": 4592,
+        "foreign_net_5d": 17094,
+        "institution_net_5d": -18517
       },
       "short_selling": null,
       "credit_balance": null,
@@ -570,15 +570,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 1484529,
-        "volume_ratio_20d": 241.8,
+        "latest_volume": 1429690,
+        "volume_ratio_20d": 233.9,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 189590,
-        "institution_net_latest": -424158,
-        "foreign_net_5d": 318408,
-        "institution_net_5d": -689393
+        "foreign_net_latest": 248782,
+        "institution_net_latest": -455417,
+        "foreign_net_5d": 645622,
+        "institution_net_5d": -1288547
       },
       "short_selling": null,
       "credit_balance": null,
@@ -596,15 +596,15 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "KR",
-        "latest_volume": 446467,
-        "volume_ratio_20d": 124.9,
+        "latest_volume": 436402,
+        "volume_ratio_20d": 122.2,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": 94538,
-        "institution_net_latest": -165151,
-        "foreign_net_5d": 212664,
-        "institution_net_5d": -488516
+        "foreign_net_latest": 32438,
+        "institution_net_latest": 36307,
+        "foreign_net_5d": 173533,
+        "institution_net_5d": -186341
       },
       "short_selling": null,
       "credit_balance": null,
@@ -625,12 +625,12 @@
         "latest_volume": 15895329,
         "volume_ratio_20d": 67.2,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": -416281,
-        "institution_net_latest": 864314,
-        "foreign_net_5d": -2289035,
-        "institution_net_5d": 3949209
+        "foreign_net_latest": -944739,
+        "institution_net_latest": 936064,
+        "foreign_net_5d": -3441970,
+        "institution_net_5d": 4397797
       },
       "short_selling": null,
       "credit_balance": null,
@@ -651,12 +651,12 @@
         "latest_volume": 1426378,
         "volume_ratio_20d": 102.3,
         "source": "Naver Finance",
-        "as_of": "2026.12.29",
+        "as_of": "2026.12.30",
         "days_count": 5,
-        "foreign_net_latest": -145781,
-        "institution_net_latest": 224777,
-        "foreign_net_5d": -985380,
-        "institution_net_5d": 1191562
+        "foreign_net_latest": -149317,
+        "institution_net_latest": 224330,
+        "foreign_net_5d": -995254,
+        "institution_net_5d": 1251232
       },
       "short_selling": null,
       "credit_balance": null,
