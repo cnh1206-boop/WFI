@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 23:00 KST",
+  "updated_at": "2026-12-31 00:01 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,136 @@
     },
     {
       "id": 11,
+      "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 23:58",
+      "summary1": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+      "summary2": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-30 23:30",
+      "summary1": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123023077",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-30 23:30",
+      "summary1": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Our top 10 things to watch in the stock market Wednesday",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 23:17",
+      "summary1": "Our top 10 things to watch in the stock market Wednesday",
+      "summary2": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 23:09",
+      "summary1": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+      "summary2": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 23:07",
+      "summary1": "After years of waiting, some rare disease patients got first treatments this year",
+      "summary2": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "비트코인, 70억 달러 규모 반도체 장비 구매 소식에 시장 촉각... (BTC, SK Hynix, ASML, AI) - 민심뉴스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "민심뉴스",
+      "date": "2026-12-30 23:05",
+      "summary1": "비트코인, 70억 달러 규모 반도체 장비 구매 소식에 시장 촉각... (BTC, SK Hynix, ASML, AI) - 민심뉴스",
+      "summary2": "비트코인, 70억 달러 규모 반도체 장비 구매 소식에 시장 촉각... (BTC, SK Hynix, ASML, AI) 민심뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FZ1lLajBVcjVwU09aSGR3d2JYdlZnVVc4Rk9Wek5MQmpUdVhZSHlWdTdnbUhsQWU0WTNzaUktVl9sZ0NEWXZuNmUxM0h5N2M2dGRreWV5Ny1PUVNuU21JNzd4bnNXRjFTU0pWNEZn?oc=5",
+      "related_tickers": [
+        "000660"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 23:04",
+      "summary1": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+      "summary2": "Reckitt will pay up ​to $425 million to settle ​over 15,000 claims alleging its Mead Johnson unit's baby formula caused a severe bowel illness.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,87 +308,23 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "After years of waiting, some rare disease patients got first treatments this year",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 22:58",
-      "summary1": "After years of waiting, some rare disease patients got first treatments this year",
-      "summary2": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 22:55",
-      "summary1": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-      "summary2": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 22:48",
-      "summary1": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "summary2": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 22:48",
-      "summary1": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary2": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+      "id": 20,
+      "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 22:42",
-      "summary1": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-30 22:37",
+      "summary1": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "source_url": "https://www.hankyung.com/article/2026123022647",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 21,
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -274,25 +340,23 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "이동채 등판에 에코프로 화려한 피날레…\"내년은 배터리\" [분석+]",
-      "category": "보유종목",
-      "keyword": "보유종목",
+      "id": 22,
+      "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
       "media": "한국경제 증권",
       "date": "2026-12-30 22:00",
-      "summary1": "이동채 등판에 에코프로 화려한 피날레…\"내년은 배터리\" [분석+]",
+      "summary1": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026123015636",
-      "related_tickers": [
-        "086520"
-      ],
+      "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 23,
       "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -308,7 +372,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 24,
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -324,7 +388,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 25,
       "title": "Rigetti Sinks 20% in a Week as the Chip Export Bill Drags Quantum Stocks Down. Is the Selloff Overdone? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -342,14 +406,14 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
+      "id": 26,
+      "title": "살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "글로벌",
       "media": "한국경제 국제",
       "date": "2026-12-30 21:27",
-      "summary1": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
+      "summary1": "살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과'",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -358,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "외국인 감시하겠다?…'개그맨 출신' 日 지사 발언 '논란'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -374,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -390,55 +454,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-30 21:01",
-      "summary1": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-      "summary2": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 20:35",
-      "summary1": "프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123021227",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
-      "title": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 20:18",
-      "summary1": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123021297",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 29,
       "title": "AI 투자 정점, 길어야 2년 뒤…투자자 73%의 예상 - 콕스뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -454,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "골드만,JPMorgan 중국 주식 전망 오판…2027년 반등 가능성? - BeInCrypto",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -470,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "홍지선 국토장관, 취임 100일 현장 행보…주거·교통·철도 현장 3곳 점검",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -486,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "정부 \"세종 이전 공무원 대상 내년 공공임대주택 1천100호 지원\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -502,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -518,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "단종레·외국인 차익거래가 키운 ETF 시장…거래대금 2.9배 급증",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -534,7 +550,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "ETF 하락률 1~7위가 하이닉스 단종레 - 블루밍비트",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -552,22 +568,6 @@
         "336260",
         "000660"
       ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "일본 증시 거래대금 사상 최대…AI·반도체가 판 바꿨다 - 핀포인트뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "핀포인트뉴스",
-      "date": "2026-12-30 18:48",
-      "summary1": "일본 증시 거래대금 사상 최대…AI·반도체가 판 바꿨다 - 핀포인트뉴스",
-      "summary2": "일본 증시 거래대금 사상 최대…AI·반도체가 판 바꿨다 핀포인트뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZzZGeXJYOVdVOERfbE9ZUkFVMmxLQ0NvUFFMTGRzMFh2WHFKeWpqN24yTXoxVUp4cnVNXzBuZFRiN1EwLXNwcDkwMnZNU0w2UGVqSzdFM2toNktGNWI3MEFBNldRMEVfSU0zZVN6Z2x0V1U?oc=5",
-      "related_tickers": [],
       "scraped": false
     },
     {
