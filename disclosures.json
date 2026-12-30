@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-30 10:01 KST",
+  "updated_at": "2026-12-30 11:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "에코프로",
+      "ticker": "086520",
+      "title": "[기재정정]타법인주식및출자증권취득결정              ",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900142",
+      "receipt_no": "20261230900142"
+    },
     {
       "company": "POSCO홀딩스",
       "ticker": "005490",
@@ -393,14 +401,6 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
       "receipt_no": "20261222800002"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "자기주식취득결과보고서",
-      "date": "20261221",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
-      "receipt_no": "20261221000336"
     }
   ]
 }
