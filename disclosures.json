@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:01 KST",
+  "updated_at": "2026-12-30 18:00 KST",
   "configured": true,
   "items": [
     {
@@ -25,6 +25,30 @@
       "date": "20261230",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
       "receipt_no": "20261230000787"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
+      "receipt_no": "20261230001042"
+    },
+    {
+      "company": "삼성전자",
+      "ticker": "005930",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
+      "receipt_no": "20261230001039"
+    },
+    {
+      "company": "현대차",
+      "ticker": "005380",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
+      "receipt_no": "20261230001029"
     },
     {
       "company": "NAVER",
@@ -377,30 +401,6 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
       "receipt_no": "20261222000445"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
-      "receipt_no": "20261222000434"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
-      "receipt_no": "20261222000415"
-    },
-    {
-      "company": "SK하이닉스",
-      "ticker": "000660",
-      "title": "특수관계인과의내부거래",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
-      "receipt_no": "20261222000403"
     }
   ]
 }
