@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:00 KST",
+  "updated_at": "2026-12-30 17:01 KST",
   "configured": true,
   "items": [
     {
@@ -9,6 +9,22 @@
       "date": "20261230",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000730",
       "receipt_no": "20261230000730"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "유형자산취득결정              ",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+      "receipt_no": "20261230801171"
+    },
+    {
+      "company": "SK하이닉스",
+      "ticker": "000660",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
+      "receipt_no": "20261230000787"
     },
     {
       "company": "NAVER",
@@ -385,22 +401,6 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
       "receipt_no": "20261222000403"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "단일판매ㆍ공급계약체결              ",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800058",
-      "receipt_no": "20261222800058"
-    },
-    {
-      "company": "두산퓨얼셀",
-      "ticker": "336260",
-      "title": "단일판매ㆍ공급계약체결              ",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800055",
-      "receipt_no": "20261222800055"
     }
   ]
 }
