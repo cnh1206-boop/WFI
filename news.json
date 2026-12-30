@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-31 06:00 KST",
+  "updated_at": "2026-12-31 07:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-31 15:08",
+      "summary1": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘",
+      "summary2": "11월 산업활동동향 고금리·고물가에 지갑 닫혀 생필품·식재료도 잘 안 팔려 기업들 설비 투자도 감소세반도체 호황에도 지난달 소매판매가 6년4개월 만에 최저 수준으로 떨어졌다. 내구..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12246608",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“내년은 본격적 증세를 위한 몸풀기일 뿐” … 다주택·고가주택 골든타임 1년 대비책",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“생활비 월 78만원 줄어 좋아했더니” … 자녀 떠난 집 저축액은 32% ‘뚝’",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "직원 6명 회사가 1000억 투자 유치 … “전화해~” AI 비서의 비결",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,13 +82,109 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
+      "title": "추가 금리 인상 예고한 12월 FOMC…'빅스텝' 불씨 살아남아(상보)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 06:58",
+      "summary1": "추가 금리 인상 예고한 12월 FOMC…'빅스텝' 불씨 살아남아(상보)",
+      "summary2": "미국 연방준비제도(연준ㆍFed)가 올해 두 번째 금리 인상을 결정한 이달 통화정책회의에서 금리를 향후 더 올린다는 데 거의 의견 일치를 이룬 것으로 확인됐다.필요할 경우 '빅스텝'(50bp 인상)을 검토해야 한다는 주장도 소수지만 다시 제기된 것으로 드러났다. 다만 다음 인상 시점에 대한 구체적 언질은 없었다.30일(현지시간) 공개된 12월 연방공개시장위원회(FOMC, 8~9일) 의사록에 따르면, \"거의 모든(almost all)\" 참가자는 각자의 기본 전망 하에서 연방기금금리(FFR) 목표 범위의 추가 인상이 적절할 가능성이 크",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451999",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "AI 과열 땐 물가 못 잡고, 식으면 경기 타격…Fed의 '딜레마' [Fed 워치]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 06:46",
+      "summary1": "AI 과열 땐 물가 못 잡고, 식으면 경기 타격…Fed의 '딜레마' [Fed 워치]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612312429i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "HD현대중공업 시총 6위서 20위로 추락…'조·방·원' 밀려났다 [분석+]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 06:30",
+      "summary1": "HD현대중공업 시총 6위서 20위로 추락…'조·방·원' 밀려났다 [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123015786",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "건보 등재 추진에 주가 날개 단 의료 AI주…실제로 돈 벌까 [종목+]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 06:30",
+      "summary1": "건보 등재 추진에 주가 날개 단 의료 AI주…실제로 돈 벌까 [종목+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123014616",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "[뉴욕증시] 산타 찾다가 불어난 손절성 매도…3대 지수 사흘째↓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 06:29",
+      "summary1": "[뉴욕증시] 산타 찾다가 불어난 손절성 매도…3대 지수 사흘째↓",
+      "summary2": "뉴욕증시의 3대 주가지수가 3거래일 연속 하락세로 내려앉았다.스페이스X(NAS:SPCX)의 인공지능(AI) 모델 무단 활용 보도로 AI 불확실성이 다시 불거진 데다, 12월 연방공개시장위원회(FOMC) 의사록에서 추가 금리 인상 예고와 '빅스텝'(50bp 인상) 불씨까지 확인된 영향이다.30일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 493.43포인트(0.98%) 내린 49,962.51에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 전장보다 61.96포인트(0.84%) 하락한 7,331.4",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451998",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "AI 악재에 美 증시 사흘째 하락…S&P500 '데드크로스' 경고등 [월가 업&다운]",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 06:26",
+      "summary1": "AI 악재에 美 증시 사흘째 하락…S&P500 '데드크로스' 경고등 [월가 업&다운]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612312415i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-31 06:01",
+      "date": "2026-12-31 06:17",
       "summary1": "Short-term Treasury yields inch lower as investors assess Fed minutes",
       "summary2": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
@@ -82,7 +194,71 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 13,
+      "title": "[뉴욕증시-1보] 산타 찾다가 불어난 손절성 매도…3대 지수 사흘째↓",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 06:07",
+      "summary1": "[뉴욕증시-1보] 산타 찾다가 불어난 손절성 매도…3대 지수 사흘째↓",
+      "summary2": "뉴욕증시의 3대 주가지수가 3거래일 연속 하락세로 내려앉았다.스페이스X(NAS:SPCX)의 인공지능(AI) 모델 무단 활용 보도로 AI 불확실성이 다시 불거진 데다, 12월 연방공개시장위원회(FOMC) 의사록에서 추가 금리 인상 예고와 '빅스텝'(50bp 인상) 불씨까지 확인된 영향이다.30일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 493.43포인트(0.98%) 내린 49,962.51에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 전장보다 61.96포인트(0.84%) 하락한 7,331.4",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451997",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 06:02",
+      "summary1": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "summary2": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "11월 서울 주택 착공 25%↓…인허가·준공도 줄어",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 06:00",
+      "summary1": "11월 서울 주택 착공 25%↓…인허가·준공도 줄어",
+      "summary2": "11월 서울 주택 착공 규모가 전년 동월 대비 25% 줄어든 것으로 나타났다. 인허가 및 준공 물량도 같은 기간 감소해 분양을 제외하고는 전부 저조했다.누적 기준으로는 온도 차가 있었다. 서울 내 인허가·착공 누적 실적은 증가한 반면, 준공은 감소했다.◇ 분양 제외한 나머지 공급실적 저조한 11월국토교통부가 31일 발표한 '11월 주택통계'에 따르면 지난달 기준 서울 내 착공 실적은 2천480호로 지난해 같은 달과 비교해 25.5% 감소했다.인허가와 준공 실적도 마찬가지였다. 11월 인허가 및 준공 물량은 각각 1천924호, 4천",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451996",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "'얼마 날린 거야?' 1년 새 85% 폭락…개미들 비명",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 06:00",
+      "summary1": "'얼마 날린 거야?' 1년 새 85% 폭락…개미들 비명",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123018451",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 - 뉴스1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,23 +274,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 05:33",
-      "summary1": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "summary2": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
+      "id": 18,
       "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 19,
       "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -146,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 20,
       "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 21,
       "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,23 +338,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "“추가 금리 인상 필요” 매파 Fed…뉴욕증시 1% 안팎 하락세[월가 업&다운]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-31 05:04",
-      "summary1": "“추가 금리 인상 필요” 매파 Fed…뉴욕증시 1% 안팎 하락세[월가 업&다운]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612312377i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
+      "id": 22,
       "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 23,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 24,
       "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -242,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 25,
       "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,23 +402,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-31 04:50",
-      "summary1": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612312374i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 26,
       "title": "Prediction market traders are split on rate outlook for 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -290,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 27,
       "title": "“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 28,
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,7 +450,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 29,
       "title": "오픈AI 칩에 21조원 쏟아붓는 오라클…한미반도체도 주목받는 이유는? - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 30,
       "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +482,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 31,
       "title": "美 12월 시카고 PMI, 예상보다 크게 하락…4개월來 최저",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -370,39 +498,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "스페이스X, 앤트로픽 AI '증류' 논란…머스크, 가짜뉴스 맹비난(종합)",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 03:41",
-      "summary1": "스페이스X, 앤트로픽 AI '증류' 논란…머스크, 가짜뉴스 맹비난(종합)",
-      "summary2": "일론 머스크가 이끄는 스페이스X(NAS:SPCX)가 자사 인공지능(AI) 챗봇 '그록(Grok)'을 학습시키는 데 경쟁사 앤트로픽(NAS:ANT)의 AI 모델을 몰래 사용했다는 논란이 제기됐다. 머스크 최고경영자(CEO)는 첫 보도에 나선 매체를 원색적으로 공격하며 반발했다.30일(현지시간) CNBC 등 현지 언론에 따르면 업계 전·현직 관계자들은 스페이스X 엔지니어들이 앤트로픽 모델의 답변으로 그록을 학습시키는 '증류(distillation)' 기법을 활용했다고 전했다. 증류는 한 AI 모델의 답변으로 다른 모델을 훈련시키는 방",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451994",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "[뉴욕 금가격] FOMC 의사록 경계 속 강달러에 사흘째 하락…0.9%↓",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 03:38",
-      "summary1": "[뉴욕 금가격] FOMC 의사록 경계 속 강달러에 사흘째 하락…0.9%↓",
-      "summary2": "국제 금 가격은 글로벌 달러 강세의 압박이 지속되는 가운데 3거래일째 밀리고 있다.30일(미국 동부시간) 오전 11시 26분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 내년 2월 인도분 금 선물(GCG7)은 전장 결제가 3,564.20달러 대비 30.40달러(0.85%) 낮은 트로이온스(1ozt=31.10g)당 3,533.80달러에 거래됐다.금 가격은 오전 장 초반 3,531.70달러까지 밀리면서 지난달 25일 이후 최저치를 기록했다.내년 3월 인도분 은(銀) 선물(SIH7) 가격은 2.0% 남짓",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451993",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 32,
       "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,41 +514,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "마이크로소프트 AI CEO \"내년은 인류와 AI 싸움…통제 상실 올 수도\"",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 02:55",
-      "summary1": "마이크로소프트 AI CEO \"내년은 인류와 AI 싸움…통제 상실 올 수도\"",
-      "summary2": "무스타파 술레이만 마이크로소프트(NAS:MSFT) 인공지능(AI) 최고경영자(CEO)가 내년 말이면 어떤 인간보다도 훨씬 똑똑하고 유능한 초지능(외계 지능)이 도래할 수 있다고 경고했다.30일(현지시간) 소셜미디어 엑스(X·옛 트위터)에 따르면 술레이만 CEO는 전일 '2027년 AI에 대한 15가지 전망'이라는 글을 통해 \"이것(초지능 대응)이 정말 우리 인류가 지금까지 직면한 가장 큰 도전이라는 점을 아무리 강조해도 지나치지 않다\"며 \"기업과 국가 간의 싸움이 아니라, 우리가 통제하기 위해 애쓰게 될 AI와 인류 간의 훨씬 더",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451992",
-      "related_tickers": [
-        "MSFT"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "[2027 신년기획] 정부지원 업고 물량 공세 … 中 기술 쓰나미에 韓 제조업 '벼랑끝'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-31 02:48",
-      "summary1": "[2027 신년기획] 정부지원 업고 물량 공세 … 中 기술 쓰나미에 韓 제조업 '벼랑끝'",
-      "summary2": "국내 스마트폰 기판을 제작하는 A사는 최근 중국 업체 추격에 밤잠을 설친다. 고사양 스마트폰용 기판은 좁은 면적에 가느다란 회로를 촘촘하게 넣는 미세 배선 공정이 핵심인데, 기술력..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12246346",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
+      "id": 33,
       "title": "1조넘는 빅딜 19건 … M&A 최대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,23 +530,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 02:39",
-      "summary1": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓",
-      "summary2": "일론 머스크가 이끄는 스페이스X(NAS:SPCX)가 자사 인공지능(AI) 챗봇 '그록(Grok)'을 학습시키는 데 경쟁사 앤트로픽(NAS:ANT)의 AI 모델을 몰래 사용했다는 논란이 제기됐다.30일(현지시간) CNBC 등 현지 언론에 따르면 업계 전·현직 관계자들은 스페이스X 엔지니어들이 앤트로픽 모델의 답변으로 그록을 학습시키는 '증류(distillation)' 기법을 활용했다고 전했다. 증류는 한 AI 모델의 답변으로 다른 모델을 훈련시키는 방식이다. 앤트로픽을 비롯한 대부분 AI 기업이 이용약관에서 금지하는 관행이다.앤트로",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451991",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 34,
       "title": "골드만,JPMorgan 중국 주식 전망 오판…2027년 반등 가능성? - BeInCrypto",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -500,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "뉴욕｜뉴욕증시 차트 개선…월가 \"내년 아직 안심 일러\" - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -516,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "뉴욕｜톰 리 \"내년 연준 덜 매파\"…S&P 8,900 전망 - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -528,54 +574,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkaVVzYXFLYWFNUk9KWkpuVVMwY1NtVldjSm5yOVYyNTAzRThmNGtETkF2VmUxc3lzcFBPQUVhT3drM25KMl9DX0tkZ09RUnVjZkl0dEhtV0sycGZRenBKaXVQYlJrbUtJeGc?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 - OBC 뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "OBC 뉴스",
-      "date": "2026-12-31 00:57",
-      "summary1": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 - OBC 뉴스",
-      "summary2": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 OBC 뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcmhWalFBZXpFdUhQenNFVTBCbWx4RmViYlBmaEd4bXl0dFNzendpZi14dDBCLWFGYjAyTG1CWTZwNUhzZ3VZUm9FdHRSX2oyOEFIdDN1S1hJTDVtdE9vR2JVdUdGRGg1bmc?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-31 00:02",
-      "summary1": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612302321i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 23:30",
-      "summary1": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123023077",
       "related_tickers": [],
       "scraped": false
     }
