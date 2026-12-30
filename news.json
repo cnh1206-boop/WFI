@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 22:01 KST",
+  "updated_at": "2026-12-30 23:00 KST",
   "articles": [
     {
       "id": 1,
@@ -163,13 +163,45 @@
     },
     {
       "id": 11,
-      "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-30 23:00",
+      "summary1": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "summary2": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2026-12-30 21:30",
-      "summary1": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "date": "2026-12-30 22:58",
+      "summary1": "After years of waiting, some rare disease patients got first treatments this year",
+      "summary2": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 22:55",
+      "summary1": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
       "summary2": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -178,7 +210,105 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 22:48",
+      "summary1": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "summary2": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 22:48",
+      "summary1": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "summary2": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-30 22:42",
+      "summary1": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-30 22:15",
+      "summary1": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "summary2": "“He has given them until March 2027 to move out.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "이동채 등판에 에코프로 화려한 피날레…\"내년은 배터리\" [분석+]",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-30 22:00",
+      "summary1": "이동채 등판에 에코프로 화려한 피날레…\"내년은 배터리\" [분석+]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123015636",
+      "related_tickers": [
+        "086520"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 19,
+      "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2026-12-30 21:46",
+      "summary1": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2026123022227",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "Rigetti Sinks 20% in a Week as the Chip Export Bill Drags Quantum Stocks Down. Is the Selloff Overdone? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -212,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 23,
       "title": "외국인 감시하겠다?…'개그맨 출신' 日 지사 발언 '논란'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -244,7 +374,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 24,
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,23 +390,7 @@
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 21:05",
-      "summary1": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
-      "summary2": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 25,
       "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,55 +406,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 21:00",
-      "summary1": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "summary2": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-30 21:00",
-      "summary1": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-      "summary2": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-30 20:47",
-      "summary1": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-      "summary2": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 26,
       "title": "프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 27,
       "title": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,39 +438,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "미국서 태어난 11세 쌍둥이…티베트 서열 3위로 즉위",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 20:02",
-      "summary1": "미국서 태어난 11세 쌍둥이…티베트 서열 3위로 즉위",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123021027",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "After years of waiting, some rare disease patients got first treatments this year",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 20:00",
-      "summary1": "After years of waiting, some rare disease patients got first treatments this year",
-      "summary2": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 28,
       "title": "AI 투자 정점, 길어야 2년 뒤…투자자 73%의 예상 - 콕스뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -420,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "골드만,JPMorgan 중국 주식 전망 오판…2027년 반등 가능성? - BeInCrypto",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -436,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "홍지선 국토장관, 취임 100일 현장 행보…주거·교통·철도 현장 3곳 점검",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "정부 \"세종 이전 공무원 대상 내년 공공임대주택 1천100호 지원\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,23 +502,7 @@
       "scraped": false
     },
     {
-      "id": 30,
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-30 19:31",
-      "summary1": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "summary2": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 31,
+      "id": 32,
       "title": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -500,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "단종레·외국인 차익거래가 키운 ETF 시장…거래대금 2.9배 급증",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -516,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "ETF 하락률 1~7위가 하이닉스 단종레 - 블루밍비트",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -537,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "일본 증시 거래대금 사상 최대…AI·반도체가 판 바꿨다 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -553,7 +571,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "[채권-마감] 연말 한산한 장세 속 外人 순매수…국고 10년 0.7bp↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -565,22 +583,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451980",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-30 18:22",
-      "summary1": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123020516",
       "related_tickers": [],
       "scraped": false
     }
