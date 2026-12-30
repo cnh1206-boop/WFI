@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-30 12:01 KST",
+  "updated_at": "2026-12-30 13:00 KST",
   "configured": true,
   "items": [
+    {
+      "company": "NAVER",
+      "ticker": "035420",
+      "title": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)              ",
+      "date": "20261230",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800280",
+      "receipt_no": "20261230800280"
+    },
     {
       "company": "에코프로",
       "ticker": "086520",
@@ -393,14 +401,6 @@
       "date": "20261222",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
       "receipt_no": "20261222800003"
-    },
-    {
-      "company": "한화에어로스페이스",
-      "ticker": "012450",
-      "title": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "date": "20261222",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
-      "receipt_no": "20261222800002"
     }
   ]
 }
