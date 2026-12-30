@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-31 05:01 KST",
+  "updated_at": "2026-12-31 06:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“내년은 본격적 증세를 위한 몸풀기일 뿐” … 다주택·고가주택 골든타임 1년 대비책",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-31 14:59",
+      "summary1": "“내년은 본격적 증세를 위한 몸풀기일 뿐” … 다주택·고가주택 골든타임 1년 대비책",
+      "summary2": "2027년 바뀌는 부동산 세금 5가지2027년 부동산 시장은 어떻게 될까? 장기적으로는 수요와 공급에 의해 움직이겠지만 단기적으로는 시장 심리가 매우 중요하다. 그리고 이러한 심..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12245975",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“생활비 월 78만원 줄어 좋아했더니” … 자녀 떠난 집 저축액은 32% ‘뚝’",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2026-12-31 14:40",
+      "summary1": "“생활비 월 78만원 줄어 좋아했더니” … 자녀 떠난 집 저축액은 32% ‘뚝’",
+      "summary2": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12246036",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "직원 6명 회사가 1000억 투자 유치 … “전화해~” AI 비서의 비결",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,103 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
+      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 06:01",
+      "summary1": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "summary2": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 - 뉴스1",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "뉴스1",
+      "date": "2026-12-31 05:49",
+      "summary1": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 - 뉴스1",
+      "summary2": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락 뉴스1",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbWRTaTBiM1ctUHhUNmJkclhNVng0ekdyV1NObHdxbnQxY3ZGeUE3eVBtV285bUtITmFXUWlXUWVkV2xrc1UtMWoxVUZzcHVMeFRpdnFfQVBDWmV2OTZPQ081RjRNNFU?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 05:33",
+      "summary1": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "summary2": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 05:21",
+      "summary1": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "summary2": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 05:15",
+      "summary1": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "summary2": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 05:11",
+      "summary1": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "summary2": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +178,23 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 12,
+      "title": "“추가 금리 인상 필요” 매파 Fed…뉴욕증시 1% 안팎 하락세[월가 업&다운]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 05:04",
+      "summary1": "“추가 금리 인상 필요” 매파 Fed…뉴욕증시 1% 안팎 하락세[월가 업&다운]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612312377i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 14,
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 15,
       "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 16,
       "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +258,23 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 17,
+      "title": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2026-12-31 04:50",
+      "summary1": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202612312374i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "Prediction market traders are split on rate outlook for 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 19,
       "title": "“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 20,
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,55 +322,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 04:43",
-      "summary1": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-      "summary2": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
-      "title": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 04:42",
-      "summary1": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
-      "summary2": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 04:41",
-      "summary1": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "summary2": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 21,
       "title": "오픈AI 칩에 21조원 쏟아붓는 오라클…한미반도체도 주목받는 이유는? - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -226,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 22,
       "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,39 +354,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 04:30",
-      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary2": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
-      "title": "Treasury yields inch lower as investors assess Fed minutes",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 04:23",
-      "summary1": "Treasury yields inch lower as investors assess Fed minutes",
-      "summary2": "Investors weighed the minutes from the Federal Reserve's December meeting.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 23,
       "title": "美 12월 시카고 PMI, 예상보다 크게 하락…4개월來 최저",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "스페이스X, 앤트로픽 AI '증류' 논란…머스크, 가짜뉴스 맹비난(종합)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 25,
       "title": "[뉴욕 금가격] FOMC 의사록 경계 속 강달러에 사흘째 하락…0.9%↓",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 26,
       "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 27,
       "title": "마이크로소프트 AI CEO \"내년은 인류와 AI 싸움…통제 상실 올 수도\"",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -356,7 +436,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 28,
       "title": "[2027 신년기획] 정부지원 업고 물량 공세 … 中 기술 쓰나미에 韓 제조업 '벼랑끝'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,39 +452,7 @@
       "scraped": false
     },
     {
-      "id": 24,
-      "title": "[2027 신년기획] 美日 앞다퉈 첨단산업 지원 … 韓 최우선 과제는 '세액공제'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-31 02:48",
-      "summary1": "[2027 신년기획] 美日 앞다퉈 첨단산업 지원 … 韓 최우선 과제는 '세액공제'",
-      "summary2": "미국과 일본이 세액공제와 재정 지원을 앞세워 첨단산업 투자를 끌어들이는 가운데 국내 기업들은 기술 경쟁력을 높이기 위한 정부의 특단의 대책이 시급해졌다고 입을 모았다. 가장 우선적..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12246345",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "AI비서가 같은 민원전화 3번 걸면 끊는다",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2026-12-31 02:48",
-      "summary1": "AI비서가 같은 민원전화 3번 걸면 끊는다",
-      "summary2": "정부가 공공기관에서 인공지능(AI) 비서를 상대하는 민원 상담사들을 보호하기 위해 첫 정부 지침을 내놨다. 앞으로 공공기관 콜센터 상담사는 AI 비서가 같은 민원으로 전화를 걸면 ..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12246342",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 29,
       "title": "1조넘는 빅딜 19건 … M&A 최대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,7 +468,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -436,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "골드만,JPMorgan 중국 주식 전망 오판…2027년 반등 가능성? - BeInCrypto",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -452,7 +500,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "뉴욕｜뉴욕증시 차트 개선…월가 \"내년 아직 안심 일러\" - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -468,7 +516,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "뉴욕｜톰 리 \"내년 연준 덜 매파\"…S&P 8,900 전망 - OBC 뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +532,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합 - OBC 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -500,7 +548,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -516,7 +564,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -528,54 +576,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026123023077",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 22:37",
-      "summary1": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123022647",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2026-12-30 22:00",
-      "summary1": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123015636",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2026-12-30 21:46",
-      "summary1": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123022227",
       "related_tickers": [],
       "scraped": false
     }
