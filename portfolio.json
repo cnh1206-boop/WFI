@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:01 KST",
+  "updated_at": "2026-12-31 11:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -167,11 +167,11 @@
       "region": "홍콩",
       "ticker": "^HSI",
       "market": "INDEX",
-      "price": 22496.0898,
-      "change": 112.5391,
-      "change_percent": 0.5028,
+      "price": 22629.5,
+      "change": 133.4102,
+      "change_percent": 0.593,
       "currency": "POINTS",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-31",
       "flow": {
         "type": "INDEX",
         "latest_volume": 0,
