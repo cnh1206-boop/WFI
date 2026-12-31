@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:01 KST",
+  "updated_at": "2027-01-01 08:01 KST",
   "articles": [
     {
       "id": 1,
@@ -67,54 +67,171 @@
     },
     {
       "id": 5,
-      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+      "title": "Trump hikes Canada auto tariffs to 35%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2027-01-01 06:43",
-      "summary1": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-      "summary2": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "date": "2027-01-01 07:42",
+      "summary1": "Trump hikes Canada auto tariffs to 35%",
+      "summary2": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "source_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 6,
-      "title": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
+      "title": "'성장의 과실' 분배 나선 李대통령…집권 3년 차 경제개혁 골든타임",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
       "media": "연합인포맥스",
-      "date": "2027-01-01 06:27",
-      "summary1": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
-      "summary2": "올해 마지막 거래일인 31일(현지시간) 뉴욕증시의 3대 주가지수가 나흘 연속 동반 하락했다. 이란 긴장과 구리 관세가 물가 우려를 키웠고 인공지능(AI) 악재까지 겹쳤다.스탠더드앤드푸어스(S&P) 500지수는 2015년 이후 가장 부진한 연말 마지막 거래일을 보냈고, 9~12월 4개월 연속 하락이라는 1941년 이후 첫 기록도 남겼다. 3대 지수 모두 연간으로는 올랐지만(다우 +3.03%, S&P 500 +6.14%, 나스닥 +5.38%) 2022년 이후 상승폭이 가장 작았다.뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는",
+      "date": "2027-01-01 07:41",
+      "summary1": "'성장의 과실' 분배 나선 李대통령…집권 3년 차 경제개혁 골든타임",
+      "summary2": "집권 3년 차를 맞은 이재명 대통령이 경제정책의 무게중심을 국민의 실질소득 개선과 양극화 완화로 확장한다.지난해 경제성장률과 수출 등 거시경제 지표에서 거둔 성과를 발판 삼아 성장의 과실이 국민의 삶으로 전달되는 경제 구조를 구축하겠다는 청사진이다.전국 단위 선거가 없는 올해는 이 대통령이 자신의 국정 철학을 구체적인 정책으로 구현할 적기다.다만 각종 개혁에 수반되는 정책 저항과 정무적 불확실성, 내년 총선을 앞둔 정치권의 역학관계 변화 등을 고려하면 실질적인 경제개혁의 골든타임은 올해 상반기가 될 가능성이 크다.◇ 성장률 넘어",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452163",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452168",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 7,
-      "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 06:18",
-      "summary1": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-      "summary2": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+      "title": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까 - 포커스온경제",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "포커스온경제",
+      "date": "2027-01-01 07:35",
+      "summary1": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까 - 포커스온경제",
+      "summary2": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까 포커스온경제",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUnd0ZGc3V2ZEQU1vTEtyd3QtcHBuRDV6THJOdGtzcGVBU2pFeGlpVll1OGpRbFZod0R0X0p5R1FadXNoSm5OS3B2azlqZ1M2N2JqUm5UWTNFbjY0MThZ?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
       "scraped": false
     },
     {
       "id": 8,
+      "title": "머스크 자산 1260조원…세계 최고 부자와 2위 격차는? - 핀포인트뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "핀포인트뉴스",
+      "date": "2027-01-01 07:35",
+      "summary1": "머스크 자산 1260조원…세계 최고 부자와 2위 격차는? - 핀포인트뉴스",
+      "summary2": "머스크 자산 1260조원…세계 최고 부자와 2위 격차는? 핀포인트뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vb29BVTFEZ1JyZ0lGSDJFaVJPZnBVTi15b29qckhFUTk4Z3FXZmw4U3ZPSEVYRmczNHd4RWZOMThQZmtrclNxZEJuU1kzNW5hQ2xBVXM1Z3NhT1FUZk82U01pOVdXdVlnSkRLY2ZlTkp5UWM?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "李대통령 \"양극화는 사회적 재난…과잉 대응 없다는 각오로 모든 역량 투입\"",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 07:34",
+      "summary1": "李대통령 \"양극화는 사회적 재난…과잉 대응 없다는 각오로 모든 역량 투입\"",
+      "summary2": "이재명 대통령이 집권 3년 차를 맞아 양극화 완화를 국정 운영의 핵심 과제로 제시했다.반도체와 인공지능(AI) 등 첨단산업을 중심으로 이뤄낸 거시경제적 성과를 국민의 실질소득 증가로 연결하고, 성장할수록 격차가 확대되는 이른바 'K자형 성장'의 구조적 전환에 나서겠다는 복안이다.이 대통령은 1일 발표한 신년사에서 \"양극화는 단지 경제적 격차의 문제가 아니다\"라며 \"공동체의 존립을 위협하는 사회적 재난이자, 개인의 노력만으로는 결코 극복할 수 없는 구조적 재난\"이라고 진단했다.그러면서 \"국가적 재난 앞에 과잉 대응이란 없다는 각오로",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452167",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 07:05",
+      "summary1": "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+      "summary2": "국제유가가 급등했다. 도널드 트럼프 미국 행정부가 이란에 대한 공습 재개 여부를 검토한 부분이 급격한 매수세를 촉발했다. 예멘 후티 반군의 사우디아라비아 수도 리야드 미사일 위협까지 겹치며 공급 불안이 커졌다.31일(미국 동부시간) 뉴욕상업거래소에서 2월 인도분 서부텍사스산원유(WTI)는 전장 대비 4.51달러(5.91%) 오른 배럴당 80.87달러에 거래를 마쳤다.글로벌 벤치마크인 브렌트유 3월물은 전장 대비 6.01달러(7.13%) 상승한 배럴당 90.33달러에 장을 끝냈다.WTI는 이날 아시아 거래 시간대부터 오름폭을 키우며",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452166",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 07:02",
+      "summary1": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리",
+      "summary2": "2026년 마지막 거래일 미국 국채가격은 일제히 급락했다. 30년물의 약세가 상대적으로 덜한 편이었다.도널드 트럼프 미국 대통령의 이란 공격 재개 검토와 정제 구리 관세 부과 결정이 한꺼번에 국채시장을 강타했다. 글로벌 벤치마크인 10년물 금리는 25년 만에 처음으로 5.0% 선 위에서 한 해를 마무리했다.연합인포맥스의 해외금리 일중 화면(화면번호 6532)에 따르면 31일(미국 동부시간) 오후 2시 현재 뉴욕 채권시장에서 10년물 국채금리는 전 거래일 오후 3시 기준가 대비 15.30bp 급등한 5.2090%에 거래됐다. 이날",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "올해 달라진 기내 배터리 규정…100Wh 이하 2개 제한",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 07:00",
+      "summary1": "올해 달라진 기내 배터리 규정…100Wh 이하 2개 제한",
+      "summary2": "2027년 새해를 맞아 항공기 탑승 시 보조배터리 기내 반입 및 보관 규정이 대폭 강화되면서 승객들의 주의가 요구된다.1일 대한항공[003490]에 따르면 올해부터 승객과 항공기의 안전을 위해 보조배터리 기내 휴대 및 보관 지침이 한층 강화돼 적용된다. 대한항공 공지에 따라 보조배터리는 용량이 100Wh 이하인 제품에 한해 1인당 최대 2개까지만 기내 반입이 허용된다.100Wh를 초과하는 대용량 보조배터리는 반입할 수 없다. 아울러 운항 중 기내에서 보조배터리를 사용해 기기를 작동하거나 배터리 자체를 충전하는 모든 행위가 금지된다",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452164",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 - 제민일보",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "미국",
+      "media": "제민일보",
+      "date": "2027-01-01 06:53",
+      "summary1": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 - 제민일보",
+      "summary2": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 제민일보",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hdlJfNHplV0VSaFVDdDJrclY4VURLdVFYTlJYTzlMWXBhS0YtMXd0M0ZWem5NdU16Q0lkOXU2WXo4dHEydWo2elFtVjgyMjNQYzRuVDd5bktIV1czNXBJTk8zX09oZUk?oc=5",
+      "related_tickers": [
+        "IONQ"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승 - 블록미디어",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "블록미디어",
+      "date": "2027-01-01 06:51",
+      "summary1": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승 - 블록미디어",
+      "summary2": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승 블록미디어",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4Mm41MDUtVGRuUlhESzE3OGJ2TXFmYlNXMmJCOVR1cWVkdDhwWk00ZUZNdXh6YXFDc3VtMHloQk1kQTh3T3JiMlJDWHlscHdwMk96T3h3d1I?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,23 +247,7 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "[뉴욕증시-1보] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 06:07",
-      "summary1": "[뉴욕증시-1보] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
-      "summary2": "올해 마지막 거래일인 31일(현지시간) 뉴욕증시의 3대 주가지수가 나흘 연속 동반 하락했다. 이란 긴장과 구리 관세가 물가 우려를 키웠고 인공지능(AI) 악재까지 겹쳤다.뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 441.73포인트(0.88%) 내린 49,520.78에 마감했다.스탠더드앤드푸어스(S&P) 500지수는 65.83포인트(0.90%) 하락한 7,265.61, 나스닥 종합지수는 236.65포인트(0.96%) 밀린 24,493.17에 장을 마쳤다.필라델피아 반도체지수는 전장보다 1.60% 내리며 사흘째 약",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452162",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 16,
       "title": "한국 AI 투자, 미국의 161분의 1…벌어지는 AI 격차 - 뉴스핌",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +263,23 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 17,
+      "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 06:03",
+      "summary1": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "summary2": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\" - 연합뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,55 +295,7 @@
       "scraped": false
     },
     {
-      "id": 12,
-      "title": "[2027 신년사] 김성환 기후장관 \"12차 전기본, 재생에너지·원전 조화\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 06:00",
-      "summary1": "[2027 신년사] 김성환 기후장관 \"12차 전기본, 재생에너지·원전 조화\"",
-      "summary2": "김성환 기후에너지환경부 장관은 \"곧 내놓을 제12차 전력수급기본계획(전기본)에는 재생에너지와 원전이 조화를 이루며 늘어나는 전력수요와 2040년 석탄발전 폐지를 함께 감당할 책임 있는 해법을 담겠다\"고 밝혔다.김 장관은 1일 신년사에서 \"재생에너지 대보급으로 에너지 대전환을 가속화하겠다\"며 이같이 말했다.김 장관은 올해 중점 추진 과제로 재생에너지 기반의 에너지 대전환과 사회 전반의 탈탄소 구조 전환, 자원순환 기반 녹색경제, 국민의 생명과 안전 보호 등 네 가지를 제시했다.그는 \"에너지 대전환은 필요한 에너지를 우리 힘으로 안정",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452161",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "[2027 미래산업 생존 경쟁上] 절대 강자는 없다…삼성·SK, HBM 왕좌 놓고 진검승부 - www.ebn.co.kr",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "www.ebn.co.kr",
-      "date": "2027-01-01 06:00",
-      "summary1": "[2027 미래산업 생존 경쟁上] 절대 강자는 없다…삼성·SK, HBM 왕좌 놓고 진검승부 - www.ebn.co.kr",
-      "summary2": "[2027 미래산업 생존 경쟁上] 절대 강자는 없다…삼성·SK, HBM 왕좌 놓고 진검승부 www.ebn.co.kr",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWG5pbGFmZTJBLUloQVZ4bVp0UHhEMU9Qdy1EY0FvMDEwVm5jZ2pud25lT3h3dDVJZnJJN3hJUFBydC0xbEo3UHIzOU1SUnFaZGZrMFZMT2tlaXdaTVJoTWxIVWRubHRn?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "반도체만 맑은 '2027 산업기상도'…中 추격·美 압박 '리스크' - 노컷뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "노컷뉴스",
-      "date": "2027-01-01 06:00",
-      "summary1": "반도체만 맑은 '2027 산업기상도'…中 추격·美 압박 '리스크' - 노컷뉴스",
-      "summary2": "반도체만 맑은 '2027 산업기상도'…中 추격·美 압박 '리스크' 노컷뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ER28xS2N1b1BVODdYX2pDOVowcWxaajVraDRsbjIxTlBWM2c4N2czZmNGYXRrSEpmTDhXNE1aeWIxRGdFbHZVYWlCdlZqSU1XZkk3UmVMbVhsamdFczBGOTln?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 19,
       "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,7 +311,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "IonQ Has Fallen 27% This Year. What Will It Take to Get Back to $44? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -260,7 +329,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 21,
       "title": "美 10년물 국채금리 2026년 마지막 날 급등 마감…연간 2022년 이후 최대 상승 - 뉴스핌",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -276,7 +345,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 22,
       "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -292,7 +361,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 23,
       "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -308,23 +377,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "트럼프 관세에 美 구리선물, 한때 18% 급등…방심하다 '허 찔려'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 05:22",
-      "summary1": "트럼프 관세에 美 구리선물, 한때 18% 급등…방심하다 '허 찔려'",
-      "summary2": "도널드 트럼프 미국 대통령이 수입 정제 구리에 새해 1월 1일부터 15%의 관세를 부과하기로 결정하자 미국에서 거래되는 구리 선물가격이 급등했다.31일(미국 동부시간) 오후 1시 3분께 시카고파생상품거래소그룹(CME) 산하 금속선물거래소 코멕스(COMEX)에서 2027년 3월 인도분 구리 선물(HGH7)은 전장 결제가 5.4795달러 대비 0.5495달러(10.03%) 높은 파운드당 6.0290달러에 거래됐다.글로벌 벤치마크 역할을 하는 런던금속거래소(LME) 기준인 톤당 가격으로 환산하면 약 13,292달러 수준이다.COMEX",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452160",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 24,
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -340,7 +393,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "미국 10년물 국채 금리 5.19%로 급등 - KBS 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -356,23 +409,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리 - KB Think",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "KB Think",
-      "date": "2027-01-01 05:02",
-      "summary1": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리 - KB Think",
-      "summary2": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리 KB Think",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nUnFRYk9FdmhKZ29ZMkVFcmRRRmZVSEhob2t4bU1uX092ZlM1UXp6ZDE4RGpKdExCckNJZkhhTDFhRFROQUxGeGxwODZ3VXJrNjE4YURfZmJhUEVlMWNNQzB1TnQ4cVpLQ2RuWGc5el9Edw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 26,
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -388,7 +425,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "SK하이닉스, ASML 장비 추가로 70억 달러 주문, 올해 총 150억 달러 규모. 마이크론의 공급 부족 이야기는 더욱 힘들어졌다 - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -406,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -422,23 +459,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "잘 나가던 앤트로픽 '세밑 날벼락'…장중 6%대 급락에 무슨 일",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 04:10",
-      "summary1": "잘 나가던 앤트로픽 '세밑 날벼락'…장중 6%대 급락에 무슨 일",
-      "summary2": "올해 마지막 거래일을 맞은 인공지능(AI) 기업 앤트로픽(NAS:ANT)이 장중 6%대 급락세를 나타내고 있다. 개발 속도 둔화 우려와 경쟁사 추격, 개인정보 집단소송이 한꺼번에 투심을 흔들었다.31일(현지시간) 연합인포맥스 종목현재가(화면번호 7219)에 따르면 미 동부시간 오후 1시 36분 현재 앤트로픽은 전장보다 9.77달러(6.37%) 내린 143.60달러에 거래됐다. 오후 12시 36분쯤에는 141.97달러로 밀리며 낙폭을 7.43%까지 키우기도 했다. 같은 시각 1.5% 내외인 스탠더드앤드푸어스(S&P) 500지수와 나",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452159",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 29,
       "title": "미 국채금리 11일째 상승…비트코인 내년 1월 시험대 - 블록미디어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -454,7 +475,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "[전망 2027·배터리 지형도③]LG엔솔·삼성SDI·SK온 ESS 반등, 중국보다 3배 높은 미국 원가가 관문 - 글로벌이코노믹",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -470,7 +491,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -486,7 +507,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -502,7 +523,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "[오늘의 경제뉴스] 새해 코스피 7,500이냐 4,000이냐…반등 좌우 3대 변수 - 뉴스버스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -518,7 +539,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "“생활비 월 78만원 줄어 좋아했더니”…자녀 떠난 집 저축액은 32% ‘뚝’ [데이터로 읽는 머니 무브]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -534,7 +555,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "Anthropic의 최근 주가 7.2% 하락, 그 배경은? - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -552,7 +573,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -564,22 +585,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12247199",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "[표] 외국환율고시표",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2027-01-01 02:08",
-      "summary1": "[표] 외국환율고시표",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12247191",
       "related_tickers": [],
       "scraped": false
     }
