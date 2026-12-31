@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-01 02:00 KST",
+  "updated_at": "2027-01-01 03:00 KST",
   "articles": [
     {
       "id": 1,
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-01 03:01",
+      "summary1": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "summary2": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +34,71 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-01 03:00",
+      "summary1": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-01 02:57",
+      "summary1": "Want to work less but not ready to retire? Here’s how to make the shift.",
+      "summary2": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "Stocks making the biggest moves midday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 02:51",
+      "summary1": "Stocks making the biggest moves midday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-01 02:45",
+      "summary1": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "summary2": "“I don’t like the idea of him being retired while I’m still working.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "“생활비 월 78만원 줄어 좋아했더니”…자녀 떠난 집 저축액은 32% ‘뚝’ [데이터로 읽는 머니 무브]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +114,87 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 8,
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 02:37",
+      "summary1": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "summary2": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 02:33",
+      "summary1": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+      "summary2": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-01 02:30",
+      "summary1": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "summary2": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 02:27",
+      "summary1": "달러-원 환율, 1,327.40원으로 야간거래 마감",
+      "summary2": "31일 외환시장에서 달러-원 환율이 1,327.40원으로 야간거래를 마감했다.이날 달러-원 환율은 오후 3시 30분경 전장 대비 7.10원 하락한 1,325.90원에 정규장 거래를 마쳤다.달러인덱스는 지난해 3월 이후 처음으로 107선을 웃돌았으나, 연말 수출업체 네고 물량이 꾸준히 출회하면서 달러-원 환율은 오히려 하락했다.국내 주식시장, 장내 채권시장, 국채선물, 통화선물시장이 휴장한 데다 연말 시장 참가자들의 북클로징으로 호가가 얇아지면서 네고 물량의 영향력이 강했다.런던장에서는 달러-원 환율이 1,332.30원까지 낙폭을",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452155",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "美 30년 만기 주택담보대출 금리 7.25%로 상승…전년 대비 1.1%p↑ - 블루밍비트",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "블루밍비트",
+      "date": "2027-01-01 02:11",
+      "summary1": "美 30년 만기 주택담보대출 금리 7.25%로 상승…전년 대비 1.1%p↑ - 블루밍비트",
+      "summary2": "美 30년 만기 주택담보대출 금리 7.25%로 상승…전년 대비 1.1%p↑ 블루밍비트",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mdVAzekNudldrQkg0UWd3c21HeGRiMUdIb2Q0M0lOcmVqR2stOVI3SmVLTHNoZWVfVk5meFQxOFlEdlduQ0JWSVBNdTM3dS0x?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
       "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 14,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 15,
       "title": "[표] 당좌거래정지",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,29 +242,13 @@
       "scraped": false
     },
     {
-      "id": 6,
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 01:59",
-      "summary1": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "summary2": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
+      "id": 16,
       "title": "Copper prices surge as Trump puts 15% tariff on refined product",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2027-01-01 01:59",
+      "date": "2027-01-01 02:08",
       "summary1": "Copper prices surge as Trump puts 15% tariff on refined product",
       "summary2": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
@@ -114,39 +258,23 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
+      "id": 17,
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "CNBC Top News",
-      "date": "2027-01-01 01:58",
-      "summary1": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
-      "summary2": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "date": "2027-01-01 02:03",
+      "summary1": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "summary2": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "source_url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 01:56",
-      "summary1": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "summary2": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 10,
+      "id": 18,
       "title": "'백상 주관' HLL중앙, 하이브가 품는다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,87 +290,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 01:52",
-      "summary1": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "summary2": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
-      "title": "Three big things that will shape the U.S. economy in 2027",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 01:52",
-      "summary1": "Three big things that will shape the U.S. economy in 2027",
-      "summary2": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 13,
-      "title": "Why wealth advisers scrambled to get clients into a strategy that books losses on purpose",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 01:47",
-      "summary1": "Why wealth advisers scrambled to get clients into a strategy that books losses on purpose",
-      "summary2": "A hot new financial product supercharges tax-loss harvesting.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 01:43",
-      "summary1": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "summary2": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 01:30",
-      "summary1": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "summary2": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 16,
+      "id": 19,
       "title": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -258,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 20,
       "title": "김명식 임피리얼대 교수, 英훈장 수훈",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 21,
       "title": "미 달러화 강세…이란 타격 검토에 DXY 107선 안착",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 22,
       "title": "美 10년물 금리 5.1% 돌파…26년 만에 최고 연말 금리 눈앞 - 파이낸셜뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "美 주간 신규 실업보험 청구 18만8천건…시장 전망치 상회 (상보)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,23 +370,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 00:37",
-      "summary1": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-      "summary2": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 24,
       "title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까 - 조선일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -354,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -370,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의도\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -386,23 +418,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "[2027 신년사] 배경훈 부총리 \"2027년, 보안 특화 AI 신속 개발\"",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 00:00",
-      "summary1": "[2027 신년사] 배경훈 부총리 \"2027년, 보안 특화 AI 신속 개발\"",
-      "summary2": "배경훈 부총리 겸 과학기술정보통신부 장관이 내년 보안 특화 인공지능(AI) 모델을 신속하게 개발하겠다고 밝혔다.배 부총리는 1일 신년사를 통해 \"AI 활용이 확산할수록 커지는 보안 위협에 선제적으로 대응해 우리 기술로 만든 보안 특화 AI 모델을 신속하게 개발하도록 하겠다\"고 강조했다.글로벌 선도 모델과 어깨를 나란히 할 프론티어 AI 개발 착수와 AI 인프라 확보, 피지컬 AI 핵심 기술 국산화도 내년 과기정통부의 주요 과제다.배 부총리는 \"민간의 적극적인 투자를 촉진하여 충분한 AI 인프라를 확보해 나가겠다\"며 \"피지컬 AI",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452150",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
+      "id": 27,
       "title": "['27 도약] 격변기 맞은 철강·항공·전선…새로운 성장 방정식은? - 더팩트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -418,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는 - 더팩트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -434,7 +450,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "[증시 2027 ①] 2026년엔 5천피, 올해는 어디까지? - IT조선",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -450,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "IONQ 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -468,7 +484,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -484,7 +500,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 - Investing.com 한국어",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -500,7 +516,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -516,7 +532,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "[인사] 한양증권",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -532,7 +548,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -548,7 +564,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -560,22 +576,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/2026123143307",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞 - 뉴스핌",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "뉴스핌",
-      "date": "2026-12-31 21:48",
-      "summary1": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞 - 뉴스핌",
-      "summary2": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞 뉴스핌",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VXJ4OEl5OHpxZ0VSdk43TndyVTlXQWUwcnhSRzlXNHVXU2loMWVTeFJGMDhwVE83OFhxVTJldVNiMXJOZHlGd3VpQlN1RVdYWmdwQ0J2UkVpX29t?oc=5",
       "related_tickers": [],
       "scraped": false
     }
