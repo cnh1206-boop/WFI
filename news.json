@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 23:00 KST",
+  "updated_at": "2027-01-01 00:00 KST",
   "articles": [
     {
       "id": 1,
@@ -99,6 +99,70 @@
     },
     {
       "id": 7,
+      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 23:46",
+      "summary1": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+      "summary2": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 23:43",
+      "summary1": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary2": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 23:38",
+      "summary1": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "summary2": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 23:30",
+      "summary1": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "summary2": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,23 +178,119 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "id": 12,
+      "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 22:55",
-      "summary1": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "summary2": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 23:28",
+      "summary1": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source_url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 13,
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 23:28",
+      "summary1": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "summary2": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 23:27",
+      "summary1": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "summary2": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "이란 외무 \"美 공격 시 지역 전체에 대한 위협…전쟁 철저히 대비 중\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 23:18",
+      "summary1": "이란 외무 \"美 공격 시 지역 전체에 대한 위협…전쟁 철저히 대비 중\"",
+      "summary2": "아바스 아라그치 이란 외무장관은 미국이 이란을 공격한다면 이는 지역 전체에 대한 위협이라면서 이란이 전쟁을 어느 때보다 철저히 대비하고 있다고 경고했다.31일(현지시간) 이란 반관영 매체 타스님 통신에 따르면 아라그치 장관은 미국과 이스라엘의 공격으로 전쟁이 시작된 지난 2월 28일 공습을 받은 이란 남부 미나브의 초등학교 앞에서 기자회견을 하며 이같이 말했다.그는 \"적들은 이 장소에서 무고한 미나브 어린이들의 목소리를 잠재웠지만 자신들의 목표는 달성하지 못했다\"면서 \"이란은 문명적 뿌리와 국민의 의지로 위협과 음모를 극복해 나갈",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452147",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 23:07",
+      "summary1": "Our top 10 things to watch in the stock market Thursday",
+      "summary2": "Stocks are pointing to a lower open, while oil and copper prices are spiking.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 - Investing.com 한국어",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "Investing.com 한국어",
+      "date": "2026-12-31 23:07",
+      "summary1": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 - Investing.com 한국어",
+      "summary2": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 Investing.com 한국어",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dFR1Q0pmZzhpNkVkckdGOFdicE91Q1ZKaXBlMUlvZDRSZDMyVTBzRkxieVV6RzJoV05BZHVVdjFIbTlUVjJRNUI4YUNuZmFBWEJKeTBSUC1NTjBuV0p5SXZaTkVEa1U?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 18,
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2026-12-31 23:00",
+      "summary1": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "summary2": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 19,
       "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 20,
       "title": "[인사] 한양증권",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,23 +322,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 22:30",
-      "summary1": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "summary2": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 21,
       "title": "Nike: Just buy it — for less, says Mike Khouw",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,39 +338,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 22:15",
-      "summary1": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 22:15",
-      "summary1": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-      "summary2": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 22,
       "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,23 +354,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 22:11",
-      "summary1": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "summary2": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 23,
       "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,23 +370,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 22:02",
-      "summary1": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "summary2": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
+      "id": 24,
       "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞 - 뉴스핌",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,23 +386,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2026-12-31 21:48",
-      "summary1": "The unlikely driver of value stocks’ dramatic outperformance this year",
-      "summary2": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 25,
       "title": "\"올해는 나쁜 해였어요\"…새해 소망 물었더니 '깜짝'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,39 +402,7 @@
       "scraped": false
     },
     {
-      "id": 22,
-      "title": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 21:31",
-      "summary1": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-      "summary2": "Follow along as CNBC highlights the biggest moves of the day.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 23,
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2026-12-31 21:29",
-      "summary1": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "summary2": "Iran said on Thursday that it was ready for a return to open warfare after President Donald Trump reportedly met top security officials to discuss next steps.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 26,
       "title": "4년 연속 '통일' 강조한 시진핑…올해 신년사서 빠진 표현은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -386,7 +418,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "새해 앞두고 3404명 가족 품으로…러·우크라 최대 규모 포로 교환",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -402,7 +434,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "지방세기본법·지방세법, 여야 막판 합의로 국회 본회의 통과",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -418,7 +450,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "다시 '7천피' 간다는데…투자 고수들의 전망은 달랐다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -434,7 +466,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "[속보] 시진핑 \"中경제, 압박속에서도 성장…강한 활력·회복력 보여\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -450,7 +482,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "비트코인, 1월 평균 수익률 8.68%… 역사적 데이터 살펴보니 - 민심뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -466,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] - 에너지경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -482,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "두산퓨얼셀 투자분석 2026. 12. 30 - 주달",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -502,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "(공시) 두산퓨얼셀, 공급계약 약 310억원 체결 - 한국투데이",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -522,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "[亞증시-종합] 中·홍콩, 부양책에↑…대만↓·일본 휴장",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -538,7 +570,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "[채권-마감] 국고 3년 3.511%로 마감…1년 새 55.8bp↑",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -550,38 +582,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452144",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 18:40",
-      "summary1": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
-      "summary2": "달러-원 환율이 올해 마지막 거래일 수출업체들의 막바지 네고 물량에 밀려 1,320원대 중반으로 하락했다.글로벌 달러 강세에도 시장 유동성이 크게 위축된 가운데 오후 들어 달러 매도 물량이 집중되자 낙폭이 확대됐다.31일 서울 외환시장에서 달러-원 환율은 오후 3시 30분 현재 전일 서울장 종가(1,333.00원) 대비 7.10원 하락한 1,325.90원에 거래됐다.전년 종가 대비로는 113.10원(7.86%) 내린 수준이다.이날 뉴욕장 종가(1,336.30원) 대비로는 10.40원 내렸다.달러-원은 매파적인 12월 연방공개시장위",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452143",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "FX스와프, 연말 한산한 거래 속 막판 공방에 혼조",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 18:24",
-      "summary1": "FX스와프, 연말 한산한 거래 속 막판 공방에 혼조",
-      "summary2": "외환(FX) 스와프포인트가 연말 종가를 둘러싼 매수·매도 공방에 혼조세를 보였다.31일 외화자금시장에서 1년 만기 FX스와프포인트는 시초가 대비 0.10원 하락한 마이너스(-) 16.20원에 마감했다.6개월물은 시초가 대비 0.10원 상승한 -7.90원, 3개월물은 시초가보다 0.05원 오른 -3.80원에 거래를 마쳤다.1개월물은 시초가와 비교해 0.25원 하락한 -1.45원에 마감했다.초단기물인 오버나이트(O/N)는 오후 4시 무렵 -0.150원, 탐넥(T/N·tomorrow and next)은 -0.060원을 나타냈다.올해 마",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452142",
       "related_tickers": [],
       "scraped": false
     }
