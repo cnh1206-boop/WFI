@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:00 KST",
+  "updated_at": "2026-12-31 18:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -188,14 +188,14 @@
       "ticker": "^STOXX50E",
       "market": "INDEX",
       "price": 6311.3198,
-      "change": 14.4399,
-      "change_percent": 0.2293,
+      "change": 0.0,
+      "change_percent": 0.0,
       "currency": "POINTS",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 8902500,
-        "volume_ratio_20d": 45.3
+        "latest_volume": 0,
+        "volume_ratio_20d": 0.0
       },
       "short_selling": null,
       "credit_balance": null,
