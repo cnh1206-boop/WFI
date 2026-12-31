@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 18:00 KST",
+  "updated_at": "2026-12-31 19:00 KST",
   "articles": [
     {
       "id": 1,
@@ -163,6 +163,102 @@
     },
     {
       "id": 11,
+      "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2026-12-31 18:59",
+      "summary1": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+      "summary2": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "[亞증시-종합] 中·홍콩, 부양책에↑…대만↓·일본 휴장",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 18:45",
+      "summary1": "[亞증시-종합] 中·홍콩, 부양책에↑…대만↓·일본 휴장",
+      "summary2": "31일 아시아 증시는 중국과 홍콩 등 중화권 증시가 중국 당국의 증시 부양책으로 강세흐름을 보였다.대만 증시는 하락했으며, 홍콩 증시는 오전장만 운영됐고 일본 증시는 휴장했다.◇ 중국 = 주요 증시는 중국 당국의 증시 부양책에 국유기업들이 주식 매입을 확대하기로 하면서 상승세로 올해 거래를 마쳤다.연합인포맥스 세계주가지수(화면번호 6511)에 따르면 이날 상하이종합지수는 전장 대비 27.40포인트(0.76%) 상승한 3,610.97에 마감했다.선전종합지수는 전장 대비 35.98포인트(1.84%) 오른 1,989.35로 장을 마쳤다",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452145",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "[채권-마감] 국고 3년 3.511%로 마감…1년 새 55.8bp↑",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 18:43",
+      "summary1": "[채권-마감] 국고 3년 3.511%로 마감…1년 새 55.8bp↑",
+      "summary2": "올해 마지막 거래일인 31일 국고채 금리가 장외시장에서 제자리걸음을 걸었다.31일 금융투자협회에 따르면 국고채 3년 최종호가 수익률은 3.511%로 전장과 같았다. 10년물은 3.681%였다.3년물은 1년 전인 지난해 12월 31일(2.953%) 보다 55.8bp 상승했다 10년물은 1년 전 3.385%에서 29.6bp 올랐다.올해 3년물 연고점(최종호가수익률 기준)은 4.119%, 연저점은 1월 7일 기록한 2.919%였다.10년물의 경우 연고점은 4.6%, 연저점은 1월 8일 기록한 3.341%였다.이날 거래소가 문을 닫으면서",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452144",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 18:40",
+      "summary1": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
+      "summary2": "달러-원 환율이 올해 마지막 거래일 수출업체들의 막바지 네고 물량에 밀려 1,320원대 중반으로 하락했다.글로벌 달러 강세에도 시장 유동성이 크게 위축된 가운데 오후 들어 달러 매도 물량이 집중되자 낙폭이 확대됐다.31일 서울 외환시장에서 달러-원 환율은 오후 3시 30분 현재 전일 서울장 종가(1,333.00원) 대비 7.10원 하락한 1,325.90원에 거래됐다.전년 종가 대비로는 113.10원(7.86%) 내린 수준이다.이날 뉴욕장 종가(1,336.30원) 대비로는 10.40원 내렸다.달러-원은 매파적인 12월 연방공개시장위",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452143",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "FX스와프, 연말 한산한 거래 속 막판 공방에 혼조",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 18:24",
+      "summary1": "FX스와프, 연말 한산한 거래 속 막판 공방에 혼조",
+      "summary2": "외환(FX) 스와프포인트가 연말 종가를 둘러싼 매수·매도 공방에 혼조세를 보였다.31일 외화자금시장에서 1년 만기 FX스와프포인트는 시초가 대비 0.10원 하락한 마이너스(-) 16.20원에 마감했다.6개월물은 시초가 대비 0.10원 상승한 -7.90원, 3개월물은 시초가보다 0.05원 오른 -3.80원에 거래를 마쳤다.1개월물은 시초가와 비교해 0.25원 하락한 -1.45원에 마감했다.초단기물인 오버나이트(O/N)는 오후 4시 무렵 -0.150원, 탐넥(T/N·tomorrow and next)은 -0.060원을 나타냈다.올해 마",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452142",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "[중국증시-마감] 당국 증시 부양책에 상승",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2026-12-31 18:23",
+      "summary1": "[중국증시-마감] 당국 증시 부양책에 상승",
+      "summary2": "31일 중국 주요 증시는 중국 당국의 증시 부양책에 국유기업들이 주식 매입을 확대하기로 하면서 상승세로 올해 거래를 마쳤다.연합인포맥스 세계주가지수(화면번호 6511)에 따르면 이날 상하이종합지수는 전장 대비 27.40포인트(0.76%) 상승한 3,610.97에 마감했다.선전종합지수는 전장 대비 35.98포인트(1.84%) 오른 1,989.35로 장을 마쳤다.상하이종합지수와 선전종합지수는 올해 각각 9.02%와 21.40% 하락했다.중국 당국이 국유기업들에 자국 증시 안정에 기여할 것을 촉구한 가운데 주요 국유 투자회사 두 곳이",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452141",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -178,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 18,
       "title": "日 여행 갔다가 맥주 한 잔 마셨는데…카드에 찍힌 '884만원'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 19,
       "title": "삼성전자·SK하이닉스, 2027년 주주환원 최대 360조 원대 전망 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -213,7 +309,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 20,
       "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -229,7 +325,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 21,
       "title": "\"인간은 너무 멍청\"…45분짜리 녹취에 난처해진 메타 AI 수장",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -245,23 +341,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "달러-원, 연말종가 1,325.90원…서울장 기준 전년비 113.10원↓",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 17:30",
-      "summary1": "달러-원, 연말종가 1,325.90원…서울장 기준 전년비 113.10원↓",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452135",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 22,
       "title": "AI 거품·나랏빚·패권 전쟁…세계경제 흔들 '회색 코뿔소' 덮친다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -277,7 +357,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 23,
       "title": "금 가격 2027년 상반기 전망: 하락 압력 지속될까? - 민심뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -293,7 +373,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 24,
       "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -309,39 +389,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[인사] KB국민카드",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 17:05",
-      "summary1": "[인사] KB국민카드",
-      "summary2": "◇신규 부장▲가맹점영업1부 정우철 ▲고객업무부 박재홍 ▲기업영업1부 황종기 ▲기업영업7부 강진호 ▲데이터개발부 배진우 ▲디지털서비스부 배재현 ▲디지털페이먼트부 신제춘 ▲상품운영부 변상필 ▲소비자보호부 서동일 ▲우수기업영업1부 정성룡 ▲정보보호부 엄정선 ▲제휴영업1부 기현수 ▲채널영업부 이화평 ▲할부금융영업부 안남준 ▲PA사업부 강민선※시행일자 : 2027년 1월 1일(서울=연합인포맥스)",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452134",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
-      "title": "상상인저축은행 매각 협상 해 넘긴다…아홉 번째 연기",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 17:04",
-      "summary1": "상상인저축은행 매각 협상 해 넘긴다…아홉 번째 연기",
-      "summary2": "상상인이 자회사 상상인저축은행의 매각 처분예정일자를 내달 말로 연기하기로 결정했다.매각 협상이 장기화하면서 거래 종결 시점은 결국 해를 넘기게 됐다.31일 금융감독원 전자공시시스템에 따르면 상상인은 상상인저축은행 지분 처분예정일자를 당초 이날에서 내달 31일로 변경했다고 공시했다.처분예정일자를 변경하는 것은 이번이 아홉 번째다.처분예정일자가 미뤄지면서 매각 일정도 더 늦춰지게 됐다.처분금액은 1천107억원으로 기존과 같다. 상상인저축은행이 주식매매계약(SPA) 체결 후 맺은 계약금은 처분금액의 10%인 110억7천만원이다. 남은",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452133",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 25,
       "title": "모건스탠리 \"연준, 내년 1·3·4월 금리 올릴 것\" - 블루밍비트",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -357,23 +405,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "[2027 신년사] 이형일 \"양극화 극복 정조준…격차 대물림 끊을 것\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 17:00",
-      "summary1": "[2027 신년사] 이형일 \"양극화 극복 정조준…격차 대물림 끊을 것\"",
-      "summary2": "이형일 부총리 겸 재정경제부 장관은 31일 \"가난의 대물림을 끊어낸 그 저력으로 이제 격차의 대물림을 끊어내겠다\"고 밝혔다.이 부총리는 이날 신년사에서 \"양극화 극복을 정조준하겠다\"며 이같이 말했다.이 부총리는 올해 수출 1조달러 돌파와 잠재성장률 반등, 성장률 3.8% 달성 전망, 1인당 국민소득 4만달러 시대 진입 등을 거론하며 우리 경제가 성장의 역사를 새로 썼다고 강조했다.그는 \"경제가 성장해야 하는 이유는 국민의 삶이 더 나아져야 하기 때문\"이라며 \"그러나 그간의 성과를 모두가 같은 온도로 느끼지는 못했다\"고 언급했다.이",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452132",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 24,
+      "id": 26,
       "title": "붉은 양의 해 \"양봉\"에 올라타세요",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -389,7 +421,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "쿠바 때린 트럼프, 연초부터 이란 공습 저울질",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -405,7 +437,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "매파 색 더 드러낸 Fed 의사록…장기채 10거래일째 상승 - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -421,7 +453,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "1월 수익률 '2등 업종'에 주목 [한경 프리미엄9 TODAY]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -437,7 +469,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "1억 넣고도 수익은 6.7만원…여기저기 찔러본 개미가 웃었다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -453,7 +485,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -469,7 +501,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "\"AI로 돈 버는 기업이 승자…자본 쟁탈전 더 격화\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -485,7 +517,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "\"AI로 돈 버는 기업이 승자…자본 쟁탈전 더 격화\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -501,7 +533,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "현지시간 30일 뉴욕증시 3대지수 일제히 하락 마감 [투자 노하우] - SBS Biz",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -517,7 +549,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "\"미래 성장산업 지원 늘리고 건전성 관리도 강화\" - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -533,23 +565,7 @@
       "scraped": false
     },
     {
-      "id": 34,
-      "title": "\"정부 GPU 지원 받을까\"…과기정통부, 산·학·연 과제 공모",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2026-12-31 16:28",
-      "summary1": "\"정부 GPU 지원 받을까\"…과기정통부, 산·학·연 과제 공모",
-      "summary2": "과학기술정보통신부가 산·학·연의 인공지능(AI) 연구·개발 등을 지원하기 위해 첨단 그래픽처리장치(GPU) 지원을 위한 과제 공모를 진행한다고 31일 밝혔다.과기정통부는 현장 수요에 대응하기 위해 2027년 첨단 GPU 1만장을 산·학·연에 배분할 계획이다. 이번 공모는 이 중 1천장에 해당하며, 정부 AI 사업 활용 전 단기 물량 2천장을 더해 진행된다.지원 대상 과제는 장기과제와 단기과제의 2개 트랙으로 나누어 선발하며, 장기과제(지원 규모 B300 744장)는 최대 12개월, 단기과제(지원 규모 B200 1천200장, H20",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452131",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
+      "id": 36,
       "title": "꺾이지 않는 AI 열풍에 반도체 호황 지속…성장률 4% 넘을 수도 - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -561,22 +577,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZ1drVmNZQXpHUlZFY1QwaElNZlhoUHBHRDNPYjVMUm5Ga2k2eFNoajc1ak9FUnlqWmZFTjRpOGFmTVVfSTIyei1NdFlHbVl5QlFQVXlGTUFrQQ?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "외국인 국채선물 4500계약 사들였다…국내 채권금리 하락 반전 - 핀포인트뉴스",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "핀포인트뉴스",
-      "date": "2026-12-31 15:45",
-      "summary1": "외국인 국채선물 4500계약 사들였다…국내 채권금리 하락 반전 - 핀포인트뉴스",
-      "summary2": "외국인 국채선물 4500계약 사들였다…국내 채권금리 하락 반전 핀포인트뉴스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MXZTdkxtT0FfNUpnTzIxLV9ESVhOT0xqTzdYZzNUS0RoV0JhTEd6SmxTUmRzN01YTzZHMEtxcTJxOUNGX3cyRzZ6Q1ZkNmowUTVQQ3hBbk1waEJNOFNUT2RPRDR1ckQtemJDWmNYN3Y2c0k?oc=5",
       "related_tickers": [],
       "scraped": false
     }
