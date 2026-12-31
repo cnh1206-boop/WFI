@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:00 KST",
+  "updated_at": "2026-12-31 14:00 KST",
   "indices": [
     {
       "name": "S&P 500",
@@ -14,8 +14,8 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 1974604000,
-        "volume_ratio_20d": 38.9
+        "latest_volume": 4120980000,
+        "volume_ratio_20d": 79.6
       },
       "short_selling": null,
       "credit_balance": null,
@@ -27,15 +27,15 @@
       "region": "미국",
       "ticker": "^IXIC",
       "market": "INDEX",
-      "price": 24729.8184,
-      "change": -206.5117,
-      "change_percent": -0.8282,
+      "price": 24729.8203,
+      "change": -206.5098,
+      "change_percent": -0.8281,
       "currency": "POINTS",
       "as_of": "2026-12-30",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 7001674000,
-        "volume_ratio_20d": 78.0
+        "latest_volume": 7900280000,
+        "volume_ratio_20d": 87.6
       },
       "short_selling": null,
       "credit_balance": null,
@@ -67,8 +67,8 @@
       "region": "미국",
       "ticker": "^SOX",
       "market": "INDEX",
-      "price": 9491.3506,
-      "change": -143.4492,
+      "price": 9491.3496,
+      "change": -143.4502,
       "change_percent": -1.4889,
       "currency": "POINTS",
       "as_of": "2026-12-30",
@@ -94,7 +94,7 @@
       "as_of": "2026-12-30",
       "flow": {
         "type": "INDEX",
-        "latest_volume": 366927464,
+        "latest_volume": 366920000,
         "volume_ratio_20d": 64.1
       },
       "short_selling": null,
@@ -167,9 +167,9 @@
       "region": "홍콩",
       "ticker": "^HSI",
       "market": "INDEX",
-      "price": 22665.4609,
-      "change": -58.3496,
-      "change_percent": -0.2568,
+      "price": 22773.4805,
+      "change": 49.6699,
+      "change_percent": 0.2186,
       "currency": "POINTS",
       "as_of": "2026-12-31",
       "flow": {
