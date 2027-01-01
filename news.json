@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 04:00 KST",
+  "updated_at": "2027-01-02 05:00 KST",
   "articles": [
     {
       "id": 1,
@@ -53,6 +53,22 @@
     },
     {
       "id": 4,
+      "title": "농민신문 - 농민신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "농민신문",
+      "date": "2027-01-02 03:14",
+      "summary1": "농민신문 - 농민신문",
+      "summary2": "농민신문 농민신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ubnRESjByYllvN2lXQUxNeTVoa2E0ZUhIYy15V0RST0RsaWJaTEtIaW9QczJLQ3E0aFhtR2p6Rjl2cXRtM25KbXd0a2dIaWlSd3c?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -68,7 +84,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -84,7 +100,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -100,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -116,7 +132,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "작년 수출 1조1931억달러 '세계 4강'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -148,7 +164,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -164,7 +180,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -180,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -196,7 +212,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -212,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -228,7 +244,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "애플·메타 웃고 엔비디아·테슬라 울고",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -248,7 +264,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 - 데일리25",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -267,7 +283,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -283,7 +299,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -299,7 +315,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -315,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -331,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -347,7 +363,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -363,7 +379,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -379,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "D-Wave Quantum Is Down 74% From Its January High. What Will It Take to Get Back to $32? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -397,7 +413,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "새해 첫날 이스라엘 공격에 가자지구서 최소 13명 사망",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -413,7 +429,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -429,7 +445,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -445,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -461,7 +477,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -480,7 +496,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -496,7 +512,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -514,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -530,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -546,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -562,7 +578,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -574,22 +590,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452193",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 15:28",
-      "summary1": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
-      "summary2": "마크 카니 캐나다 총리가 캐나다산 자동차와 부품 관세를 35%로 올리려는 미국의 계획을 부당하다고 비판하며 시행되면 주저 없이 조치에 나서겠다고 밝혔다.31일(현지시간) 캐나다 총리실에 따르면 카니 총리는 성명에서 \"이번 관세 조치는 전적으로 부당하며 미국·멕시코·캐나다무역협정(USMCA)에 따른 미국의 의무를 정면으로 위반한다\"고 말했다.그러면서 \"캐나다는 미국의 새 관세를 면밀히 검토하고 있으며, 시행되면 캐나다 근로자와 기업을 보호하기 위해 적절한 조치를 취하는 데 주저하지 않을 것\"이라고 경고했다.앞서 도널드 트럼프 미국",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452192",
       "related_tickers": [],
       "scraped": false
     }
