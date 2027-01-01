@@ -1,24 +1,8 @@
 {
-  "updated_at": "2027-01-01 19:00 KST",
+  "updated_at": "2027-01-01 20:00 KST",
   "articles": [
     {
       "id": 1,
-      "title": "메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야 [초기술강국 α 알파코리아]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2027-01-02 02:36",
-      "summary1": "메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야 [초기술강국 α 알파코리아]",
-      "summary2": "지난 한 해 한국의 경제 성적표는 신기록 행진 그 자체였다. 사상 최초 연간 수출 1조달러 돌파에 역대 최대 무역수지 흑자, 첫 글로벌 수출 4강까지 화려하기만 하다. 하지만 내부..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12247854",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 2,
       "title": "작년 수출 1조1931억달러 '세계 4강'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +18,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 4,
       "title": "박홍근 \"민생 살피지 않으면 계엄청산 의미 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -78,6 +62,22 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/economy/12247807",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "[금융 라운지] 올림픽공원서 신년행사 … 신한銀 남다른 이유",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2027-01-02 02:15",
+      "summary1": "[금융 라운지] 올림픽공원서 신년행사 … 신한銀 남다른 이유",
+      "summary2": "신한은행이 3년 만에 서울 올림픽공원으로 돌아온다. 재일동포 출자로 설립된 신한은행에 올림픽공원은 남다른 의미가 있는 곳이다. 1988년 서울올림픽을 앞두고 공원 조성에 재일동포 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12247808",
       "related_tickers": [],
       "scraped": false
     },
@@ -135,6 +135,22 @@
     },
     {
       "id": 9,
+      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 19:53",
+      "summary1": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "summary2": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
       "title": "유럽 새해맞이 폭죽 사고 잇따라…최소 4명 사망",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -150,7 +166,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "[포토] 가자지구 폐허에 그려진 새해 벽화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -166,7 +182,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "눈 하나로 먹고살던 마을인데 '초비상'…일본에 닥친 위기",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -182,7 +198,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "글로벌 국부펀드, 中 투자 4배 늘렸다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -198,7 +214,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -214,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "라울 카스트로, 美 공습 뒤 첫 성명 \"장애물 극복할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -230,7 +246,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -249,7 +265,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -265,7 +281,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -283,7 +299,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -299,7 +315,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -315,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -331,7 +347,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -347,7 +363,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -363,7 +379,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -379,7 +395,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -395,7 +411,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -411,7 +427,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] - 에너지경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -427,7 +443,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "모건스탠리 “美 연준, 2027년 1·3·4월 금리 0.25%포인트씩 인상 전망” - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -443,7 +459,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망 - 블록미디어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -459,7 +475,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" - 뉴스핌",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -479,7 +495,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "9년 소송 끝낸 SK 최태원⋯세계 '반도체 패권' 도전 - 엠투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -495,7 +511,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "[2027 전망-한국경제, 다음 한 수는?] AI에 달린 기상도…반도체·조선 ‘맑음’, 철강·화학 ‘흐림’ - ER 이코노믹리뷰",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -511,7 +527,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "박홍근 \"양극화 완화에 모든 역량 쏟아야…민생에 온전히 집중\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -523,22 +539,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452190",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
-      "title": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\" - 글로벌경제신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "글로벌경제신문",
-      "date": "2027-01-01 11:23",
-      "summary1": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\" - 글로벌경제신문",
-      "summary2": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\" 글로벌경제신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pQnVZMG1DNmhycXRuNlhFRTdWQ1pDRF9UY083WUIxRWFTcVI2bnVYMm1SR2pvSXVLMEp4aHdLQ1pjWDMycEFHdWdnbVhPVWhtdmFhQUZCdktkRzdBMEhQMm5WRUM4RXgzNWFaVtIBcEFVX3lxTE5EaTNsME14ZnhUSEdzNGctYWF0a0w1Z1ZmWF9SdmtnSkV4d1QwVWUyeUtYalUzS2QwUm5TbG5OV0pWdWI1SHRfdjVLN1NNSnQzN2RaMXBQTndWTGh2bTNyak1fYWg2d1ZVd2tMb3BhWDM?oc=5",
       "related_tickers": [],
       "scraped": false
     },
