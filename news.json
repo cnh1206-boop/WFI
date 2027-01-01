@@ -1,8 +1,40 @@
 {
-  "updated_at": "2027-01-01 13:01 KST",
+  "updated_at": "2027-01-01 14:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "김민석 K보너스 또 꺼냈다…“반도체 추가세수, 국민께 돌려드릴것”",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2027-01-01 22:35",
+      "summary1": "김민석 K보너스 또 꺼냈다…“반도체 추가세수, 국민께 돌려드릴것”",
+      "summary2": "신년인사회 새해 민생 구상 제시 “자영업 매출·청년 일자리에 온기”김민석 더불어민주당 대표가 새해 첫날 반도체 호황으로 더 걷힌 세금 일부를 국민에게 돌려주겠다고 밝혔다. 지난달부..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/politics/12247690",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
+      "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2027-01-01 22:08",
+      "summary1": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
+      "summary2": "어린시절 누리지 못했던 가정 환경 자녀에 물려주기 싫어 과도한 지출 “좋은 아빠 역할, 돈으로 증명했다” 韓도 은퇴자금 자녀교육·결혼비술 때문에 가산을 탕진한 무책임한 아버지가 싫..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12247683",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 3,
       "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -18,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "정기예금 한 달 만에 28조 ‘썰물’…개인은 맡겼지만 기업은 빼갔다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -50,23 +82,7 @@
       "scraped": false
     },
     {
-      "id": 4,
-      "title": "“새해엔 ‘예테크’로 목돈 만들어볼까”…청년 우대 적금 모아보니",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2027-01-01 18:00",
-      "summary1": "“새해엔 ‘예테크’로 목돈 만들어볼까”…청년 우대 적금 모아보니",
-      "summary2": "혜택 강화 청년미래적금 1분기 모집 청년이라면 누구나 무료 재무상담도고금리에 주식시장 변동성이 커진 시기에는 예·적금으로 안정적인 목돈을 마련하는 것이 유리할 수 있다. 특히 청년..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12247624",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 5,
+      "id": 6,
       "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -94,22 +110,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.mk.co.kr/news/stock/12247586",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 7,
-      "title": "은퇴 코앞인데 ‘한달 310만원’ 어디서 나오나…적정 생활비라는데",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2027-01-01 15:14",
-      "summary1": "은퇴 코앞인데 ‘한달 310만원’ 어디서 나오나…적정 생활비라는데",
-      "summary2": "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적정 생활비는 310만원인 것으로 나..",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12247571",
       "related_tickers": [],
       "scraped": false
     },
@@ -295,6 +295,22 @@
     },
     {
       "id": 19,
+      "title": "반도체 호황에 올해 3.5% 성장 전망…전통 주력산업과 격차 커진다 - 디지털데일리",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "디지털데일리",
+      "date": "2027-01-01 10:50",
+      "summary1": "반도체 호황에 올해 3.5% 성장 전망…전통 주력산업과 격차 커진다 - 디지털데일리",
+      "summary2": "반도체 호황에 올해 3.5% 성장 전망…전통 주력산업과 격차 커진다 디지털데일리",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuem8wSFJkNzJKUkUwYmdXWUtjbjZETUxyMGJ6UXN1RmxzYTIzTy1qTHFJeTZld2MtbURBUzlKMEFYbVZqUkpGSF82eTIxXy1RTUtHRldtSUQ1Z3JNYlNjcHRwUlo?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 20,
       "title": "한국 수출 1조1931억 달러 신기록…중·미·독 이어 세계 4위 눈앞 - OBC 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -310,7 +326,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "[2027 신년사] 김성수 SKB 사장 \"AI로 일하는 방식·사업구조 혁신\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -326,7 +342,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 - 중소기업신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -338,22 +354,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nX1hpZmpKczJVSXVDNU1nZkJ1QmVScXgzTnhQeGJUZE1faF8xVUNmb09Mc3h5RmhWNk9kOGhtN2gyOVI3SXhtWURRMER5SmxFX2d2cGw0c2YxVUZybkhHNHVadEJRNGdBamlyQnFn?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
-      "title": "빅테크들 AI 투자 2배로 늘린다 - 중소기업신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "중소기업신문",
-      "date": "2027-01-01 10:00",
-      "summary1": "빅테크들 AI 투자 2배로 늘린다 - 중소기업신문",
-      "summary2": "빅테크들 AI 투자 2배로 늘린다 중소기업신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vUFZaX2R1ZHpGRlFqazVTdm04cmpFSG5Ic01CZWd3OXpCRmc2dEV4bERlZC1XdkJWM0RpaEVlLUlrMlMwSlozTjRvdGkxR2ZaVGpJcF9fNEpXU2xvdG9kR0NOYzhmQllOWHZwLXdn?oc=5",
       "related_tickers": [],
       "scraped": false
     },
@@ -551,6 +551,22 @@
     },
     {
       "id": 35,
+      "title": "[美증시] 새해 S&P500 평균 컨센서스 15% 상승, 8400선...\"강세장 지속\" - 미디어펜",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "미디어펜",
+      "date": "2027-01-01 08:03",
+      "summary1": "[美증시] 새해 S&P500 평균 컨센서스 15% 상승, 8400선...\"강세장 지속\" - 미디어펜",
+      "summary2": "[美증시] 새해 S&P500 평균 컨센서스 15% 상승, 8400선...\"강세장 지속\" 미디어펜",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lZWFwN1B5ajZZNmFjb3dYNWNvZDJhcmxza2tZWk1rOXlVTGNlZDFUeEVqa3AyMkxKYWl5el9SeXFNM0tVTW9LNDM3VUlaNWN2UnZlctIBWEFVX3lxTE9NU1Vod19jbFJpRVduWmlHdUdIM1ZaNkFXU0FwN2pIZnNLakpXbDRGM3dackIwbndrTjh3Q1NqWUwwYmRTMUZadGIzd0NyY3RLWHZIT1BLOHQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
       "title": "올해 코스피 4000~9000 전망…주도주는 여전히 '반도체'[붉은양랠리 올까①] - 뉴시스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -563,24 +579,6 @@
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rNGRSU1JIcTB3enpuYzFmNFZrVEwzTTNXY3lqOENzZW5VbHVYejFjWmxkaF9teVItUEoxM1JkZkhCWkpXWG9mdGJoT1VYS3hxYi1HdTVURmtRWTYwQXNaM9IBeEFVX3lxTE85aElJVm5KWXBBWGoxRldjMDBMN281cFgwRXNZRW1taUQ1NWhnS1Q3U3BLLTI2QllrUmV1anVHQW5qdF9NNkNyUzVhdl91dm9FMVlrcE5EcW9xbThGUnJJcFNDckt0MVdKY1NiWHpGOVNweDhXQ1FveA?oc=5",
       "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 - 제민일보",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "미국",
-      "media": "제민일보",
-      "date": "2027-01-01 06:53",
-      "summary1": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 - 제민일보",
-      "summary2": "아이온큐, 미국 중형주 지수 편입 기대…양자컴퓨터 성장성에 이목 제민일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hdlJfNHplV0VSaFVDdDJrclY4VURLdVFYTlJYTzlMWXBhS0YtMXd0M0ZWem5NdU16Q0lkOXU2WXo4dHEydWo2elFtVjgyMjNQYzRuVDd5bktIV1czNXBJTk8zX09oZUk?oc=5",
-      "related_tickers": [
-        "IONQ"
-      ],
       "scraped": false
     }
   ]
