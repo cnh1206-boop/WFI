@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:00 KST",
+  "updated_at": "2027-01-01 12:00 KST",
   "articles": [
     {
       "id": 1,
@@ -147,6 +147,136 @@
     },
     {
       "id": 10,
+      "title": "박홍근 \"양극화 완화에 모든 역량 쏟아야…민생에 온전히 집중\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 11:51",
+      "summary1": "박홍근 \"양극화 완화에 모든 역량 쏟아야…민생에 온전히 집중\"",
+      "summary2": "박홍근 기획예산처 장관은 1일 \"우리 사회 최대 난제인 양극화를 완화하고 민생에서 확실한 성과를 내는 데 모든 역량을 쏟아야 한다\"고 강조했다.박 장관은 이날 페이스북에 올린 신년 메시지에서 \"민생에 온전히 집중해야 한다\"며 이같이 밝혔다.그는 \"민주당이 걸어온 길의 중심에는 언제나 민생이 있었다\"며 \"민생은 민주당의 뿌리이자 존재 이유\"라고 했다.그러면서 \"민생을 살피지 않는다면 경제 성장도, 계엄 청산도 국민께 아무 의미가 없다\"고 덧붙였다.박 장관은 또 \"정치가 존재하는 이유도 국민의 삶을 더 나아지게 하기 위해서\"라며 \"서",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452190",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "中서 10여년 만에 메르스 발생…WHO, 확산 가능성 주시",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-01 11:32",
+      "summary1": "中서 10여년 만에 메르스 발생…WHO, 확산 가능성 주시",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701014910i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-01 11:30",
+      "summary1": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010148487",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2027-01-01 11:19",
+      "summary1": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701014830i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’ - 매일경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "매일경제",
+      "date": "2027-01-01 11:16",
+      "summary1": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’ - 매일경제",
+      "summary2": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’ 매일경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdFkwM05qVUJSSTRVdXd2SE1Cdl9uU08xajhjSElvOWNSazJBUDRERXVzbGFIbHo5RkQtTFlNQ24yanVWSE9zWm1qcGNuS1UzclE?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
+      "title": "반도체의 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합2보)",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 11:11",
+      "summary1": "반도체의 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합2보)",
+      "summary2": "2026년 12월 수출이 역대 최대 실적을 경신했다. 시장 전망치도 넉넉하게 웃돌았다.반도체 수출이 또 한 번 기록을 새로 쓰면서 수출 호조를 이끌었다. 작년 수출은 사상 처음으로 1조달러를 넘어섰고, '글로벌 4위 수출국'에 올라설 것으로 보인다.산업통상부는 작년 12월 수출이 전년 동월 대비 103.3% 급증한 1천413억달러를 기록했다고 1일 발표했다. 월 기준 전 기간 역대 최대 실적인 데다, 2025년 6월부터 19개월 연속 '플러스'다.조업일수를 고려한 일평균 수출은 103.3% 증가한 58억9천만달러로, 역시 역대 최",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452189",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 16,
+      "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미 - 전자신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "전자신문",
+      "date": "2027-01-01 11:10",
+      "summary1": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미 - 전자신문",
+      "summary2": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미 전자신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWVzJYVnVWZGFaQi1WRVZyOTdvU05FMF92R09SZm9iVzVpWlM1YUtZZm8yNEgxMFk2N0FJcUk4Z1hGbW5jVmVRVmt5b2w3QQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 17,
+      "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2027-01-01 11:10",
+      "summary1": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010148677",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 18,
       "title": "한국 수출 1조1931억 달러 신기록…중·미·독 이어 세계 4위 눈앞 - OBC 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -162,7 +292,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 19,
       "title": "\"해킹 못 막으면 개인정보 안 갖겠다\"…日 3대 은행의 역발상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +308,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 20,
       "title": "[2027 신년사] 김성수 SKB 사장 \"AI로 일하는 방식·사업구조 혁신\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -194,7 +324,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +340,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -228,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 23,
       "title": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 - 중소기업신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -239,12 +369,12 @@
       "summary2": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 중소기업신문",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4za2ZfZkdNNFd0aWFoWnNjeTlVQU55cHQ3STBXeFBzYjAtLV9NN0R4UDZEUHlFQk1FSGN0dm5DUTVIZ1lyY3dIUnc0dUQ0bzV0WnhCWU9VMEV1akpjWjdFU0xjdVc0YU04WkY2eQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nX1hpZmpKczJVSXVDNU1nZkJ1QmVScXgzTnhQeGJUZE1faF8xVUNmb09Mc3h5RmhWNk9kOGhtN2gyOVI3SXhtWURRMER5SmxFX2d2cGw0c2YxVUZybkhHNHVadEJRNGdBamlyQnFn?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 24,
       "title": "빅테크들 AI 투자 2배로 늘린다 - 중소기업신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -260,7 +390,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 25,
       "title": "NDF, 1,329.70/ 1,330.10원…5.45원↑",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -276,7 +406,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 26,
       "title": "[2027 신년사] 두산 박정원 \"반도체, 차별화로 시장 주도하자\"",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -292,39 +422,7 @@
       "scraped": false
     },
     {
-      "id": 19,
-      "title": "반도체의 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합)",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 09:48",
-      "summary1": "반도체의 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합)",
-      "summary2": "2026년 12월 수출이 역대 최대 실적을 경신했다. 시장 전망치도 넉넉하게 웃돌았다.반도체 수출이 또 한 번 기록을 새로 쓰면서 수출 호조를 이끌었다. 작년 수출은 사상 처음으로 1조달러를 넘어섰고, '글로벌 4위 수출국'에 올라설 것으로 보인다.산업통상부는 작년 12월 수출이 전년 동월 대비 103.3% 급증한 1천413억달러를 기록했다고 1일 발표했다. 월 기준 전 기간 역대 최대 실적인 데다, 2025년 6월부터 19개월 연속 '플러스'다.조업일수를 고려한 일평균 수출은 103.3% 증가한 58억9천만달러로, 역시 역대 최",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452184",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
-      "title": "[2027 신년사] 정재헌 SKT CEO, 통신 혁신·기업용 AI 시장 선점 주문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 09:45",
-      "summary1": "[2027 신년사] 정재헌 SKT CEO, 통신 혁신·기업용 AI 시장 선점 주문",
-      "summary2": "정재헌 SK텔레콤[017670] 최고경영자(CEO)가 올해 통신 사업 전반에 인공지능(AI)을 접목해 혁신을 꾀하고 기업용 AI 시장을 선점할 것을 주문했다.정 CEO는 1일 신년사를 통해 올해 경영 방향으로 통신 영역의 AI 전환(AX)과 AI 사업화 확대, 고객과 사회의 신뢰 축적 등 세 가지를 제시했다.정 CEO는 지난해를 고객 신뢰를 되찾고 실적 회복의 기반을 다진 동시에 AI 사업의 방향을 정하고 AI 데이터센터의 기틀을 마련한 한 해로 평가했다.올해는 고객의 일상과 산업을 바꾸는 서비스부터 이를 뒷받침하는 AI 인프라까",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452183",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 27,
       "title": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작 - 코리아리포트",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -340,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 28,
       "title": "'한 달만에 50%' 지금이라도 보안주 올라탈까?… 전문가들의 답변은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -356,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 29,
       "title": "\"320㎞ 비행\" vs \"100㎞가 한계\"…'쿠바 드론' 갑론을박",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -372,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 30,
       "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감 - 산경투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -388,41 +486,23 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 09:00",
-      "summary1": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "id": 31,
+      "title": "5% 국채 금리의 시대, 울고 웃는 미국인들 - 포춘코리아",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "포춘코리아",
+      "date": "2027-01-01 09:05",
+      "summary1": "5% 국채 금리의 시대, 울고 웃는 미국인들 - 포춘코리아",
+      "summary2": "5% 국채 금리의 시대, 울고 웃는 미국인들 포춘코리아",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123134566",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yRVNvSUtaeUIxWDVlRUd5MEJITGF4Y3hRT2xIbm56TmR0LVplY3Q2bnNrckhWbzNWWTBMcHdNR0ExTUMtUExLUmlUVGhKQ1QwWkZfSUpMZnlLNVFPd0ROOHRzS1JJem51NHdRVkljUnPSAXZBVV95cUxOSS1JWnBkZ21lM0lHb1BvRHhNMmxEV1dkdTByczVYR2NzTXEyM0JYb2VGUUtSZXNOaXpvdUVFaDlCeFR1V2lSVkUtLVUwMHJKYXRkYzgyWnpLUkN5bno4Sm9DZEdIMGc5b0wwTFV6NEEwRl9kYllB?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 09:00",
-      "summary1": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313947i",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 32,
       "title": "[4만달러 시대, 과제는➀] AI 호황 타고 고공행진…지속 가능한 성장 뒤따라야 - PRESS9",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -438,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 33,
       "title": "'해리 포터' 틀었다가 살해 협박까지…美 술집에서 무슨 일이",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -454,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 34,
       "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -470,7 +550,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 35,
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -486,39 +566,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "\"AI 이력서 못 믿어\"…인맥 채용으로 돌아간 기업들",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 08:40",
-      "summary1": "\"AI 이력서 못 믿어\"…인맥 채용으로 돌아간 기업들",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701014662i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
-      "title": "2026년 마지막 날 미 국채 금리...\"27년 만에 최고\" - YTN",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "YTN",
-      "date": "2027-01-01 08:31",
-      "summary1": "2026년 마지막 날 미 국채 금리...\"27년 만에 최고\" - YTN",
-      "summary2": "2026년 마지막 날 미 국채 금리...\"27년 만에 최고\" YTN",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tak9CaXBQeFVmTFNfTVVTWWJ0dmxnd1BLRGpESUVrSzd3bXBLMDNnbkZuRl9BUnp2eFNzaC1fSW1GajNZTkVENTR1cGQ5NTJYRDVGdWY2OHpYOEYzOHc?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 33,
+      "id": 36,
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -530,57 +578,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓ - 서울파이낸스",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "글로벌",
-      "media": "서울파이낸스",
-      "date": "2027-01-01 08:23",
-      "summary1": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓ - 서울파이낸스",
-      "summary2": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓ 서울파이낸스",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV2NDM01uY1gxSE1fejZ1UDNDR2NHQndVVFRBZWFUT0pXX2htVTVsMEh6VmhsbkFZdkJNejhRdmhMVWpBMXJfU2pFaTJPYl9rSFNzak9EVXhFQWJyLUxWOUpNTVVIbzI2NGc?oc=5",
-      "related_tickers": [
-        "NVDA",
-        "AAPL"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 08:22",
-      "summary1": "Trump hikes Canada auto tariffs to 35%",
-      "summary2": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 08:15",
-      "summary1": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "summary2": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     }
