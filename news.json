@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02 07:00 KST",
+  "updated_at": "2027-01-02 08:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2027-01-02 16:59",
+      "summary1": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
+      "summary2": "예상 못한 노후 ‘숨겨진 비용’ 월급 등 근로소득 끊기는데 시간 늘며 여가비 등도 늘어 의료비·경조사비 또한 한몫 지출·소득 공백기 등 따져야은퇴를 앞둔 부부 상당수는 노후 적정 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12247921",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -22,7 +38,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -38,7 +54,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "‘투자의 전설’ 버핏부터 ‘AI 최강자’ 앤트로픽까지 … PDF 2종 무료로 받아요",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -54,7 +70,39 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
+      "title": "반도체·조선 ‘질주’, 철강·석유화학 ‘버티기’…2027년 산업 기상도 - ER 이코노믹리뷰",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "ER 이코노믹리뷰",
+      "date": "2027-01-02 08:00",
+      "summary1": "반도체·조선 ‘질주’, 철강·석유화학 ‘버티기’…2027년 산업 기상도 - ER 이코노믹리뷰",
+      "summary2": "반도체·조선 ‘질주’, 철강·석유화학 ‘버티기’…2027년 산업 기상도 ER 이코노믹리뷰",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZzllTFFBTHc2UmhieUVYYnlqc3F3S2dqcVJwTW1kemR3US1HbzBrM2x6QnZaLWJjdV90ODkxSEVoclFRSHpKcmtpSTlLakpoeDllSHliSjMza0V3NWRXTTU5Mmo1X3Q5bzM1SQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "산업연구원, 올해 한국 경제 3.5% 성장 전망…반도체 수출 30% 육박 - 위런치",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "위런치",
+      "date": "2027-01-02 07:21",
+      "summary1": "산업연구원, 올해 한국 경제 3.5% 성장 전망…반도체 수출 30% 육박 - 위런치",
+      "summary2": "산업연구원, 올해 한국 경제 3.5% 성장 전망…반도체 수출 30% 육박 위런치",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZWl5eXJVLXk4YUdvYW9UUERreDlpZG5Yd0FtNEx0OEI5UVBDLTl0UXoxUEJEVVRuY2Z2dndxeC1pdG1HRVRlVTFYWUtuOEJUQlhYTXpYMERiM1NxbkNBNXpPQ0g?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -70,23 +118,7 @@
       "scraped": false
     },
     {
-      "id": 5,
-      "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 06:00",
-      "summary1": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701014832i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 6,
+      "id": 8,
       "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②] - 뉴시스",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -105,7 +137,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "[2027 미래산업 생존 경쟁下] 삼성·LG·현대차, K-로봇 진검승부 - www.ebn.co.kr",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -123,7 +155,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -141,7 +173,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -157,7 +189,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "“항공권 안끊을수가 없네”…달러 1200원·엔화 700원대 전망 나왔다",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -173,7 +205,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "[2027 신년 원자력 기획] 美 5대 빅테크, S&P500 나머지 기업 전체 투자액 추월 전망… AI 패권 경쟁의 승부처는 전력이다 - 독립신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -189,7 +221,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -205,7 +237,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -221,7 +253,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -237,7 +269,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "작년 수출 1조1931억달러 '세계 4강'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -253,7 +285,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 18,
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -269,7 +301,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 19,
       "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -285,7 +317,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 20,
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -301,7 +333,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -317,23 +349,7 @@
       "scraped": false
     },
     {
-      "id": 20,
-      "title": "[표] 외국환율고시표",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "매일경제 경제",
-      "date": "2027-01-02 02:15",
-      "summary1": "[표] 외국환율고시표",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.mk.co.kr/news/economy/12247809",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 21,
+      "id": 22,
       "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -349,7 +365,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "애플·메타 웃고 엔비디아·테슬라 울고",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -369,7 +385,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 - 데일리25",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -388,7 +404,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -404,7 +420,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -420,71 +436,7 @@
       "scraped": false
     },
     {
-      "id": 26,
-      "title": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 21:40",
-      "summary1": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010154267",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 27,
-      "title": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 21:28",
-      "summary1": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010154037",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
-      "title": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 21:22",
-      "summary1": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010154217",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 29,
-      "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 21:12",
-      "summary1": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010154107",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 30,
       "title": "D-Wave Quantum Is Down 74% From Its January High. What Will It Take to Get Back to $32? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -502,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 28,
       "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -518,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 29,
       "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -534,72 +486,119 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
-      "category": "보유종목",
-      "keyword": "보유종목",
+      "id": 30,
+      "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
       "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 17:24",
-      "summary1": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 15:44",
+      "summary1": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
+      "summary2": "중국이 미국의 '2026년 커넥티드 차량 안보법' 제정에 강하게 반발하며 대응 조치를 예고했다.중국 상무부 대변인은 1일(현지시간) 홈페이지에 올린 기자와의 문답에서 \"미국 의회가 관련 법안의 제정을 고집스럽게 추진한 데 대해 단호히 반대한다\"며 \"단호히 대응 조치를 취해 국가 주권과 안보, 발전 이익을 확고히 수호하고 중국 기업의 정당한 권익을 실질적으로 보호할 것\"이라고 밝혔다.그러면서 \"중국은 적절한 시기에 대응 조치를 발표할 것\"이라고 덧붙였다.대변인은 \"미국 측의 행위는 전형적인 일방주의·보호주의 조치로, 세계무역기구(W",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701014911i",
-      "related_tickers": [
-        "NVDA",
-        "AAPL"
-      ],
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452193",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 31,
+      "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 15:28",
+      "summary1": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
+      "summary2": "마크 카니 캐나다 총리가 캐나다산 자동차와 부품 관세를 35%로 올리려는 미국의 계획을 부당하다고 비판하며 시행되면 주저 없이 조치에 나서겠다고 밝혔다.31일(현지시간) 캐나다 총리실에 따르면 카니 총리는 성명에서 \"이번 관세 조치는 전적으로 부당하며 미국·멕시코·캐나다무역협정(USMCA)에 따른 미국의 의무를 정면으로 위반한다\"고 말했다.그러면서 \"캐나다는 미국의 새 관세를 면밀히 검토하고 있으며, 시행되면 캐나다 근로자와 기업을 보호하기 위해 적절한 조치를 취하는 데 주저하지 않을 것\"이라고 경고했다.앞서 도널드 트럼프 미국",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452192",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-01 15:21",
+      "summary1": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
+      "summary2": "도널드 트럼프 미국 대통령이 캐나다산 승용차 관세를 25%에서 35%로 올리고 핵심 자동차 부품에도 같은 세율을 적용하기로 했다.31일(현지시간) 백악관에 따르면 트럼프 대통령은 무역확장법 232조를 근거로 이런 내용을 담은 포고문에 서명했다.인상된 세율은 트럼프 대통령이 앞서 예고했던 50%보다는 낮은 수준이다.미국·멕시코·캐나다무역협정(USMCA)의 특혜관세 요건을 충족하는 승용차는 미국산이 아닌 부분의 가치에만 관세를 내는 방식이 유지되지만 세율은 35%로 오른다. 그동안 관세가 면제됐던 USMCA 적용 핵심 부품에도 같은",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452191",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 33,
+      "title": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "Vietnam.vn",
+      "date": "2027-01-01 14:28",
+      "summary1": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
+      "summary2": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? Vietnam.vn",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHV3MkpXMUtYQUZ6QXI2Zjk2X1VDTHdGVUk4WFlwbnJja0NWb1RIUVBaNTBFMVFhOEhwSy1uTFFkRU9NZ3VmOEZNMmExTGtyUlIwaTlkbERiZFYtVm42d19naXZZUkJSSlA0ZXVLVElHeXlpU2QxZ002M20zX0NfMHM3d19NSC00Smo3VXZKd25yZw?oc=5",
+      "related_tickers": [],
       "scraped": false
     },
     {
       "id": 34,
-      "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 17:00",
-      "summary1": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "title": "모건스탠리 “美 연준, 2027년 1·3·4월 금리 0.25%포인트씩 인상 전망” - 이코노미블록",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "이코노미블록",
+      "date": "2027-01-01 12:39",
+      "summary1": "모건스탠리 “美 연준, 2027년 1·3·4월 금리 0.25%포인트씩 인상 전망” - 이코노미블록",
+      "summary2": "모건스탠리 “美 연준, 2027년 1·3·4월 금리 0.25%포인트씩 인상 전망” 이코노미블록",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123130196",
-      "related_tickers": [
-        "000660"
-      ],
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91RWh5eWl6bDZrYk5Zd3NjZ3NuOVZQdFRadDhPRWZIWG9vUnh4c1k1V3VkM0JjZTI5UUxiUy1oNUE2bFdhaTRTd3lCaTc?oc=5",
+      "related_tickers": [],
       "scraped": false
     },
     {
       "id": 35,
-      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+      "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망 - 블록미디어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 16:40",
-      "summary1": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "region": "글로벌",
+      "media": "블록미디어",
+      "date": "2027-01-01 12:38",
+      "summary1": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망 - 블록미디어",
+      "summary2": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망 블록미디어",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701015116i",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV3p5OGFFaGNpcE1lOVBQajNzaGV5VnUzTThiTXVDTmlNNmV0NFRZZ0l1eFpVdnFkLUtfZjg1R3hnVlVVelVkVnloMXRmMmJ2dFRJbFNhSjY?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 36,
-      "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
+      "title": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" - 뉴스핌",
+      "category": "보유종목",
+      "keyword": "보유종목",
       "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 15:51",
-      "summary1": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "media": "뉴스핌",
+      "date": "2027-01-01 12:34",
+      "summary1": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" - 뉴스핌",
+      "summary2": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" 뉴스핌",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701014872i",
-      "related_tickers": [],
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QUZqZUVhWTJneUliZ0haVFlWbXpIRlpEN3pXNVdWQm0xTDAtZXRCSnVoWkY1OVdKbndqYTZON1VrM0VNN3ZqVGZBdUFIanh5ZTR5OXVzTkxPNFVN?oc=5",
+      "related_tickers": [
+        "009900",
+        "067370",
+        "336260"
+      ],
       "scraped": false
     }
   ]
