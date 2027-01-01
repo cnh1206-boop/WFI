@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 03:00 KST",
+  "updated_at": "2027-01-02 04:00 KST",
   "articles": [
     {
       "id": 1,
@@ -37,6 +37,70 @@
     },
     {
       "id": 3,
+      "title": "[2027 신년 원자력 기획] 美 5대 빅테크, S&P500 나머지 기업 전체 투자액 추월 전망… AI 패권 경쟁의 승부처는 전력이다 - 독립신문",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "독립신문",
+      "date": "2027-01-02 03:53",
+      "summary1": "[2027 신년 원자력 기획] 美 5대 빅테크, S&P500 나머지 기업 전체 투자액 추월 전망… AI 패권 경쟁의 승부처는 전력이다 - 독립신문",
+      "summary2": "[2027 신년 원자력 기획] 美 5대 빅테크, S&P500 나머지 기업 전체 투자액 추월 전망… AI 패권 경쟁의 승부처는 전력이다 독립신문",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDT1FfSi1QdUFvczZTQmlOVmVfYkt5OHRiYlB0VXhxdnAtOGJPbGtiY09NQnFjTjlKOEd4THZ5dlVodEd5VjVwQV9mbUprN1ViRi1pSDREZzBucnVNOUFYQ2tkcXd5MEsycUlv?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 4,
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 03:04",
+      "summary1": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "summary2": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 5,
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 03:04",
+      "summary1": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary2": "“After we married, we both started saving for retirement.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 03:00",
+      "summary1": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary2": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -52,7 +116,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "작년 수출 1조1931억달러 '세계 4강'",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -68,7 +132,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -84,7 +148,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -100,7 +164,7 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -116,7 +180,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 12,
       "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -132,7 +196,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "[표] 외국환율고시표",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -148,23 +212,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-02 02:15",
-      "summary1": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "summary2": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 14,
       "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -180,7 +228,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "애플·메타 웃고 엔비디아·테슬라 울고",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -200,39 +248,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-02 02:00",
-      "summary1": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-02 01:01",
-      "summary1": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-      "summary2": "“We’re both married, and over the decades we’ve raised children.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 16,
       "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 - 데일리25",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -248,22 +264,6 @@
         "000660",
         "005930"
       ],
-      "scraped": false
-    },
-    {
-      "id": 16,
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 23:21",
-      "summary1": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary2": "Anthropic's chief technology officer said it had found mistakes while reviewing its user privacy practices and anti-fraud systems.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
-      "related_tickers": [],
       "scraped": false
     },
     {
@@ -481,6 +481,22 @@
     },
     {
       "id": 30,
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 17:05",
+      "summary1": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary2": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 31,
       "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -498,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -514,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -530,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -546,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -562,7 +578,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -574,22 +590,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452192",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-01 15:21",
-      "summary1": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
-      "summary2": "도널드 트럼프 미국 대통령이 캐나다산 승용차 관세를 25%에서 35%로 올리고 핵심 자동차 부품에도 같은 세율을 적용하기로 했다.31일(현지시간) 백악관에 따르면 트럼프 대통령은 무역확장법 232조를 근거로 이런 내용을 담은 포고문에 서명했다.인상된 세율은 트럼프 대통령이 앞서 예고했던 50%보다는 낮은 수준이다.미국·멕시코·캐나다무역협정(USMCA)의 특혜관세 요건을 충족하는 승용차는 미국산이 아닌 부분의 가치에만 관세를 내는 방식이 유지되지만 세율은 35%로 오른다. 그동안 관세가 면제됐던 USMCA 적용 핵심 부품에도 같은",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452191",
       "related_tickers": [],
       "scraped": false
     }
