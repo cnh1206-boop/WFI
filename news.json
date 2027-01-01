@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 00:00 KST",
+  "updated_at": "2027-01-02 01:00 KST",
   "articles": [
     {
       "id": 1,
@@ -121,38 +121,121 @@
     },
     {
       "id": 8,
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "미국",
       "media": "MarketWatch",
-      "date": "2027-01-01 23:51",
-      "summary1": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "summary2": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "date": "2027-01-02 01:01",
+      "summary1": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+      "summary2": "“We’re both married, and over the decades we’ve raised children.”",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 9,
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "미국",
       "media": "MarketWatch",
-      "date": "2027-01-01 23:48",
-      "summary1": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "summary2": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+      "date": "2027-01-02 01:00",
+      "summary1": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary2": "“I have no other income beyond Social Security, which I started receiving at 62.”",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 10,
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-02 00:49",
+      "summary1": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "summary2": "The two countries, according to the assessment, are also relying on other partners like Russia for specialized components, training and technical support.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 00:45",
+      "summary1": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary2": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 - 데일리25",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "데일리25",
+      "date": "2027-01-02 00:37",
+      "summary1": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 - 데일리25",
+      "summary2": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까 데일리25",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVTVnd1VSSDBuVFRxTjdhVzlFN0Y4Um1JblE1Wmw3VkhtV3loUUtzZFFQMk4zX0s4djNRbmVmdVNvdHVoQks1RXdhY01DR3ZEUndZcG02WWV4VkNncVNxdWdIZU52Ti1lUkw4dGZn?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 00:35",
+      "summary1": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "summary2": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 00:32",
+      "summary1": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "summary2": "“He has given them until March 2027 to move out.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 15,
       "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -168,7 +251,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 16,
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -184,7 +267,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 17,
       "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -200,23 +283,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 22:15",
-      "summary1": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-      "summary2": "“I don’t like the idea of him being retired while I’m still working.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 18,
       "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -232,7 +299,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 19,
       "title": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -248,7 +315,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 20,
       "title": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -264,7 +331,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 21,
       "title": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -280,39 +347,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 21:16",
-      "summary1": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "summary2": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 19,
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "MarketWatch",
-      "date": "2027-01-01 21:15",
-      "summary1": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary2": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
+      "id": 22,
       "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -328,7 +363,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "D-Wave Quantum Is Down 74% From Its January High. What Will It Take to Get Back to $32? - TIKR.com",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -346,7 +381,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "새해 첫날 이스라엘 공격에 가자지구서 최소 13명 사망",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -362,7 +397,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -378,7 +413,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -394,7 +429,23 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 27,
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제",
+      "date": "2027-01-01 18:02",
+      "summary1": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
+      "summary2": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 한국경제",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 28,
       "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -410,7 +461,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -429,23 +480,7 @@
       "scraped": false
     },
     {
-      "id": 27,
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-01 17:05",
-      "summary1": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "summary2": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 28,
+      "id": 30,
       "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -463,7 +498,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -479,7 +514,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -495,7 +530,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -511,7 +546,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -527,7 +562,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -543,7 +578,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -555,38 +590,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452191",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "Vietnam.vn",
-      "date": "2027-01-01 14:28",
-      "summary1": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
-      "summary2": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? Vietnam.vn",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHV3MkpXMUtYQUZ6QXI2Zjk2X1VDTHdGVUk4WFlwbnJja0NWb1RIUVBaNTBFMVFhOEhwSy1uTFFkRU9NZ3VmOEZNMmExTGtyUlIwaTlkbERiZFYtVm42d19naXZZUkJSSlA0ZXVLVElHeXlpU2QxZ002M20zX0NfMHM3d19NSC00Smo3VXZKd25yZw?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] - 에너지경제신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "에너지경제신문",
-      "date": "2027-01-01 12:48",
-      "summary1": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] - 에너지경제신문",
-      "summary2": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] 에너지경제신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpM1BYdERLbUY4Z2lLc0tEMEhBVXRsY1RRSnUtY2xnZ3pLeE5Zd21leGhyMVkzZ1ZIdEdoaHJxWlNra25kcEJ6UnZpb0lxTTFHVVlWR0tVVGx2NUE?oc=5",
       "related_tickers": [],
       "scraped": false
     }
