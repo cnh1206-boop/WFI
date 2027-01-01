@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:00 KST",
+  "updated_at": "2027-01-01 17:00 KST",
   "articles": [
     {
       "id": 1,
@@ -115,6 +115,70 @@
     },
     {
       "id": 8,
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "한국경제 증권",
+      "date": "2027-01-01 16:40",
+      "summary1": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701015116i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "日\"반도체 설계인재 키우자\"…소니·히타치 등 11社 뭉쳤다",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-01 16:34",
+      "summary1": "日\"반도체 설계인재 키우자\"…소니·히타치 등 11社 뭉쳤다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701015135i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "\"값 떨어지면 안돼\" 재고 폐기하는 명품기업…EU, 규제 나서",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-01 16:06",
+      "summary1": "\"값 떨어지면 안돼\" 재고 폐기하는 명품기업…EU, 규제 나서",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010151227",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
+      "title": "서학개미 4조원 담은 마이크론, 9거래일 새 21% 급락…월가선 \"두 배 뛴다\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-01 15:57",
+      "summary1": "서학개미 4조원 담은 마이크론, 9거래일 새 21% 급락…월가선 \"두 배 뛴다\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701015109i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
       "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -130,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 14,
       "title": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 11,
+      "id": 15,
       "title": "광산업체에 60% 부담금·수출 규제까지…인니 자원업계 비상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 16,
       "title": "대성당서 \"알라는 위대하다\" 외침에…방문객 대비 소동",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 17,
       "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -210,23 +274,7 @@
       "scraped": false
     },
     {
-      "id": 14,
-      "title": "\"뱅크런 아니다\"…캐나다 ATM서 소액권 동난 이유는?",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 15:25",
-      "summary1": "\"뱅크런 아니다\"…캐나다 ATM서 소액권 동난 이유는?",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010150877",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 18,
       "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35%",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,39 +290,23 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "소변 대신 손가락으로 마약 검사…美바이오업체 주가 장중 40% 급등",
+      "id": 19,
+      "title": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
       "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 14:56",
-      "summary1": "소변 대신 손가락으로 마약 검사…美바이오업체 주가 장중 40% 급등",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "media": "Vietnam.vn",
+      "date": "2027-01-01 14:28",
+      "summary1": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? - Vietnam.vn",
+      "summary2": "미국 국채 수익률 5% 초과: 2027년 시장에 어떤 의미를 갖는가? Vietnam.vn",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202701015057i",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHV3MkpXMUtYQUZ6QXI2Zjk2X1VDTHdGVUk4WFlwbnJja0NWb1RIUVBaNTBFMVFhOEhwSy1uTFFkRU9NZ3VmOEZNMmExTGtyUlIwaTlkbERiZFYtVm42d19naXZZUkJSSlA0ZXVLVElHeXlpU2QxZ002M20zX0NfMHM3d19NSC00Smo3VXZKd25yZw?oc=5",
       "related_tickers": [],
       "scraped": false
     },
     {
-      "id": 17,
-      "title": "日 총리 \"외국 정상 등에 본인 사칭 허위 메시지\"…주의 당부",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-01 14:50",
-      "summary1": "日 총리 \"외국 정상 등에 본인 사칭 허위 메시지\"…주의 당부",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010150497",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 18,
+      "id": 20,
       "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +322,23 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 21,
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-01 14:01",
+      "summary1": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary2": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 22,
       "title": "“돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -306,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 23,
       "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체] - 에너지경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -322,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 24,
       "title": "모건스탠리 “美 연준, 2027년 1·3·4월 금리 0.25%포인트씩 인상 전망” - 이코노미블록",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 25,
       "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망 - 블록미디어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +402,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 26,
       "title": "[신년사] 박정원 두산 회장 \"적기 투자·차질 없는 실행으로 AI 시대 성장기반 공고히\" - 뉴스핌",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -374,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 27,
       "title": "9년 소송 끝낸 SK 최태원⋯세계 '반도체 패권' 도전 - 엠투데이",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -390,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 28,
       "title": "[한국경제 한 수는?] AI에 달린 기상도…반도체·조선 ‘맑음’, 철강·화학 ‘흐림’ - ER 이코노믹리뷰",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -406,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 29,
       "title": "박홍근 \"양극화 완화에 모든 역량 쏟아야…민생에 온전히 집중\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -422,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 30,
       "title": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\" - 글로벌경제신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -438,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 31,
       "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -454,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’ - 매일경제",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -470,7 +518,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 33,
       "title": "반도체 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합2보)",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -486,7 +534,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 34,
       "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미 - 전자신문",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -502,7 +550,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 35,
       "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -520,7 +568,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 36,
       "title": "한국 수출 1조1931억 달러 신기록…중·미·독 이어 세계 4위 눈앞 - OBC 뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -532,56 +580,6 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xYUQ2WFRuZkExcEVWZDY5a1FlTnBJRVM2YjZiWE84Ui1wbzhib3dmQkxCZ2tOeHA5alVIR2lBVkliZ1plM09sQlJzSk5DOXFuSklrSE1fSEtYZGhNaUFhVmp0ZUM5MjlCZ1E?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
-      "title": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 10:00",
-      "summary1": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313653i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 35,
-      "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-01 10:00",
-      "summary1": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313642i",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 - 중소기업신문",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "중소기업신문",
-      "date": "2027-01-01 10:00",
-      "summary1": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 - 중소기업신문",
-      "summary2": "반도체·2차전지·조선·헬스케어 맑음 자동차·석화·철강·기계·건설은 흐림 중소기업신문",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nX1hpZmpKczJVSXVDNU1nZkJ1QmVScXgzTnhQeGJUZE1faF8xVUNmb09Mc3h5RmhWNk9kOGhtN2gyOVI3SXhtWURRMER5SmxFX2d2cGw0c2YxVUZybkhHNHVadEJRNGdBamlyQnFn?oc=5",
       "related_tickers": [],
       "scraped": false
     }
