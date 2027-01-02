@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 18:00 KST",
+  "updated_at": "2027-01-02 19:00 KST",
   "articles": [
     {
       "id": 1,
@@ -83,6 +83,22 @@
     },
     {
       "id": 6,
+      "title": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-02 18:59",
+      "summary1": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
+      "summary2": "권대영 재정경제부 1차관은 2일 \"국제유가와 금융시장이 크게 흔들릴 경우 필요한 모든 조치를 신속하게 시행하겠다\"고 밝혔다.권 차관은 이날 오후 서울 중구 은행회관에서 '관계기관 합동 긴급 경제상황점검회의'를 주재하고 \"정부는 시장이 열리기 전부터 관계기관과 24시간 점검체계를 가동하고 있다\"며 이같이 말했다.그는 \"원유 도입과 석유제품 수급에 차질이 없도록 하는 한편, 불확실성을 틈타 가격을 과도하게 올리는 주유소 등이 없도록 1월 4일부터 관계부처 합동 현장점검을 실시하겠다\"고 했다.그러면서 \"국제유가 급등으로 국내 휘발유 가",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452225",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
       "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -98,7 +114,23 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-02 18:37",
+      "summary1": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -114,7 +146,7 @@
       "scraped": false
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "“10년된 애마, 올해만 더 수고하자”…전기차 세제혜택 193만원 축소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -130,14 +162,14 @@
       "scraped": false
     },
     {
-      "id": 9,
-      "title": "\"한국 여행 땐 조심하세요\"…블로거 부부 '온돌'에 깜짝",
+      "id": 11,
+      "title": "\"한국 여행에서 조심해라\"…외국인 부부 강력 경고한 사연",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "글로벌",
       "media": "한국경제 국제",
       "date": "2027-01-02 17:39",
-      "summary1": "\"한국 여행 땐 조심하세요\"…블로거 부부 '온돌'에 깜짝",
+      "summary1": "\"한국 여행에서 조심해라\"…외국인 부부 강력 경고한 사연",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
@@ -146,23 +178,7 @@
       "scraped": false
     },
     {
-      "id": 10,
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-02 17:16",
-      "summary1": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 11,
+      "id": 12,
       "title": "\"캠핑장인 줄\"…길바닥서 새해 맞은 중국인 사연 보니",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -178,7 +194,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "미 10년물 금리 연말 기준 27년 만에 5.2% 최고…서학개미 장기채 투자 주의할 점 - https://www.diarypoint.com/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -210,7 +226,7 @@
       "scraped": false
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "IAEA \"이란 포르도 핵시설 피격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +242,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -242,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -258,7 +274,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "휘발유 최고가 해제 하루 만에 美 공습…정부 \"유가 급등시 재도입 검토\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "[속보] \"이란 최고지도자 사망 가능성\"…이스라엘도 통보",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -290,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -306,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "[속보] 이란 대통령 \"침략자들에 파괴적으로 대응할 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -342,7 +358,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -358,7 +374,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "부산사업장 이전 보상금까지…풍산 기업가치 재평가 가능할까 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -374,7 +390,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "이란 원자력청 \"美·이스라엘, 포르도 핵시설 공격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -390,39 +406,7 @@
       "scraped": false
     },
     {
-      "id": 25,
-      "title": "분쟁 관련 안내에서 쓰는 리얼 머니 카지노 게임 기본 용어 - www.belpostel.com",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "www.belpostel.com",
-      "date": "2027-01-02 14:25",
-      "summary1": "분쟁 관련 안내에서 쓰는 리얼 머니 카지노 게임 기본 용어 - www.belpostel.com",
-      "summary2": "분쟁 관련 안내에서 쓰는 리얼 머니 카지노 게임 기본 용어 www.belpostel.com",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNzN0UUVfZE9PSzB5anU4TGpBQ2xTTVI3TmNYOURCeDUtLWF0X0Fzc2JuY3R2OGI2c2hmNkI0dThwajk4QUpndnZRcU9BWHNrMVM5Mi1QeHBHZmFkSngxSnotYmpEMTl5OGxMQzFEcWtEb2pu?oc=5",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 26,
-      "title": "이란 혁명수비대, 걸프·오만만 석유 터미널 유조선 접안 금지",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-02 14:24",
-      "summary1": "이란 혁명수비대, 걸프·오만만 석유 터미널 유조선 접안 금지",
-      "summary2": "이란 이슬람혁명수비대(IRGC)가 걸프만과 오만만의 석유 터미널에 유조선이 접안하는 것을 금지한다고 밝혔다.2일 이란 국영 방송에 따르면 혁명수비대는 이날 테헤란 시간 오후 5시(한국시간 오후 10시 30분)부터 이 같은 조치를 시행한다고 발표했다.혁명수비대는 이번 명령을 위반하는 모든 석유 터미널을 정당한 공격 목표로 간주할 것이라고 경고했다.kphong@yna.co.kr",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452220",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
       "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -438,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 27,
       "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -454,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 28,
       "title": "올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수 - 영남일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -472,7 +456,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 29,
       "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -488,7 +472,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 30,
       "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -504,7 +488,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 31,
       "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수 - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -520,7 +504,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 32,
       "title": "SK하이닉스, 맞춤형 AI 메모리 강화하고 신사업 발굴 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -538,7 +522,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 33,
       "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ - 산업일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -554,7 +538,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 34,
       "title": "JetBlue flight lands in Florida with nose gear up",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -570,7 +554,7 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 35,
       "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -582,6 +566,22 @@
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
       "source_url": "https://www.hankyung.com/article/202612313423i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-02 08:13",
+      "summary1": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "summary2": "Iranian state media reported explosions across the nation early Saturday, as tensions between the U.S. and Iran have ratcheted up.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
       "related_tickers": [],
       "scraped": false
     }
