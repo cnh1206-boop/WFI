@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 20:00 KST",
+  "updated_at": "2027-01-02 21:00 KST",
   "articles": [
     {
       "id": 1,
@@ -51,22 +51,118 @@
     },
     {
       "id": 4,
-      "title": "\"트럼프, 참모들 만류에도 공습\"…군사적 우위 확보 구상",
+      "title": "[속보] \"이란서 최소 60명 사망\"…美 공습에 인명피해 속출",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
       "region": "글로벌",
       "media": "한국경제 국제",
-      "date": "2027-01-02 19:46",
-      "summary1": "\"트럼프, 참모들 만류에도 공습\"…군사적 우위 확보 구상",
+      "date": "2027-01-02 20:46",
+      "summary1": "[속보] \"이란서 최소 60명 사망\"…美 공습에 인명피해 속출",
       "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010260887",
+      "source_url": "https://www.hankyung.com/article/2027010261317",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 5,
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-02 20:37",
+      "summary1": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 6,
+      "title": "[속보] 이란 \"전 핵협상 대표 사망\"…고위급 2명 숨졌다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-02 20:33",
+      "summary1": "[속보] 이란 \"전 핵협상 대표 사망\"…고위급 2명 숨졌다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010261307",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 7,
+      "title": "[속보] 이스라엘군 \"이란 나탄즈 핵시설에 대규모 공습 중\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-02 20:25",
+      "summary1": "[속보] 이스라엘군 \"이란 나탄즈 핵시설에 대규모 공습 중\"",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010261287",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 8,
+      "title": "\"저녁 한끼에 1690만원\"…외식비 결제액 봤더니 '깜짝'",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-02 20:24",
+      "summary1": "\"저녁 한끼에 1690만원\"…외식비 결제액 봤더니 '깜짝'",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/2027010261267",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 20:15",
+      "summary1": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary2": "“After we married, we both started saving for retirement.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 10,
+      "title": "\"이란 공습 임박한 일 없다\"던 트럼프…'6가지 징후' 있었다",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "글로벌",
+      "media": "한국경제 국제",
+      "date": "2027-01-02 20:00",
+      "summary1": "\"이란 공습 임박한 일 없다\"던 트럼프…'6가지 징후' 있었다",
+      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.hankyung.com/article/202701025638i",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 11,
       "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -82,7 +178,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 12,
       "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,39 +194,7 @@
       "scraped": false
     },
     {
-      "id": 7,
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-02 19:35",
-      "summary1": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 8,
-      "title": "[속보] 이란 외무 \"최고지도자 생존\"…이스라엘은 사망 추정",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 19:30",
-      "summary1": "[속보] 이란 외무 \"최고지도자 생존\"…이스라엘은 사망 추정",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010260917",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
+      "id": 13,
       "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -146,7 +210,7 @@
       "scraped": false
     },
     {
-      "id": 10,
+      "id": 14,
       "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -162,23 +226,7 @@
       "scraped": false
     },
     {
-      "id": 11,
-      "title": "이란, 드론 공습 나섰나…\"사우디 '미국 대사관' 피격\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 19:20",
-      "summary1": "이란, 드론 공습 나섰나…\"사우디 '미국 대사관' 피격\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010260857",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 12,
+      "id": 15,
       "title": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -194,23 +242,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "아버지 車 탔다가…\"신입이 렉서스 타네?\" 상사 험담에 '눈물'",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 18:55",
-      "summary1": "아버지 車 탔다가…\"신입이 렉서스 타네?\" 상사 험담에 '눈물'",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010260827",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
+      "id": 16,
       "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -226,7 +258,7 @@
       "scraped": false
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "“10년된 애마, 올해만 더 수고하자”…전기차 세제혜택 193만원 축소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -242,23 +274,7 @@
       "scraped": false
     },
     {
-      "id": 16,
-      "title": "\"한국 여행에서 조심해라\"…외국인 부부 강력 경고한 사연",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 17:39",
-      "summary1": "\"한국 여행에서 조심해라\"…외국인 부부 강력 경고한 사연",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010260367",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 17,
+      "id": 18,
       "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -274,7 +290,7 @@
       "scraped": false
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "미 10년물 금리 연말 기준 27년 만에 5.2% 최고…서학개미 장기채 투자 주의할 점 - https://www.diarypoint.com/",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -290,7 +306,7 @@
       "scraped": false
     },
     {
-      "id": 19,
+      "id": 20,
       "title": "IAEA \"이란 포르도 핵시설 피격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -306,7 +322,7 @@
       "scraped": false
     },
     {
-      "id": 20,
+      "id": 21,
       "title": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -322,7 +338,7 @@
       "scraped": false
     },
     {
-      "id": 21,
+      "id": 22,
       "title": "휘발유 최고가 해제 하루 만에 美 공습…정부 \"유가 급등시 재도입 검토\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -338,7 +354,7 @@
       "scraped": false
     },
     {
-      "id": 22,
+      "id": 23,
       "title": "[뉴욕증시 연간전망] 서학개미 미국 주식 223조원…2027년 S&P500 전망은 6,500~9,000 엇갈려 - 더페어",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -354,7 +370,7 @@
       "scraped": false
     },
     {
-      "id": 23,
+      "id": 24,
       "title": "AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -370,7 +386,7 @@
       "scraped": false
     },
     {
-      "id": 24,
+      "id": 25,
       "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -390,7 +406,7 @@
       "scraped": false
     },
     {
-      "id": 25,
+      "id": 26,
       "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -406,7 +422,7 @@
       "scraped": false
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "부산사업장 이전 보상금까지…풍산 기업가치 재평가 가능할까 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -422,7 +438,7 @@
       "scraped": false
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "이란 원자력청 \"美·이스라엘, 포르도 핵시설 공격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -438,7 +454,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 29,
       "title": "Domain experts: How industry experience can help you land your dream AI job",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -454,7 +470,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 30,
       "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -470,7 +486,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 31,
       "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -486,7 +502,7 @@
       "scraped": false
     },
     {
-      "id": 31,
+      "id": 32,
       "title": "올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수 - 영남일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -504,7 +520,7 @@
       "scraped": false
     },
     {
-      "id": 32,
+      "id": 33,
       "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -520,7 +536,7 @@
       "scraped": false
     },
     {
-      "id": 33,
+      "id": 34,
       "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -536,7 +552,7 @@
       "scraped": false
     },
     {
-      "id": 34,
+      "id": 35,
       "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수 - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -552,7 +568,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 36,
       "title": "SK하이닉스, 맞춤형 AI 메모리 강화하고 신사업 발굴 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -567,22 +583,6 @@
       "related_tickers": [
         "000660"
       ],
-      "scraped": false
-    },
-    {
-      "id": 36,
-      "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ - 산업일보",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "글로벌",
-      "media": "산업일보",
-      "date": "2027-01-02 09:02",
-      "summary1": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ - 산업일보",
-      "summary2": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ 산업일보",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lRzhnSnpHUGM5b2ZKbTZncHNkLVh6aG1BcEdvQ2dtWHVQMmt6UVdQc0ZFUDl1MGlLaVlPT0NkSUVGNUVt?oc=5",
-      "related_tickers": [],
       "scraped": false
     }
   ]
