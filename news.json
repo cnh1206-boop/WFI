@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02 16:00 KST",
+  "updated_at": "2027-01-02 17:01 KST",
   "articles": [
     {
       "id": 1,
+      "title": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "매일경제 경제",
+      "date": "2027-01-03 01:20",
+      "summary1": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+      "summary2": "미국과 이스라엘의 이란 공습 재개로 국제유가 상승 우려가 커지자 정부가 휘발유 최고가격제 재도입 가능성을 열어뒀다. 국제유가 안정세를 반영해 제도를 해제한 지 이틀 만이다. 다만 ..",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.mk.co.kr/news/economy/12248019",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 2,
       "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -18,7 +34,7 @@
       "scraped": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "[단독] “3년만 버티면 보험금 나온다더니”…병력 숨긴 부부의 4천만원 소송 [어쩌다 세상이]",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -34,7 +50,7 @@
       "scraped": false
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -50,7 +66,7 @@
       "scraped": false
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -66,7 +82,7 @@
       "scraped": false
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -82,7 +98,7 @@
       "scraped": false
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "“10년된 애마, 올해만 더 수고하자”…전기차 세제혜택 193만원 축소",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -98,7 +114,23 @@
       "scraped": false
     },
     {
-      "id": 7,
+      "id": 8,
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "CNBC Top News",
+      "date": "2027-01-02 17:02",
+      "summary1": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 9,
       "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -114,55 +146,71 @@
       "scraped": false
     },
     {
-      "id": 8,
-      "title": "[속보] 이란 대통령 \"침략자들에 파괴적으로 대응할 것\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 15:38",
-      "summary1": "[속보] 이란 대통령 \"침략자들에 파괴적으로 대응할 것\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010259917",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 9,
-      "title": "뜨거운 커피 직원에 던졌다…3000만뷰 터진 여대생 결말",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 15:19",
-      "summary1": "뜨거운 커피 직원에 던졌다…3000만뷰 터진 여대생 결말",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010259807",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 10,
-      "title": "\"앉으려면 '1인당 73만원' 내세요\"…KFC 매장에 무슨 일이",
+      "title": "IAEA \"이란 포르도 핵시설 피격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 15:05",
-      "summary1": "\"앉으려면 '1인당 73만원' 내세요\"…KFC 매장에 무슨 일이",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-02 16:57",
+      "summary1": "IAEA \"이란 포르도 핵시설 피격…방사능 오염 위험 없어\"",
+      "summary2": "국제원자력기구(IAEA)가 이란 원자력청(AEOI)이 자국 포르도 핵시설에 대한 공격과 관련해 발표한 성명을 확인했으며, 방사능 오염 위험은 없다고 밝혔다.IAEA는 2일(현지시간) 엑스(X)에서 \"이란 원자력청(AEOI)이 포르도 핵시설에 대한 공격 사실을 알리며, 인근 주민들에게 방사능 오염 위험이 없다고 밝힌 성명을 확인했다\"고 설명했다.IAEA는 중동 지역의 상황을 면밀히 주시하고 있으며, 원자력 안전 및 보안과 관련해 이란 원자력 규제 당국에 정보를 요청하고 있다고 덧붙였다.kphong@yna.co.kr<저작권자 (c)",
       "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
       "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010259737",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452224",
       "related_tickers": [],
       "scraped": false
     },
     {
       "id": 11,
+      "title": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-02 16:39",
+      "summary1": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것\"",
+      "summary2": "마수드 페제시키안 이란 대통령이 미국과 이스라엘이 무력으로 이란을 굴복시키려 한다고 비판하며 강력한 보복을 예고했다.페제시키안 대통령은 2일(현지시간) 이날 국영 방송을 통해 발표한 성명에서 \"지난 2025년 6월 강요된 12일간의 전쟁과 지난해 2월 시작된 40일간의 전쟁에 이은 이번 잔혹한 침략은 위대하고 영웅적인 이란 국민을 굴복시키려는 음흉하고 사악한 의도로 자행됐다\"고 비판했다.그는 이번 공습이 이란의 항복을 강요하려다 실패한 시도라며 미국과 이스라엘의 공격에 \"파괴적인 대응을 가할 것\"이라고 경고했다.이어 이란군이 강력",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452223",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 12,
+      "title": "휘발유 최고가 해제 하루 만에 美 공습…정부 \"유가 급등시 재도입 검토\"",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "한국",
+      "media": "연합인포맥스",
+      "date": "2027-01-02 16:29",
+      "summary1": "휘발유 최고가 해제 하루 만에 美 공습…정부 \"유가 급등시 재도입 검토\"",
+      "summary2": "정부가 미국의 대(對)이란 공습 재개에 따라 국내 자원 수급 상황을 긴급 점검했다.휘발유 최고가격제 해제 하루 만에 지정학적 위험이 부각되면서 재도입도 검토하겠다고 밝혔다. 이달까지의 원유·나프타 수급 영향은 제한적일 것으로 예상됐다.산업통상부는 2일 오후 박동일 차관 주재로 '자원 수급상황 점검회의'를 개최했다고 이날 밝혔다.산업부는 회의를 통해 미국과 이스라엘의 이란 공습 재개가 원유·가스·나프타 등 국내 자원 수급에 미칠 영향을 점검하고 민관 공동 대응 방안을 논의했다. 관계부처와 한국석유공사, 한국가스공사, 정유·석유화학·",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452222",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 13,
+      "title": "AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 - 핀포인트뉴스",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "한국",
+      "media": "핀포인트뉴스",
+      "date": "2027-01-02 15:48",
+      "summary1": "AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 - 핀포인트뉴스",
+      "summary2": "AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 핀포인트뉴스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IOFVPdHhiWVdvNWxGcXFTNDJNUjZ1NUF2NlEwN0hTOXFZdmQtZnFpOG1xbHphbGpua2trd2c2NlF5V2kta21XQkx3M3lpdzhkWnhab19mS1p1QWpFWThXVGl2YktuZUtjWjFORWY1TkRQTWs?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 14,
       "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -182,7 +230,7 @@
       "scraped": false
     },
     {
-      "id": 12,
+      "id": 15,
       "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -198,39 +246,7 @@
       "scraped": false
     },
     {
-      "id": 13,
-      "title": "트럼프 발표 이후 부통령의 메시지…'이란 공습 지지' 없었다",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 14:58",
-      "summary1": "트럼프 발표 이후 부통령의 메시지…'이란 공습 지지' 없었다",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010259567",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 14,
-      "title": "[속보] 이란 혁수대 \"페르시아만 터미널 유조선 전면 금지\"",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "글로벌",
-      "media": "한국경제 국제",
-      "date": "2027-01-02 14:44",
-      "summary1": "[속보] 이란 혁수대 \"페르시아만 터미널 유조선 전면 금지\"",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2027010259507",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 15,
+      "id": 16,
       "title": "부산사업장 이전 보상금까지…풍산 기업가치 재평가 가능할까 - 핀포인트뉴스",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -246,7 +262,7 @@
       "scraped": false
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "이란 원자력청 \"美·이스라엘, 포르도 핵시설 공격…방사능 오염 위험 없어\"",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -262,7 +278,7 @@
       "scraped": false
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "이란 혁명수비대, 걸프·오만만 석유 터미널 유조선 접안 금지",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -278,39 +294,7 @@
       "scraped": false
     },
     {
-      "id": 18,
-      "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-02 14:00",
-      "summary1": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/2026123131516",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
       "id": 19,
-      "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-02 13:30",
-      "summary1": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313670i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 20,
       "title": "올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수 - 영남일보",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -328,23 +312,7 @@
       "scraped": false
     },
     {
-      "id": 21,
-      "title": "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-02 13:00",
-      "summary1": "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
-      "summary2": "IPARK현대산업개발[294870]이 주택사업 수익성 개선 등에 힘입어 실적 개선세를 이어갔다.이를 바탕으로 재무건전성과 주주가치 제고라는 두 마리 토끼를 잡겠다는 방침이다.2일 관련 업계에 따르면 IPARK현대산업개발은 올해 3분기 연결 기준 매출액 1조821억 원, 영업이익 1천658억 원을 각각 기록했다.직전 분기 대비 매출은 18.3%, 영업이익은 35.1% 증가했다. 전년 동기 대비로 매출은 2.8%, 영업이익은 127.1% 늘어난 수준이다.3분기 영업이익의 경우 지난 2020년 4분기 이후 약 6년 만에 기록한 최대 분",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452219",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 22,
+      "id": 20,
       "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -360,75 +328,7 @@
       "scraped": false
     },
     {
-      "id": 23,
-      "title": "삼성전자 노조 동행, 오늘 서초사옥서 집회…이재용 회장에 소통 요구",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-02 11:03",
-      "summary1": "삼성전자 노조 동행, 오늘 서초사옥서 집회…이재용 회장에 소통 요구",
-      "summary2": "삼성전자 디바이스경험(DX) 부문 임직원들의 보상 확대를 요구해온 삼성전자노동조합 동행이 사측과의 합의 불발로 새해부터 강경투쟁에 나선다.2일 업계에 따르면 동행은 이날 오후 1시부터 7시까지 삼성전자 서초사옥 앞에서 집회를 연다.이재용 삼성전자 회장과 사장단의 신년 만찬 일정에 맞춰 경영진과의 직접 소통을 요구할 계획이다.동행은 오는 4일에는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'이 열리는 미국 라스베이거스에서 현지 대응에 나서고, 22일에는 서초사옥에서 대규모 집회를 개최할 예정이다.동행은 직원들의 보상과",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452217",
-      "related_tickers": [
-        "005930"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 24,
-      "title": "[2027 신년사] SK하이닉스 곽노정 \"AI가 세상 바꾸는 속도보다 빨리 변해야\"",
-      "category": "보유종목",
-      "keyword": "보유종목",
-      "region": "한국",
-      "media": "연합인포맥스",
-      "date": "2027-01-02 11:02",
-      "summary1": "[2027 신년사] SK하이닉스 곽노정 \"AI가 세상 바꾸는 속도보다 빨리 변해야\"",
-      "summary2": "곽노정 SK하이닉스 대표이사 사장은 \"인공지능(AI)이 세상을 바꾸는 속도보다 우리의 변화는 더욱 빨라야 한다\"고 강조했다.곽 사장은 2027년 신년사를 통해 \"우리는 AI 시대의 또 다른 변곡점에 서 있다\"며 \"우리 앞에는 수많은 기회와 함께 과거와는 차원이 다른 거센 도전이 놓여 있다\"고 말했다.그는 AI 산업의 발전으로 메모리의 중요성이 커지고 있으나 기술 주도권을 둘러싼 경쟁이 치열해지고 시장의 변동성과 불확실성도 커져 철저한 대비가 필요하다고 진단했다.곽 사장은 올해 중점 추진 과제로 기술과 제품의 본원적 경쟁력 강화,",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452216",
-      "related_tickers": [
-        "000660"
-      ],
-      "scraped": false
-    },
-    {
-      "id": 25,
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "미국",
-      "media": "CNBC Top News",
-      "date": "2027-01-02 10:47",
-      "summary1": "Trump says the U.S. has launched airstrikes against Iran",
-      "summary2": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 26,
-      "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-02 10:25",
-      "summary1": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313059i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 27,
+      "id": 21,
       "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수 - 매일경제 마켓",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -444,7 +344,7 @@
       "scraped": false
     },
     {
-      "id": 28,
+      "id": 22,
       "title": "SK하이닉스, 맞춤형 AI 메모리 강화하고 신사업 발굴 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -462,7 +362,7 @@
       "scraped": false
     },
     {
-      "id": 29,
+      "id": 23,
       "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ - 산업일보",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -478,7 +378,7 @@
       "scraped": false
     },
     {
-      "id": 30,
+      "id": 24,
       "title": "JetBlue flight lands in Florida with nose gear up",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -494,23 +394,7 @@
       "scraped": false
     },
     {
-      "id": 31,
-      "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
-      "category": "세계 증시동향",
-      "keyword": "세계 증시동향",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-02 08:30",
-      "summary1": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313423i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 32,
+      "id": 25,
       "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
       "category": "세계 증시동향",
       "keyword": "세계 증시동향",
@@ -526,23 +410,7 @@
       "scraped": false
     },
     {
-      "id": 33,
-      "title": "美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유",
-      "category": "보유종목 섹터뉴스",
-      "keyword": "보유종목 섹터뉴스",
-      "region": "한국",
-      "media": "한국경제 증권",
-      "date": "2027-01-02 08:00",
-      "summary1": "美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유",
-      "summary2": "기사 원문을 열어 세부 내용을 확인하세요.",
-      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
-      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
-      "source_url": "https://www.hankyung.com/article/202612313822i",
-      "related_tickers": [],
-      "scraped": false
-    },
-    {
-      "id": 34,
+      "id": 26,
       "title": "반도체·조선 ‘질주’, 철강·석유화학 ‘버티기’…2027년 산업 기상도 - ER 이코노믹리뷰",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -558,7 +426,7 @@
       "scraped": false
     },
     {
-      "id": 35,
+      "id": 27,
       "title": "산업연구원, 올해 한국 경제 3.5% 성장 전망…반도체 수출 30% 육박 - 위런치",
       "category": "보유종목 섹터뉴스",
       "keyword": "보유종목 섹터뉴스",
@@ -574,7 +442,7 @@
       "scraped": false
     },
     {
-      "id": 36,
+      "id": 28,
       "title": "삼성전자·SK하이닉스, 4분기 합산 영업이익 230조 원 육박 전망 - Traders Union",
       "category": "보유종목",
       "keyword": "보유종목",
@@ -590,6 +458,137 @@
         "000660",
         "005930"
       ],
+      "scraped": false
+    },
+    {
+      "id": 29,
+      "title": "증권사 10곳 올해 코스피 전망 5000p 격차…주도주는 반도체 - 콜뉴스24",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "콜뉴스24",
+      "date": "2027-01-02 06:56",
+      "summary1": "증권사 10곳 올해 코스피 전망 5000p 격차…주도주는 반도체 - 콜뉴스24",
+      "summary2": "증권사 10곳 올해 코스피 전망 5000p 격차…주도주는 반도체 콜뉴스24",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WQ0tyaVk2OWlsd1oyMmFnQTYwaWdmVUc2emYxRE12dFVUelB5eDkzSFFFRlZKbUFrbTJJUVMzMXpWOEEtYTJURWt0UE02VzhRTUNkMmctLVFYM2pTWmk0ck42SVFOVHRBRUdOdQ?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 30,
+      "title": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월 13만원 더 - 더페어",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "더페어",
+      "date": "2027-01-02 06:23",
+      "summary1": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월 13만원 더 - 더페어",
+      "summary2": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월 13만원 더 더페어",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51RldoSzVZLUswS28wWFgxRENvX1RHSllfcXdrTVB3SnowS2k2TzhQMmRRMGNYcDBBT3JGM1hHZnNCaTRVeXFoMmZKZmJic0EyYW5VbU5GM3pxejBGZnBKdHptM0I4RG00a016bHZZZWXSAXRBVV95cUxNc3I4N3JrZDBDREhkWGZCVHM3eGItQmJydHNaQlcwUnNrM3FMT0ZLM0RRckJ6ZkxOYmNYMlhOeXlVdzZTcFRURWtCMmxBSlV3ZDNrTVNvdV9jcmI0TThnbmNqU2JRZDlVMWZUSW1uUzNSR1lWbg?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 31,
+      "title": "[직썰 2027 전망] AI 투자 확대, 공장 증설까지…K반도체·전력기기, 고공행진 이어간다 - 직썰",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "글로벌",
+      "media": "직썰",
+      "date": "2027-01-02 06:00",
+      "summary1": "[직썰 2027 전망] AI 투자 확대, 공장 증설까지…K반도체·전력기기, 고공행진 이어간다 - 직썰",
+      "summary2": "[직썰 2027 전망] AI 투자 확대, 공장 증설까지…K반도체·전력기기, 고공행진 이어간다 직썰",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWGhqbkJjRFl0Z1RZNGw1UW15V1JzbXNGa0lqUXRxaTRwZHF3VVlsQWhTUW1jODNnYkdFR2lHbHI5MGRwMDZEOGlBWXI2VEI5UlVQVnpmd2d0RDVhd3FyTFVQaHBYeU5q0gFsQVVfeXFMTVNxTUNLYVg3WHlSNlVnckNZbjhZakFWQkFNYURTUXd6RHdiRWNJMEp5VG5NYTAxWU5tTXRESTVMNlBTQTJDWk5QWVhFSDFzdkdDTUZPX2dUUmFIX2RnbmNtbXdEVDVsRlA0VTR4?oc=5",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 32,
+      "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②] - 뉴시스",
+      "category": "보유종목",
+      "keyword": "보유종목",
+      "region": "글로벌",
+      "media": "뉴시스",
+      "date": "2027-01-02 06:00",
+      "summary1": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②] - 뉴시스",
+      "summary2": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②] 뉴시스",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN1Zia1B2X1pnUW9Lbjd0T2phd0Z6cFFzNlhHUmR6aHBFN3UwUDJWUzhIMzd3QThOdFRydF9zaXU2RENjN0QzZ2F5M0t6eFJkOGY3bXRocHhaSlBBZXJLV9IBeEFVX3lxTE1LTmFHdE5GSzVaLWxsRTVOS2hkampJMHZKQnpjYlUzSkxCX21udDB6a2o1bW1DdHpnV2tsd0V4cWNlZGVVTTZxSlR6RzZzcmpRZWdZVnJxSFJ0RWxkb3pRV3NqNHdPcUFPdjk4OWVqTE51YmZfMVNXVQ?oc=5",
+      "related_tickers": [
+        "000660",
+        "005930"
+      ],
+      "scraped": false
+    },
+    {
+      "id": 33,
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 05:30",
+      "summary1": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary2": "“After we married, we both started saving for retirement.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 34,
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "category": "세계 증시동향",
+      "keyword": "세계 증시동향",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 03:04",
+      "summary1": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "summary2": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[세계 증시동향] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 35,
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 03:00",
+      "summary1": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary2": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "related_tickers": [],
+      "scraped": false
+    },
+    {
+      "id": 36,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "category": "보유종목 섹터뉴스",
+      "keyword": "보유종목 섹터뉴스",
+      "region": "미국",
+      "media": "MarketWatch",
+      "date": "2027-01-02 02:45",
+      "summary1": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary2": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "summary3": "최근 7일 이내 보도된 최신 기사입니다. 원문에서 세부 사실관계와 맥락을 확인하세요.",
+      "insight": "[보유종목 섹터뉴스] 관련 동향입니다. 투자 판단 전 원문과 공시를 확인하세요.",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "related_tickers": [],
       "scraped": false
     }
   ]
